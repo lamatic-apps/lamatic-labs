@@ -1,0 +1,1220 @@
+{
+  "path": "/p/llm-agents",
+  "url": "https://labs.lamatic.ai/p/llm-agents",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/llm-agents",
+  "twin": {
+    "path": "/p/llm-agents/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/llm-agents/",
+    "error": null
+  },
+  "raw_html_sha256": "bdc72d1fcc2cb8bd568c9332cb0813bfadb5093c6ebd47ae62888b49c06137e8",
+  "head": {
+    "title": "What Are LLM Agents and How They Power Smarter Workflows",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/llm-agents",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/llm-agents",
+      "og:title": "What Are LLM Agents and How They Power Smarter Workflows",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5eddcd69-6950-4a23-a3c4-c3754020cea5/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg?t=1768532919",
+      "og:image:alt": "What Are LLM Agents and How They Power Smarter Workflows"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/llm-agents",
+      "twitter:title": "What Are LLM Agents and How They Power Smarter Workflows",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5eddcd69-6950-4a23-a3c4-c3754020cea5/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg?t=1768532919",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-02-07T08:31:00.000Z",
+      "article:modified_time": "2026-01-16T03:08:46Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5eddcd69-6950-4a23-a3c4-c3754020cea5/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg?t=1768532919",
+        "dhash": "49787165647a5be2",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5eddcd69-6950-4a23-a3c4-c3754020cea5/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg?t=1768532919",
+        "dhash": "49787165647a5be2",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "llm-agents",
+      "url": "https://labs.lamatic.ai/p/llm-agents",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/llm-agents"
+      },
+      "headline": "What Are LLM Agents and How They Power Smarter Workflows",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-02-07T08:31:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5eddcd69-6950-4a23-a3c4-c3754020cea5/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg?t=1768532919"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:08:46Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/llm-agents",
+            "name": "What Are LLM Agents and How They Power Smarter Workflows"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "As LLM technology matures, businesses are figuring out how to use LLM agents to improve their operations and enhance their products. Customers, too, are benefiting from this technology. For example, you might be looking for a way to streamline your operations when you suddenly receive a notification that your LLM agent has completed a complex task that you thought would take a human on your team several hours to do. With the rise of Multi-Agent AI, multiple LLM agents can now collaborate, delegate tasks among themselves, and tackle even more intricate workflows, further increasing efficiency and automation. This is precisely the kind of scenario LLM agents help create. In this guide, we’ll explore what LLM agents can do, how they work, and how you can integrate them into your operations to enhance efficiency and help your business make better decisions. Lamatic’s AI tech stack can help you achieve your goals with LLM agents, enabling more intelligent automation and more efficient workflows. Our solution is easy to use and will help you get up and running quickly to generate measurable results in no time. What Is an LLM Agent and How Does It Work? LLM agents are advanced AI systems designed to create complex text requiring sequential reasoning. They can think ahead, remember past conversations, and use different tools to adjust their responses based on the situation and style needed. Consider a question in the legal field that sounds like this: \"What are the potential legal outcomes of a specific type of contract breach in California?\" A basic LLM with a retrieval-augmented generation (RAG) system can easily fetch information from legal databases. Consider a more detailed scenario: \"In light of new data privacy laws, what are the common legal challenges companies face, and how have courts addressed these issues?\" This question digs deeper than just looking up facts. It's about understanding new rules, how they affect different companies, and finding out what courts have said about it all. A simple RAG system can pull up relevant laws and cases but cannot connect these laws to actual business situations or analyze court decisions in depth. When the project demands sequential reasoning, planning, and memory, LLM agents come into play in such situations. For this question, the agent can break down its tasks into subtasks. The first subtask may be accessing legal databases to retrieve the latest laws and regulations. Secondly, it can establish a historical baseline of how similar issues were previously handled. Another subtask can be summarizing legal documents and forecasting future trends based on observed patterns. To complete these subtasks, the LLM agent requires a structured plan, a reliable memory to track progress, and access to necessary tools. These components form the backbone of an LLM agent’s workflow. The Workings of LLM Agents LLM agent components LLM agents generally consist of four components: Agent/brain Planning Memory Tool use Agent/Brain An LLM agent's core is a language model (or an action model) that processes and understands language based on a vast amount of data it's been trained on. When you use an LLM agent, you start by giving it a specific prompt. This prompt is crucial it guides the agent on how to respond, what tools to use, and the goals it should aim to achieve during the interaction. It's like giving directions to a navigator before a journey. Additionally, you can customize the agent with a specific persona. This means setting up the agent with certain characteristics and expertise better suited for particular tasks or interactions. It's about tuning the agent to perform tasks in a way that feels right for the situation. Essentially, the core of an LLM agent combines advanced processing abilities with customizable features to effectively handle and adapt to various tasks and interactions. Memory The memory of LLM agents helps them handle complex LLM tasks with a record of what’s been done before. There are two main memory types: Short-term Memory This is like the agent’s notepad, which quickly writes down essential details during a conversation. It keeps track of the ongoing discussion, helping the model respond relevantly to the immediate context. However, this memory is temporary, clearing out once the task is completed. Long-term Memory Think of this as the agent’s diary, storing insights and information from past interactions over weeks or months. This isn't just about holding data; it's about understanding patterns, learning from previous tasks, and recalling this information to make better decisions in future interactions. By blending these two types of memory, the model can keep up with current conversations and tap into a rich history of interactions. This means it can offer more tailored responses and remember user preferences over time, making each conversation feel more connected and relevant. In essence, the agent is building an understanding that helps it serve you better in each interaction. Planning Through planning, LLM agents can reason, break down complicated tasks into smaller, more manageable parts, and develop specific plans for each part. As tasks evolve, agents can also reflect on and adjust their plans, ensuring they stay relevant to real-world situations. This adaptability is key to completing assignments. Planning typically involves two main stages: plan formulation and plan reflection. Plan Formulation During this stage, agents break down an enormous task into smaller sub-tasks. Task decomposition approaches suggest creating a detailed plan and following it step by step. Others, like the chain of thought (CoT) method, recommend a more adaptive strategy where agents tackle sub-tasks individually, allowing for greater flexibility. Tree of thought (ToT) is another approach that takes the CoT technique further by exploring different paths to solve a problem. It breaks the problem into several steps, generating multiple ideas at each step and arranging them like branches on a tree. Some methods use a hierarchical approach or structure plans like a decision tree, considering all possible options before finalizing a plan. While LLM-based agents are generally knowledgeable, they sometimes struggle with tasks that require specialized knowledge. Integrating these agents with domain-specific planners has proven to improve their performance. Plan Reflection After creating a plan, agents need to review and assess its effectiveness. LLM-based agents use internal feedback mechanisms, drawing on existing models to refine their strategies. They also interact with humans to adjust their plans based on human feedback and preferences. Agents can also gather insights from their environments, both real and virtual, using outcomes and observations to refine their plans further. Two effective methods for incorporating feedback in planning are ReAct and Reflexion. React, for instance, helps an LLM solve complex tasks by cycling through a sequence of thought, action, and observation, repeating these steps as needed. It takes in feedback from the environment, including observations and input from humans or other models. This method allows the LLM to adjust its approach based on real-time feedback, enhancing its ability to answer questions more effectively. Tools Use Tools in this term are various resources that help LLM agents connect with external environments to perform specific tasks. These tasks include extracting database information, querying, coding, and performing anything else the agent needs. When an LLM agent uses these tools, it follows specific workflows to carry out tasks, gather observations, or collect the information required to complete subtasks and fulfill user requests. Here are examples of how different systems integrate these tools (Modular reasoning, knowledge, and language). This system uses expert modules, ranging from neural networks to simple tools like calculators or weather APIs. The main LLM acts as a router, directing queries to the appropriate expert module based on the task. An LLM was trained to use a calculator for arithmetic problems in one test. The study found that while the LLM could handle direct math queries, it struggled with word problems that required extracting numbers and operations from text. This highlights the importance of knowing when and how to use external tools effectively. Related Reading What is Agentic AI How to Integrate AI Into an App Generative AI Tech Stack Application Integration Framework Mobile App Development Frameworks How to Build an AI app How to Build an AI Agent Crewai vs Autogen Types of AI Agents What is the Architecture of LLM Agents? An LLM agent is an advanced AI system that can perform tasks traditionally requiring human intelligence. LLM agents can understand and generate text, answer questions, summarize information, write and debug code, and more. In many scenarios, they can take on the role of a subject matter expert. The architecture of LLM Agents is based on the LLM Agent structure and additional required elements to enable functionality and operations. LLMs: The Brains Behind LLM Agents At the heart of an LLM agent is an LLM, like GPT-3 or GPT-4. These models are based on a neural network architecture called a Transformer, which can process and generate human-like text. The core model is trained on vast datasets to understand language patterns, context, and semantics. Depending on the application, the LLM Agent can be fine-tuned with additional training on a specific and specialized dataset. Integration Layers: The Connectivity of LLM Agents LLM agents often include an integration layer that allows them to interact with other systems, databases, or APIs. This enables agents to retrieve information from external sources or perform actions in a digital environment. Input and Output Processing: The Data Management of LLM Agents LLM agents may incorporate additional preprocessing and postprocessing steps, such as language translation, sentiment analysis, or other forms of data interpretation, which enhance the agents’ understanding and responses. Ethical and Safety Layers: The Safeguards of LLM Agents Given the potential for misuse or errors, many LLM agents are equipped with layers designed to filter out inappropriate content, prevent the propagation of misinformation, and ensure ethically aligned responses. User Interfaces: The Communication Channels of LLM Agents LLM agents include an interface for communicating with users to enable human interaction. The user interface can vary widely, from text-based interfaces (like chatbots) to voice-activated systems or even integration into robotic systems for physical interaction. What Are Multi-Agent LLMs? Multi-agent LLM systems are frameworks where multiple LLM agents interact with each other or work in collaboration to achieve complex tasks or goals. This extends the capabilities of individual LLM Agents by leveraging their collective strengths and specialized expertise of multiple models. By communicating, collaborating, sharing information and insights, and allocating tasks, multi-agent LLM systems can solve problems flexibly and at scale more effectively than a single agent. For example, multi-agent LLMs can be used for: Complex Problem Solving Leveraging multiple agents for analysis, decision-making, strategic planning, simulations, or research. Learning Environments Leveraging multiple agents for multiple subjects and learning styles. Customer Services Leveraging multiple agents to handle various technological, business, personal, etc. inquiries. When managing multi-agent LLM systems, it’s essential to implement orchestration mechanisms to ensure coordination, consistency, and reliability among agents. LLM Agent Frameworks: A Few Notable Examples Let’s take a look at some notable LLM agents and frameworks: Langchain A framework for developing LLM-powered applications that simplifies the LLM application lifecycle. CSV Agent JSON Agent OpenAPI Agent Pandas Dataframe Agent Python Agent SQL Database Agent Vector store Agent Llama Index A data framework that simplifies the creation of LLM applications with data connectors and structuring, advanced retrieval interface, and integration capabilities. Llama Hub Community-driven library for data loaders, readers, and tools.‍ Haystack An end-to-end NLP framework that enables you to build NLP applications. Haystack Agent SearchEngine TopPSampler Embedchain A framework to create ChatGPT-like bots for your dataset. JS Repo MindSearch A new AI search engine framework that works similarly to Perplexity.ai Pro. You can set it up as your search engine using proprietary LLMs like GPT and Claude or open-source models like InternLM2.5-7b-chat. It's built to browse hundreds of web pages to answer any question, providing detailed responses and showing how it found those answers. AgentQ It helps create autonomous web agents to plan, adapt, and self-correct. It integrates guided Monte Carlo tree search (MCTS), AI self-critique, and RLHF using the direct preference optimization (DPO) algorithm. Nvidia NIM agent blueprints An agent for enterprise developers who need to build and deploy customized GenAI applications. Bee agent framework An open-source framework by IBM for building, deploying, and serving large agentic workflows at scale. IBM’s goal with Bee is to empower developers to adopt the latest open-source and proprietary models with minimal changes to their current agent implementation. Related Reading Llamaindex vs Langchain LangChain vs LangSmith Langsmith Alternatives LangChain vs RAG Crewai vs Langchain AutoGPT vs AutoGen GPT vs LLM AI Development Tools Rapid Application Development Tools Key Capabilities and Use Cases of LLM Agents Understanding the Unique Strengths of LLM Agents LLM agents possess various capabilities that make them powerful tools for processing and generating human language. Their key capabilities include: Natural Language Understanding (NLU) Understanding human language in written form. They can interpret text from various sources, discerning the meaning and context. Natural Language Generation (NLG) Generating coherent, contextually relevant, and often creative text. Contextual Awareness Maintaining the context of a conversation or a document. They remember previous inputs and can reference them in subsequent interactions. Multilingual Support Understanding and generating text in various languages, facilitating translation and localization tasks. Personalization Tailoring responses based on the user’s communication style, preferences, or past interactions. Information Retrieval and Summarization Sifting through large volumes of text to find relevant information and summarize it concisely. Sentiment Analysis and Emotion Detection Gauging the sentiment or emotional tone of the conversation. Tool Utilization Leveraging tools like search engines, API, calculators, and others to gather information and take action. Reasoning and Logic Making logical connections and solving problems based on reasoning like chain-of-thought or tree-of-thought. Content Generation Generating content for specific purposes, like marketing or emails, or code, or creative content, like poetry or stories. Ethical and Safe Responses Filtering out inappropriate content and providing ethically aligned and safe responses remains an ongoing development and concern area. Integrations Working with other AI systems, IoT, APIs, and others for compounded and advanced capabilities. Practical Applications of LLM Agents Across Industries Thanks to their capabilities, LLM Agents can be applied across diverse applications. For example: Customer Service and Support Providing customer support, handling inquiries, resolving issues, and offering information 24/7. Content Creation and Copywriting Generating creative content, such as articles, blogs, scripts, and advertising copy. Language Translation and Localization Translation services for various content types, aiding in bridging language barriers and localizing content for different regions. Education and Tutoring Functioning as personalized tutors, providing explanations, answering questions, and assisting with learning materials in various subjects. Programming and Code Generation Writing, reviewing, and debugging code speeds up the development process and helps people learn programming languages. Research and Data Analysis Sifting through large volumes of text, summarizing information, and extracting relevant data are invaluable for research and analysis. Healthcare Assistants However, they don't replace professional medical advice. They offer support in patient interaction, medical documentation, and even assistive tools for diagnosis and treatment planning. Personal Assistants Managing schedules, setting reminders, answering questions, and even helping with email management and other administrative tasks. Legal and Compliance Assistance Assisting in legal research, document review, and drafting legal documents (without replacing professional legal advice). Accessibility Tools Enhancing accessibility through tools like voice-to-text conversion, reading assistance, and simplifying complex text. Interactive Entertainment Dynamic narratives, character dialogue, and responsive storytelling elements are created in gaming and interactive storytelling. Marketing and Customer Insights Analyzing customer feedback, conducting sentiment analysis, and generating marketing content, providing valuable insights into consumer behavior. Social Media Management Managing social media content, from generating posts to analyzing trends and engaging with audiences. Human Resources Management Aiding in resume screening, answering employee queries, and training and development activities. Related Reading Best No Code App Builders LLM vs Generative AI Langchain Alternatives Autogen vs Langchain Langflow vs Flowise SLM vs LLM Langgraph vs Langchain Haystack vs Langchain Semantic Kernel vs Langchain UiPath Competitors Agentic Definition AI Developers Best AI Models Best AI Coding Assistant LangChain Agent Best AI Code Generator AI Developer Tools Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack The rise of large language models has created an explosion of chaos. Businesses require different applications and tools to make sense of the chaos and meet their unique needs. Lamatic offers a managed generative AI tech stack that helps organizations sift through the noise and accelerate their implementation of LLM agents. Our solution provides managed GenAI middleware, a custom GenAI API, a low code agent builder, automated GenAI workflow CI/CD, DevOps (DevOps for GenAI), edge deployment via Cloudflare workers, and an integrated vector database (Weaviate). With Lamatic, teams can rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI applications for free today with our managed generative AI tech stack.",
+    "text_sha256": "b6c11d4568d94bf05c7a9fe6d9796a321fc9dcc83b278a6fa4b52383a3428633",
+    "word_count": 2805
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What Is an LLM Agent and How Does It Work?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Workings of LLM Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Agent/Brain",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Memory",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Short-term Memory",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Long-term Memory",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Planning",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Plan Formulation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Plan Reflection",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Tools Use",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "What is the Architecture of LLM Agents?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LLMs: The Brains Behind LLM Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integration Layers: The Connectivity of LLM Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Input and Output Processing: The Data Management of LLM Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ethical and Safety Layers: The Safeguards of LLM Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "User Interfaces: The Communication Channels of LLM Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What Are Multi-Agent LLMs?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Complex Problem Solving",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Learning Environments",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Customer Services",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LLM Agent Frameworks: A Few Notable Examples",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Langchain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Llama Index",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Llama Hub",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Haystack",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Embedchain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "MindSearch",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "AgentQ",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Nvidia NIM agent blueprints",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Bee agent framework",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Key Capabilities and Use Cases of LLM Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Understanding the Unique Strengths of LLM Agents",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Natural Language Understanding (NLU)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Natural Language Generation (NLG)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Contextual Awareness",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Multilingual Support",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Personalization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Information Retrieval and Summarization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Sentiment Analysis and Emotion Detection",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Tool Utilization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Reasoning and Logic",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Content Generation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Ethical and Safe Responses",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Integrations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Practical Applications of LLM Agents Across Industries",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Customer Service and Support",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Content Creation and Copywriting",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Language Translation and Localization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Education and Tutoring",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Programming and Code Generation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Research and Data Analysis",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Healthcare Assistants",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Personal Assistants",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Legal and Compliance Assistance",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Accessibility Tools",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Interactive Entertainment",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Marketing and Customer Insights",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Social Media Management",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Human Resources Management",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6e68ab61-9f58-4dcb-93fb-146cad4d26e5/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg?t=1768532921",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "4d7c716564725b62",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9ea6fbb1-311e-44b8-8d7e-7713054d1970/mohammad-rahmani-_Fx34KeqIEw-unsplash.jpg?t=1768532922",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "330fcb939bca4a01",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fad42bad-b6ef-4347-96f0-7d6fdad004c2/growtika-nGoCBxiaRO0-unsplash--2-.jpg?t=1768532923",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0d0e0f0f1f1f999c",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f695088d-2be8-41a8-bd31-f1f8c4e26bf7/kaleidico-ZRzsUkk9C8M-unsplash.jpg?t=1768532925",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b8387a39a98c9cd4",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multi-agent-ai/",
+      "text": "Multi-Agent AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/retrieval-augmented-generation?ref=blog.lamatic.ai#:~:text=Retrieval%20augmented%20generation%20(RAG)%20is,responses%20at%20a%20higher%20quality.",
+      "text": "retrieval-augmented generation (RAG)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/computer-science/data-privacy-law?ref=blog.lamatic.ai#:~:text=Data%20Privacy%20Law%20refers%20to,respected%20in%20the%20digital%20age.",
+      "text": "data privacy laws",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/chain-of-thoughts?ref=blog.lamatic.ai",
+      "text": "chain of thought (CoT)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-agentic-ai/",
+      "text": "What is Agentic AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-tech-stack/",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/application-integration-framework/",
+      "text": "Application Integration Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/mobile-app-development-frameworks",
+      "text": "Mobile App Development Frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-app",
+      "text": "How to Build an AI app",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-agent/",
+      "text": "How to Build an AI Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-autogen/",
+      "text": "Crewai vs Autogen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/types-of-ai-agents/",
+      "text": "Types of AI Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/computer-science/neural-network-architecture?ref=blog.lamatic.ai#:~:text=Neural%20Network%20Architecture%20refers%20to,through%20a%20learning%20process%20to",
+      "text": "neural network architecture",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/computer-science/data-interpretation?ref=blog.lamatic.ai#:~:text=Data%20interpretation%20refers%20to%20the,the%20characteristics%20of%20the%20data.",
+      "text": "data interpretation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://aclanthology.org/2024.findings-acl.592.pdf?ref=blog.lamatic.ai",
+      "text": "direct preference optimization (DPO)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llamaindex-vs-langchain/",
+      "text": "Llamaindex vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-langsmith/",
+      "text": "LangChain vs LangSmith",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langsmith-alternatives/",
+      "text": "Langsmith Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-rag",
+      "text": "LangChain vs RAG",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-langchain",
+      "text": "Crewai vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogpt-vs-autogen/",
+      "text": "AutoGPT vs AutoGen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gpt-vs-llm/",
+      "text": "GPT vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-tools/",
+      "text": "AI Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rapid-application-development-tools/",
+      "text": "Rapid Application Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://www.inquiriesjournal.com/articles/82/understanding-human-language-an-in-depth-exploration-of-the-human-facility-for-language?ref=blog.lamatic.ai",
+      "text": "Understanding human language",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/social-sciences/programming-language?ref=blog.lamatic.ai#:~:text=A%20programming%20language%20is%20defined,manipulating%20symbols%20and%20computational%20objects.",
+      "text": "programming languages",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-no-code-app-builders/",
+      "text": "Best No Code App Builders",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-alternatives",
+      "text": "Langchain Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogen-vs-langchain/",
+      "text": "Autogen vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langflow-vs-flowise/",
+      "text": "Langflow vs Flowise",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/slm-vs-llm/",
+      "text": "SLM vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langgraph-vs-langchain/",
+      "text": "Langgraph vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/haystack-vs-langchain/",
+      "text": "Haystack vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/semantic-kernel-vs-langchain/",
+      "text": "Semantic Kernel vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/uipath-competitors/",
+      "text": "UiPath Competitors",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/agentic-definition/",
+      "text": "Agentic Definition",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-developers/",
+      "text": "AI Developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "With Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup?ref=blog.lamatic.ai",
+      "text": "building GenAI applications for free",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 50,
+    "ordered_lists": 0,
+    "unordered_lists": 7,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 63,
+    "paragraphs": 121,
+    "links": 43
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "What Are LLM Agents and How They Power Smarter Workflows",
+        "href": null
+      }
+    ],
+    "title": "What Are LLM Agents and How They Power Smarter Workflows",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Feb 7, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/list-of-generative-ai-tools",
+          "slug": "list-of-generative-ai-tools",
+          "aria_label": "26-Item List of Generative AI Tools to Revolutionize Your Apps",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "26-Item List of Generative AI Tools to Revolutionize Your Apps",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 25, 2024",
+          "read_time_text": "33 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/aa24476c-929b-4a83-98dd-1957c94a1bcc/freestocks-40k6ZqbsXuo-unsplash.jpg?t=1768532938",
+            "alt": "26-Item List of Generative AI Tools to Revolutionize Your Apps"
+          }
+        },
+        {
+          "href": "/p/custom-chatgpt-integration-services",
+          "slug": "custom-chatgpt-integration-services",
+          "aria_label": "11 Best Custom ChatGPT Integration Services to Elevate Your Workflow",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "11 Best Custom ChatGPT Integration Services to Elevate Your Workflow",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 30, 2024",
+          "read_time_text": "16 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5915f302-928b-4128-858f-61f210640036/mariia-shalabaieva-nYSdjVD2ayo-unsplash.jpg?t=1768532933",
+            "alt": "11 Best Custom ChatGPT Integration Services to Elevate Your Workflow"
+          }
+        },
+        {
+          "href": "/p/you-re-building-two-products-and-only-shipping-one",
+          "slug": "you-re-building-two-products-and-only-shipping-one",
+          "aria_label": "You're Building Two Products (And Only Shipping One)",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "You're Building Two Products (And Only Shipping One)",
+          "subtitle": "When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 6, 2025",
+          "read_time_text": "16 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+            "alt": "You're Building Two Products (And Only Shipping One)"
+          }
+        }
+      ],
+      "slugs": [
+        "list-of-generative-ai-tools",
+        "custom-chatgpt-integration-services",
+        "you-re-building-two-products-and-only-shipping-one"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=49e7a573-83c5-4499-ab7d-e83fe7901db2",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

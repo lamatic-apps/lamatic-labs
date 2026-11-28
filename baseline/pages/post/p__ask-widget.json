@@ -1,0 +1,686 @@
+{
+  "path": "/p/ask-widget",
+  "url": "https://labs.lamatic.ai/p/ask-widget",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/ask-widget",
+  "twin": {
+    "path": "/p/ask-widget/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/ask-widget/",
+    "error": null
+  },
+  "raw_html_sha256": "85d400628d5ff18f997ae7a23ae0c882d84e770e22bf2942b622c5695df1327f",
+  "head": {
+    "title": "AI-Powered Ask Widget: Embed Conversational AI on Your Site",
+    "meta_description": "Discover the new Ask Widget for embedding conversational AI on your website, plus enhanced Search + Ask integration and developer experience improvements on Lamatic.",
+    "canonical": "https://labs.lamatic.ai/p/ask-widget",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/ask-widget",
+      "og:title": "AI-Powered Ask Widget: Embed Conversational AI on Your Site",
+      "og:description": "Discover the new Ask Widget for embedding conversational AI on your website, plus enhanced Search + Ask integration and developer experience improvements on Lamatic.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+      "og:image:alt": "Introducing Ask Widget 💬"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/ask-widget",
+      "twitter:title": "AI-Powered Ask Widget: Embed Conversational AI on Your Site",
+      "twitter:description": "Discover the new Ask Widget for embedding conversational AI on your website, plus enhanced Search + Ask integration and developer experience improvements on Lamatic.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-03-14T21:00:00.000Z",
+      "article:modified_time": "2026-03-14T22:01:27Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+        "dhash": "118f4d353f370f91",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+        "dhash": "118f4d353f370f91",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "ask-widget",
+      "url": "https://labs.lamatic.ai/p/ask-widget",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/ask-widget"
+      },
+      "headline": "Introducing Ask Widget 💬",
+      "description": "Discover the new Ask Widget for embedding conversational AI on your website, plus enhanced Search + Ask integration and developer experience improvements on Lamatic.",
+      "datePublished": "2026-03-14T21:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-03-14T22:01:27Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/ask-widget",
+            "name": "Introducing Ask Widget 💬"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Ask Widget Introduce an interactive AI-powered Ask Widget that can be embedded directly into your website using the Ask Trigger node. The widget enables users to ask questions, choose from suggested prompts, and continue conversations with follow-up questions, creating a smooth conversational Q&A experience on your site. Key Features Embed a conversational AI Q&A interface directly on your website Suggested prompts to guide user questions Follow-up conversations for deeper interaction Seamless integration using the Ask Trigger node Checkout the doc Ask Widget - Lamatic.ai Docs Integrate the Ask Widget into your website using the Ask Trigger node. This AI-powered Q&A experience allows users to type questions, select suggested prompts and receive answers with the option to follow up. lamatic.ai/docs/interface/widgets/ask-widget Search Widget Update - Ask Integration Search Widget can now connect directly with an Ask Flow. In the Search Widget node configuration, you can select an Ask Flow from a dropdown. When configured, the Ask widget becomes available inside the search interface, allowing users to switch between Search and Ask seamlessly. What this enables Run Ask flows alongside search results Unified interface for search and conversational queries More flexible knowledge discovery experience Checkout the doc Search Widget - Lamatic.ai Docs Search Widget can now connect directly to an Ask Flow, enabling conversational AI within the search interface. Users can seamlessly switch between Search and Ask to explore information in the way that suits them best. lamatic.ai/docs/interface/widgets/search#3-select-an-ask-flow-to-run Others Improvements Ask Widget UI Enhancements: Improved styling including placeholder and helper text colors, avatars, background behavior, increased overlay height for trigger selection, and refreshed trigger/response icons. Logs Improvements: Better pagination validation, improved log filtering logic, and enhanced timestamp sorting with clearer node display in logs. Code Editor Enhancements: Automatic code formatting while pasting or typing, along with improved auto-indentation for cleaner and better-structured code.",
+    "text_sha256": "86e44a6f45e3091bfe5cd835e87e89abbdebba5926f12d0dcbdc6a41ccab11bb",
+    "word_count": 300
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Ask Widget",
+      "id": "ask-widget"
+    },
+    {
+      "level": 1,
+      "text": "Search Widget Update - Ask Integration",
+      "id": "search-widget-update-ask-integratio"
+    },
+    {
+      "level": 1,
+      "text": "Others Improvements",
+      "id": "others-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+      "alt": "Introducing Ask Widget 💬",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "118f4d353f370f91",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a10e1424-22c4-4d02-b810-4ec12a0b6998/ask_20widget.png?t=1773374653",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "208b8b434b8b0b30",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/58ef2b67-99e3-45b7-bea6-9d93f877e9a1/ask_widget.png?t=1773374753",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/interface/widgets/ask-widget",
+      "dhash": "208b8b434b8b0b30",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6bd66d45-a56b-4790-afce-1ec9d21abdc4/search_20widget.png?t=1773374653",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "230f1b0f1f0f1f23",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Search%20Widget&description=&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/interface/widgets/search#3-select-an-ask-flow-to-run",
+      "dhash": "560680c058180010",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/interface/widgets/ask-widget",
+      "text": "doc",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/interface/widgets/ask-widget",
+      "text": "Ask Widget - Lamatic.ai DocsIntegrate the Ask Widget into your website using the Ask Trigger node. This AI-powered Q&A experience allows users to type questions, select suggested prompts and receive answers with the option to follow up.lamatic.ai/docs/interface/widgets/ask-widget",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/interface/widgets/search#3-select-an-ask-flow-to-run",
+      "text": "doc",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/interface/widgets/search#3-select-an-ask-flow-to-run",
+      "text": "Search Widget - Lamatic.ai DocsSearch Widget can now connect directly to an Ask Flow, enabling conversational AI within the search interface. Users can seamlessly switch between Search and Ask to explore information in the way that suits them best.lamatic.ai/docs/interface/widgets/search#3-select-an-ask-flow-to-run",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 10,
+    "ordered_lists": 1,
+    "unordered_lists": 2,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 23,
+    "links": 4
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Introducing Ask Widget 💬",
+        "href": null
+      }
+    ],
+    "title": "Introducing Ask Widget 💬",
+    "subtitle": "Discover the new Ask Widget for embedding conversational AI on your website, plus enhanced Search + Ask integration and developer experience improvements on Lamatic.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      }
+    ],
+    "date_text": "Mar 14, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+      "alt": "Introducing Ask Widget 💬"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/huggingface-custom-models-improved-crawler",
+          "slug": "huggingface-custom-models-improved-crawler",
+          "aria_label": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+          "subtitle": "Flexible AI integration with custom models and HuggingFace support. Improved change tracking and async improvements in the Crawler Node. Consistent dev experience with unified status codes. Enhanced logs, editor reliability, and UI components across the platform.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jun 20, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d376ab4b-19da-4275-90ae-b8d3ca23bf01/Changelog_JUNE_19.png?t=1750336220",
+            "alt": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes."
+          }
+        },
+        {
+          "href": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+          "slug": "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+          "aria_label": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+          "subtitle": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jan 24, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+            "alt": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program"
+          }
+        },
+        {
+          "href": "/p/global-search-is-here-plus-a-cleaner-sidebar",
+          "slug": "global-search-is-here-plus-a-cleaner-sidebar",
+          "aria_label": "Global search is here, plus a cleaner sidebar",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Global search is here, plus a cleaner sidebar",
+          "subtitle": "Finding your way around a growing project used to mean scanning a sidebar or clicking through sections one at a time. Now there's a faster way in, plus a cleaner home base once you're there.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Aug 6, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/379a6f3b-a2e2-4fa1-b2fa-eb9598fdecfd/changelog_sidebar.png?t=1786035708",
+            "alt": "Global search is here, plus a cleaner sidebar"
+          }
+        }
+      ],
+      "slugs": [
+        "huggingface-custom-models-improved-crawler",
+        "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+        "global-search-is-here-plus-a-cleaner-sidebar"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=3598eac8-1c09-4e86-a838-f86b460e9da6",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

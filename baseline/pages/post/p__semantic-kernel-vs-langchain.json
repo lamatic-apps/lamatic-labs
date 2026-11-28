@@ -1,0 +1,1121 @@
+{
+  "path": "/p/semantic-kernel-vs-langchain",
+  "url": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain",
+  "twin": {
+    "path": "/p/semantic-kernel-vs-langchain/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain/",
+    "error": null
+  },
+  "raw_html_sha256": "d43a0d455106839d05003cf3da668178a05bcca4286d9a80f37342ed41eac25c",
+  "head": {
+    "title": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain",
+      "og:title": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/85d8f431-cbae-4172-8e36-758670e3c6f3/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963",
+      "og:image:alt": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain",
+      "twitter:title": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/85d8f431-cbae-4172-8e36-758670e3c6f3/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-04-02T08:33:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:28Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/85d8f431-cbae-4172-8e36-758670e3c6f3/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963",
+        "dhash": "4b4d4ddb5747478d",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/85d8f431-cbae-4172-8e36-758670e3c6f3/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963",
+        "dhash": "4b4d4ddb5747478d",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "semantic-kernel-vs-langchain",
+      "url": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain"
+      },
+      "headline": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-04-02T08:33:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/85d8f431-cbae-4172-8e36-758670e3c6f3/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:28Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/semantic-kernel-vs-langchain",
+            "name": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "The proper framework is critical for building AI applications that meet your project requirements and goals. As a developer or data scientist getting started with AI applications, you’re likely eager to find a solution that will help you get up and running quickly. With the rapid evolution of frameworks like Semantic Kernel and LangChain (also known as LangChain), it can be challenging to understand their differences, especially since they share similar functions and capabilities. Additionally, the rise of multi-agent AI systems is transforming how AI applications operate, enabling multiple AI agents to collaborate, automate complex workflows, and enhance decision-making. In this blog, we’ll closely examine the similarities and differences between these two frameworks to help you quickly and confidently choose the right AI solution for your next project. Lamatic has developed a generative AI tech stack that simplifies building applications with Semantic Kernel or LangChain. Our solution provides transparent documentation and intuitive templates to help you get started building your AI application with your framework of choice. What are Semantic Kernel and Langchain & Their Components? Semantic Kernel is a tool that helps AI functions work like regular code blocks. You can plug these blocks into your applications without complex setup steps. The toolkit, developed by Microsoft, breaks down complex AI tasks into smaller, straightforward steps. Picture a set of LEGO blocks. Snap them together to add innovative features to your apps. Your code stays neat while Semantic Kernel handles the background work.The system supports C#, Java, and Python. Use your preferred language and let the plugins convert AI outputs to working code. A built-in memory system tracks data while planners map solutions for complex problems. LangChain: The Basics and Key Benefits LangChain creates smooth connections between AI tasks. Much like a recipe, it guides you through each step in perfect order. The framework excels at complex AI workflows. Tell it your goals, and watch it connect the dots. The system cuts down hours of coding into simple instructions. Speed and Data Accessibility Its strength lies in maintaining context as the system moves from one step to the next. It also integrates with external tools and data sources, allowing access to relevant information for more intelligent decisions. The system runs best on Python and JavaScript. It packs ready-made components to speed up your build time. Semantic Kernel’s Core Components and What They Do Skills: Smaller, independent tasks can be used across projects. Memory: Stores past inputs to guide the system's response to future tasks. Planner: Selects and executes tasks logically based on user input. This approach makes Semantic Kernel an efficient choice for projects that require adaptable and easily updated workflows. LangChain’s Key Parts: A Breakdown of Tasks, Memory, and Integrations Chained Tasks: Connects steps to ensure smooth transitions in workflows. Memory Management:Tracks inputs and responses to maintain consistency throughout interactions. Integrations: Supports external APIs and databases for more dynamic outputs. LangChain takes a different approach by focusing on connecting tasks in a sequence. This makes it well-suited for systems that rely on logical flows, such as chatbots or tools requiring multiple steps to conclude. Related Reading What is Agentic AI How to Integrate AI Into an App Generative AI Tech Stack Application Integration Framework Mobile App Development Frameworks How to Build an AI app How to Build an AI Agent Crewai vs Autogen Types of AI Agents Feature-By-Feature Semantic Kernel vs Langchain Comparison Semantic Kernel LangChain GitHub stats, as of February 2025 22.9K stars, 2.6 million total downloads (up from 1 million in April 2024) 99.6K stars, 27 million downloads per month Core concept Kernel Chains Automation Planner Agents Custom components Plugins Tools Programming languages C#, Java, Python JavaScript, Python, Java (through LangChain4j) Language model support* Amazon Bedrock, Anthropic, Azure AI Inference, Azure OpenAI, Google, Hugging Face Inference API, Mistral, Ollama, ONNX, OpenAI AI21, Amazon Bedrock, Anthropic, Azure OpenAI, Cohere, Databricks, Fireworks, Google Vertex AI, Groq, Hugging Face, Llama.cpp, Mistral, Nvidia, OCI GenAI, Ollama, Together, Upstage, Watsonx, xAI Vector store support* In-memory vector store for testing and development, plus Azure AI Search, Azure Cosmos DB for MongoDB, Azure Cosmos DB for NoSQL, Elasticsearch, Java Database Connectivity, MongoDB, Pinecone, Postgres, Qdrant, Redis, SQLite, Volatile (In-Memory), Weaviate Aerospike, Alibaba Cloud OpenSearch, AnalyticDB, Annoy, Apache Cassandra, Apache Doris, ApertureDB, Astra DB, Atlas, Azure AI Search, Azure Cosmos DB for MongoDB vCore, Azure Cosmos DB for NoSQL, BagelDB, Chroma, Clarifai, Couchbase, Databricks, Elasticsearch, Faiss, InMemoryVectorStore, Microsoft SQL Server, Milvus, MongoDB, PGVector, Pinecone, Qdrant, Redis, Weaviate Monitoring and tracing OpenTelemetry (using Console, Application Insights or Aspire Dashboard) LangSmith, Portkey Multi-agent framework AutoGen LangGraph Unpacking NLP: How Do Semantic Kernel and LangChain Compare? Natural Language Processing (NLP) sits at the core of both Semantic Kernel and LangChain. Both frameworks help developers craft unique AI applications that can understand and respond to human language naturally. Nevertheless, they approach NLP differently. Semantic Kernel The lightweight development kit excels at kernel-based semantic function orchestration. It treats text understanding and generation as discrete tasks organized into reusable “skills.” This allows developers to build AI workflows that are both structured and adaptable. LLM-Powered Memory Semantic memory integration enables zero-shot context preservation without explicit prompting, particularly useful for applications where long-term data retention matters. Nonetheless, it heavily relies on large external language models (LLMs) for NLP tasks, which can slow performance when dealing with highly specific or dynamic content. LangChain LangChain’s prompt composition shines through its recursive chunking and Router chains. Its retrieval-augmented generation (RAG) pipeline outperforms in few-shot learning scenarios. The agent architecture makes runtime prompt optimization seamless. The tradeoff? Higher latency due to chain traversal overhead. Final Verdict Pick Semantic Kernel for stateless NLP tasks with strict latency requirements. Choose LangChain when you need flexible prompt optimization and don’t mind the extra milliseconds. Workflow Automation: Do Semantic Kernel and LangChain Workflows Differ? Workflow automation is another critical component of AI development. Once an AI application processes a user query, it must follow steps to deliver the correct output. The more complex and dynamic these workflows are, the better they can mimic human intelligence. Semantic Kernel and LangChain can help developers automate workflows to support their AI applications, but they do it differently. Semantic Kernel Semantic Kernel is built for flexibility. The native planner generates Directed Acyclic Graphs (DAGs) for complex workflows without explicit sequencing, making it ideal for projects where workflows must adjust quickly to changing scenarios. Nevertheless, this adaptability requires more effort during the initial setup phase, especially for developers working on smaller, time-sensitive projects. LangChain LangChain’s LCEL (LangChain Expression Language) lets you hot-swap components mid-execution and inject custom callbacks. The built-in routing logic handles edge cases through fallback chains. This feature is helpful for projects where workflows follow a fixed logic, such as multi-step forms or decision trees. On the downside, complex chains become hard to debug without proper tools. Semantic Kernel is better suited for dynamic and adaptive workflows that require modular design. On the other hand, LangChain works well for linear, predefined workflows that benefit from simplicity and minimal configuration. Integration Capabilities: Which Framework Offers More Flexibility? Integrating with external applications and tools is critical for developing robust AI systems that can operate in the real world. Semantic Kernel and LangChain have their strengths, but cater to different integration needs. Semantic Kernel Semantic Kernel gives you plenty of room to customize. You can set up connectors for APIs, databases, and external tools to fit your project’s needs. It also stores workflow data to build systems that remember past interactions. The downside? It takes some profound technical know-how, which can slow things down if you want something quick and easy to set up. LangChain It connects with APIs and tools immediately, so you don’t have to spend time setting things up. It’s especially good at pulling data from multiple sources during a workflow, which is handy for real-time applications. On the flip side, it also doesn’t handle long-term data storage so that you might need external systems for that. The former is best for customized, long-term integrations and projects needing persistent memory. Nonetheless, when it comes to quick setups and pulling real-time data from multiple sources, LangChain is hard to beat. Performance and Scalability: Which Framework Handles Load Better? Performance and scalability matter when developing AI applications. The more users interact with a system, the more requests it must process concurrently. If the application can’t handle the load, it will become slower, and the user experience will suffer. Semantic Kernel and LangChain can perform well under pressure, but one is better suited for large-scale applications. Semantic Kernel Semantic Kernel’s thread-pool optimization handles concurrent requests well. Its modular design allows tasks to run independently, so you can scale without worrying about everything slowing down. Persistent memory ensures the system keeps track of what’s happened before, even as workflows grow. The main limitation comes from its reliance on external LLMs, which can cause delays when handling heavy loads or particular tasks. LangChain LangChain works best in smaller, focused systems. It delivers reliable workflow performance with straightforward, step-by-step tasks, like chatbots or guided processes. These setups run efficiently and are easy to manage. Nevertheless, tightly connected task chains can become problematic as workflows become more complex. Therefore, you have to monitor the memory footprint with long-running agents constantly. Semantic Kernel is well-suited for large-scale, adaptable systems that need to run multiple workflows at once. LangChain is suitable for smaller, sequential workflows but needs memory monitoring for long-running agents. Workflow Orchestration: How Do LangChain and Semantic Kernel Manage Complex Processes? Let’s talk workflow management because the way these frameworks orchestrate complex processes is where the rubber meets the road. LangChain Modular design allows for easy orchestration of multi-step processes, but here’s the thing: LangChain leaves much of the planning up to you. You’re responsible for defining how the chain of actions unfolds. This is great if you want maximum flexibility. Still, it can also require more legwork to ensure everything runs smoothly, especially in long-running tasks or scenarios with many decision points. Semantic Kernel It’s designed to orchestrate tasks and memory almost effortlessly. Semantic Kernel shines for enterprise-level workflows, where tasks are long and complex (think several steps, multiple systems, and lots of context to keep track of). It uses planners to manage the sequence of events and ensure tasks happen in the correct order. It maintains persistent memory, allowing the AI to retain context across sessions. This retention is crucial when dealing with complex, real-world workflows that can’t afford to forget key details. If you need fine-tuned orchestration with minimal oversight, Semantic Kernel’s built-in planners and memory capabilities give it the edge in enterprise environments. Ease of Use and Documentation: Which Framework is More Developer-Friendly? Here’s where things get interesting. Ease of use can make or break your experience with any framework. LangChain The framework is known for its developer-friendly API. The documentation is clear, the learning curve is relatively shallow, and the community is active. If you’re familiar with Python and you’ve worked with LLMs before, you’ll feel right at home. This means you can get up and running quickly, experimenting with different workflows and integrations with minimal friction. Semantic Kernel Conversely, it has a steeper learning curve, particularly if you’re new to integrating AI with business processes. Its focus on structured workflows and deep integration with traditional programming logic can make it feel more complex, but this complexity comes with power. The documentation is robust, but it’s more tailored to developers working in enterprise settings, especially those familiar with Microsoft’s broader ecosystem. If you need to get up to speed quickly, LangChain’s simplicity might be your best bet. But if you’re tackling enterprise-scale challenges, the learning curve of Semantic Kernel could pay off in terms of depth and capability. Integration with Existing Tools/Infrastructure: Which Framework Fits Better? Let’s discuss how well these frameworks fit into your tech stack. LangChain It’s highly flexible and can integrate with a wide range of tools and infrastructure. Its adaptability makes it easy to slot into startups and more traditional environments. Still, it doesn’t always come pre-optimized for enterprise infrastructure, so you may need to work to ensure everything plays nicely together, especially in more complex environments. Semantic Kernel It’s designed with enterprise integration at its core. It’s built to fit seamlessly into existing Microsoft ecosystems and large-scale business environments. This makes it ideal if you’re already working with Microsoft tools like Azure, Power BI, or Office 365, or need your AI solution to operate alongside existing ERP or CRM systems. It’s practically plug-and-play in enterprise settings. Related Reading Llamaindex vs Langchain LLM Agents LangChain vs LangSmith Langsmith Alternatives LangChain vs RAG Crewai vs Langchain AutoGPT vs AutoGen GPT vs LLM AI Development Tools Rapid Application Development Tools When to Use Langchain and When to Use Semantic Kernel Langchain is like the Swiss Army knife of AI development: Flexible Adaptable Built for experimentation It’s perfect if you’re running a startup, working in R&D, or building applications where you must prototype fast and try out new ideas. Whether creating an interactive AI agent, building a chatbot that pulls in diverse data, or handling multiple language models, Langchain allows you to experiment without feeling boxed in. For example, you’re a startup developing an AI-driven content generator. You must test different models rapidly, connect to various APIs, and adjust the workflows. Langchain’s modular architecture allows you to do just that: Iterate quickly and change things on the fly. Its extensive support for third-party integrations means you can connect to whatever tools or data sources you need with minimal hassle. You should reach for Langchain when you’re in exploration mode, need to build something interactive, or are dealing with multiple AI models that require frequent updates and tweaking. When to Choose Semantic Kernel: The Precision Tool for Enterprise Applications Semantic Kernel is like a precision machine designed for enterprise-level AI applications. Semantic Kernel is your go-to tool if your project involves scalable workflows, process automation, or integration with existing business logic. AI Innovation with Business Logic This framework is purpose-built for organizations that require a balance of AI innovation and business logic consistency. Think of it like this: Langchain gives you all the incredible design options if you're building a house, but Semantic Kernel ensures the foundation is solid and can handle anything you throw at it. Enterprise AI: A Semantic Kernel Use Case Here’s a scenario where Semantic Kernel shines: Imagine you’re working for a large corporation and need to develop an AI-driven customer support system that interacts with clients, pulls data from a CRM, updates inventory systems, and triggers follow-up actions based on customer inquiries. Semantic Kernel: Robust Workflow Automation With skills, planners, and memory baked into the framework, Semantic Kernel excels in handling long-running, multi-step workflows where maintaining context and automating processes is critical. If you’re dealing with enterprise workflows, need robust automation, or must ensure your AI plays nice with complex business systems, Semantic Kernel will be your best bet. Related Reading Best No Code App Builders LLM vs Generative AI Langchain Alternatives Autogen vs Langchain Langflow vs Flowise SLM vs LLM Langgraph vs Langchain Haystack vs Langchain UiPath Competitors Agentic Definition AI Developers Best AI Models Best AI Coding Assistant LangChain Agent Best AI Code Generator AI Developer Tools Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Building Generative AI applications is no small feat. Lamatic offers a managed Generative AI Tech Stack to help your team rapidly implement AI solutions without accruing tech debt. Our solution provides: Managed GenAI Middleware Custom GenAI API (GraphQL) Low Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge deployment via Cloudflare workers Integrated Vector Database (Weaviate) Rapid Integration and Deployment Our platform automates workflows and ensures production-grade deployment on the edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. With our managed generative AI tech stack, you can start building GenAI apps for free today!",
+    "text_sha256": "eabab12e84500422a586917463bae50e146196052a3f0f7ff87eba63cca12de0",
+    "word_count": 2653
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What are Semantic Kernel and Langchain & Their Components?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LangChain: The Basics and Key Benefits",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Speed and Data Accessibility",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Semantic Kernel’s Core Components and What They Do",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LangChain’s Key Parts: A Breakdown of Tasks, Memory, and Integrations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Unpacking NLP: How Do Semantic Kernel and LangChain Compare?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LLM-Powered Memory",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Final Verdict",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Workflow Automation: Do Semantic Kernel and LangChain Workflows Differ?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integration Capabilities: Which Framework Offers More Flexibility?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Performance and Scalability: Which Framework Handles Load Better?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Workflow Orchestration: How Do LangChain and Semantic Kernel Manage Complex Processes?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ease of Use and Documentation: Which Framework is More Developer-Friendly?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integration with Existing Tools/Infrastructure: Which Framework Fits Better?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "When to Use Langchain and When to Use Semantic Kernel",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When to Choose Semantic Kernel: The Precision Tool for Enterprise Applications",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "AI Innovation with Business Logic",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Enterprise AI: A Semantic Kernel Use Case",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Kernel: Robust Workflow Automation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Rapid Integration and Deployment",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2a9b5825-1efb-42be-8b1a-1aac6d037f85/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "434d4ddb5757c78d",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c7766bb6-d2d2-444a-8334-53228ae23071/olumuyiwa-sobowale-kQIdjLbCghA-unsplash.jpg?t=1768532964",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "80a2a6e6a6f3f2c6",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/31c66ede-ecec-4754-8966-57fb5d1892e5/christina-wocintechchat-com-vLwH8bWoi_8-unsplash.jpg?t=1768532965",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "49c8c8898d999409",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4d2b76f7-732b-4572-8a8c-caad92d77fb8/mina-rad-W002NEO2wds-unsplash.jpg?t=1768532966",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1235,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "98cd6c4203673727",
+      "natural_width": 1920,
+      "natural_height": 1235
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c9ab7b10-2578-494b-b08d-c4d13645df1a/lamatic-1.png?t=1768532967",
+      "alt": "",
+      "caption": null,
+      "width": 1343,
+      "height": 552,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "9a866870b061b8d8",
+      "natural_width": 1343,
+      "natural_height": 552
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multi-agent-ai/",
+      "text": "multi-agent AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/learning/semantic-kernel-in-action-fundamentals/what-is-semantic-kernel?ref=blog.lamatic.ai",
+      "text": "Semantic Kernel",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/langchain?ref=blog.lamatic.ai",
+      "text": "LangChain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/langchain-memory-management-rutam-bhagat-lfrgf?ref=blog.lamatic.ai",
+      "text": "Tracks inputs and responses",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-agentic-ai/",
+      "text": "What is Agentic AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-tech-stack/",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/application-integration-framework/",
+      "text": "Application Integration Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/mobile-app-development-frameworks",
+      "text": "Mobile App Development Frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-app",
+      "text": "How to Build an AI app",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-agent/",
+      "text": "How to Build an AI Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-autogen/",
+      "text": "Crewai vs Autogen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/types-of-ai-agents/",
+      "text": "Types of AI Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.nuget.org/packages/Microsoft.SemanticKernel/?ref=blog.lamatic.ai",
+      "text": "total",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://devblogs.microsoft.com/semantic-kernel/microsoft-semantic-kernel-hits-1000000-downloads/?ref=blog.lamatic.ai",
+      "text": "April 2024",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.investopedia.com/terms/n/natural-language-processing-nlp.asp?ref=blog.lamatic.ai#:~:text=What%20Is%20Natural%20Language%20Processing,languages%20like%20Java%20or%20C.",
+      "text": "Natural Language Processing (NLP)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://cloud.google.com/use-cases/retrieval-augmented-generation?hl=en&ref=blog.lamatic.ai",
+      "text": "retrieval-augmented generation (RAG)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://en.wikipedia.org/wiki/Directed_acyclic_graph?ref=blog.lamatic.ai#:~:text=A%20directed%20acyclic%20graph%20is,a%20path%20with%20zero%20edges).",
+      "text": "Directed Acyclic Graphs (DAGs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llamaindex-vs-langchain/",
+      "text": "Llamaindex vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-agents/",
+      "text": "LLM Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-langsmith/",
+      "text": "LangChain vs LangSmith",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langsmith-alternatives/",
+      "text": "Langsmith Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-rag",
+      "text": "LangChain vs RAG",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-langchain",
+      "text": "Crewai vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogpt-vs-autogen/",
+      "text": "AutoGPT vs AutoGen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gpt-vs-llm/",
+      "text": "GPT vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-tools/",
+      "text": "AI Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rapid-application-development-tools/",
+      "text": "Rapid Application Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@heyamit10/langchain-vs-semantic-kernel-d7e5de87c288?ref=blog.lamatic.ai",
+      "text": "creating an interactive AI agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/posts/keithtenzer_temporal-fundamentals-part-iv-workflows-activity-7290042058210258944-14r3?ref=blog.lamatic.ai",
+      "text": "scalable workflows",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-no-code-app-builders/",
+      "text": "Best No Code App Builders",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-alternatives",
+      "text": "Langchain Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogen-vs-langchain/",
+      "text": "Autogen vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langflow-vs-flowise/",
+      "text": "Langflow vs Flowise",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/slm-vs-llm/",
+      "text": "SLM vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langgraph-vs-langchain/",
+      "text": "Langgraph vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/haystack-vs-langchain/",
+      "text": "Haystack vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/uipath-competitors/",
+      "text": "UiPath Competitors",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/agentic-definition/",
+      "text": "Agentic Definition",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-developers/",
+      "text": "AI Developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 51,
+    "ordered_lists": 0,
+    "unordered_lists": 7,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 39,
+    "paragraphs": 130,
+    "links": 44
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+        "href": null
+      }
+    ],
+    "title": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Apr 2, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/ai-development-tools",
+          "slug": "ai-development-tools",
+          "aria_label": "24 Best AI Development Tools to Automate & Accelerate Development",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "24 Best AI Development Tools to Automate & Accelerate Development",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 5, 2025",
+          "read_time_text": "30 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f7b5d73e-37b8-4aa1-9812-39c0ca1efb55/fotis-fotopoulos-6sAl6aQ4OWI-unsplash.jpg?t=1768532914",
+            "alt": "24 Best AI Development Tools to Automate & Accelerate Development"
+          }
+        },
+        {
+          "href": "/p/how-to-use-llm",
+          "slug": "how-to-use-llm",
+          "aria_label": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 21, 2024",
+          "read_time_text": "33 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/02c1e8b4-c391-488d-a759-3cc709231f35/christina-wocintechchat-com-r1dsQ4-cTqI-unsplash.jpg?t=1768532953",
+            "alt": "How to Use LLM for Product Innovation & 6 Best Models to Consider"
+          }
+        },
+        {
+          "href": "/p/generative-ai-implementation",
+          "slug": "generative-ai-implementation",
+          "aria_label": "Complete Generative AI Implementation Guide & Best Practices for Success",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Complete Generative AI Implementation Guide & Best Practices for Success",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "May 1, 2025",
+          "read_time_text": "28 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/75a77fb2-9dac-4e9f-8581-2f1e10d0c390/mimi-thian-jxUuXxUFfp4-unsplash--2-.jpg?t=1768532959",
+            "alt": "Complete Generative AI Implementation Guide & Best Practices for Success"
+          }
+        }
+      ],
+      "slugs": [
+        "ai-development-tools",
+        "how-to-use-llm",
+        "generative-ai-implementation"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=6f7e8145-e960-4e30-91e7-9121ba47b880",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

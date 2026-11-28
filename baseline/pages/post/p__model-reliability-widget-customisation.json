@@ -1,0 +1,757 @@
+{
+  "path": "/p/model-reliability-widget-customisation",
+  "url": "https://labs.lamatic.ai/p/model-reliability-widget-customisation",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/model-reliability-widget-customisation",
+  "twin": {
+    "path": "/p/model-reliability-widget-customisation/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/model-reliability-widget-customisation/",
+    "error": null
+  },
+  "raw_html_sha256": "6f8ef935e337ee825be769df324875a7412dc634f6d46f976caed34098ba99fd",
+  "head": {
+    "title": "Model Reliability, Widget Customisation and new guides",
+    "meta_description": "Enhanced widget customization, loop limit doubled to 20, fallback model auto-switching added, and API now includes model status for better visibility during model failovers.",
+    "canonical": "https://labs.lamatic.ai/p/model-reliability-widget-customisation",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/model-reliability-widget-customisation",
+      "og:title": "Model Reliability, Widget Customisation and new guides",
+      "og:description": "Enhanced widget customization, loop limit doubled to 20, fallback model auto-switching added, and API now includes model status for better visibility during model failovers.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a3e2329f-3c48-4fdc-b8ef-a2cbba445157/Changelog_May.png?t=1747048494",
+      "og:image:alt": "Model Reliability, Widget Customisation and new guides"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/model-reliability-widget-customisation",
+      "twitter:title": "Model Reliability, Widget Customisation and new guides",
+      "twitter:description": "Enhanced widget customization, loop limit doubled to 20, fallback model auto-switching added, and API now includes model status for better visibility during model failovers.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a3e2329f-3c48-4fdc-b8ef-a2cbba445157/Changelog_May.png?t=1747048494",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-05-12T19:00:00.000Z",
+      "article:modified_time": "2025-05-12T23:05:02Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a3e2329f-3c48-4fdc-b8ef-a2cbba445157/Changelog_May.png?t=1747048494",
+        "dhash": "b0d186c696c6ce31",
+        "natural_width": 1200,
+        "natural_height": 691
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a3e2329f-3c48-4fdc-b8ef-a2cbba445157/Changelog_May.png?t=1747048494",
+        "dhash": "b0d186c696c6ce31",
+        "natural_width": 1200,
+        "natural_height": 691
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "model-reliability-widget-customisation",
+      "url": "https://labs.lamatic.ai/p/model-reliability-widget-customisation",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/model-reliability-widget-customisation"
+      },
+      "headline": "Model Reliability, Widget Customisation and new guides",
+      "description": "Enhanced widget customization, loop limit doubled to 20, fallback model auto-switching added, and API now includes model status for better visibility during model failovers.",
+      "datePublished": "2025-05-12T19:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a3e2329f-3c48-4fdc-b8ef-a2cbba445157/Changelog_May.png?t=1747048494"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-05-12T23:05:02Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/model-reliability-widget-customisation",
+            "name": "Model Reliability, Widget Customisation and new guides"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Fallback Model Handling We've improved reliability by introducing Fallback Model Handing. In cases where a selected model (e.g., OpenAI, Gemini) becomes temporarily unavailable, your requests will now be automatically routed to the closest available alternative. This ensures minimal disruption and a smooth, uninterrupted experience—no more manual model switching! Key Improvements: Automatic model switching during provider outages No manual intervention required Consistent and uninterrupted user experience Reduced errors due to model unavailability Enjoy a smoother, more resilient AI experience—now live! Chat Widget Customization We’ve rolled out a powerful Widget Settings Config Setting that lets you fully customize your chatbot’s appearance, identity, and messaging—no code needed! Set bot name, position, and avatar Add your privacy policy link Show/hide \"Powered by Lamatic\" Customize colors for header, messages, and suggestions Set greeting, error messages, and quick-start suggestions Click “Configure” in the widget panel to get started! Chat Widget - Lamatic.ai Docs Integrate our powerful chat widget into your website using the chat nodes. This widget leverages AI-driven conversation technology to provide interactive and context-aware responses to user queries. lamatic.ai/docs/interface/widgets/chat Custom Media Chatbot - Lamatic.ai Docs Learn how to integrate a chatbot that answers user questions based on provided documents. lamatic.ai/guides/tutorials/custom-media-chatbot Search Widget Customization The Search Widget now supports improved Customisation options as well. Set search placeholder text Control search debounce timing (e.g., 200ms) Choose link behavior: open in same or new tab Toggle visibility for helper texts and Lamatic branding Update your widget settings to personalize the experience! Search Widget - Lamatic.ai Docs Integrate our powerful search widget into your website using the search nodes. This widget leverages AI driven search technology to provide more accurate and relevant search results lamatic.ai/docs/interface/widgets/search Getting Started with the Search Widget - Lamatic.ai Docs The Search Widget leverages AI-driven search technology to deliver more accurate and relevant results by understanding query context & meaning rather than just matching keywords. lamatic.ai/guides/tutorials/getting-started-with-search-widget Additional Enhancements Expanded Loop Capacity We've doubled the loop node limit—from 10 to 20—empowering you to build more advanced and dynamic workflows without hitting structural constraints. New Customization Guides Explore our latest step-by-step documentation to help you tailor Agent behavior and Chat Widget appearance with ease. Custom Media Chatbot Learn how to integrate a chatbot that answers user questions based on provided documents. The chatbot extracts text from files and generates AI-powered responses. lamatic.ai/guides/tutorials/custom-media-chatbot Hiring Automation Agent Learn how to build an intelligent hiring automation system that evaluates candidates by analyzing resumes and GitHub projects, providing objective scoring for technical roles. lamatic.ai/guides/tutorials/hiring-automation",
+    "text_sha256": "f9a56af93b63089088356b42d79714e3824b8883661f8d3f87ebf5a13dcb8377",
+    "word_count": 414
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Fallback Model Handling",
+      "id": "fallback-model-handling"
+    },
+    {
+      "level": 1,
+      "text": "Chat Widget Customization",
+      "id": "chat-widget-customization"
+    },
+    {
+      "level": 1,
+      "text": "Search Widget Customization",
+      "id": "search-widget-customization"
+    },
+    {
+      "level": 1,
+      "text": "Additional Enhancements",
+      "id": "additional-enhancements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/176293c6-7abf-4577-9755-adf40448612c/Fall_Backack.png?t=1747027280",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 761,
+      "loading": null,
+      "link": null,
+      "dhash": "70706879a2aa5181",
+      "natural_width": 1292,
+      "natural_height": 761
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/044477b4-4d5d-4d9e-9a07-8f041c699040/ezgif-7fdd952f78401b.gif?t=1746804091",
+      "alt": "",
+      "caption": null,
+      "width": 600,
+      "height": 356,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1f305a5852581033",
+      "natural_width": 600,
+      "natural_height": 356
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/405cc48c-d736-4c3a-80b9-30cde4419864/ezgif-7fdd952f78401b.gif?t=1747048701",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/interface/widgets/chat",
+      "dhash": "1f305a5852581033",
+      "natural_width": 600,
+      "natural_height": 356
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Custom%20Media%20Chatbot&description=Learn%20how%20to%20integrate%20a%20chatbot%20that%20answers%20user%20questions%20based%20on%20provided%20documents.%20The%20chatbot%20extracts%20text%20from%20files%20and%20generates%20AI-powered%20responses.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/custom-media-chatbot",
+      "dhash": "565634374b4fcb00",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5d3aece6-9624-4b0a-850d-a135eadbe749/ezgif-7585d6b3e384e6.gif?t=1746804198",
+      "alt": "",
+      "caption": null,
+      "width": 600,
+      "height": 356,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2f30537270531023",
+      "natural_width": 600,
+      "natural_height": 356
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c908a28f-51b4-4530-9c82-f888bd48dc96/ezgif-7585d6b3e384e6.gif?t=1747048792",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/interface/widgets/search",
+      "dhash": "2f30537270531023",
+      "natural_width": 600,
+      "natural_height": 356
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Getting%20Started%20with%20the%20Search%20Widget&description=The%20Search%20Widget%20leverages%20AI-driven%20search%20technology%20to%20deliver%20more%20accurate%20and%20relevant%20results%20by%20understanding%20query%20context%20and%20meaning%20rather%20than%20just%20matching%20keywords.%20Now%2C%20you%20can%20integrate%20this%20powerful%20search%20functionality%20directly%20into%20your%20website.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/getting-started-with-search-widget",
+      "dhash": "564e675f1b437940",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0efd45e3-234b-4492-b304-73e3903d9d9b/Custom_Media_Chatbot.jpg?t=1747065172",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/custom-media-chatbot",
+      "dhash": "1331535153535353",
+      "natural_width": 1292,
+      "natural_height": 761
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b9dbd885-ed16-404d-b2d3-80f77e4a0fde/Hiring_Automation_Agent.jpg?t=1747065190",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "http://lamatic.ai/guides/tutorials/hiring-automation",
+      "dhash": "3131612151693151",
+      "natural_width": 1292,
+      "natural_height": 761
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/interface/widgets/chat",
+      "text": "Chat Widget - Lamatic.ai DocsIntegrate our powerful chat widget into your website using the chat nodes. This widget leverages AI-driven conversation technology to provide interactive and context-aware responses to user queries.lamatic.ai/docs/interface/widgets/chat",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/custom-media-chatbot",
+      "text": "Custom Media Chatbot - Lamatic.ai DocsLearn how to integrate a chatbot that answers user questions based on provided documents. lamatic.ai/guides/tutorials/custom-media-chatbot",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/interface/widgets/search",
+      "text": "Search Widget - Lamatic.ai DocsIntegrate our powerful search widget into your website using the search nodes. This widget leverages AI driven search technology to provide more accurate and relevant search resultslamatic.ai/docs/interface/widgets/search",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/getting-started-with-search-widget",
+      "text": "Getting Started with the Search Widget - Lamatic.ai DocsThe Search Widget leverages AI-driven search technology to deliver more accurate and relevant results by understanding query context & meaning rather than just matching keywords. lamatic.ai/guides/tutorials/getting-started-with-search-widget",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/custom-media-chatbot",
+      "text": "Custom Media ChatbotLearn how to integrate a chatbot that answers user questions based on provided documents. The chatbot extracts text from files and generates AI-powered responses.lamatic.ai/guides/tutorials/custom-media-chatbot",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://lamatic.ai/guides/tutorials/hiring-automation",
+      "text": "Hiring Automation AgentLearn how to build an intelligent hiring automation system that evaluates candidates by analyzing resumes and GitHub projects, providing objective scoring for technical roles.lamatic.ai/guides/tutorials/hiring-automation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 9,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 15,
+    "ordered_lists": 1,
+    "unordered_lists": 3,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 4,
+    "paragraphs": 42,
+    "links": 6
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Model Reliability, Widget Customisation and new guides",
+        "href": null
+      }
+    ],
+    "title": "Model Reliability, Widget Customisation and new guides",
+    "subtitle": "Enhanced widget customization, loop limit doubled to 20, fallback model auto-switching added, and API now includes model status for better visibility during model failovers.",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "May 12, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/process-and-extract-information-from-unstructured-documents",
+          "slug": "process-and-extract-information-from-unstructured-documents",
+          "aria_label": "Process and Extract information from Unstructured Documents",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Process and Extract information from Unstructured Documents",
+          "subtitle": "Extract, Format, Empower: Seamless Data Extraction for Every File Type.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jan 17, 2025",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b6ebb07-a2dd-41d9-9fe1-045a55f7b7de/File_Extract_nODE.png?t=1737128909",
+            "alt": "Process and Extract information from Unstructured Documents"
+          }
+        },
+        {
+          "href": "/p/gmail-node-and-developer-experience-improvements",
+          "slug": "gmail-node-and-developer-experience-improvements",
+          "aria_label": "Gmail Node and Developer Experience Improvements",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Gmail Node and Developer Experience Improvements",
+          "subtitle": "Enhanced Gmail automation with advanced thread handling, richer queries, attachments, and cc/bcc support. Improved Studio UI, validation, integrations, and overall workflow reliability.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jan 16, 2026",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127",
+            "alt": "Gmail Node and Developer Experience Improvements"
+          }
+        },
+        {
+          "href": "/p/gmail-integration-deepinfra-models-lamatic-ambassador-program",
+          "slug": "gmail-integration-deepinfra-models-lamatic-ambassador-program",
+          "aria_label": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+          "subtitle": "Automate Gmail in your flows, access hundreds of AI models with DeepInfra, and help lead the GenAI movement as a Lamatic Ambassador and key improvements to the Flow Editor, integrations, and API responses.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 15, 2025",
+          "read_time_text": "4 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1a01f0d2-32a3-4441-b6fb-80f76fbe2d4c/Aug_16_asd2.png?t=1755273992",
+            "alt": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program"
+          }
+        }
+      ],
+      "slugs": [
+        "process-and-extract-information-from-unstructured-documents",
+        "gmail-node-and-developer-experience-improvements",
+        "gmail-integration-deepinfra-models-lamatic-ambassador-program"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=679e2780-a38d-406c-8c53-60a61977fd0d",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

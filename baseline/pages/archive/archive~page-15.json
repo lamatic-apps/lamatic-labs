@@ -1,0 +1,863 @@
+{
+  "path": "/archive?page=15",
+  "url": "https://labs.lamatic.ai/archive?page=15",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=15",
+  "twin": {
+    "path": "/archive/?page=15",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=15",
+    "error": null
+  },
+  "raw_html_sha256": "27a66bdce5b3bc3c813f6ae19544c7e841f155ccfc670dbc9149e3c65b989bef",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=15",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=15",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=15",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Guides A Comparative GPT vs LLM Analysis for Smarter AI Integration Mar 4, 2025 • 27 min read Guides Comparing LangChain vs RAG for AI Knowledge Management Aman Sharma Mar 2, 2025 • 3 min read Guides Comparing AutoGPT vs AutoGen for AI-Driven Workflows Mar 2, 2025 • 12 min read Guides In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions Aman Sharma Feb 28, 2025 • 3 min read Guides 16 Best AI Application Development Platforms to Build Smarter Solutions Feb 28, 2025 • 27 min read How-to 🔙 Back to Basics : GenAI Aman Sharma Feb 28, 2025 • 7 min read Product Updates Introducing Memory, New Onboarding Experience, Improved API Request Node Aman Sharma Feb 17, 2025 • 3 min read Guides 11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development Feb 9, 2025 • 20 min read Guides Breaking Down Langchain vs Langsmith for Smarter AI App Building Feb 8, 2025 • 24 min read Load more",
+    "text_sha256": "e4011d0994034fdc45cc8875fffc6b3d2130f014c6d66e7a6ce37e96b8331736",
+    "word_count": 176
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "A Comparative GPT vs LLM Analysis for Smarter AI Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🔙 Back to Basics : GenAI",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/85a39fb5-ee01-415e-b9bc-5cd675ddff7b/steve-johnson-gakXaqzGad0-unsplash.jpg?t=1768532919",
+      "alt": "A Comparative GPT vs LLM Analysis for Smarter AI Integration",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/gpt-vs-llm",
+      "dhash": "5f9999585c9c8908",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b0550dc3-35dd-4cd5-992a-f7462f028769/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516365",
+      "alt": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/langchain-vs-rag",
+      "dhash": "9deea7adaa9ce48c",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/langchain-vs-rag",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/632283a5-78d5-41d5-8b4e-1345acd5aa16/nicole-wolf--xTBn1YBrTE-unsplash.jpg?t=1768532919",
+      "alt": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/autogpt-vs-autogen",
+      "dhash": "8b8689490890990b",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/299457f8-ab64-443b-bcef-682a16b6381b/kaitlyn-baker-vZJdYl5JVXY-unsplash.jpg?t=1766516365",
+      "alt": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/crewai-vs-langchain",
+      "dhash": "ceb23cefc3960686",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/crewai-vs-langchain",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d7ddbc25-9d11-4bfa-8421-0757fe18f06d/jason-goodman-vbxyFxlgpjM-unsplash.jpg?t=1768532919",
+      "alt": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/ai-application-development",
+      "dhash": "e68e4b3b8f9e8e9c",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/8a50dbab-bbeb-4453-82d9-f4a885fd7f33/Collaborate_Flow_1_Animated.gif?t=1740775716",
+      "alt": "🔙 Back to Basics : GenAI",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/back-to-basics-genai",
+      "dhash": "286626655362662a",
+      "natural_width": 1240,
+      "natural_height": 930
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/back-to-basics-genai",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3fdef7c4-001f-4001-994b-6db8380317ca/changelog.png?t=1739800686",
+      "alt": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+      "dhash": "bcb9fcccacf27924",
+      "natural_width": 1292,
+      "natural_height": 678
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6f3042ef-96bf-4982-9b69-68d9cb9e4faf/christin-hume-mfB1B1s4sMc-unsplash.jpg?t=1768532919",
+      "alt": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/langsmith-alternatives",
+      "dhash": "4c0b092130220798",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919",
+      "alt": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/langchain-vs-langsmith",
+      "dhash": "469632675a2b2333",
+      "natural_width": 1920,
+      "natural_height": 1281
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/gpt-vs-llm",
+      "text": "GuidesA Comparative GPT vs LLM Analysis for Smarter AI IntegrationMar 4, 2025•27 min read",
+      "aria_label": "A Comparative GPT vs LLM Analysis for Smarter AI Integration",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/langchain-vs-rag",
+      "text": "GuidesComparing LangChain vs RAG for AI Knowledge ManagementAman SharmaMar 2, 2025•3 min read",
+      "aria_label": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/autogpt-vs-autogen",
+      "text": "GuidesComparing AutoGPT vs AutoGen for AI-Driven WorkflowsMar 2, 2025•12 min read",
+      "aria_label": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/crewai-vs-langchain",
+      "text": "GuidesIn-Depth Crewai vs Langchain Analysis for Smarter AI DecisionsAman SharmaFeb 28, 2025•3 min read",
+      "aria_label": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ai-application-development",
+      "text": "Guides16 Best AI Application Development Platforms to Build Smarter SolutionsFeb 28, 2025•27 min read",
+      "aria_label": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/back-to-basics-genai",
+      "text": "How-to🔙 Back to Basics : GenAIAman SharmaFeb 28, 2025•7 min read",
+      "aria_label": "🔙 Back to Basics : GenAI",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+      "text": "Product UpdatesIntroducing Memory, New Onboarding Experience, Improved API Request NodeAman SharmaFeb 17, 2025•3 min read",
+      "aria_label": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/langsmith-alternatives",
+      "text": "Guides11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI DevelopmentFeb 9, 2025•20 min read",
+      "aria_label": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/langchain-vs-langsmith",
+      "text": "GuidesBreaking Down Langchain vs Langsmith for Smarter AI App BuildingFeb 8, 2025•24 min read",
+      "aria_label": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=16",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 13,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 36,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/gpt-vs-llm",
+      "slug": "gpt-vs-llm",
+      "aria_label": "A Comparative GPT vs LLM Analysis for Smarter AI Integration",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "A Comparative GPT vs LLM Analysis for Smarter AI Integration",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Mar 4, 2025",
+      "read_time_text": "27 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/85a39fb5-ee01-415e-b9bc-5cd675ddff7b/steve-johnson-gakXaqzGad0-unsplash.jpg?t=1768532919",
+        "alt": "A Comparative GPT vs LLM Analysis for Smarter AI Integration"
+      }
+    },
+    {
+      "href": "/p/langchain-vs-rag",
+      "slug": "langchain-vs-rag",
+      "aria_label": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Mar 2, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b0550dc3-35dd-4cd5-992a-f7462f028769/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516365",
+        "alt": "Comparing LangChain vs RAG for AI Knowledge Management"
+      }
+    },
+    {
+      "href": "/p/autogpt-vs-autogen",
+      "slug": "autogpt-vs-autogen",
+      "aria_label": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Mar 2, 2025",
+      "read_time_text": "12 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/632283a5-78d5-41d5-8b4e-1345acd5aa16/nicole-wolf--xTBn1YBrTE-unsplash.jpg?t=1768532919",
+        "alt": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows"
+      }
+    },
+    {
+      "href": "/p/crewai-vs-langchain",
+      "slug": "crewai-vs-langchain",
+      "aria_label": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Feb 28, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/299457f8-ab64-443b-bcef-682a16b6381b/kaitlyn-baker-vZJdYl5JVXY-unsplash.jpg?t=1766516365",
+        "alt": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions"
+      }
+    },
+    {
+      "href": "/p/ai-application-development",
+      "slug": "ai-application-development",
+      "aria_label": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Feb 28, 2025",
+      "read_time_text": "27 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d7ddbc25-9d11-4bfa-8421-0757fe18f06d/jason-goodman-vbxyFxlgpjM-unsplash.jpg?t=1768532919",
+        "alt": "16 Best AI Application Development Platforms to Build Smarter Solutions"
+      }
+    },
+    {
+      "href": "/p/back-to-basics-genai",
+      "slug": "back-to-basics-genai",
+      "aria_label": "🔙 Back to Basics : GenAI",
+      "tag": "How-to",
+      "tag_more": null,
+      "title": "🔙 Back to Basics : GenAI",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Feb 28, 2025",
+      "read_time_text": "7 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/8a50dbab-bbeb-4453-82d9-f4a885fd7f33/Collaborate_Flow_1_Animated.gif?t=1740775716",
+        "alt": "🔙 Back to Basics : GenAI"
+      }
+    },
+    {
+      "href": "/p/memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+      "slug": "memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+      "aria_label": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Feb 17, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3fdef7c4-001f-4001-994b-6db8380317ca/changelog.png?t=1739800686",
+        "alt": "Introducing Memory, New Onboarding Experience, Improved API Request Node"
+      }
+    },
+    {
+      "href": "/p/langsmith-alternatives",
+      "slug": "langsmith-alternatives",
+      "aria_label": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Feb 9, 2025",
+      "read_time_text": "20 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6f3042ef-96bf-4982-9b69-68d9cb9e4faf/christin-hume-mfB1B1s4sMc-unsplash.jpg?t=1768532919",
+        "alt": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development"
+      }
+    },
+    {
+      "href": "/p/langchain-vs-langsmith",
+      "slug": "langchain-vs-langsmith",
+      "aria_label": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Feb 8, 2025",
+      "read_time_text": "24 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919",
+        "alt": "Breaking Down Langchain vs Langsmith for Smarter AI App Building"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "A Comparative GPT vs LLM Analysis for Smarter AI Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🔙 Back to Basics : GenAI",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

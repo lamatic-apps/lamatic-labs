@@ -1,0 +1,865 @@
+{
+  "path": "/p/you-re-building-two-products-and-only-shipping-one",
+  "url": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one",
+  "twin": {
+    "path": "/p/you-re-building-two-products-and-only-shipping-one/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one/",
+    "error": null
+  },
+  "raw_html_sha256": "0bed3f3599653bd2cd5324448baabd7ace786b95b661b61ca6a13ee80a0ae2d3",
+  "head": {
+    "title": "Building Two Products: When Middleware Becomes an Unexpected Challenge",
+    "meta_description": "Uncover the critical decision point for AI product teams: when custom middleware becomes a second product and how to strategically choose between owning or outsourcing your infrastructure.",
+    "canonical": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one",
+      "og:title": "Building Two Products: When Middleware Becomes an Unexpected Challenge",
+      "og:description": "Uncover the critical decision point for AI product teams: when custom middleware becomes a second product and how to strategically choose between owning or outsourcing your infrastructure.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+      "og:image:alt": "You're Building Two Products (And Only Shipping One)"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one",
+      "twitter:title": "Building Two Products: When Middleware Becomes an Unexpected Challenge",
+      "twitter:description": "Uncover the critical decision point for AI product teams: when custom middleware becomes a second product and how to strategically choose between owning or outsourcing your infrastructure.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-11-06T15:30:27.246Z",
+      "article:modified_time": "2025-11-07T05:15:37Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+        "dhash": "4c754b2571716901",
+        "natural_width": 1200,
+        "natural_height": 636
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+        "dhash": "4c754b2571716901",
+        "natural_width": 1200,
+        "natural_height": 636
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "you-re-building-two-products-and-only-shipping-one",
+      "url": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one"
+      },
+      "headline": "You're Building Two Products (And Only Shipping One)",
+      "description": "When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms",
+      "datePublished": "2025-11-06T15:30:27.246Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-11-07T05:15:37Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/you-re-building-two-products-and-only-shipping-one",
+            "name": "You're Building Two Products (And Only Shipping One)"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "TL;DR: Custom middleware grows from glue code into a second product. You have two choices: own it (investing in its ongoing development and maintenance) or outsource it safely. Both work. Ignoring it doesn't. There's a moment that catches most teams off-guard. Three months into building a sales copilot… The demo works beautifully - it pulls context from your knowledge base, caches responses, respects permissions. The first few customers love it. Then suddenly you're trying to figure out why the Notion connector stopped syncing at 2 AM. Or why permission checks are taking 800ms per query. Or why schema changes from Slack's API silently broke your retrieval last week. You get the picture. And none of this was in your original system requirements. Rather, this glue code grew naturally from necessity. At each step, your decision-making made sense. The Notion connector needed retries. Permission propagation had to be bulletproof. Schema versioning became non-negotiable when Slack changed their API format without warning. Each addition solved a real production problem. The tension surfaces when you're trying to ship product features but your engineers are debugging connector failures or rewriting permission logic for the third time. Middleware that started as weekend work grows - becoming increasingly fragile and creating emergency engineering work that sabotages your product roadmap. What This Framework Covers This piece walks through three things: recognizing when glue code becomes a system that needs ownership, calculating what that actually costs your team, and mapping out your options without pausing your roadmap. How Does Simple Glue Code Become a Second Product? Month one looks clean: # Month 1: a simple connector docs = notion_client.get_pages(workspace_id) Month three, you're handling edge cases: # Month 3: retries + backoff docs = fetch_with_retry( notion_client.get_pages, workspace_id, max_retries=3 ) Month six, and you’ve got a platform roadmap and ongoing maintenance: # Month 6: it's now a second product from custom_middleware import ( MultiSourceConnector, PermissionPropagator, SchemaVersionManager, FreshnessMonitor, TenantIsolator, BackfillOrchestrator ) # ...4,200 lines later Each addition makes sense. Retries prevent failures. Permission propagation stops leaks. Schema versioning handles upstream changes. But they accumulate into something bigger: a second product on which the product you sell depends. The question isn't \"how did we let this happen?\" It's \"now that we’re here, what do we do?\" Recognizing the Inflection Point The clearest signal: you're spending engineering time you didn't budget for. Infrastructure is competing with features in sprint planning. You’re realizing that your product is fragile and you can’t iterate it at the speed you need. Before diving into technical specifics, use this framework to measure the problem and see where you are on this curve: The context matters: One engineer on middleware at a 3-person startup is 33% of engineering. At a 30-person company, it's 3%. Same activity, completely different implications. Reframing Sunk Cost Those months taught you exactly what to demand and test. That knowledge compounds whether you formalize custom or evaluate managed alternatives. The question isn't \"do we throw this away?\" It's \"what compounds best over the next twelve months given our stage and constraints?\" When Does Custom Infrastructure Make Sense? Custom infrastructure makes sense in specific situations. Teams building single-tenant systems with 2-3 stable data sources and strong compliance requirements often choose to build their stack. When infrastructure is your competitive advantage and you allocate the bandwidth to maintain it properly, building custom is often the right path. The patterns that work: Single-tenant deployments with stable requirements 2-3 data sources that rarely change Upstreams with strong backwards compatibility Low compliance burden (no SOC2/HIPAA walls) Minimal collaboration needs with technical users only Infrastructure is a core differentiator If this describes your situation, embrace it. Treat middleware as the product it is by resourcing it, managing it proactively and not allowing it to distract your team from developing the differentiating features that will help you win in the market. Why Custom Middleware Grows More Complex? The patterns above describe ideal conditions for custom infrastructure. But even teams that check every box encounter unexpected complexity. Infrastructure that starts clean evolves through production realities: business requirements change, new tech is integrated, edge cases multiply, upstreams change without warning, scale reveals problems that were invisible or manageable early-on. This is the nature of AI-powered applications - the Software Development Life Cycle (SDLC) for non-deterministic production systems is different. Why Do Multi-Tenant Permission Layers Break at Scale? Multi-tenant Retrieval-Augmented Generation reconciles three layers speaking different languages: Source APIs (OAuth scopes, per-doc permissions) ↓ Vector DB (metadata filters, flattened access) ↓ Application (user context, policy decisions) What breaks in production: # Works in dev, hurts in prod def search_docs(user_id, query): results = vector_db.search(query, top_k=10) return [r for r in results if user_id in r.metadata['owners']] With 50 workspaces × 10k documents: 500k Access Control List (ACL) checks per query scanning metadata after retrieval Stale permissions when someone loses access but vectors remain Cross-tenant cache leaks when admin scopes at ingest serve user scopes at query No audit trail for \"why could this user see this?\" What good looks like: policy-as-code service (centralized decisions + logs), per-tenant cache keys, ingest-time Access Control List attribution, pre-filter at search time. How Upstream API Changes Wreak Havoc (without breaking your health checks)? Upstreams evolve without failing your health checks. Clean 200 OK, completely different data: // Before {\"headline\": \"Breaking News\", \"body\": \"Full text\"} // After (still 200 OK) { \"headline\": \"Breaking News\", \"body\": { \"text\": \"Full text\", \"html\": \"<p>Full text</p>\" } } Why this breaks your product: Your AI suddenly returns empty results for 40% of queries. Customer support is flooded with issues they can’t triage. Your dashboards show everything's healthy because the API technically returned 200 OK - but the data structure silently changed. The fix production teams use: Versioned parsers (handle both old and new formats), contract tests (catch changes before production), and drift alerts (notify when formats don't match expectations). This prevents the 'silent failure' scenario where everything looks fine but nothing works. Why Does Vector Search Performance Degrade Over Time? Incremental updates and metadata filters interact poorly at scale: Hierarchical Navigable Small World (a vector search algorithm) insertion degradation: Graph quality deteriorates without maintenance Restrictive filters fragment graphs: Heavy filtering disconnects segments Multi-tenant isolation: Per-tenant indexes (expensive, isolated) vs shared index with strict filters (cheaper, complex) Production teams track index health metrics (fragmentation percentage, recall benchmarks), schedule maintenance windows, make clear architectural choices, and monitor quality decay before users notice. Driver Dev Symptom Hidden Signal Minimum Guardrail Permission drift \"Why can't I see this?\" Stale Access Control List metadata Ingest-time attribution + audit logs Schema change Empty results Type mismatch, silent fails Contract tests, versioned parsers Index fragmentation Degraded recall Hierarchical Navigable Small World (a vector search algorithm) disconnected segments Health metrics + maintenance Cross-tenant leaks \"I saw someone else's data\" Shared cache, wrong filters Per-tenant cache keys, pre-filtering Why Standard Monitoring Misses These Problems? Most monitoring tracks whether your system is running - uptime, error rates, latency. That measures the control plane. But users experience a different layer of failures: stale data that's six hours old, permission leaks that show the wrong documents, schema changes that break parsing silently. Your dashboards report green while customers hit real problems. The data plane is where failures appear in agentic systems. What Data-Plane Metrics Should You Monitor? Your monitoring tracks the control plane: requests, errors, latency. That measures if middleware is running. Not if it's working correctly. The data plane is where failures happen. What Data-Plane Metrics Should You Monitor That Dashboards Don't Track? Control-Plane Metric What Actually Breaks Why It's Invisible Data-Plane Signal to Add API uptime (99.9%) Stale data (6 hours old) No freshness Service Level Objectives (SLO) per connector Hours since last successful sync Request errors (0.1%) Permission leaks Access Control List (ACL) evaluation after retrieval Permission outcomes: allowed/denied/leaks P95 latency (200ms) Wrong schema version Drift doesn't throw errors Schema version distribution Vector search uptime Degraded recall No index health metrics Fragmentation %, recall benchmarks This framework works with any infrastructure. With custom AI middleware, your team builds and maintains it. Managed platforms (like Lamatic.ai) make monitoring the data plane modular and manageable without engineering resources. \"Your dashboards measure control-plane health. Your users experience data-plane failures.\" Traq.ai hit this iterating prompt in production. Control-plane metrics: healthy. Data-plane reality: prompt changes needed full pipeline redeployments, blocking releases. Decoupling prompt config from embedding jobs: 5× faster iteration². But only after measuring the right things. What Some Teams Learned When Middleware Became a Bottleneck How Did Reveal Achieve 10x Cost Reduction Through Rapid Iteration? Reveal, an AI-powered enterprise enablement platform, faced a bottleneck: every prompt optimization required full pipeline redeployments, slowing their ability to find optimal configurations. After migrating to Lamatic, prompt updates became instant. \"If we want to tweak a prompt, we go into Lamatic, update it, deploy, and those changes are live,\" says founder Johan Hoernell. This iteration speed unlocked rapid testing of optimization permutations. The result: 10x reduction in token usage through optimized prompts and intelligent image cropping, drastically improved output quality, and development velocity. How Did Traq.ai Unlock Feature Velocity While Reducing Engineering Overhead? Traq.ai, an AI-powered conversation intelligence platform for sales teams, needed to rapidly ship new AI features but their small engineering team was stretched thin maintaining custom middleware. Their challenge: Every new AI capability required building and maintaining additional infrastructure - connectors, embeddings, retrieval logic. This meant engineers spent time on undifferentiated middleware instead of customer-facing features. By switching to Lamatic's managed platform, Traq.ai eliminated this bottleneck - freeing TRAQ to focus its precious engineering resources on releasing the product features that differentiate TRAQ from slower-moving competitors in its space like Gong, Chorus, Fireflies and Fathom. Why Did Beehive Climate Need Extraction Contracts to Close Enterprise Deals? Beehive Climate helps high-profile enterprises transform governmental climate compliance reporting from an expense line into profit-producing climate action. Their challenge: extracting insights from thousands of pages of mixed-format climate reports. Mixed-format parsing wasn't enough - legal and investor reporting demanded lineage proof. Without extraction contracts and audit logs, they couldn't prove why a claim appeared in a disclosure. Schema contracts, decision logs and SOC2 compliance certification were key unlocks for Beehive’s enterprise deals. What Does It Take to Properly Own Custom Middleware? Ownership means: Accountability & Expertise (not \"whoever has time\") Roadmap (planned improvements, not just firefighting) Service Level Objectives (freshness per connector, permission accuracy, schema compatibility) Policy-as-code (centralized decisions, permissions, audit logs) Contract tests (validate at build time) How Do You Migrate from Custom to Managed Without Downtime? Migration is only practical if your architecture supports it. The most common mistake is mixing your AI logic directly into your application code. When your RAG pipeline, prompt orchestration, and vector search sit in the same files as your UI components and business logic, every connector change requires retesting your entire application. Keep two separate layers: Your frontend and business logic in one layer. Your agentic infrastructure (connectors, retrieval, orchestration) in another. This modularity is similar to the way you separate your database layer from your application - you wouldn't write SQL queries directly in your React components. Zero-downtime pattern: instrument → shim → dual-write → replay → cutover → rollback switches. class MiddlewareAdapter: def init(self): self.custom = CustomMiddleware() self.managed = ManagedPlatform() # e.g., Lamatic self.dual = bool(os.getenv('DUAL_WRITE', False)) async def search(self, query, user_ctx): # Primary path (current system) primary = await self.custom.search(query, user_ctx) # Shadow path (future system) if self.dual: shadow = await self.managed.search(query, user_ctx) await self.compare(primary, shadow) # Log parity return primary Key moves: Test with real queries first Replay actual production queries before switching traffic. This catches edge cases your synthetic tests miss - like the user with 10,000 documents who triggers timeouts. Why it matters: Finding problems in testing costs an afternoon. Finding them after customers are affected erodes trust and is far more disruptive operationally. Move one API call at a time A “big bang” conversion is much slower and riskier. Why it matters: This agile approach to migrating allows you to iterate, learn, and ultimately migrate without the delay and all the contingency planning a full changeover would require. Build instant rollback switches Feature flags let you revert to the old system with one click - no code deployment needed. Why it matters: When problems hit at 2 AM, you revert in 2 minutes instead of spending 2 hours redeploying code. Monitor what users experience Track data freshness, permission accuracy, and schema compatibility - not just uptime. Why it matters: Traditional monitoring says \"system is up.\" These metrics tell you if it's actually working correctly. From the Reveal case study: Johan Hoernell migrated from Langchain to Lamatic in what he describes as \"an afternoon project.\" The key was decoupling: \"We desegregated the core underlying software infrastructure from our ML, which has been really helpful.\" This architectural separation meant swapping API calls without touching core product logic. Agent updates that previously took weeks now happen instantly with 1-click config-driven deployments. What About Vendor Lock-In with Managed Platforms? You're thinking: \"What if pricing changes, my platform partner is acquired, or they don’t keep up and I need to migrate?\" Legitimate concerns. Here's how to evaluate dependency: How Do You Ensure Data Portability with Managed Middleware? Verify: Full export via documented API (embeddings, metadata, configs) Standard formats (JSON, Parquet) not proprietary schemas No termination fees or data hostage scenarios For enterprise: Data Processing Agreement should include data return provisions and export assistance. How Do You Avoid Getting Locked Into a Vendor's API? Preserve portability with a thin abstraction layer - 50 lines that make switching providers a config change rather than a rewrite. The same adapter pattern used for dual-write migrations works for vendor portability. What Should You Ask Vendors About Migration Support? Ask any managed platform vendor: Migration assistance in both directions? (in and out) Typical timeline for migrating? Customers who've successfully migrated away? Pro tip: Vendors confident in their value document exit paths clearly. Defensiveness about lock-in is a red flag. How Do You Protect Against Price Increases in Managed Platforms? For enterprise contracts: Price protection (max X% annual increase) Change-of-control provisions (renegotiation if acquired) Volume commitment transparency Reality check: Custom middleware creates its own lock-in via opportunity cost and institutional knowledge. Every architecture involves trade-offs. Choose the constraint aligning with your priorities: internal technical debt vs vendor relationship management. Which Path Should You Choose: Custom or Managed Middleware? Historically, most teams have started custom - mostly because quality managed middleware didn’t exist. The inflection point hits when this undifferentiating code - which provides connectivity (to models, data, tools, infra and apps), orchestration, workflow, and run-time execution - becomes a bottleneck that slows your ability to deliver differentiated features as fast as competitors. Two viable paths: Own it: Dedicated team, roadmap, Service Level Objectives, data-plane monitoring, contracts preventing drift. Migrate: Instrument, shim, dual-write, replay, cutover - without pausing features. Both work. Treating critical infrastructure as \"glue code\" that maintains itself doesn't. Consistent shippers choose their path intentionally and commit. FAQ Q: How do I know I'm at the inflection point? Run the self-assessment. Score 4+? You're there. Symptoms: 2+ engineers on middleware, increasing feature lead times, no data-plane observability. Q: What's the difference between control-plane and data-plane monitoring? Control-plane: is your system running (uptime, errors, latency). Data-plane: is it working correctly (permission accuracy, data freshness, schema compatibility). Most teams only monitor control-plane. Dashboards stay green while users experience failures. Q: How long does migration typically take? With dual-write, 4-8 weeks migrating connector-by-connector with zero downtime. Key: rollback switches at connector level. Q: What if I build custom and need to migrate later? Use a modular, microservice architecture (SOA) to make both ongoing maintenance and future migration fast and easy. Knowledge from building custom helps you evaluate managed solutions better. Not wasted - teaches you what to demand. Dual-write adapter makes later migration safer. Q: How do I calculate the real cost of custom middleware? Engineers × % time on infra × fully-loaded cost + direct infra costs. Compare against managed platform subscription + migration investment. Factor opportunity cost: what could your engineers accomplish if they were freed from building and maintaining custom middleware? Next Steps Run the self-assessment. 4+ points? You're at the inflection. Read the Three Paths framework: our battle-tested framework that dives deeper into Direct APIs, Custom and managed platforms. Schedule an agentic middleware strategy session and demo with Lamatic: https://lamatic.ai/request-demo Part 3: migration patterns in depth - dual-writing, replay strategies, safe cutover sequences. Written by Chuck Whiteman (CEO, Lamatic) with technical contributions from Aman Sharma (CTO). Based on direct experience with dozens of experienced AI builders at organizations that include Traq, Reveal, Navigamo, Beehive, The AI Collective and many more. Lamatic provides managed AI middleware for SaaS product teams- handling connectors, permissions, orchestration, schema evolution. Focus on shipping features. Learn more at Lamatic.ai.",
+    "text_sha256": "c54904c5a0cbdb674b2d497b2648225dc12f70531bf5a8b6a7b44615ce2c0e49",
+    "word_count": 2796
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What This Framework Covers",
+      "id": "what-this-framework-covers"
+    },
+    {
+      "level": 2,
+      "text": "How Does Simple Glue Code Become a Second Product?",
+      "id": "how-does-simple-glue-code-become-a-"
+    },
+    {
+      "level": 2,
+      "text": "Recognizing the Inflection Point",
+      "id": "recognizing-the-inflection-point"
+    },
+    {
+      "level": 3,
+      "text": "Reframing Sunk Cost",
+      "id": "reframing-sunk-cost"
+    },
+    {
+      "level": 2,
+      "text": "When Does Custom Infrastructure Make Sense?",
+      "id": "when-does-custom-infrastructure-mak"
+    },
+    {
+      "level": 2,
+      "text": "Why Custom Middleware Grows More Complex?",
+      "id": "why-custom-middleware-grows-more-co"
+    },
+    {
+      "level": 3,
+      "text": "Why Do Multi-Tenant Permission Layers Break at Scale?",
+      "id": "why-do-multi-tenant-permission-laye"
+    },
+    {
+      "level": 3,
+      "text": "How Upstream API Changes Wreak Havoc (without breaking your health checks)?",
+      "id": "how-upstream-api-changes-wreak-havo"
+    },
+    {
+      "level": 3,
+      "text": "Why Does Vector Search Performance Degrade Over Time?",
+      "id": "why-does-vector-search-performance-"
+    },
+    {
+      "level": 3,
+      "text": "Why Standard Monitoring Misses These Problems?",
+      "id": "why-standard-monitoring-misses-thes"
+    },
+    {
+      "level": 2,
+      "text": "What Data-Plane Metrics Should You Monitor?",
+      "id": "what-data-plane-metrics-should-you-"
+    },
+    {
+      "level": 3,
+      "text": "What Data-Plane Metrics Should You Monitor That Dashboards Don't Track?",
+      "id": "what-data-plane-metrics-should-you-"
+    },
+    {
+      "level": 2,
+      "text": "What Some Teams Learned When Middleware Became a Bottleneck",
+      "id": "what-some-teams-learned-when-middle"
+    },
+    {
+      "level": 3,
+      "text": "How Did Reveal Achieve 10x Cost Reduction Through Rapid Iteration?",
+      "id": "how-did-reveal-achieve-10-x-cost-re"
+    },
+    {
+      "level": 3,
+      "text": "How Did Traq.ai Unlock Feature Velocity While Reducing Engineering Overhead?",
+      "id": "how-did-traqai-unlock-feature-veloc"
+    },
+    {
+      "level": 3,
+      "text": "Why Did Beehive Climate Need Extraction Contracts to Close Enterprise Deals?",
+      "id": "why-did-beehive-climate-need-extrac"
+    },
+    {
+      "level": 2,
+      "text": "What Does It Take to Properly Own Custom Middleware?",
+      "id": "what-does-it-take-to-properly-own-c"
+    },
+    {
+      "level": 2,
+      "text": "How Do You Migrate from Custom to Managed Without Downtime?",
+      "id": "how-do-you-migrate-from-custom-to-m"
+    },
+    {
+      "level": 2,
+      "text": "What About Vendor Lock-In with Managed Platforms?",
+      "id": "what-about-vendor-lock-in-with-mana"
+    },
+    {
+      "level": 3,
+      "text": "How Do You Ensure Data Portability with Managed Middleware?",
+      "id": "how-do-you-ensure-data-portability-"
+    },
+    {
+      "level": 3,
+      "text": "How Do You Avoid Getting Locked Into a Vendor's API?",
+      "id": "how-do-you-avoid-getting-locked-int"
+    },
+    {
+      "level": 3,
+      "text": "Preserve portability with a thin abstraction layer - 50 lines that make switching providers a config change rather than a rewrite. The same adapter pattern used for dual-write migrations works for vendor portability.",
+      "id": "preserve-portability-with-a-thin-ab"
+    },
+    {
+      "level": 3,
+      "text": "What Should You Ask Vendors About Migration Support?",
+      "id": "what-should-you-ask-vendors-about-m"
+    },
+    {
+      "level": 3,
+      "text": "How Do You Protect Against Price Increases in Managed Platforms?",
+      "id": "how-do-you-protect-against-price-in"
+    },
+    {
+      "level": 2,
+      "text": "Which Path Should You Choose: Custom or Managed Middleware?",
+      "id": "which-path-should-you-choose-custom"
+    },
+    {
+      "level": 2,
+      "text": "FAQ",
+      "id": "faq"
+    },
+    {
+      "level": 2,
+      "text": "Next Steps",
+      "id": "next-steps"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5019859d-e233-43f4-8da0-2296db5264dc/Gemini_Generated_Image_lr701tlr701tlr70.png?t=1762492438",
+      "alt": "Developer at desk working with layered architecture showing AI infrastructure components including OAuth, databases, cloud services, and various API integrations displayed as floating interface panels",
+      "caption": null,
+      "width": 1088,
+      "height": 960,
+      "loading": null,
+      "link": null,
+      "dhash": "c0d2e0f0f0f0cbc0",
+      "natural_width": 1088,
+      "natural_height": 960
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6250ca7e-3a21-48db-a39a-e6652065837b/Screenshot_2025-11-07_at_5.47.45_AM.png?t=1762492500",
+      "alt": "Line graph showing three phases of middleware complexity over time: Phase 1 Simple Glue Code with basic integration, Phase 2 Growing Complexity with edge cases emerging at inflection point, and Phase 3 Second Product with full platform requirements including multi-source connector, permission propagator, schema version manager, freshness monitor, and tenant isolator",
+      "caption": null,
+      "width": 1258,
+      "height": 650,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "70a48cd986eeced6",
+      "natural_width": 1258,
+      "natural_height": 650
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Traq.ai",
+      "text": "Traq.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/reveal",
+      "text": "Reveal",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Traq.ai",
+      "text": "Traq.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Traq.ai",
+      "text": "Traq.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/beehiive",
+      "text": "Beehive Climate",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/reveal",
+      "text": "Reveal",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+      "text": "Run the self-assessment. 4+ points? You're at the inflection.",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "https://lamatic.ai/request-demo",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/traq-ai",
+      "text": "Traq",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/case-study-revealhttps://lamatic.ai/case-studies/reveal",
+      "text": "Reveal",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/nemo",
+      "text": "Navigamo",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/beehiive",
+      "text": "Beehive",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.aicollective.com/",
+      "text": "The AI Collective",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Driver",
+        "Dev Symptom",
+        "Hidden Signal",
+        "Minimum Guardrail"
+      ],
+      [
+        "Permission drift",
+        "\"Why can't I see this?\"",
+        "Stale Access Control List metadata",
+        "Ingest-time attribution + audit logs"
+      ],
+      [
+        "Schema change",
+        "Empty results",
+        "Type mismatch, silent fails",
+        "Contract tests, versioned parsers"
+      ],
+      [
+        "Index fragmentation",
+        "Degraded recall",
+        "Hierarchical Navigable Small World (a vector search algorithm) disconnected segments",
+        "Health metrics + maintenance"
+      ],
+      [
+        "Cross-tenant leaks",
+        "\"I saw someone else's data\"",
+        "Shared cache, wrong filters",
+        "Per-tenant cache keys, pre-filtering"
+      ]
+    ],
+    [
+      [
+        "Control-Plane Metric",
+        "What Actually Breaks",
+        "Why It's Invisible",
+        "Data-Plane Signal to Add"
+      ],
+      [
+        "API uptime (99.9%)",
+        "Stale data (6 hours old)",
+        "No freshness Service Level Objectives (SLO) per connector",
+        "Hours since last successful sync"
+      ],
+      [
+        "Request errors (0.1%)",
+        "Permission leaks",
+        "Access Control List (ACL) evaluation after retrieval",
+        "Permission outcomes: allowed/denied/leaks"
+      ],
+      [
+        "P95 latency (200ms)",
+        "Wrong schema version",
+        "Drift doesn't throw errors",
+        "Schema version distribution"
+      ],
+      [
+        "Vector search uptime",
+        "Degraded recall",
+        "No index health metrics",
+        "Fragmentation %, recall benchmarks"
+      ]
+    ]
+  ],
+  "embeds": [
+    {
+      "type": "iframe",
+      "src": "https://statuesque-bonbon-71c4b9.netlify.app/"
+    },
+    {
+      "type": "html_snippet",
+      "src": null,
+      "html_sha256": "aff12efd8e239456bba7168166b5af1e2584d70a0fe3af018cc3d697f89fe9dc"
+    }
+  ],
+  "counts": {
+    "images": 2,
+    "tables": 2,
+    "table_cells": 40,
+    "list_items": 31,
+    "ordered_lists": 1,
+    "unordered_lists": 7,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 2,
+    "code_blocks": 6,
+    "headings": 27,
+    "paragraphs": 161,
+    "links": 15
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "You're Building Two Products (And Only Shipping One)",
+        "href": null
+      }
+    ],
+    "title": "You're Building Two Products (And Only Shipping One)",
+    "subtitle": "When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms",
+    "authors": [],
+    "date_text": "Nov 6, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/llamaindex-vs-langchain",
+          "slug": "llamaindex-vs-langchain",
+          "aria_label": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Feb 5, 2025",
+          "read_time_text": "18 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5774265b-6a98-4fc3-822f-3031af7adb7d/google-deepmind-ebMFfR2uuJ0-unsplash--1-.jpg?t=1768532918",
+            "alt": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps"
+          }
+        },
+        {
+          "href": "/p/top-ai-cloud-business-management-platform-tools",
+          "slug": "top-ai-cloud-business-management-platform-tools",
+          "aria_label": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "May 5, 2025",
+          "read_time_text": "32 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bdb6f538-b427-41c5-abbf-5b6978399ffa/dynamic-wang-vNCBkSX3Nbo-unsplash.jpg?t=1768532958",
+            "alt": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity"
+          }
+        },
+        {
+          "href": "/p/llm-vs-generative-ai",
+          "slug": "llm-vs-generative-ai",
+          "aria_label": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 12, 2024",
+          "read_time_text": "20 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/acd63f0c-f3bf-4d6e-9e8f-e5e99d03a980/insung-yoon-wINr8sBcGbw-unsplash.jpg?t=1768532945",
+            "alt": "LLM vs Generative AI Insights for a Robust AI Tech Stack"
+          }
+        }
+      ],
+      "slugs": [
+        "llamaindex-vs-langchain",
+        "top-ai-cloud-business-management-platform-tools",
+        "llm-vs-generative-ai"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=c64e2326-58a9-407a-a064-c3b8b7016083",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

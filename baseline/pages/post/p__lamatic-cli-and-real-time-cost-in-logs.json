@@ -1,0 +1,614 @@
+{
+  "path": "/p/lamatic-cli-and-real-time-cost-in-logs",
+  "url": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs",
+  "twin": {
+    "path": "/p/lamatic-cli-and-real-time-cost-in-logs/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs/",
+    "error": null
+  },
+  "raw_html_sha256": "da155402605cdf7bc0cf84b5b0859e1f612ed650dc29aecc8d116bad872c1928",
+  "head": {
+    "title": "Lamatic CLI and real-time cost in logs",
+    "meta_description": "The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+    "canonical": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs",
+      "og:title": "Lamatic CLI and real-time cost in logs",
+      "og:description": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+      "og:image:alt": "Lamatic CLI and real-time cost in logs"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs",
+      "twitter:title": "Lamatic CLI and real-time cost in logs",
+      "twitter:description": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-06-22T12:00:00.000Z",
+      "article:modified_time": "2026-06-22T13:01:49Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+        "dhash": "81594dcd514d4d60",
+        "natural_width": 1200,
+        "natural_height": 600
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+        "dhash": "81594dcd514d4d60",
+        "natural_width": 1200,
+        "natural_height": 600
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "lamatic-cli-and-real-time-cost-in-logs",
+      "url": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs"
+      },
+      "headline": "Lamatic CLI and real-time cost in logs",
+      "description": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+      "datePublished": "2026-06-22T12:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-06-22T13:01:49Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/lamatic-cli-and-real-time-cost-in-logs",
+            "name": "Lamatic CLI and real-time cost in logs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "New Lamatic CLI: manage projects, flows, and deployments from the terminal The official Lamatic CLI is live on npm. Create projects, manage flows, handle deployments, add model credentials and integrations all without opening Studio. npm install -g @lamatic/cli Projects: create, list, download locally, delete Flows: create, list, rename, activate/deactivate, delete Deployments: trigger, list, and inspect deployment details Contexts: create and manage vector and memory stores Models & Integrations: add and list credentials [Lamatic CLI on npm→] Improved Logs: real-time model pricing per run The logs list now shows real-time cost per run directly in the table. No more guessing what a flow costs, open Logs and the numbers are right there. [Try it in Studio→]",
+    "text_sha256": "05c68e5949aef6b441f33d1b044430932db4f21f29be9d5f9b7ea065d0fdc57c",
+    "word_count": 115
+  },
+  "headings": [
+    {
+      "level": 3,
+      "text": "New Lamatic CLI: manage projects, flows, and deployments from the terminal",
+      "id": "new-lamatic-cli-manage-projects-flo"
+    },
+    {
+      "level": 3,
+      "text": "Improved Logs: real-time model pricing per run",
+      "id": "improved-logs-realtime-model-pricin"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e3c22381-f87e-4b60-9426-be9c9c565ccb/logs_changelog.png?t=1781698254",
+      "alt": "",
+      "caption": null,
+      "width": 1400,
+      "height": 700,
+      "loading": null,
+      "link": null,
+      "dhash": "6163555515151515",
+      "natural_width": 1400,
+      "natural_height": 700
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://www.npmjs.com/package/@lamatic/cli",
+      "text": "[Lamatic CLI on npm→]",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog",
+      "text": "[Try it in Studio→]",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 1,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 5,
+    "ordered_lists": 0,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 1,
+    "headings": 2,
+    "paragraphs": 9,
+    "links": 2
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Lamatic CLI and real-time cost in logs",
+        "href": null
+      }
+    ],
+    "title": "Lamatic CLI and real-time cost in logs",
+    "subtitle": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      }
+    ],
+    "date_text": "Jun 22, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/product-updates-web-search-nodes-improved-logs-and-exports",
+          "slug": "product-updates-web-search-nodes-improved-logs-and-exports",
+          "aria_label": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+          "subtitle": "Search anything from the internet within your flow, improved telemetry and ability to export",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Dec 13, 2024",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b0d858dd-f653-4215-9e8a-9ace94b2422b/Screenshot_2024-12-13_at_3.18.05_PM.png?t=1734121988",
+            "alt": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports"
+          }
+        },
+        {
+          "href": "/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+          "slug": "we-went-deep-on-reliability-this-week-here-is-what-changed",
+          "aria_label": "We went deep on reliability this week. Here's what changed.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "We went deep on reliability this week. Here's what changed.",
+          "subtitle": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+          "authors_text": "Lamatic Labs, +2",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            },
+            {
+              "name": "Arun Addagatla",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+            }
+          ],
+          "date_text": "Apr 21, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+            "alt": "We went deep on reliability this week. Here's what changed."
+          }
+        },
+        {
+          "href": "/p/ask-widget",
+          "slug": "ask-widget",
+          "aria_label": "Introducing Ask Widget 💬",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Introducing Ask Widget 💬",
+          "subtitle": "Discover the new Ask Widget for embedding conversational AI on your website, plus enhanced Search + Ask integration and developer experience improvements on Lamatic.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Mar 14, 2026",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+            "alt": "Introducing Ask Widget 💬"
+          }
+        }
+      ],
+      "slugs": [
+        "product-updates-web-search-nodes-improved-logs-and-exports",
+        "we-went-deep-on-reliability-this-week-here-is-what-changed",
+        "ask-widget"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=b0d08a75-33e6-4f08-8de9-5d05b02c8655",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

@@ -1,0 +1,2101 @@
+{
+  "path": "/community",
+  "url": "https://labs.lamatic.ai/community",
+  "kind": "other",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/community",
+  "twin": {
+    "path": "/community/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/community/",
+    "error": null
+  },
+  "raw_html_sha256": "822fd2030f4782a0958a2cffa38240851182b2fa94a56e03c59985868ab98281",
+  "head": {
+    "title": "Lamatic Connect",
+    "meta_description": null,
+    "canonical": null,
+    "robots": null,
+    "keywords": null,
+    "author": null,
+    "fb_app_id": null,
+    "theme_color": "#F33736",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {},
+    "twitter": {},
+    "article": {},
+    "icons": [
+      {
+        "rel": "manifest",
+        "href": "/community/manifest.webmanifest",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "icon",
+        "href": "https://community.beehiiv.com/o0iiandu7vzl8u2zbl5nr465mywb",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://community.beehiiv.com/o0iiandu7vzl8u2zbl5nr465mywb",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://community.beehiiv.com/o0iiandu7vzl8u2zbl5nr465mywb",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": []
+  },
+  "json_ld": [],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Lamatic Connect Lamatic Connect Lamatic Labs •Nov 13 •Newsletters Connect AI nodes to multiple MCP servers, plus a new Break node Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs. via Lamatic Labs Lamatic Labs •Nov 12 •Newsletters AI Decision is here, plus confidence scores in the Classifier Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person. via Lamatic Labs Lamatic Labs •Nov 2 •Newsletters Your agents can now search your files Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once. via Lamatic Labs Aman Sharma •Oct 13 •Newsletters Lamatic.ai is now ISO 27001:2022 Certified Agentic Platform that Enterprise can depend on. via Lamatic Labs Lamatic Labs •Sep 1 •Newsletters Handle documents with ease: Merge, split, and edit PDFs right from your flow Merge, split, edit pages, bookmarks, and metadata without wiring together a chain of nodes. via Lamatic Labs Lamatic Labs •Aug 24 •Newsletters The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents Discover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure. via Lamatic Labs Lamatic Labs •Aug 17 •Newsletters Lamatic.AI: The Operating System for AI Agents Running an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it. via Lamatic Labs Lamatic Labs •Aug 14 •Newsletters Lamatic.ai Renews SOC 2 Type 2 Now Covering Security, Confidentiality, and Availability | Improved Performance, Better Security via Lamatic Labs Lamatic Labs •Aug 6 •Newsletters Global search is here, plus a cleaner sidebar Finding your way around a growing project used to mean scanning a sidebar or clicking through sections one at a time. Now there's a faster way in, plus a cleaner home base once you're there. via Lamatic Labs Lamatic Labs •Aug 5 •Newsletters Unstructured Document Extraction just got an Agentic Upgrade Agentic Doc Extractor that hands you Markdown, structured JSON, and every image from a single flow step. via Lamatic Labs Lamatic Labs •Jul 24 •Newsletters More Agent Controls with S3 Integration Upload, move, copy and delete your S3 node can finally do more than just watch. via Lamatic Labs Lamatic Labs •Jul 16 •Newsletters Support that actually works for you. Smarter triage, structured tickets, and a support bot that listens. via Lamatic Labs Lamatic Labs •Jun 26 •Newsletters Errors don't wait for you to check the logs. Now you don't have to either. We built error alerts so you're never the last to know something broke. via Lamatic Labs Lamatic Labs •Jun 22 •Newsletters Lamatic CLI and real-time cost in logs Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs. via Lamatic Labs Aman Sharma •Jun 22 •Newsletters AI Agent Evaluation Framework (2026): Reproducible Agent Testing AI agent evaluation framework: scenario fixtures, trace ledger, deterministic tool stubs, tool-call assertions, red-teaming, and cost/latency tracking. via Lamatic Labs Lamatic Labs •Jun 3 •Newsletters Your Lamatic flows are now callable from any AI agent Two new MCPs in this release. Graph MCP turns your deployed flows into tools your AI agent can call directly. Dev MCP gives Claude, Cursor, and Copilot full control over your Lamatic org projects, flows, credentials, and deployments, all from natural language. And deployment details now show flow tags so you always know what's live. via Lamatic Labs Lamatic Labs •May 26 •Newsletters CRUD operations now in your flows Two things in this release. The Tables Node provides full CRUD operations for structured data directly within your flows. And when a flow fails, logs now show you exactly which node broke and why. via Lamatic Labs Lamatic Labs •May 20 •Newsletters Docs MCP, Cleaner logs and better debugger Log details are cleaner, the debugger is sharper, and Lamatic docs now live inside your AI Assistant. via Lamatic Labs Lamatic Labs •May 5 •Newsletters S3 gets action mode. Doc Extractor gets more. Four updates this release. Doc Extractor gets a Gemini patch, S3 works in action mode now, AgentKit moves to GitHub for community contributions, and logs got a serious performance upgrade under the hood. via Lamatic Labs Lamatic Labs •Apr 29 •Newsletters We just made two external tools redundant. Two new nodes this release. Doc Extractor brings LLM-powered document extraction natively into your flows. MSSQL brings direct database access into Studio. Plus a round of fixes that were affecting real workflows. via Lamatic Labs Aman Sharma •Apr 27 •Newsletters n8n alternatives in 2026: Features, security, scaling & pricing. The best n8n alternatives for developers in 2026. Compare features, security, scaling & pricing across Lamatic, Pipedream, Temporal, ZenML and Airflow. via Lamatic Labs Lamatic Labs •Apr 21 •Newsletters We went deep on reliability this week. Here's what changed. We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both. via Lamatic Labs Aman Sharma •Apr 21 •Newsletters Best n8n alternatives 2026: Beyond Zapier, Make.com The best n8n alternatives for non-technical teams in 2026. No self-hosting, no code required. Compare Make, Zapier, Gumloop, Lamatic and more. via Lamatic Labs Aman Sharma •Apr 9 •Newsletters Banking automation: AI agent workflow for asset servicing Asset servicing, as a discipline, is not broken. The logic is sound. The rules are well understood. But the execution across live, interconnected systems is where banks quietly accumulate operational cost. via Lamatic Labs Lamatic Labs •Mar 31 •Newsletters 40+ nodes now live in a selector built for speed The node library is at 40+ and growing, so we rebuilt the selector to keep up. Keyboard navigation, recently used nodes, cleaner tooltips. The Prompt Editor also gets better controls this release. via Lamatic Labs Join Lamatic Connect Community We believe the best products are built out in the open. That’s why every step of Lamatic’s journey is shared with the community. From the features we’re testing to the fixes we’re shipping, nothing happens behind closed doors. Join 4 community members Powered by beehiiv",
+    "text_sha256": "541d53970cad4b0a67b2d6d5369b942542011a67be25fbc734969c55ca15fa0b",
+    "word_count": 1046
+  },
+  "headings": [
+    {
+      "level": 4,
+      "text": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "AI Decision is here, plus confidence scores in the Classifier",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Your agents can now search your files",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Lamatic.ai is now ISO 27001:2022 Certified",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Handle documents with ease: Merge, split, and edit PDFs right from your flow",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Lamatic.AI: The Operating System for AI Agents",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Lamatic.ai Renews SOC 2 Type 2",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Global search is here, plus a cleaner sidebar",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "More Agent Controls with S3 Integration",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Support that actually works for you.",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Lamatic CLI and real-time cost in logs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Your Lamatic flows are now callable from any AI agent",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "CRUD operations now in your flows",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Docs MCP, Cleaner logs and better debugger",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "S3 gets action mode. Doc Extractor gets more.",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "We just made two external tools redundant.",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "We went deep on reliability this week. Here's what changed.",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Best n8n alternatives 2026: Beyond Zapier, Make.com",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Banking automation: AI agent workflow for asset servicing",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "40+ nodes now live in a selector built for speed",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Join Lamatic Connect Community",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://community.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/o0iiandu7vzl8u2zbl5nr465mywb",
+      "alt": "Lamatic Connect",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "620c706969f1c430",
+      "natural_width": 256,
+      "natural_height": 256
+    },
+    {
+      "region": "main",
+      "src": "https://community.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/o0iiandu7vzl8u2zbl5nr465mywb",
+      "alt": "Lamatic Connect",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "620c706969f1c430",
+      "natural_width": 256,
+      "natural_height": 256
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a1d538-0d52-70a2-841a-c06220502c5b",
+      "dhash": "c177261417111780",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a1d538-0d52-70a2-841a-c06220502c5b",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a1ce5d-342e-7169-92c8-d867257a4341",
+      "dhash": "c1793e3113131748",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a1ce5d-342e-7169-92c8-d867257a4341",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/e9adb178-4b14-417c-a7e4-2e426f47a51e/feedback-api-hero.png?t=1792778874",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a19c88-c7be-7f62-bec7-545082a3f12d",
+      "dhash": "5333716b6b537321",
+      "natural_width": 640,
+      "natural_height": 320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a19c88-c7be-7f62-bec7-545082a3f12d",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/220656886/thumb_dp.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "dhash": "3370b4e0cccce4f0",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a134ed-4d51-74c4-a684-7e5a47cceaa1",
+      "dhash": "28c882822cf969e9",
+      "natural_width": 640,
+      "natural_height": 336
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a134ed-4d51-74c4-a684-7e5a47cceaa1",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/a1aed141-b138-4784-a367-287c6445c746/doc_handling.png?t=1787655863",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a05e4a-26cb-7a43-9f7c-096c37e5e58e",
+      "dhash": "23332b2b0b333322",
+      "natural_width": 640,
+      "natural_height": 321
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a05e4a-26cb-7a43-9f7c-096c37e5e58e",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0361c-748b-7fe1-9d7d-70a782e1f731",
+      "dhash": "820daa2a0e8e0e86",
+      "natural_width": 640,
+      "natural_height": 338
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0361c-748b-7fe1-9d7d-70a782e1f731",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-679e-7225-be22-96a72611d282",
+      "dhash": "e377676723373341",
+      "natural_width": 640,
+      "natural_height": 426
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-679e-7225-be22-96a72611d282",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/99da374e-4867-4e28-bc3d-71944bbe2490/image__4_.png?t=1786722225",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-679c-744a-ac94-f46fa6af70a4",
+      "dhash": "7f6f524e4d1c491d",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-679c-744a-ac94-f46fa6af70a4",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/379a6f3b-a2e2-4fa1-b2fa-eb9598fdecfd/changelog_sidebar.png?t=1786035708",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6795-7f7b-95e8-3865a88f414c",
+      "dhash": "1834489c9d0f261e",
+      "natural_width": 640,
+      "natural_height": 330
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6795-7f7b-95e8-3865a88f414c",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/a701445c-98ff-4af1-8d08-06a95b836bad/agentic_doc_ch.png?t=1785903350",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6896-77fa-80e2-49233677fd07",
+      "dhash": "0070684d6c69707a",
+      "natural_width": 640,
+      "natural_height": 306
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6896-77fa-80e2-49233677fd07",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/6e495828-a702-421f-87dc-d9d13608c474/changelog_s3_node.png?t=1784880281",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6915-7cb8-a172-1904c5e69d9b",
+      "dhash": "8071684d4d6971fa",
+      "natural_width": 640,
+      "natural_height": 315
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6915-7cb8-a172-1904c5e69d9b",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/238035c5-7b19-467a-a3be-a6939c96eedc/tickets_changelog.png?t=1784211580",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6919-7831-973f-15cd86944a13",
+      "dhash": "6061694d4d696168",
+      "natural_width": 640,
+      "natural_height": 248
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6919-7831-973f-15cd86944a13",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-692f-7a10-b576-14023650e23e",
+      "dhash": "006069696968f0fc",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-692f-7a10-b576-14023650e23e",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-699b-70ca-a298-d294c588168f",
+      "dhash": "81594d59514d5d60",
+      "natural_width": 640,
+      "natural_height": 320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-699b-70ca-a298-d294c588168f",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/220656886/thumb_dp.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "dhash": "3370b4e0cccce4f0",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/a614be64-79b5-49ad-8882-0d96526d3432/eval_blog.webp?t=1782117003",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69f9-7034-ab0d-a0d9a017cf20",
+      "dhash": "69d9075965256864",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69f9-7034-ab0d-a0d9a017cf20",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/24620b85-bbd1-4c76-864d-773d4aa751bb/main_banner.png?t=1780495480",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69e8-73a2-9314-8a504d33dfdf",
+      "dhash": "01013149494dc460",
+      "natural_width": 640,
+      "natural_height": 320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69e8-73a2-9314-8a504d33dfdf",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/8a824266-7795-44e4-867b-1761082ced87/banner6.png?t=1779802433",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69f3-71d2-b3c4-bf54072be0cd",
+      "dhash": "71494e6767674725",
+      "natural_width": 640,
+      "natural_height": 320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69f3-71d2-b3c4-bf54072be0cd",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/25c50db4-1150-4c3a-bd97-310dceb47eba/Faster_logs__better_debugger__and_Docs_MCP.png?t=1779198864",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69fc-77df-9e9b-d9ba41e8dad8",
+      "dhash": "1155135351614941",
+      "natural_width": 640,
+      "natural_height": 320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-69fc-77df-9e9b-d9ba41e8dad8",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/676d93de-6e3f-422f-8f62-c5609abdf325/changelog-banner_May_5.webp?t=1777985024",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6a49-701a-baec-8fbe5ced0d3e",
+      "dhash": "2090656b6b6d6080",
+      "natural_width": 640,
+      "natural_height": 358
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6a49-701a-baec-8fbe5ced0d3e",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/db9c9483-9e51-44d2-bf4f-7622f7fb2121/thummmm.png?t=1777363980",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9b53-7d4a-a270-f81441531be2",
+      "dhash": "01093f333333c820",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9b53-7d4a-a270-f81441531be2",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/220656886/thumb_dp.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "dhash": "3370b4e0cccce4f0",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/fe338ea2-e1a1-4114-ae6d-05802e836fc2/n8n_alternatives_2026_blog_header.webp?t=1776797916",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9b57-7088-8046-ceae7ffccb88",
+      "dhash": "8282c27262a2928a",
+      "natural_width": 640,
+      "natural_height": 333
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9b57-7088-8046-ceae7ffccb88",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9b97-72a4-a544-50a114839000",
+      "dhash": "81054535365b5980",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9b97-72a4-a544-50a114839000",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/220656886/thumb_dp.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "dhash": "3370b4e0cccce4f0",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/fd7b44bb-01f7-4c75-b5cb-a093e695052f/n8n_alternatives_beyond_zapier_make_blog_header.webp?t=1776797931",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9be7-7271-8e71-c8bca6f3f0a2",
+      "dhash": "9ae26272c2a2d282",
+      "natural_width": 640,
+      "natural_height": 343
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9be7-7271-8e71-c8bca6f3f0a2",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/220656886/thumb_dp.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "dhash": "3370b4e0cccce4f0",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/7aa5d3fe-1acf-4950-8f88-af701a552b5e/Banking_automation-_AI_agent_workflow_for_asset_servicing_banner.webp?t=1775149414",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9bff-7b2f-abce-535d1be54df5",
+      "dhash": "f8d1656373566080",
+      "natural_width": 640,
+      "natural_height": 315
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-9bff-7b2f-abce-535d1be54df5",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=640/uploads/asset/file/9fa74365-e20a-43a3-8796-eb19b6012b14/thanmg2.png?t=1774943413",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6a2e-748e-8e0d-ca4c89553199",
+      "dhash": "01093d3313358000",
+      "natural_width": 640,
+      "natural_height": 360
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=28/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/community/posts/01a0191f-6a2e-748e-8e0d-ca4c89553199",
+      "dhash": "34b4b6b16dd4cc69",
+      "natural_width": 28,
+      "natural_height": 28
+    },
+    {
+      "region": "main",
+      "src": "https://community.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/o0iiandu7vzl8u2zbl5nr465mywb",
+      "alt": "Lamatic Connect Community",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "620c706969f1c430",
+      "natural_width": 256,
+      "natural_height": 256
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/1242031881/thumb_lima.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "7270f0ccccac4d4d",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,quality=80,onerror=redirect,width=256/uploads/subscription/avatar/220656886/thumb_dp.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "3370b4e0cccce4f0",
+      "natural_width": 200,
+      "natural_height": 200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto/static_assets/subscription_dummy_avatar_0.svg",
+      "alt": "Nitin Sarkar",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "e0c080c0c0c0c0e0",
+      "natural_width": 32,
+      "natural_height": 32
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto/static_assets/subscription_dummy_avatar_2.svg",
+      "alt": "Akshat Virmani",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "f0fcfee6c6c6c6e0",
+      "natural_width": 32,
+      "natural_height": 32
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a1d538-0d52-70a2-841a-c06220502c5b",
+      "text": "Connect AI nodes to multiple MCP servers, plus a new Break nodeGive one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a1ce5d-342e-7169-92c8-d867257a4341",
+      "text": "AI Decision is here, plus confidence scores in the ClassifierDecision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a19c88-c7be-7f62-bec7-545082a3f12d",
+      "text": "Your agents can now search your filesKnowledge Stack is live, and the Feedback API can now rate a multi-step answer once.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": null,
+      "aria_label": "Aman Sharma",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a134ed-4d51-74c4-a684-7e5a47cceaa1",
+      "text": "Lamatic.ai is now ISO 27001:2022 CertifiedAgentic Platform that Enterprise can depend on.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a05e4a-26cb-7a43-9f7c-096c37e5e58e",
+      "text": "Handle documents with ease: Merge, split, and edit PDFs right from your flowMerge, split, edit pages, bookmarks, and metadata without wiring together a chain of nodes. via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0361c-748b-7fe1-9d7d-70a782e1f731",
+      "text": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI AgentsDiscover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-679e-7225-be22-96a72611d282",
+      "text": "Lamatic.AI: The Operating System for AI AgentsRunning an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-679c-744a-ac94-f46fa6af70a4",
+      "text": "Lamatic.ai Renews SOC 2 Type 2 Now Covering Security, Confidentiality, and Availability | Improved Performance, Better Securityvia Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-6795-7f7b-95e8-3865a88f414c",
+      "text": "Global search is here, plus a cleaner sidebarFinding your way around a growing project used to mean scanning a sidebar or clicking through sections one at a time. Now there's a faster way in, plus a cleaner home base once you're there.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-6896-77fa-80e2-49233677fd07",
+      "text": "Unstructured Document Extraction just got an Agentic UpgradeAgentic Doc Extractor that hands you Markdown, structured JSON, and every image from a single flow step.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-6915-7cb8-a172-1904c5e69d9b",
+      "text": "More Agent Controls with S3 IntegrationUpload, move, copy and delete your S3 node can finally do more than just watch.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-6919-7831-973f-15cd86944a13",
+      "text": "Support that actually works for you.Smarter triage, structured tickets, and a support bot that listens.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-692f-7a10-b576-14023650e23e",
+      "text": "Errors don't wait for you to check the logs. Now you don't have to either.We built error alerts so you're never the last to know something broke.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-699b-70ca-a298-d294c588168f",
+      "text": "Lamatic CLI and real-time cost in logsTwo things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": null,
+      "aria_label": "Aman Sharma",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-69f9-7034-ab0d-a0d9a017cf20",
+      "text": "AI Agent Evaluation Framework (2026): Reproducible Agent TestingAI agent evaluation framework: scenario fixtures, trace ledger, deterministic tool stubs, tool-call assertions, red-teaming, and cost/latency tracking.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-69e8-73a2-9314-8a504d33dfdf",
+      "text": "Your Lamatic flows are now callable from any AI agentTwo new MCPs in this release. Graph MCP turns your deployed flows into tools your AI agent can call directly. Dev MCP gives Claude, Cursor, and Copilot full control over your Lamatic org projects, flows, credentials, and deployments, all from natural language. And deployment details now show flow tags so you always know what's live.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-69f3-71d2-b3c4-bf54072be0cd",
+      "text": "CRUD operations now in your flowsTwo things in this release. The Tables Node provides full CRUD operations for structured data directly within your flows. And when a flow fails, logs now show you exactly which node broke and why.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-69fc-77df-9e9b-d9ba41e8dad8",
+      "text": "Docs MCP, Cleaner logs and better debuggerLog details are cleaner, the debugger is sharper, and Lamatic docs now live inside your AI Assistant.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-6a49-701a-baec-8fbe5ced0d3e",
+      "text": "S3 gets action mode. Doc Extractor gets more. Four updates this release. Doc Extractor gets a Gemini patch, S3 works in action mode now, AgentKit moves to GitHub for community contributions, and logs got a serious performance upgrade under the hood.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-9b53-7d4a-a270-f81441531be2",
+      "text": "We just made two external tools redundant.Two new nodes this release. Doc Extractor brings LLM-powered document extraction natively into your flows. MSSQL brings direct database access into Studio. Plus a round of fixes that were affecting real workflows.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": null,
+      "aria_label": "Aman Sharma",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-9b57-7088-8046-ceae7ffccb88",
+      "text": "n8n alternatives in 2026: Features, security, scaling & pricing.The best n8n alternatives for developers in 2026. Compare features, security, scaling & pricing across Lamatic, Pipedream, Temporal, ZenML and Airflow.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-9b97-72a4-a544-50a114839000",
+      "text": "We went deep on reliability this week. Here's what changed.We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": null,
+      "aria_label": "Aman Sharma",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-9be7-7271-8e71-c8bca6f3f0a2",
+      "text": "Best n8n alternatives 2026: Beyond Zapier, Make.comThe best n8n alternatives for non-technical teams in 2026. No self-hosting, no code required. Compare Make, Zapier, Gumloop, Lamatic and more.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": null,
+      "aria_label": "Aman Sharma",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-64fd-7c18-8b7d-55f3616e3275",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-9bff-7b2f-abce-535d1be54df5",
+      "text": "Banking automation: AI agent workflow for asset servicing Asset servicing, as a discipline, is not broken. The logic is sound. The rules are well understood. But the execution across live, interconnected systems is where banks quietly accumulate operational cost.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": null,
+      "aria_label": "Lamatic Labs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/members/01a0191f-659b-7622-b45c-db34e8978ccc",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/channels/newsletters",
+      "text": "Newsletters",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/community/posts/01a0191f-6a2e-748e-8e0d-ca4c89553199",
+      "text": "40+ nodes now live in a selector built for speedThe node library is at 40+ and growing, so we rebuilt the selector to keep up. Keyboard navigation, recently used nodes, cleaner tooltips. The Prompt Editor also gets better controls this release.via Lamatic Labs",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=community_footer",
+      "text": "Powered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 82,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 26,
+    "paragraphs": 26,
+    "links": 101
+  },
+  "rendered": false
+}

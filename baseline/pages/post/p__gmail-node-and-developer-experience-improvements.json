@@ -1,0 +1,682 @@
+{
+  "path": "/p/gmail-node-and-developer-experience-improvements",
+  "url": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements",
+  "twin": {
+    "path": "/p/gmail-node-and-developer-experience-improvements/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements/",
+    "error": null
+  },
+  "raw_html_sha256": "ae8c510d65384b8e0848f885dbd32b4ab7defafcf8f7d72ce442d529d414100b",
+  "head": {
+    "title": "Gmail Node and Developer Experience Improvements",
+    "meta_description": "Enhanced Gmail automation with advanced thread handling, richer queries, attachments, and cc/bcc support. Improved Studio UI, validation, integrations, and overall workflow reliability.",
+    "canonical": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements",
+      "og:title": "Gmail Node and Developer Experience Improvements",
+      "og:description": "Enhanced Gmail automation with advanced thread handling, richer queries, attachments, and cc/bcc support. Improved Studio UI, validation, integrations, and overall workflow reliability.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127",
+      "og:image:alt": "Gmail Node and Developer Experience Improvements"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements",
+      "twitter:title": "Gmail Node and Developer Experience Improvements",
+      "twitter:description": "Enhanced Gmail automation with advanced thread handling, richer queries, attachments, and cc/bcc support. Improved Studio UI, validation, integrations, and overall workflow reliability.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-01-16T20:00:10.111Z",
+      "article:modified_time": "2026-01-16T20:00:12Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127",
+        "dhash": "49515d4547474d62",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127",
+        "dhash": "49515d4547474d62",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "gmail-node-and-developer-experience-improvements",
+      "url": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements"
+      },
+      "headline": "Gmail Node and Developer Experience Improvements",
+      "description": "Enhanced Gmail automation with advanced thread handling, richer queries, attachments, and cc/bcc support. Improved Studio UI, validation, integrations, and overall workflow reliability.",
+      "datePublished": "2026-01-16T20:00:10.111Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T20:00:12Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/gmail-node-and-developer-experience-improvements",
+            "name": "Gmail Node and Developer Experience Improvements"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Gmail Node Updates Gmail node has been significantly enhanced to support more powerful and flexible email automation flows. These updates enable advanced inbox querying, thread-level operations, and fully featured replies with attachments and multiple recipients. What’s new: Added new actions: List Labels, Fetch Message by Thread ID, List Threads (with filtering and pagination), and Reply to Thread. Attachments can now be added via URL for send, draft, and reply actions (requires file name and MIME type). Support for cc, bcc, and additional recipients has been added. Enhanced fetch capabilities with: Composite queries Configurable maximum result limits Page token–based pagination Checkout the docs: https://lamatic.ai/docs/nodes/apps/gmail-node Gmail Node - Lamatic.ai Docs The Gmail Node provides email automation capabilities through event triggers and actions, enabling email monitoring, sending, and management within workflows. lamatic.ai/docs/nodes/apps/gmail-node Lamatic Studio – Developer Experience Improvements We’ve refined several parts of the Studio UI to improve clarity, usability, and overall developer productivity. Enhancements include: Improved editor list rendering with better spacing, numbering, and readability. Increased contrast for secret variable pills and lock icons. Dropdown menus now reliably render above other UI elements. Cleaner and more compact loading skeletons on the flows page. A smoother name-editing experience with improved styling and input constraints. Smarter required-field validation that dynamically updates based on selections. Variables can now be correctly inserted and rendered inside code blocks. Checkout the docs: http://lamatic.ai/docs Overview - Lamatic.ai Docs Lamatic is a collaborative GenOps platform. It helps cross-functional product teams build and deploy GenAI faster and better. lamatic.ai/docs Other Improvements Improved code node output fallback behavior for more consistent execution. Relaxed variable path validation to support simplified formats. Improved GitHub integration status detection to ensure only active credentials are marked as connected.",
+    "text_sha256": "c65c639dbfaa86361b92f46d4d22be1c68f32139aa0a52ba340f28727fad0dfb",
+    "word_count": 282
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Gmail Node Updates",
+      "id": "gmail-node-updates"
+    },
+    {
+      "level": 2,
+      "text": "Lamatic Studio – Developer Experience Improvements",
+      "id": "lamatic-studio-developer-experience"
+    },
+    {
+      "level": 2,
+      "text": "Other Improvements",
+      "id": "other-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127",
+      "alt": "Gmail Node and Developer Experience Improvements",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "4955554747474d60",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/729af1f8-7c42-4cd3-ab03-08f09127a695/gmailnode.png?t=1768592144",
+      "alt": "",
+      "caption": null,
+      "width": 1651,
+      "height": 1104,
+      "loading": null,
+      "link": null,
+      "dhash": "0117141b1b3f0f09",
+      "natural_width": 1651,
+      "natural_height": 1104
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Gmail%20Node&description=The%20Gmail%20Node%20provides%20email%20automation%20capabilities%20through%20event%20triggers%20and%20actions%2C%20enabling%20email%20monitoring%2C%20sending%2C%20and%20management%20within%20workflows.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/apps/gmail-node",
+      "dhash": "5606c07075436700",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1f452b78-fdfc-426a-860b-071a0c921006/newlamatic.png?t=1768592158",
+      "alt": "",
+      "caption": null,
+      "width": 1651,
+      "height": 1104,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "416d14570d0d0d19",
+      "natural_width": 1651,
+      "natural_height": 1104
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Overview&description=Lamatic%20is%20a%20collaborative%20GenOps%20platform.%20It%20helps%20cross-functional%20product%20teams%20build%20and%20deploy%20GenAI%20faster%20and%20better.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "http://lamatic.ai/docs",
+      "dhash": "5606c06075356900",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/gmail-node",
+      "text": "https://lamatic.ai/docs/nodes/apps/gmail-node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/gmail-node",
+      "text": "Gmail Node - Lamatic.ai DocsThe Gmail Node provides email automation capabilities through event triggers and actions, enabling email monitoring, sending, and management within workflows.lamatic.ai/docs/nodes/apps/gmail-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://lamatic.ai/docs",
+      "text": "http://lamatic.ai/docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://lamatic.ai/docs",
+      "text": "Overview - Lamatic.ai DocsLamatic is a collaborative GenOps platform. It helps cross-functional product teams build and deploy GenAI faster and better.lamatic.ai/docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 17,
+    "ordered_lists": 0,
+    "unordered_lists": 4,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 30,
+    "links": 4
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Gmail Node and Developer Experience Improvements",
+        "href": null
+      }
+    ],
+    "title": "Gmail Node and Developer Experience Improvements",
+    "subtitle": "Enhanced Gmail automation with advanced thread handling, richer queries, attachments, and cc/bcc support. Improved Studio UI, validation, integrations, and overall workflow reliability.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      }
+    ],
+    "date_text": "Jan 16, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9a5651c1-6450-48ae-8e49-d2a467efb508/prmzwdoy4b.png?t=1768592127",
+      "alt": "Gmail Node and Developer Experience Improvements"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/cloudflare-partnership",
+          "slug": "cloudflare-partnership",
+          "aria_label": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements",
+          "subtitle": "New guide on building a Supervisor Agent for automated blog creation! 🚀 We're also joining Cloudflare Workers Launchpad Cohort #5 and featured in Build with Workers. Plus, UI updates and smarter config logic for a smoother experience.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Apr 11, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568",
+            "alt": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements"
+          }
+        },
+        {
+          "href": "/p/model-node-logic-with-feedback-api",
+          "slug": "model-node-logic-with-feedback-api",
+          "aria_label": "Introducing Model & Node Logic with Feedback API",
+          "tag": "Launch Week",
+          "tag_more": null,
+          "title": "Introducing Model & Node Logic with Feedback API",
+          "subtitle": "Powerful Control for Smarter, More Reliable AI Flows",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Nov 18, 2025",
+          "read_time_text": "7 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9b53af7e-de3a-4608-aa18-0143d32b4d20/Day_2-_post.png?t=1763480218",
+            "alt": "Introducing Model & Node Logic with Feedback API"
+          }
+        },
+        {
+          "href": "/p/unlock-ai-mastery-learning-building-with-lamatic",
+          "slug": "unlock-ai-mastery-learning-building-with-lamatic",
+          "aria_label": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+          "tag": "Launch Week",
+          "tag_more": null,
+          "title": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+          "subtitle": "Day 4 of Launch Week is all about AI learning, and building! Explore in-depth guides, real-world use cases, and join our Product Hunt launch to shape the future of AI. 🚀🔗",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Mar 27, 2025",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9fa5b0fa-fbeb-4374-a8c0-cc25bd72ab28/Day_4.png?t=1742990774",
+            "alt": "🚀 Unlock AI Mastery, Learning & Building with Lamatic"
+          }
+        }
+      ],
+      "slugs": [
+        "cloudflare-partnership",
+        "model-node-logic-with-feedback-api",
+        "unlock-ai-mastery-learning-building-with-lamatic"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=e7ea0304-d626-40c9-bddd-cc06bbaba8c9",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

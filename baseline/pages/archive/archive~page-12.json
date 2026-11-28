@@ -1,0 +1,809 @@
+{
+  "path": "/archive?page=12",
+  "url": "https://labs.lamatic.ai/archive?page=12",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=12",
+  "twin": {
+    "path": "/archive/?page=12",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=12",
+    "error": null
+  },
+  "raw_html_sha256": "7061f92ed085a03fbc5810d185790e7e670bd58be31419c56af377c96e9d776b",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=12",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=12",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=12",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Guides 20+ Best AI Models for Seamless Integration and Scalable Impact Apr 6, 2025 • 27 min read Product Updates 30+ Useful Tools for AI Developers to Build Faster and Smarter Apr 6, 2025 • 29 min read Product Updates What Is the Best Agentic Definition in AI & Why Does It Matter? Apr 6, 2025 • 18 min read Product Updates Performance Boosts & Enhanced Flow Exports Aman Sharma Apr 4, 2025 • 3 min read Guides 30+ UiPath Competitors for More Flexible & Scalable Automation Apr 3, 2025 • 25 min read Guides A Feature-By-Feature Semantic Kernel vs Langchain Comparison Apr 2, 2025 • 18 min read Guides A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack Apr 1, 2025 • 22 min read Guides Top 38 Best AI App Builder Software for Fast, Scalable Solutions Mar 31, 2025 • 51 min read Guides Expert Langgraph vs Langchain Guide to Master AI Automation Mar 31, 2025 • 17 min read Load more",
+    "text_sha256": "b312d643ee453e8ecebfe5641209d8ccdbcfa6123dc48e19707ffeef5406c1d5",
+    "word_count": 178
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What Is the Best Agentic Definition in AI & Why Does It Matter?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Performance Boosts & Enhanced Flow Exports",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 38 Best AI App Builder Software for Fast, Scalable Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/317b0ed8-fd50-4146-9e90-c8ae6c9f2027/selcuk-s-dP4TP9oqgU0-unsplash.jpg?t=1768532961",
+      "alt": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/best-ai-models",
+      "dhash": "9c9c9c9c9486878f",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5f941153-5ebd-4470-8197-f31f9ea52588/flipsnack-Hp4RPL_Z6wE-unsplash.jpg?t=1768532965",
+      "alt": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/ai-developers",
+      "dhash": "5d93a72b1346a78f",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/424adc75-a344-4ba7-8606-f6022907b353/lukas-hND1OG3q67k-unsplash.jpg?t=1768532962",
+      "alt": "What Is the Best Agentic Definition in AI & Why Does It Matter?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/agentic-definition",
+      "dhash": "0363a38b4b496b0b",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/15ddcbda-9b6f-4828-a656-363711bcc19f/March_22.png?t=1743791816",
+      "alt": "Performance Boosts & Enhanced Flow Exports",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/performance-boosts-enhanced-flow-exports",
+      "dhash": "8080aea3a1e91e9c",
+      "natural_width": 1080,
+      "natural_height": 623
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/performance-boosts-enhanced-flow-exports",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b77379f8-98b1-4a12-84d6-f176fc95fbfa/fatemeh-rezvani-Xn3D8DIzH7Q-unsplash.jpg?t=1768532962",
+      "alt": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/uipath-competitors",
+      "dhash": "7958c8dcccada1c4",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/85d8f431-cbae-4172-8e36-758670e3c6f3/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963",
+      "alt": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/semantic-kernel-vs-langchain",
+      "dhash": "434d4ddb5757c78d",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1a7258e6-72d4-4d56-8147-8629fe3774da/vitaly-gariev-cueWNjwCsBQ-unsplash.jpg?t=1768532965",
+      "alt": "A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/haystack-vs-langchain",
+      "dhash": "6074190d4c5c4c5b",
+      "natural_width": 1920,
+      "natural_height": 1013
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/84840422-085f-44f0-9b8b-86220a3a7ed6/redmind-studio-BI7iRLvtp7U-unsplash.jpg?t=1768532963",
+      "alt": "Top 38 Best AI App Builder Software for Fast, Scalable Solutions",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/ai-app-builder",
+      "dhash": "d6dada5a5e379393",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+      "alt": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/langgraph-vs-langchain",
+      "dhash": "b9b1b9b84c3636fc",
+      "natural_width": 1920,
+      "natural_height": 1281
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/best-ai-models",
+      "text": "Guides20+ Best AI Models for Seamless Integration and Scalable ImpactApr 6, 2025•27 min read",
+      "aria_label": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ai-developers",
+      "text": "Product Updates30+ Useful Tools for AI Developers to Build Faster and SmarterApr 6, 2025•29 min read",
+      "aria_label": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/agentic-definition",
+      "text": "Product UpdatesWhat Is the Best Agentic Definition in AI & Why Does It Matter?Apr 6, 2025•18 min read",
+      "aria_label": "What Is the Best Agentic Definition in AI & Why Does It Matter?",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/performance-boosts-enhanced-flow-exports",
+      "text": "Product UpdatesPerformance Boosts & Enhanced Flow ExportsAman SharmaApr 4, 2025•3 min read",
+      "aria_label": "Performance Boosts & Enhanced Flow Exports",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/uipath-competitors",
+      "text": "Guides30+ UiPath Competitors for More Flexible & Scalable AutomationApr 3, 2025•25 min read",
+      "aria_label": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/semantic-kernel-vs-langchain",
+      "text": "GuidesA Feature-By-Feature Semantic Kernel vs Langchain ComparisonApr 2, 2025•18 min read",
+      "aria_label": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/haystack-vs-langchain",
+      "text": "GuidesA Comparative Haystack vs Langchain Analysis for an Optimized AI StackApr 1, 2025•22 min read",
+      "aria_label": "A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ai-app-builder",
+      "text": "GuidesTop 38 Best AI App Builder Software for Fast, Scalable SolutionsMar 31, 2025•51 min read",
+      "aria_label": "Top 38 Best AI App Builder Software for Fast, Scalable Solutions",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/langgraph-vs-langchain",
+      "text": "GuidesExpert Langgraph vs Langchain Guide to Master AI AutomationMar 31, 2025•17 min read",
+      "aria_label": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=13",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 10,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 36,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/best-ai-models",
+      "slug": "best-ai-models",
+      "aria_label": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Apr 6, 2025",
+      "read_time_text": "27 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/317b0ed8-fd50-4146-9e90-c8ae6c9f2027/selcuk-s-dP4TP9oqgU0-unsplash.jpg?t=1768532961",
+        "alt": "20+ Best AI Models for Seamless Integration and Scalable Impact"
+      }
+    },
+    {
+      "href": "/p/ai-developers",
+      "slug": "ai-developers",
+      "aria_label": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Apr 6, 2025",
+      "read_time_text": "29 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5f941153-5ebd-4470-8197-f31f9ea52588/flipsnack-Hp4RPL_Z6wE-unsplash.jpg?t=1768532965",
+        "alt": "30+ Useful Tools for AI Developers to Build Faster and Smarter"
+      }
+    },
+    {
+      "href": "/p/agentic-definition",
+      "slug": "agentic-definition",
+      "aria_label": "What Is the Best Agentic Definition in AI & Why Does It Matter?",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "What Is the Best Agentic Definition in AI & Why Does It Matter?",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Apr 6, 2025",
+      "read_time_text": "18 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/424adc75-a344-4ba7-8606-f6022907b353/lukas-hND1OG3q67k-unsplash.jpg?t=1768532962",
+        "alt": "What Is the Best Agentic Definition in AI & Why Does It Matter?"
+      }
+    },
+    {
+      "href": "/p/performance-boosts-enhanced-flow-exports",
+      "slug": "performance-boosts-enhanced-flow-exports",
+      "aria_label": "Performance Boosts & Enhanced Flow Exports",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Performance Boosts & Enhanced Flow Exports",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Apr 4, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/15ddcbda-9b6f-4828-a656-363711bcc19f/March_22.png?t=1743791816",
+        "alt": "Performance Boosts & Enhanced Flow Exports"
+      }
+    },
+    {
+      "href": "/p/uipath-competitors",
+      "slug": "uipath-competitors",
+      "aria_label": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Apr 3, 2025",
+      "read_time_text": "25 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b77379f8-98b1-4a12-84d6-f176fc95fbfa/fatemeh-rezvani-Xn3D8DIzH7Q-unsplash.jpg?t=1768532962",
+        "alt": "30+ UiPath Competitors for More Flexible & Scalable Automation"
+      }
+    },
+    {
+      "href": "/p/semantic-kernel-vs-langchain",
+      "slug": "semantic-kernel-vs-langchain",
+      "aria_label": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Apr 2, 2025",
+      "read_time_text": "18 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/85d8f431-cbae-4172-8e36-758670e3c6f3/mushvig-niftaliyev-VTZ4PVhLFFg-unsplash.jpg?t=1768532963",
+        "alt": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison"
+      }
+    },
+    {
+      "href": "/p/haystack-vs-langchain",
+      "slug": "haystack-vs-langchain",
+      "aria_label": "A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Apr 1, 2025",
+      "read_time_text": "22 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1a7258e6-72d4-4d56-8147-8629fe3774da/vitaly-gariev-cueWNjwCsBQ-unsplash.jpg?t=1768532965",
+        "alt": "A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack"
+      }
+    },
+    {
+      "href": "/p/ai-app-builder",
+      "slug": "ai-app-builder",
+      "aria_label": "Top 38 Best AI App Builder Software for Fast, Scalable Solutions",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Top 38 Best AI App Builder Software for Fast, Scalable Solutions",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Mar 31, 2025",
+      "read_time_text": "51 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/84840422-085f-44f0-9b8b-86220a3a7ed6/redmind-studio-BI7iRLvtp7U-unsplash.jpg?t=1768532963",
+        "alt": "Top 38 Best AI App Builder Software for Fast, Scalable Solutions"
+      }
+    },
+    {
+      "href": "/p/langgraph-vs-langchain",
+      "slug": "langgraph-vs-langchain",
+      "aria_label": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Mar 31, 2025",
+      "read_time_text": "17 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+        "alt": "Expert Langgraph vs Langchain Guide to Master AI Automation"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What Is the Best Agentic Definition in AI & Why Does It Matter?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Performance Boosts & Enhanced Flow Exports",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Feature-By-Feature Semantic Kernel vs Langchain Comparison",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Comparative Haystack vs Langchain Analysis for an Optimized AI Stack",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 38 Best AI App Builder Software for Fast, Scalable Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

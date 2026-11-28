@@ -1,0 +1,917 @@
+{
+  "path": "/archive?page=9",
+  "url": "https://labs.lamatic.ai/archive?page=9",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=9",
+  "twin": {
+    "path": "/archive/?page=9",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=9",
+    "error": null
+  },
+  "raw_html_sha256": "d7e02779e280b05ea3d1a892b0ae23bc5e6c2ba6e3dd75b68796895192a25f2f",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=9",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=9",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=9",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Product Updates Postgres Action Node, Azure AI & Deepseek Models Aman Sharma Jul 12, 2025 • 3 min read Best Practices for Implementing RAG with Lamatic Aman Sharma Jul 11, 2025 • 3 min read Announcements +1 Introducing Use Case, Improved Debugger and wait node Aman Sharma Jul 4, 2025 • 3 min read Product Updates 🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes. Aman Sharma Jun 20, 2025 • 3 min read Guides By-Step Guide on How to Build AI and AI Systems From Scratch Aman Sharma Jun 4, 2025 • 3 min read Ultimate Gen AI vs AI Comparison Guide May 31, 2025 • 3 min read Guides 7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success Aman Sharma May 30, 2025 • 3 min read Product Updates Flow Control, Crawler Modes & Usability Boosts Aman Sharma May 20, 2025 • 2 min read Guides Top 24 Gemini Alternatives for Superior GenAI App Deployment May 19, 2025 • 27 min read Load more",
+    "text_sha256": "0253196b0f22219a0f05af73a5591084eae5d514670e43a740af912e7c90709f",
+    "word_count": 184
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Postgres Action Node, Azure AI & Deepseek Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Best Practices for Implementing RAG with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing Use Case, Improved Debugger and wait node",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Gen AI vs AI Comparison Guide",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Flow Control, Crawler Modes & Usability Boosts",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cb05dacd-4193-483f-ae41-8aa59728e262/Changelog_July_31_p2.png?t=1752242237",
+      "alt": "Postgres Action Node, Azure AI & Deepseek Models",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/postgres-action-node-azure-ai-deepseek-models",
+      "dhash": "306c859151510d12",
+      "natural_width": 1292,
+      "natural_height": 745
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/postgres-action-node-azure-ai-deepseek-models",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/fdd4d0e1-9061-47a5-b09f-89bd7f9b354f/changelog-may-23.png?t=1768002169",
+      "alt": "Best Practices for Implementing RAG with Lamatic",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/best-practices-for-implementing-rag-with-lamatic",
+      "dhash": "6970709898b80818",
+      "natural_width": 1771,
+      "natural_height": 1021
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/best-practices-for-implementing-rag-with-lamatic",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785",
+      "alt": "Introducing Use Case, Improved Debugger and wait node",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/use-case-improved-debugger-and-wait-node",
+      "dhash": "30b2d18961992160",
+      "natural_width": 1292,
+      "natural_height": 745
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/use-case-improved-debugger-and-wait-node",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d376ab4b-19da-4275-90ae-b8d3ca23bf01/Changelog_JUNE_19.png?t=1750336220",
+      "alt": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/huggingface-custom-models-improved-crawler",
+      "dhash": "30b3c2d2d2dc9c02",
+      "natural_width": 1292,
+      "natural_height": 745
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/huggingface-custom-models-improved-crawler",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6c172479-60b5-4f4c-87a3-e88d87ee9fbb/mapbox-wmhehhmea1o-unsplash.jpg?t=1766516334",
+      "alt": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-build-ai",
+      "dhash": "101616e2e3e74b71",
+      "natural_width": 1292,
+      "natural_height": 861
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/how-to-build-ai",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/aa0ca77d-058d-4941-af8b-3e953884939b/new-material-f7lelgjdtdq-unsplash__1.jpg?t=1766516551",
+      "alt": "Ultimate Gen AI vs AI Comparison Guide",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/gen-ai-vs-ai",
+      "dhash": "c0c0acccc4a2c080",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c55ace5-3c1b-4464-991d-6d307b4e0319/vagaro-5skdrjf5emw-unsplash__1.jpg?t=1766516334",
+      "alt": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/generative-ai-customer-experience",
+      "dhash": "9f9f569c989ce0e0",
+      "natural_width": 1292,
+      "natural_height": 861
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/generative-ai-customer-experience",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4340b9dd-2040-4b8b-8e6c-2274e7f3adf2/changelog_may_19.png?t=1747677033",
+      "alt": "Flow Control, Crawler Modes & Usability Boosts",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/flow-control-crawler-modes-usability-boosts",
+      "dhash": "30b2911181cdc590",
+      "natural_width": 1292,
+      "natural_height": 745
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/flow-control-crawler-modes-usability-boosts",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6c28a68d-c443-4deb-867f-6c524248a4ab/yulissa-tagle-FfNBO1SDE78-unsplash.jpg?t=1768532958",
+      "alt": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/gemini-alternatives",
+      "dhash": "373525b0999dc9c3",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/postgres-action-node-azure-ai-deepseek-models",
+      "text": "Product UpdatesPostgres Action Node, Azure AI & Deepseek ModelsAman SharmaJul 12, 2025•3 min read",
+      "aria_label": "Postgres Action Node, Azure AI & Deepseek Models",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/best-practices-for-implementing-rag-with-lamatic",
+      "text": "Best Practices for Implementing RAG with LamaticAman SharmaJul 11, 2025•3 min read",
+      "aria_label": "Best Practices for Implementing RAG with Lamatic",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/use-case-improved-debugger-and-wait-node",
+      "text": "Announcements+1Introducing Use Case, Improved Debugger and wait nodeAman SharmaJul 4, 2025•3 min read",
+      "aria_label": "Introducing Use Case, Improved Debugger and wait node",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/huggingface-custom-models-improved-crawler",
+      "text": "Product Updates🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.Aman SharmaJun 20, 2025•3 min read",
+      "aria_label": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-build-ai",
+      "text": "GuidesBy-Step Guide on How to Build AI and AI Systems From ScratchAman SharmaJun 4, 2025•3 min read",
+      "aria_label": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/gen-ai-vs-ai",
+      "text": "Ultimate Gen AI vs AI Comparison GuideMay 31, 2025•3 min read",
+      "aria_label": "Ultimate Gen AI vs AI Comparison Guide",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-customer-experience",
+      "text": "Guides7-Step Generative AI Customer Experience Strategy & 11 Best Tools for SuccessAman SharmaMay 30, 2025•3 min read",
+      "aria_label": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/flow-control-crawler-modes-usability-boosts",
+      "text": "Product UpdatesFlow Control, Crawler Modes & Usability BoostsAman SharmaMay 20, 2025•2 min read",
+      "aria_label": "Flow Control, Crawler Modes & Usability Boosts",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/gemini-alternatives",
+      "text": "GuidesTop 24 Gemini Alternatives for Superior GenAI App DeploymentMay 19, 2025•27 min read",
+      "aria_label": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=10",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 16,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 35,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/postgres-action-node-azure-ai-deepseek-models",
+      "slug": "postgres-action-node-azure-ai-deepseek-models",
+      "aria_label": "Postgres Action Node, Azure AI & Deepseek Models",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Postgres Action Node, Azure AI & Deepseek Models",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jul 12, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cb05dacd-4193-483f-ae41-8aa59728e262/Changelog_July_31_p2.png?t=1752242237",
+        "alt": "Postgres Action Node, Azure AI & Deepseek Models"
+      }
+    },
+    {
+      "href": "/p/best-practices-for-implementing-rag-with-lamatic",
+      "slug": "best-practices-for-implementing-rag-with-lamatic",
+      "aria_label": "Best Practices for Implementing RAG with Lamatic",
+      "tag": null,
+      "tag_more": null,
+      "title": "Best Practices for Implementing RAG with Lamatic",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jul 11, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/fdd4d0e1-9061-47a5-b09f-89bd7f9b354f/changelog-may-23.png?t=1768002169",
+        "alt": "Best Practices for Implementing RAG with Lamatic"
+      }
+    },
+    {
+      "href": "/p/use-case-improved-debugger-and-wait-node",
+      "slug": "use-case-improved-debugger-and-wait-node",
+      "aria_label": "Introducing Use Case, Improved Debugger and wait node",
+      "tag": "Announcements",
+      "tag_more": null,
+      "title": "Introducing Use Case, Improved Debugger and wait node",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jul 4, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785",
+        "alt": "Introducing Use Case, Improved Debugger and wait node"
+      }
+    },
+    {
+      "href": "/p/huggingface-custom-models-improved-crawler",
+      "slug": "huggingface-custom-models-improved-crawler",
+      "aria_label": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jun 20, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d376ab4b-19da-4275-90ae-b8d3ca23bf01/Changelog_JUNE_19.png?t=1750336220",
+        "alt": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes."
+      }
+    },
+    {
+      "href": "/p/how-to-build-ai",
+      "slug": "how-to-build-ai",
+      "aria_label": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jun 4, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6c172479-60b5-4f4c-87a3-e88d87ee9fbb/mapbox-wmhehhmea1o-unsplash.jpg?t=1766516334",
+        "alt": "By-Step Guide on How to Build AI and AI Systems From Scratch"
+      }
+    },
+    {
+      "href": "/p/gen-ai-vs-ai",
+      "slug": "gen-ai-vs-ai",
+      "aria_label": "Ultimate Gen AI vs AI Comparison Guide",
+      "tag": null,
+      "tag_more": null,
+      "title": "Ultimate Gen AI vs AI Comparison Guide",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 31, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/aa0ca77d-058d-4941-af8b-3e953884939b/new-material-f7lelgjdtdq-unsplash__1.jpg?t=1766516551",
+        "alt": "Ultimate Gen AI vs AI Comparison Guide"
+      }
+    },
+    {
+      "href": "/p/generative-ai-customer-experience",
+      "slug": "generative-ai-customer-experience",
+      "aria_label": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "May 30, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c55ace5-3c1b-4464-991d-6d307b4e0319/vagaro-5skdrjf5emw-unsplash__1.jpg?t=1766516334",
+        "alt": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success"
+      }
+    },
+    {
+      "href": "/p/flow-control-crawler-modes-usability-boosts",
+      "slug": "flow-control-crawler-modes-usability-boosts",
+      "aria_label": "Flow Control, Crawler Modes & Usability Boosts",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Flow Control, Crawler Modes & Usability Boosts",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "May 20, 2025",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4340b9dd-2040-4b8b-8e6c-2274e7f3adf2/changelog_may_19.png?t=1747677033",
+        "alt": "Flow Control, Crawler Modes & Usability Boosts"
+      }
+    },
+    {
+      "href": "/p/gemini-alternatives",
+      "slug": "gemini-alternatives",
+      "aria_label": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 19, 2025",
+      "read_time_text": "27 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6c28a68d-c443-4deb-867f-6c524248a4ab/yulissa-tagle-FfNBO1SDE78-unsplash.jpg?t=1768532958",
+        "alt": "Top 24 Gemini Alternatives for Superior GenAI App Deployment"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Postgres Action Node, Azure AI & Deepseek Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Best Practices for Implementing RAG with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing Use Case, Improved Debugger and wait node",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Gen AI vs AI Comparison Guide",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Flow Control, Crawler Modes & Usability Boosts",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

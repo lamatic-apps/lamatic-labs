@@ -1,0 +1,917 @@
+{
+  "path": "/p/inside-nvidia-nemotron-3",
+  "url": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3",
+  "twin": {
+    "path": "/p/inside-nvidia-nemotron-3/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3/",
+    "error": null
+  },
+  "raw_html_sha256": "f379f754f2b90681385e8b1d8db7ec8b9bacca2b97838398398ca14e7a3f3c6e",
+  "head": {
+    "title": "NVIDIA Nemotron 3: Hybrid MoE Models for Multi-Agent AI Scale",
+    "meta_description": "Explore NVIDIA's Nemotron 3: Hybrid MoE AI models enabling efficient multi-agent systems with breakthrough performance and open-source development tools.",
+    "canonical": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Arun Addagatla",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3",
+      "og:title": "NVIDIA Nemotron 3: Hybrid MoE Models for Multi-Agent AI Scale",
+      "og:description": "Explore NVIDIA's Nemotron 3: Hybrid MoE AI models enabling efficient multi-agent systems with breakthrough performance and open-source development tools.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b2e85975-54bd-4aaa-8c62-0a09fd608aca/Gemini_Generated_Image__19_.png?t=1768403795",
+      "og:image:alt": "Inside NVIDIA Nemotron 3"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3",
+      "twitter:title": "NVIDIA Nemotron 3: Hybrid MoE Models for Multi-Agent AI Scale",
+      "twitter:description": "Explore NVIDIA's Nemotron 3: Hybrid MoE AI models enabling efficient multi-agent systems with breakthrough performance and open-source development tools.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b2e85975-54bd-4aaa-8c62-0a09fd608aca/Gemini_Generated_Image__19_.png?t=1768403795",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@https://www.linkedin.com/in/arun-addagatla/"
+    },
+    "article": {
+      "article:author": "Arun Addagatla",
+      "article:published_time": "2025-12-23T18:07:07.775Z",
+      "article:modified_time": "2026-01-14T15:16:35Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b2e85975-54bd-4aaa-8c62-0a09fd608aca/Gemini_Generated_Image__19_.png?t=1768403795",
+        "dhash": "034561637b5a030f",
+        "natural_width": 1021,
+        "natural_height": 741
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b2e85975-54bd-4aaa-8c62-0a09fd608aca/Gemini_Generated_Image__19_.png?t=1768403795",
+        "dhash": "034561637b5a030f",
+        "natural_width": 1021,
+        "natural_height": 741
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "inside-nvidia-nemotron-3",
+      "url": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3"
+      },
+      "headline": "Inside NVIDIA Nemotron 3",
+      "description": "Hybrid MoE Models Built for Multi-Agent AI",
+      "datePublished": "2025-12-23T18:07:07.775Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b2e85975-54bd-4aaa-8c62-0a09fd608aca/Gemini_Generated_Image__19_.png?t=1768403795"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Arun Addagatla",
+        "url": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/thumb_Screenshot_2025-12-17_at_4.11.41_AM.png"
+        },
+        "sameAs": [
+          "https://x.com/https://www.linkedin.com/in/arun-addagatla/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-14T15:16:35Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/inside-nvidia-nemotron-3",
+            "name": "Inside NVIDIA Nemotron 3"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "NVIDIA last week unveiled the Nemotron 3 family of open AI models — three new LLM (Nano, Super, Ultra) designed for efficient, multi-agent applications. The core innovation is a hybrid latent Mixture-of-Experts (MoE) architecture: each input token activates only a fraction of the network’s parameters, dramatically boosting throughput and cutting costs. Nemotron 3 also extends NVIDIA’s open ecosystem by also releasing 3 trillion tokens of pretraining/post-training data and new reinforcement-learning toolkits (NeMo Gym, NeMo RL, etc.) so developers can fine-tune agents on their own data. ❝ Nemotron turns advanced AI into an open platform that gives developers the transparency and efficiency needed to build agentic systems at scale. Meeting the Multi-Agent AI Challenge Recent trends show enterprises moving from single chatbot models to multi-agent systems: a multiple specialised AI agents that collaborate or compete to solve complex tasks. But this multi-agent setups introduce new complexities (coordination overhead, context management, unpredictable behaviors). Nemotron 3 was built to address these complexities. Its hybrid MoE design lets many agents run in parallel with far less waste: by activating only select experts per token, which in turn cuts inference work dramatically. The MoE architecture allows developers to build and deploy multi-agent systems at scale. Moreover, Nemotron 3 aligns with the growing sovereign AI movement: its openness lets organizations and everyone else customize models to local data and regulations. Model Family Nemotron 3 comes in three scales tailored to different workloads: Nano: ~30 billion parameters (∼3B tokens active per execution): a lightweight model for targeted tasks like code debugging, summarization and retrieval. Super: ~100 billion parameters (∼10B tokens active per execution): a mid-sized, high-accuracy reasoning model for larger multi-agent workflows. Ultra: ~500 billion parameters (∼50B tokens active per execution): a massive reasoning engine for deep research and long-horizon planning in complex AI applications. Inside Nemotron 3 Nano: Architecture and Efficiency Nemotron 3 Nano is not merely a downsized member of the Nemotron 3 family — it serves as the architectural testbed for NVIDIA’s hybrid latent Mixture-of-Experts (MoE) strategy. While the model advertises 30 billion total parameters, its true innovation lies in how those parameters are organized, selectively activated, and routed at inference time. At a high level, Nemotron 3 Nano integrates three tightly coupled components: A stable dense backbone that preserves the generalization and linguistic robustness of traditional transformer models Latent expert capacity that expands model expressiveness only when the input token demands it A learned routing mechanism, tuned for agentic workloads such as multi-step reasoning, tool invocation, and long-horizon planning This design directly addresses two long-standing MoE challenges. First, it mitigates routing instability, a common failure mode in early sparse expert models where token-to-expert assignments fluctuate unpredictably. Second, it avoids the memory and bandwidth overhead associated with fully materialized expert layers by keeping most expert computation conditional and latent. The result is a model that behaves like a dense LLM when needed, yet dynamically unlocks sparse capacity for harder tokens — activating experts only when semantic complexity justifies the extra compute. In practice, Nemotron 3 Nano executes with only a small fraction of its total parameters per token, delivering high throughput without sacrificing reasoning quality. Crucially, Nano’s efficiency is not just a product of architecture, but also of how it is trained and refined. NVIDIA’s post-training pipeline emphasizes reinforcement learning and multi-environment optimization, aligning the routing policy and expert specialization with real-world agentic tasks rather than static language modeling objectives. 1. Hybrid Mamba–Transformer MoE Architecture One of the most important — and still under-discussed — innovations in Nemotron 3 is its hybrid Mamba–Transformer Mixture-of-Experts (MoE) backbone. Rather than betting on a single architectural paradigm, Nemotron 3 deliberately combines three complementary approaches into a unified design: Mamba layers for ultra-efficient long-sequence modeling Transformer attention layers for high-precision reasoning Sparse MoE routing for scalable compute and memory efficiency Nemotron 3 Nano (30B) hybrid architecture. The model alternates sequences of lightweight Mamba-2 layers (for long-range context) and sparse MoE blocks, with occasional Transformer attention layers. https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models How the Hybrid Backbone Works? In Nemotron 3 Nano (30B), the backbone alternates between lightweight Mamba-2 layers and sparse MoE blocks, with only a small number of Transformer attention layers inserted where deep reasoning is required. Although Nano has 30 billion total parameters, it activates only ~3–3.6 billion parameters per token. Each MoE layer contains 128 expert feed-forward networks, but a learned MLP router selects only ~6 experts per token — roughly 10% of the model — keeping inference fast and memory-efficient. In effect, Nano behaves like a much larger dense model in terms of reasoning quality, while paying only a fraction of the compute cost. Mamba Layers: Long-Range Memory at Low Cost Mamba layers are particularly well-suited for long-horizon workloads. Unlike attention, which scales quadratically with context length, Mamba operates in linear time with minimal memory overhead. This allows Nemotron 3 to maintain stable performance across hundreds of thousands to over a million tokens, making it ideal for streaming or continuously evolving contexts. In multi-agent systems — where agents must repeatedly reference prior state, intermediate plans, or tool outputs — Mamba acts as a durable, cost-efficient memory backbone. Hybrid MoE Routing Traditional MoE models route tokens directly to experts based on shallow token-level signals. Nemotron 3 Nano introduces a expert selection phase that enables more nuanced, context-aware routing: The token embedding flows through the dense backbone A lightweight routing network evaluates higher-level intent (task type, abstraction level, reasoning depth) Only ~10% of experts are materialized and activated Expert outputs are merged back into the residual stream Key characteristics: ~3B active parameters per token out of 30B total Soft expert selection (not hard switching), improving training and inference stability Routing decisions informed by broader context, not just the local token Why This Matters for Multi-Agent Systems This architecture enables task-adaptive compute rather than one-size-fits-all inference: Planner agents activate reasoning-heavy experts Retriever or summarizer agents trigger lightweight semantic experts Tool-calling agents engage structured-output specialists As a result, Nemotron 3 is especially effective for: Long-horizon agent memory Persistent, multi-step workflows Streaming logs, documents, or telemetry Large RAG contexts without aggressive truncation By combining Mamba’s efficient memory, Transformer-level reasoning, and latent MoE sparsity, Nemotron 3 delivers a backbone that is not just faster — but fundamentally better aligned with how real multi-agent systems operate at scale. 2. Multi-Environment RL Post-Training Nano is post-trained across multiple concurrent environments in NeMo Gym an open-source library for building and scaling RL environments: Reasoning Tool use Safety alignment Agent cooperation This avoids over-optimizing for single-prompt benchmarks and instead improves policy robustness in agent loops. 3. Token-Efficiency Optimization Unlike models trained to think longer, Nano is explicitly optimized to: Reach correct answers with fewer intermediate tokens Avoid verbose chain-of-thought unless required 4. Memory, KV-Cache, and 1M Long-Context Handling Enabling a 1M token context window is not just an attention-scaling problem : it’s a systems and memory-management challenge. Nemotron 3 Nano tackles this with a set of architectural optimizations designed specifically for long-running, multi-turn agent workloads: Segmented attention limits quadratic memory and compute growth, keeping long sequences tractable. KV-cache reuse across agent turns allows state to persist without reprocessing the entire context on every step. Expert-aware caching ensures that only active experts allocate memory, while inactive experts remain effectively free. For agent builders, this changes what’s practical in production. Instead of relying on brittle chunking, retrieval heuristics, or aggressive summarization, Nano enables: Long-lived agent memory that persists across extended interactions Persistent world models for simulations, planning, and tool-using agents True multi-document reasoning over large corpora without context fragmentation These capabilities are particularly valuable for research agents, codebase-aware copilots, and enterprise knowledge-graph traversal, where continuity and global context matter more than short-form response latency. Why Nemotron 3 Nano Excels at Multi-Agent Workloads Multi-agent systems stress language models very differently than chatbots. Instead of a single conversational thread, they generate highly parallel, bursty workloads with frequent context reuse and long-running control loops. Typical characteristics include: Many concurrent, short-lived prompts Frequent handoffs between specialized agents Reuse of shared memory across agents Long-running workflows with branching logic Dense models struggle in this regime because every agent incurs full-model compute per token, causing costs and latency to scale almost linearly with agent count. Nemotron 3 Nano is designed specifically for this workload profile. 1. System-Level Advantages for Agentic Workloads Nemotron 3 Nano delivers several properties that map directly to multi-agent system requirements: High tokens/sec throughput: Ensures agents do not block each other when executing in parallel. Reduced reasoning-token generation: Prevents cost amplification in agent loops where intermediate reasoning dominates inference spend. Sparse expert reuse across agents: Multiple agents often activate the same small subset of experts, improving GPU cache locality and overall utilization. 1M-token context window: Enables a shared memory space across entire agent graphs — plans, tool outputs, code, and documents — without constant truncation or repacking. Practical impact: Run 10–50 concurrent agents On a single GPU Without linear cost scaling This is where dense models typically collapse. 2. Hybrid Sparse Architecture: Why Nano Scales Better These gains are further amplified by Nano’s hybrid Mamba + Transformer + MoE architecture: Mamba layers efficiently model very long sequences, making large shared contexts practical. Sparse Mixture-of-Experts routing activates only a fraction of parameters per token, keeping compute costs low even under heavy concurrency. Occasional attention layers preserve high-precision reasoning when needed. This allows Nano to ingest: Multi-hour conversations, Entire code repositories, Large document collections all in a single forward pass. 3. Performance and Cost Efficiency According to NVIDIA and external evaluations: ~4x higher token throughput than Nemotron 2 Nano ~60% fewer reasoning tokens generated, directly reducing inference cost ~377 tokens/sec on an H200 GPU for an 8K-input / 16K-output workload Outperforms GPT-OSS-20B and other models in the ~30B parameter class under agentic workloads 4. Explicit Control Over Reasoning Nano exposes fine-grained controls that are critical for production agent systems: Reasoning ON mode: Maintains internal reasoning state across turns for multi-step planning and agent coordination. Reasoning OFF mode: Resets reasoning every turn to minimize latency and token usage. Configurable thinking-token budget: Caps internal reasoning tokens, keeping costs predictable even in complex agent loops. These controls are a key reason Nano achieves ~60% lower reasoning-token usage than its predecessor while preserving accuracy. ❝ Bottom line: Nemotron 3 Nano doesn’t just run faster — it changes the scaling curve for multi-agent systems, making high-concurrency, long-context, agentic workflows economically viable on a single GPU. Nemotron 3 Super & Ultra: Advanced Features The Nemotron 3 Super (~100B parameters, ~10B active) and Ultra (~500B, ~50B active) models build on the Nano foundation with further efficiency tricks. Latent MoE Architecture: Before routing, tokens are projected into a smaller latent space, which drastically reduces inter-GPU communication. This trick lets the model consult many more experts without extra cost (e.g. up to 8 experts per layer instead of 4). The result is a more powerful yet still scalable MoE: it improves specialization around complex semantics and multi-hop reasoning while keeping latency low. Source: https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/ Multi-token prediction (MTP) Super/Ultra also adopt multi-token prediction (MTP): each forward pass predicts several future tokens at once, forcing the model to plan ahead. This speeds up long-form generation (e.g. drafting multi-sentence outputs) and boosts training efficiency. Source: https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/ NVFP4 training Crucially, Nemotron 3 Super and Ultra were pretrained using NVIDIA’s NVFP4 4-bit floating-point format on Blackwell GPUs. NVFP4 quantizes most of the model to 4 bits (with higher precision in critical layers), roughly halving memory and compute vs. FP16 without significant accuracy loss. In practice this means teams can fine-tune 100B+ models on existing GPU clusters where a dense transformer would be impossible. ❝ Nemotron 3 Super and Ultra are scheduled to launch in early 2026, giving organizations time to prototype on Nano and then scale up for very large-scale planning tasks Efficiency Gains and Comparisons Independent benchmarks reinforce this position. Artificial Analysis ranks Nemotron 3 Nano ahead of all other open 30B-scale models on both efficiency and accuracy, placing it at the top of its peer group for real-world usability. On their composite Intelligence Index, Nano scores 52 points, outperforming the majority of open models in the same size range an unusual result for a model optimized primarily for efficiency. Source: https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b-reasoning For larger variants, Nemotron’s advantage becomes even more structural. Nemotron 3 Super and Ultra are trained using low-precision techniques combined with sparse expert routing, allowing enterprises to fine-tune and deploy them with far fewer Blackwell GPUs than comparable dense models. Rather than brute-force scaling, NVIDIA focuses on reasoning-per-token — optimizing what each unit of compute actually delivers. The result is a model family designed explicitly for tokenomics: maximizing reasoning capability per token generated and per GPU second consumed. Performance and Benchmarks Performance data places Nemotron 3 Nano firmly in the upper-right sweet spot of accuracy vs. throughput. In NVIDIA’s internal evaluations, Nano matches or exceeds the accuracy of models like Qwen3–30B and GPT-OSS-20B, while running substantially faster. Source: https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models In long-context tests on an H200 GPU, Nano achieved: ~3.3× higher throughput than Qwen3–30B ~2.2× higher throughput than GPT-OSS-20B Third-party benchmarks confirm these gains. Reported inference speeds reach ~377 tokens per second, significantly outpacing other open 30B models. This is not a marginal improvement — it is a step-change enabled by sparse MoE routing and hybrid sequence modeling. Crucially, these efficiency gains do not come at the expense of task quality. Across multi-step reasoning, coding, and question-answering benchmarks, Nemotron 3 Nano consistently delivers accuracy on par with — or exceeding — larger and more expensive open models. Its strong results are further amplified by NVIDIA’s large-scale, multi-environment reinforcement learning pipeline, while remaining fully open and customizable. Practical Implications for Agentic Systems In practice, Nemotron 3 enables a hybrid agent strategy: use Nemotron for the majority of everyday reasoning, orchestration, and tool-using tasks, and route only the most complex or high-stakes queries to frontier proprietary models. This approach allows teams to: Cut inference costs dramatically Maintain high reasoning quality Retain transparency and control over fine-tuning Scale multi-agent systems without runaway GPU spend Rather than replacing frontier models outright, Nemotron 3 complements them, acting as the cost-efficient backbone for agent pipelines. For organizations building large-scale, multi-agent AI systems, this balance of efficiency, openness, and performance is where Nemotron 3 delivers its strongest advantage. Availability and Ecosystem Nemotron 3 Nano is available now for developers. NVIDIA has published Nano on Hugging Face and is available on major inference platforms, including lamatic.ai. ❝ How to add any huggingface models in lamatic: https://lamatic.ai/integrations/models/huggingface ❝ The larger Nemotron 3 Super and Ultra models are slated for release in early 2026, giving teams time to experiment on Nano and then scale up their agents to higher-end reasoning. Summary The Nemotron 3 family delivers an open, high-performance foundation for next-generation multi-agent AI. Built on a hybrid Mamba-Transformer Mixture-of-Experts (MoE) architecture, it activates only a small fraction of parameters per token — dramatically improving throughput and reducing cost. Nemotron 3 Nano pairs a 30B model with just ~3B active parameters, 4-bit efficiency, and a massive 1M-token context window, enabling long-horizon reasoning at up to 4x higher throughput than Nemotron 2 Nano while generating ~60% fewer tokens. Super and Ultra extend this design to 100B+ and 500B scale models using NVFP4 4-bit training on Blackwell GPUs, cutting memory requirements nearly in half without sacrificing accuracy. Combined with 3T tokens of open training data, new RL environments, and broad integration across popular inference stacks, Nemotron 3 transforms advanced AI into an open, customizable platform — making large-scale, multi-agent systems far cheaper and easier to build and deploy. References [1]. https://nvidianews.nvidia.com/news/nvidia-debuts-nemotron-3-family-of-open-models#:~:text=News%20Summary%3A [2]. https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/ [3]. https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+    "text_sha256": "08609967200173228862c9f38f932dc194729a707880062840a64e732f3f92e2",
+    "word_count": 2585
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Meeting the Multi-Agent AI Challenge",
+      "id": "meeting-the-multi-agent-ai-challeng"
+    },
+    {
+      "level": 2,
+      "text": "Model Family",
+      "id": "model-family"
+    },
+    {
+      "level": 1,
+      "text": "Inside Nemotron 3 Nano: Architecture and Efficiency",
+      "id": "inside-nemotron-3-nano-architecture"
+    },
+    {
+      "level": 3,
+      "text": "1. Hybrid Mamba–Transformer MoE Architecture",
+      "id": "1-hybrid-mamba-transformer-mo-e-arc"
+    },
+    {
+      "level": 4,
+      "text": "How the Hybrid Backbone Works?",
+      "id": "how-the-hybrid-backbone-works"
+    },
+    {
+      "level": 4,
+      "text": "Mamba Layers: Long-Range Memory at Low Cost",
+      "id": "mamba-layers-long-range-memory-at-l"
+    },
+    {
+      "level": 4,
+      "text": "Hybrid MoE Routing",
+      "id": "hybrid-mo-e-routing"
+    },
+    {
+      "level": 4,
+      "text": "Why This Matters for Multi-Agent Systems",
+      "id": "why-this-matters-for-multi-agent-sy"
+    },
+    {
+      "level": 3,
+      "text": "2. Multi-Environment RL Post-Training",
+      "id": "2-multi-environment-rl-post-trainin"
+    },
+    {
+      "level": 3,
+      "text": "3. Token-Efficiency Optimization",
+      "id": "3-token-efficiency-optimization"
+    },
+    {
+      "level": 3,
+      "text": "4. Memory, KV-Cache, and 1M Long-Context Handling",
+      "id": "4-memory-kv-cache-and-1-m-long-cont"
+    },
+    {
+      "level": 1,
+      "text": "Why Nemotron 3 Nano Excels at Multi-Agent Workloads",
+      "id": "why-nemotron-3-nano-excels-at-multi"
+    },
+    {
+      "level": 3,
+      "text": "1. System-Level Advantages for Agentic Workloads",
+      "id": "1-system-level-advantages-for-agent"
+    },
+    {
+      "level": 3,
+      "text": "2. Hybrid Sparse Architecture: Why Nano Scales Better",
+      "id": "2-hybrid-sparse-architecture-why-na"
+    },
+    {
+      "level": 3,
+      "text": "3. Performance and Cost Efficiency",
+      "id": "3-performance-and-cost-efficiency"
+    },
+    {
+      "level": 3,
+      "text": "4. Explicit Control Over Reasoning",
+      "id": "4-explicit-control-over-reasoning"
+    },
+    {
+      "level": 2,
+      "text": "Nemotron 3 Super & Ultra: Advanced Features",
+      "id": "nemotron-3-super-ultra-advanced-fea"
+    },
+    {
+      "level": 3,
+      "text": "Latent MoE Architecture:",
+      "id": "latent-mo-e-architecture"
+    },
+    {
+      "level": 3,
+      "text": "Multi-token prediction (MTP)",
+      "id": "multitoken-prediction-mtp"
+    },
+    {
+      "level": 3,
+      "text": "NVFP4 training",
+      "id": "nvfp-4-training"
+    },
+    {
+      "level": 2,
+      "text": "Efficiency Gains and Comparisons",
+      "id": "efficiency-gains-and-comparisons"
+    },
+    {
+      "level": 2,
+      "text": "Performance and Benchmarks",
+      "id": "performance-and-benchmarks"
+    },
+    {
+      "level": 2,
+      "text": "Practical Implications for Agentic Systems",
+      "id": "practical-implications-for-agentic-"
+    },
+    {
+      "level": 2,
+      "text": "Availability and Ecosystem",
+      "id": "availability-and-ecosystem"
+    },
+    {
+      "level": 2,
+      "text": "Summary",
+      "id": "summary"
+    },
+    {
+      "level": 2,
+      "text": "References",
+      "id": "references"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "016760602dce35b1",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b2e85975-54bd-4aaa-8c62-0a09fd608aca/Gemini_Generated_Image__19_.png?t=1768403795",
+      "alt": "Inside NVIDIA Nemotron 3",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "034561637b5a030f",
+      "natural_width": 1021,
+      "natural_height": 741
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/caf14c89-ccbb-4044-acfe-344fd4b43029/image.png?t=1766513148",
+      "alt": "",
+      "caption": null,
+      "width": 720,
+      "height": 338,
+      "loading": null,
+      "link": null,
+      "dhash": "6b6b6b6b6b6b6b37",
+      "natural_width": 720,
+      "natural_height": 338
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/780ef190-aa41-4f0b-b602-8c9228cc0032/1_7ekXnUFAstd2t0DVkDAYpw.png?t=1766510881",
+      "alt": "",
+      "caption": "Nemotron 3 Nano (30B) hybrid architecture. The model alternates sequences of lightweight Mamba-2 layers (for long-range context) and sparse MoE blocks, with occasional Transformer attention layers. https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "width": 700,
+      "height": 154,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b2b2c8ccc4cce8a2",
+      "natural_width": 700,
+      "natural_height": 154
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/576801f9-388a-44e9-a46c-41cfc9c8fbd8/1_HH4L6ip27ITV3qehvTBBag.png?t=1766510881",
+      "alt": "",
+      "caption": "Source: https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "width": 700,
+      "height": 416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "dcc4ccccc46edccc",
+      "natural_width": 700,
+      "natural_height": 416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ab14ade7-305d-403a-ac9a-c18baaf42f92/1_k_ehIAxg8aO5Mz5hoX0Zag.png?t=1766510881",
+      "alt": "",
+      "caption": "Source: https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "width": 617,
+      "height": 391,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "64a2e06a6a646413",
+      "natural_width": 617,
+      "natural_height": 391
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/59a3b820-cc00-49aa-a084-4b9a9e4f9e2d/1_kW4m-fPriO9gH_O-6iA4ig.png?t=1766510881",
+      "alt": "",
+      "caption": "Source: https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b-reasoning",
+      "width": 700,
+      "height": 169,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b52589839292968c",
+      "natural_width": 700,
+      "natural_height": 169
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c59a3817-756c-4f2d-844d-0df03bb282f7/1_hJe-4RIrac0R6IjvdqmX0g.png?t=1766510881",
+      "alt": "",
+      "caption": "Source: https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "width": 700,
+      "height": 260,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "a2e5cdc988a89a88",
+      "natural_width": 700,
+      "natural_height": 260
+    },
+    {
+      "region": "main",
+      "src": "https://i.ytimg.com/vi/U0HqvLBwWog/hqdefault.jpg",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1050d998d0b0d9c9",
+      "natural_width": 480,
+      "natural_height": 360
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+      "text": "Arun Addagatla",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/research",
+      "text": "Research",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "text": "https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://github.com/NVIDIA-NeMo/Gym",
+      "text": "NeMo Gym",
+      "aria_label": null,
+      "rel": "ugc",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "text": "https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "text": "https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b-reasoning",
+      "text": "Artificial Analysis",
+      "aria_label": null,
+      "rel": "ugc",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b-reasoning",
+      "text": "https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b-reasoning",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blogs.nvidia.com/blog/ai-tokens-explained/",
+      "text": "tokenomics",
+      "aria_label": null,
+      "rel": "ugc",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "text": "https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai",
+      "text": "lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/models/huggingface",
+      "text": "https://lamatic.ai/integrations/models/huggingface",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://nvidianews.nvidia.com/news/nvidia-debuts-nemotron-3-family-of-open-models#:~:text=News%20Summary%3A",
+      "text": "https://nvidianews.nvidia.com/news/nvidia-debuts-nemotron-3-family-of-open-models#:~:text=News%20Summary%3A",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "text": "https://developer.nvidia.com/blog/inside-nvidia-nemotron-3-techniques-tools-and-data-that-make-it-efficient-and-accurate/",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "text": "https://huggingface.co/blog/nvidia/nemotron-3-nano-efficient-open-intelligent-models",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [
+    {
+      "type": "youtube",
+      "id": "U0HqvLBwWog",
+      "src": "https://www.youtube.com/watch?v=U0HqvLBwWog"
+    }
+  ],
+  "counts": {
+    "images": 7,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 62,
+    "ordered_lists": 1,
+    "unordered_lists": 18,
+    "blockquotes": 0,
+    "pull_quotes": 5,
+    "quotes_total": 5,
+    "embeds": 1,
+    "code_blocks": 0,
+    "headings": 26,
+    "paragraphs": 132,
+    "links": 13
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Inside NVIDIA Nemotron 3",
+        "href": null
+      }
+    ],
+    "title": "Inside NVIDIA Nemotron 3",
+    "subtitle": "Hybrid MoE Models Built for Multi-Agent AI",
+    "authors": [
+      {
+        "name": "Arun Addagatla",
+        "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+      }
+    ],
+    "date_text": "Dec 23, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Research",
+        "href": "/t/research"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b2e85975-54bd-4aaa-8c62-0a09fd608aca/Gemini_Generated_Image__19_.png?t=1768403795",
+      "alt": "Inside NVIDIA Nemotron 3"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/ai-in-2025-and-prediction-for-2026",
+          "slug": "ai-in-2025-and-prediction-for-2026",
+          "aria_label": "AI in 2025 and What’s Next for 2026",
+          "tag": "Research",
+          "tag_more": null,
+          "title": "AI in 2025 and What’s Next for 2026",
+          "subtitle": "How AI Evolved from Hype to Reality – And What It Means for Your Agentic Roadmap in 2026",
+          "authors_text": "Arun Addagatla",
+          "author_avatars": [
+            {
+              "name": "Arun Addagatla",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+            }
+          ],
+          "date_text": "Dec 28, 2025",
+          "read_time_text": "17 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7cc07824-5e2b-4969-9995-3e936d403c69/Gemini_Generated_Image__18_.png?t=1768403677",
+            "alt": "AI in 2025 and What’s Next for 2026"
+          }
+        },
+        {
+          "href": "/p/cut-token-costs-with-toon",
+          "slug": "cut-token-costs-with-toon",
+          "aria_label": "💡 Cut Token Costs with TOON",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "💡 Cut Token Costs with TOON",
+          "subtitle": "How TOON Outperforms JSON for AI Workflows",
+          "authors_text": "Arun Addagatla",
+          "author_avatars": [
+            {
+              "name": "Arun Addagatla",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+            }
+          ],
+          "date_text": "Dec 17, 2025",
+          "read_time_text": "7 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d17dd01a-8cef-4f42-bb13-ea95aa287b4b/Gemini_Generated_Image__20_.png?t=1768403864",
+            "alt": "💡 Cut Token Costs with TOON"
+          }
+        },
+        {
+          "href": "/p/test-driven-agent-development",
+          "slug": "test-driven-agent-development",
+          "aria_label": "Test-Driven Agent Development: Why Testing AI Workflows Matters",
+          "tag": "Research",
+          "tag_more": null,
+          "title": "Test-Driven Agent Development: Why Testing AI Workflows Matters",
+          "subtitle": "Explore the critical importance of testing AI agent workflows, uncovering unique challenges and strategies for reliable, robust AI deployment beyond traditional software testing.",
+          "authors_text": "Swastik Raj Vansh Singh",
+          "author_avatars": [
+            {
+              "name": "Swastik Raj Vansh Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ba186b17-7e53-47c6-ad15-46c4de68cc7a/LinkedIn_Image__2_.png"
+            }
+          ],
+          "date_text": "Feb 2, 2026",
+          "read_time_text": "9 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7d8406fa-2aa7-4dff-94f5-7543bb13ffb3/Gemini_Generated_Image__34_.png?t=1770046898",
+            "alt": "Test-Driven Agent Development: Why Testing AI Workflows Matters"
+          }
+        }
+      ],
+      "slugs": [
+        "ai-in-2025-and-prediction-for-2026",
+        "cut-token-costs-with-toon",
+        "test-driven-agent-development"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=ded42b21-7528-4b24-a8bf-976c365edafb",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

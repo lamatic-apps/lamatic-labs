@@ -1,0 +1,1171 @@
+{
+  "path": "/p/llamaindex-vs-langchain",
+  "url": "https://labs.lamatic.ai/p/llamaindex-vs-langchain",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/llamaindex-vs-langchain",
+  "twin": {
+    "path": "/p/llamaindex-vs-langchain/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/llamaindex-vs-langchain/",
+    "error": null
+  },
+  "raw_html_sha256": "6c091948d7b344585fb8f4dc77d22f2005da0ff703b2d94fd8d77e92f254d9b7",
+  "head": {
+    "title": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/llamaindex-vs-langchain",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/llamaindex-vs-langchain",
+      "og:title": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5774265b-6a98-4fc3-822f-3031af7adb7d/google-deepmind-ebMFfR2uuJ0-unsplash--1-.jpg?t=1768532918",
+      "og:image:alt": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/llamaindex-vs-langchain",
+      "twitter:title": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5774265b-6a98-4fc3-822f-3031af7adb7d/google-deepmind-ebMFfR2uuJ0-unsplash--1-.jpg?t=1768532918",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-02-06T03:05:00.000Z",
+      "article:modified_time": "2026-01-16T03:08:50Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5774265b-6a98-4fc3-822f-3031af7adb7d/google-deepmind-ebMFfR2uuJ0-unsplash--1-.jpg?t=1768532918",
+        "dhash": "8c8b8b828a90f2f2",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5774265b-6a98-4fc3-822f-3031af7adb7d/google-deepmind-ebMFfR2uuJ0-unsplash--1-.jpg?t=1768532918",
+        "dhash": "8c8b8b828a90f2f2",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "llamaindex-vs-langchain",
+      "url": "https://labs.lamatic.ai/p/llamaindex-vs-langchain",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/llamaindex-vs-langchain"
+      },
+      "headline": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-02-06T03:05:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5774265b-6a98-4fc3-822f-3031af7adb7d/google-deepmind-ebMFfR2uuJ0-unsplash--1-.jpg?t=1768532918"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:08:50Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/llamaindex-vs-langchain",
+            "name": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Handling large amounts of data is a common challenge when building an AI application. If you don't have a solid plan for storing and retrieving the data your application generates and uses, you may have trouble scaling your app. Multi-Agent AI systems can further enhance scalability by enabling multiple AI agents to collaborate, each specializing in different tasks to improve efficiency and decision-making. LlamaIndex and LangChain are two frameworks that can help you with this task. Both are open-source Python libraries that simplify working with large language models (LLMs). While they share some similarities, the two also have key differences. This article will help you understand these similarities and differences so that you can confidently choose and integrate the right tool—LlamaIndex, LangChain, or both—alongside Multi-Agent AI strategies to efficiently scale your generative AI applications with optimal performance and minimal complexity. Lamatic’s generative AI tech stack can help you achieve your goals by streamlining the process of selecting and integrating LlamaIndex, LangChain, or both into your applications so you can get back to the building. What are LlamaIndex and LangChain? LlamaIndex and LangChain are frameworks designed to boost the performance of large language models (LLMs) like OpenAI's GPT-3.5 and GPT-4. They do this by simplifying access to data and enhancing interactions with LLMs so you can build powerful AI applications faster. Nevertheless, they tackle these challenges in different ways. LlamaIndex specializes in data indexing and retrieval, making unstructured data more accessible for LLMs. LangChain focuses on building LLM-powered applications by enabling integrations, chains, and workflows. This article will explain how each framework works and its key capabilities to help you choose the right one for your project. Why Do AI Applications Need Data? Building AI applications requires having easy, fast access to data. The more you can simplify basic tasks like accessing private data and interacting with foundational models, the faster you can build powerful, production-ready AI apps. Both LlamaIndex and LangChain reduce the effort required to build AI apps in different ways. LlamaIndex offers basic context retention capabilities suitable for simple tasks, while LangChain provides advanced context retention features for applications requiring coherent and relevant responses over extended conversations. LlamaIndex: A Basic Overview LlamaIndex excels in search and retrieval tasks. It’s a powerful tool for data indexing and querying and an excellent choice for projects that require advanced search. LlamaIndex enables handling large datasets, resulting in quick and accurate information retrieval. Here’s how LlamaIndex works. You load your data into LlamaIndex, and it creates an index to help an LLM retrieve information from your documents during a chat. Instead of having the LLM read the files directly, which can take time and lead to inaccurate outputs, LlamaIndex helps the model recall relevant information from the indexed data to generate responses. This indexing process can significantly reduce the chances of hallucinatory outputs and improve response relevance. LangChain: A Basic Overview LangChain is a framework with a modular and flexible set of tools for building a wide range of NLP applications. It offers a standard interface for constructing chains, extensive integrations with various tools, and complete end-to-end chains for common application scenarios. Let’s look at each in more detail. You can also read our LlamaIndex and LangChain tutorials to learn more. Key Components of LangChain LangChain is designed around: Prompts Prompts are the instructions given to the language model to guide its responses. LangChain provides a standardized interface for creating and managing prompts, making it easier to customize and reuse them across different models and applications. You can learn more about prompt engineering with GPT and LangChain in DataCamp’s code-along. Models LangChain offers a unified interface for interacting with various large language models (LLMs). This includes models from providers like OpenAI (e.g., GPT-4o), Anthropic (e.g., Claude), and Cohere. The framework simplifies switching between models by abstracting their differences, allowing seamless integration. Memory LangChain’s exceptional feature is its memory management capabilities for LLMs. Unlike typical LLMs that process each query independently, LangChain retains information from previous interactions to enable context-aware and coherent conversations. It provides various memory implementations, which store entire conversation histories and maintain recent ones by summarizing older interactions while keeping recent ones. Chains Chains are sequences of operations where the output of one step is used as the input for the next. LangChain provides a robust interface for building and managing chains and numerous reusable components. This modular approach allows for creation complex workflows that integrate multiple tools and LLM calls. Agents Agents in LangChain are designed to determine and execute actions based on the input provided. They use an LLM to decide the sequence of actions and leverage various tools to accomplish tasks. LangChain includes a variety of pre-built agents that can be used or customized to fit specific application needs. Where LangChain Excels For applications like chatbots and automated customer support, retaining the context of a conversation is crucial for providing relevant responses and prompting LLMs to execute tasks like generating text, translating languages, or answering queries. Document Loaders and Embeddings Document loaders provide access to various documents from different sources and formats, enhancing the LLM's ability to draw from a rich knowledge base. LangChain uses text embedding models to create embeddings that capture the semantic meaning of texts, improving content discovery and retrieval. It supports over 50 storage options for embeddings, storage, and retrieval. LlamaIndex Key Components LlamaIndex equips LLMs with the capability of adding RAG functionality to the system using external knowledge sources, databases, and indexes as query engines for memory. LlamaIndex Typical Workflow Indexing stage This stage efficiently converts Your private data into a searchable vector index. LlamaIndex can process various data types, including: Unstructured text documents Structured database records Knowledge graphs The data is transformed into numerical embeddings that capture its semantic meaning, allowing for faster similarity searches later. This stage ensures that all relevant information is indexed and ready for quick retrieval. Storing Once you have loaded and indexed data, you will want to store it to avoid the time and cost of re-indexing it. Indexed data is stored only in memory by default, but there are ways to persist it for future use. The simplest method uses the .persist() method, which writes all the data to disk at a specified location. Saving and Loading Indexes For example, after creating an index, you can use the .persist() method to save the data to a directory. To reload the persisted data, you would rebuild the storage context from the saved directory and then load the index using this context. This way, you quickly resume the stored index, saving time and computational resources. You can learn about how to do this in our full LlamaIndex tutorial. Vector Stores Vector stores help store the embeddings created during the indexing process. Embeddings LlamaIndex uses the default text-embedding-ada-002 from OpenAI to generate these embeddings. Different embeddings may be preferable for efficiency and computational cost, depending on the LLM in use.The VectorStoreIndex converts all text into embeddings using an API from the LLM. The input query is also converted into an embedding and ranked when querying. The index returns the top k with the most similar embeddings as chunks of text. Efficient Data Retrieval and Indexing A \"top-k semantic retrieval\" method retrieves the most relevant data. If embeddings are already created and stored, you can load them directly from the vector store, bypassing the need to reload documents or recreate the index. A summary index is a more straightforward index best suited for generating summaries from text documents. It stores all documents and returns them to the query engine. Query When a user queries the system in the query stage, the most relevant chunks of information are retrieved from the vector index based on the query's semantic similarity. Retrieved snippets and the original query are then passed to the large language model, generating a final response. Retrieval The system retrieves the most relevant information from stored indexes and feeds it to the LLM, which responds with up-to-date and contextually relevant information. Postprocessing This step follows retrieval. During this stage, the retrieved document segments, or nodes, may be: Reranked Transformed Filtered The nodes contain specific metadata or keywords, which refine the relevance and accuracy of the data processing. Response synthesis Response Synthesis is the final stage, where the query, the most relevant data, and the initial prompt are combined and sent to the LLM to generate a response. LlamaHub LlamaHub contains a variety of data loaders designed to integrate multiple data sources into application workflow or simply used for data ingestion from different formats and repositories.For example, the Google Docs Reader can be initialized and used to load data from Google Docs. The same pattern applies to other connectors available within LlamaHub. Reading Diverse Data with SimpleDirectoryReader One of the built-in connectors is the SimpleDirectoryReader, which supports a wide range of file types, including markdown files (.md), PDFs, images (.jpg, .png), Word documents (.docx), and even audio and video files. The connector is directly available as part of LlamaIndex and can load data from a specified directory. Related Reading What is Agentic AI How to Integrate AI Into an App Generative AI Tech Stack Application Integration Framework Mobile App Development Frameworks How to Build an AI app How to Build an AI Agent Crewai vs Autogen Types of AI Agents A Comparative Langchain vs LlamaIndex Analysis LlamaIndex is primarily designed for search and retrieval tasks. It excels at indexing large datasets and retrieving relevant information quickly and accurately. LangChain, on the other hand, provides a modular and adaptable framework for building a variety of NLP applications, including: Chatbots Content generation tools Complex workflow automation systems Data Indexing: Customization vs Speed LlamaIndex transforms data types, such as unstructured text documents and structured database records, into numerical embeddings that capture their semantic meaning. LangChain provides a modular and customizable approach to data indexing with complex chains of operations, integrating multiple tools and LLM calls. Retrieval Algorithms: Context-Aware Outputs vs Optimized Document Ranking LlamaIndex is optimized for retrieval, using algorithms to rank documents based on their semantic similarity to perform a query. LangChain integrates retrieval algorithms with LLMs to produce context-aware outputs. LangChain can dynamically retrieve and process relevant information based on the context of the user’s input, which is useful for interactive applications like chatbots. Customization: Tailored Solutions vs Limited Options LlamaIndex offers limited customization focused on indexing and retrieval tasks. Its design is optimized for these specific functions, providing high accuracy. LangChain, though, provides extensive customization options. It supports the creation of complex workflows for highly tailored applications with particular requirements. Context Retention: Long vs Short Interactions LlamaIndex provides basic context retention capabilities suitable for simple search and retrieval tasks. It can somewhat manage the context of queries but is not designed to maintain long interactions. LangChain excels in context retention, crucial for applications where retaining information from previous interactions and coherent and contextually relevant responses over long conversations are essential. Use Cases LlamaIndex is ideal for internal search systems, knowledge management, and enterprise solutions where accurate information retrieval is critical. LangChain is better suited for applications requiring complex interaction and content generation, such as: Customer support Code documentation Various NLP tasks Performance: Speed vs Handling Complex Systems LlamaIndex is optimized for speed and accuracy; the fast retrieval of relevant information. Optimization is crucial for handling large volumes of data and quick responses. LangChain efficiently handles complex data structures that can operate inside its modular architecture for sophisticated workflows. Lifecycle Management: Debugging vs Evaluation LlamaIndex integrates with debugging and monitoring tools to facilitate lifecycle management. Integration helps track the performance and reliability of applications by providing insights and tools for troubleshooting. LangChain offers an evaluation suite, LangSmith, and tools for testing, debugging, and optimizing LLM applications, ensuring that applications perform well under real-world conditions. Related Reading LLM Agents LangChain vs LangSmith Langsmith Alternatives LangChain vs RAG Crewai vs Langchain AutoGPT vs AutoGen GPT vs LLM AI Development Tools Rapid Application Development Tools Can Llamaindex and Langchain Be Used Together? Regarding retrieval-augmented generation, LlamaIndex and LangChain are like best buddies working together to complete the job. LlamaIndex excels at handling large amounts of data. LangChain is best for building applications that use LLMs and retrieval-augmented generation. LlamaIndex and LangChain Together Nevertheless, the two frameworks aren’t mutually exclusive. You can use both in tandem, leveraging their unique strengths. LlamaIndex is a data framework specifically designed to enhance the capabilities of large language models (LLMs) and can be used in tandem with LangChain. Integrating LlamaIndex with LangChain LlamaIndex makes this easier by providing direct support for LangChain. LlamaIndex data loaders can be on-demand query tools from within a LangChain agent. The following code snippet from the LlamaIndex documentation shows how you would call a vector index built with LamaIndex to obtain data via RAG for use in an LLM query made with LangChain:```pythonfrom llama_index.core.langchain_helpers.agents import ( IndexToolConfig, LlamaIndexTool,)tool_config = IndexToolConfig( query_engine=query_engine, name=f\"Vector Index\", description=f\"useful for when you want to answer queries about X\", tool_kwargs={\"return_direct\": True},)tool = LlamaIndexTool.from_tool_config(tool_config)```You can also utilize LamaIndex as a memory module in LangChain to give additional context to LangChain apps - e.g., adding arbitrary amounts of conversation history to a LangChain-powered chatbot. Real World Use Cases for LlamaIndex and LangChain Both LlamaIndex and LangChain are designed to address a wide range of use cases and applications, particularly in data retrieval and AI-powered decision-making. By leveraging their unique features, developers can create powerful applications that solve real-world problems. Retrieval Augmented Generation (RAG) Retrieval-augmented generation, or RAG, is a technique that enhances the performance of large language models by supplementing their foundational data with recent, domain-specific information. This approach is beneficial for generating contextually relevant responses in applications such as chatbots, virtual assistants, and customer support systems. LlamaIndex for RAG LlamaIndex supports RAG by providing efficient data extraction, indexing, and querying capabilities. By converting internal data into vector embeddings and enabling natural language queries, LlamaIndex ensures that the most relevant documents are retrieved and used to augment the responses generated by large language models. LangChain for Advanced RAG LangChain, on the other hand, integrates retrieval algorithms and supports the chaining of multiple LLMs to implement advanced RAG techniques. By combining the strengths of different LLMs and leveraging LangChain’s components, developers can create applications that deliver accurate and contextually relevant responses. Powerful RAG Tools LlamaIndex and LangChain offer powerful tools for implementing retrieval augmented generation, making them invaluable for developers looking to enhance the performance of their AI applications. Whether for document search, data management, or generating human-like responses, these frameworks provide the necessary components to build sophisticated and efficient AI solutions. Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic's managed generative AI tech stack is built to help your team implement GenAI solutions quickly and efficiently. It takes the hassle out of integrating AI capabilities into your applications with a low-code, user-friendly approach. Here are nine of our solution's standout features: 1. Managed Generative AI Middleware Lamatic's managed generative AI middleware takes the hassle out of integrating AI capabilities into your applications with a low-code, user-friendly approach. Here are nine of our solution's standout features. 2. Custom GenAI API (GraphQL) Every application has unique requirements, and our custom GenAI API (GraphQL) lets you build AI integrations tailored to your specific project needs. With Lamatic, you can deploy production-grade GenAI solutions that work seamlessly within your existing application architecture. 3. Low-Code Agent Builder Building intelligent GenAI agents from scratch requires extensive coding expertise, which can lead to costly delays and put undue pressure on your development team. Our low-code agent builder empowers your team to create powerful GenAI agents for any task quickly and efficiently. 4. Automated GenAI Workflows (CI/CD) Lamatic automates GenAI workflows to ensure seamless integration and deployment. Our solution uses continuous integration and continuous delivery (CI/CD) methodologies to help teams rapidly implement GenAI solutions while minimizing tech debt. 5. GenOps: DevOps for GenAI GenOps is the emerging practice of applying DevOps principles to generative AI. This approach aims to streamline and improve the implementation and ongoing management of GenAI solutions. Lamatic’s automated workflows and low-code interfaces simplify GenOps, making it easier for teams to build, deploy, and maintain GenAI applications. 6. Edge Deployment Via Cloudflare Workers Our platform ensures fast, efficient GenAI integration for products needing swift AI capabilities. With Lamatic, you can deploy your applications at the edge using Cloudflare Workers to reduce latency and enhance performance. 7. Integrated Vector Database (Weaviate) Lamatic's managed generative AI tech stack includes an integrated vector database to help you easily build and deploy intelligent applications. Weaviate is an open-source vector database that automates data storage, retrieval, and management for generative AI applications. With Weaviate, you can seamlessly manage your GenAI's knowledge base for optimal performance. 8. GenAI Apps for Free Start building GenAI apps for free today with Lamatic's managed generative AI tech stack. Our solution offers everything you need to start, including documentation, tutorials, and examples. 9. No Tech Debt Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Related Reading Best No Code App Builders LLM vs Generative AI Langchain Alternatives Autogen vs Langchain Langflow vs Flowise SLM vs LLM Langgraph vs Langchain Haystack vs Langchain Semantic Kernel vs Langchain UiPath Competitors Agentic Definition AI Developers Best AI Models Best AI Coding Assistant LangChain Agent Best AI Code Generator AI Developer Tools",
+    "text_sha256": "88d1b51214b1c01fd71846d89fa9f3269f67769200e791161b0468e1b105d4a5",
+    "word_count": 2913
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What are LlamaIndex and LangChain?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Why Do AI Applications Need Data?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LlamaIndex: A Basic Overview",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LangChain: A Basic Overview",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Key Components of LangChain",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Prompts",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Models",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Memory",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Chains",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Where LangChain Excels",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Document Loaders and Embeddings",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LlamaIndex Key Components",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LlamaIndex Typical Workflow",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Indexing stage",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Storing",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Saving and Loading Indexes",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Vector Stores",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Embeddings",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Efficient Data Retrieval and Indexing",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Query",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Retrieval",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Postprocessing",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Response synthesis",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LlamaHub",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Reading Diverse Data with SimpleDirectoryReader",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "A Comparative Langchain vs LlamaIndex Analysis",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Data Indexing: Customization vs Speed",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Retrieval Algorithms: Context-Aware Outputs vs Optimized Document Ranking",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Customization: Tailored Solutions vs Limited Options",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Context Retention: Long vs Short Interactions",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Use Cases",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Performance: Speed vs Handling Complex Systems",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Lifecycle Management: Debugging vs Evaluation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Can Llamaindex and Langchain Be Used Together?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LlamaIndex and LangChain Together",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integrating LlamaIndex with LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Real World Use Cases for LlamaIndex and LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Retrieval Augmented Generation (RAG)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LlamaIndex for RAG",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain for Advanced RAG",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Powerful RAG Tools",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "1. Managed Generative AI Middleware",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "2. Custom GenAI API (GraphQL)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "3. Low-Code Agent Builder",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "4. Automated GenAI Workflows (CI/CD)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "5. GenOps: DevOps for GenAI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "6. Edge Deployment Via Cloudflare Workers",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "7. Integrated Vector Database (Weaviate)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "8. GenAI Apps for Free",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "9. No Tech Debt",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7af720ed-5a40-485c-92ee-d261731cad04/google-deepmind-ebMFfR2uuJ0-unsplash--1-.jpg?t=1768532921",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "848a8b868294f2f2",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9c4c17d8-d9da-40cf-b8b6-63365c99ccff/google-deepmind-SUHcTWGuaUY-unsplash.jpg?t=1768532922",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "ed6d65cd8e6b3379",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ea6498a0-02e4-4c24-8959-182535d884a7/image-20.png?t=1768532923",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 730,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2303c8f0314c3232",
+      "natural_width": 1920,
+      "natural_height": 730
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/62f43edb-f906-4ce6-a50c-b9343f03187e/image-21.png?t=1768532926",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 796,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2613935b6b640c4c",
+      "natural_width": 1920,
+      "natural_height": 796
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ddc8ea65-ef02-4543-9d85-b53d1ac40263/icons8-team-yTwXpLO5HAA-unsplash.jpg?t=1768532927",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "27db587c7ef6f6e6",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7bbc2ff7-59e2-42e7-8712-5c88bf0eb80b/wes-hicks-4-EeTnaC1S4-unsplash--1-.jpg?t=1768532929",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "6574b19894266727",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multi-agent-ai/",
+      "text": "Multi-Agent AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.llamaindex.ai/?ref=blog.lamatic.ai",
+      "text": "data indexing and retrieval",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.stackademic.com/navigating-the-ai-agent-landscape-in-depth-analysis-of-autogen-crewai-llamaindex-and-langchain-2a3bcd932abc?ref=blog.lamatic.ai",
+      "text": "recall relevant information",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/langchain-document-loading-rutam-bhagat-ybczf?ref=blog.lamatic.ai#:~:text=What%20are%20Document%20Loaders?,aspects%20of%20building%20intelligent%20applications.",
+      "text": "provide access to various documents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://docs.llamaindex.ai/en/stable/module_guides/indexing/vector_store_index/?ref=blog.lamatic.ai",
+      "text": "converts all text into embeddings",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-agentic-ai/",
+      "text": "What is Agentic AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-tech-stack/",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/application-integration-framework/",
+      "text": "Application Integration Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/mobile-app-development-frameworks",
+      "text": "Mobile App Development Frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-app",
+      "text": "How to Build an AI app",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-agent/",
+      "text": "How to Build an AI Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-autogen/",
+      "text": "Crewai vs Autogen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/types-of-ai-agents/",
+      "text": "Types of AI Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.langchain.com/langchain?ref=blog.lamatic.ai",
+      "text": "produce context-aware outputs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-agents/",
+      "text": "LLM Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-langsmith/",
+      "text": "LangChain vs LangSmith",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langsmith-alternatives/",
+      "text": "Langsmith Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-rag",
+      "text": "LangChain vs RAG",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-langchain",
+      "text": "Crewai vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogpt-vs-autogen/",
+      "text": "AutoGPT vs AutoGen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gpt-vs-llm/",
+      "text": "GPT vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-tools/",
+      "text": "AI Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rapid-application-development-tools/",
+      "text": "Rapid Application Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-no-code-app-builders/",
+      "text": "Best No Code App Builders",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-alternatives",
+      "text": "Langchain Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogen-vs-langchain/",
+      "text": "Autogen vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langflow-vs-flowise/",
+      "text": "Langflow vs Flowise",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/slm-vs-llm/",
+      "text": "SLM vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langgraph-vs-langchain/",
+      "text": "Langgraph vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/haystack-vs-langchain/",
+      "text": "Haystack vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/semantic-kernel-vs-langchain/",
+      "text": "Semantic Kernel vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/uipath-competitors/",
+      "text": "UiPath Competitors",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/agentic-definition/",
+      "text": "Agentic Definition",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-developers/",
+      "text": "AI Developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 47,
+    "ordered_lists": 0,
+    "unordered_lists": 7,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 55,
+    "paragraphs": 109,
+    "links": 38
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+        "href": null
+      }
+    ],
+    "title": "Comparing Llamaindex vs Langchain for Scaling Gen AI Apps",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Feb 5, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/you-re-building-two-products-and-only-shipping-one",
+          "slug": "you-re-building-two-products-and-only-shipping-one",
+          "aria_label": "You're Building Two Products (And Only Shipping One)",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "You're Building Two Products (And Only Shipping One)",
+          "subtitle": "When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 6, 2025",
+          "read_time_text": "16 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+            "alt": "You're Building Two Products (And Only Shipping One)"
+          }
+        },
+        {
+          "href": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+          "slug": "4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+          "aria_label": "4 ways SaaS teams collaborate to make AI feature at scale",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "4 ways SaaS teams collaborate to make AI feature at scale",
+          "subtitle": "Explore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals.",
+          "authors_text": "Ramandeep Singh",
+          "author_avatars": [
+            {
+              "name": "Ramandeep Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+            }
+          ],
+          "date_text": "Oct 31, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2213c22a-7537-4252-899a-255e21b2c40d/Gemini_Generated_Image__33_.png?t=1770046708",
+            "alt": "4 ways SaaS teams collaborate to make AI feature at scale"
+          }
+        },
+        {
+          "href": "/p/application-integration-framework",
+          "slug": "application-integration-framework",
+          "aria_label": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 31, 2025",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b7841df-a215-41fa-803e-987a44322412/mohammad-rahmani-gA396xahf-Q-unsplash--1-.jpg?t=1768532920",
+            "alt": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack"
+          }
+        }
+      ],
+      "slugs": [
+        "you-re-building-two-products-and-only-shipping-one",
+        "4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+        "application-integration-framework"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=d3dbd87c-7768-4e5e-9f2b-73aeff79dd00",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

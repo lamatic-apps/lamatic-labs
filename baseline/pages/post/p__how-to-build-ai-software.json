@@ -1,0 +1,1087 @@
+{
+  "path": "/p/how-to-build-ai-software",
+  "url": "https://labs.lamatic.ai/p/how-to-build-ai-software",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/how-to-build-ai-software",
+  "twin": {
+    "path": "/p/how-to-build-ai-software/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/how-to-build-ai-software/",
+    "error": null
+  },
+  "raw_html_sha256": "6a3a431268068f791d50220053a6eb9f53cf1fdfe51e803a30251a76f955ee2c",
+  "head": {
+    "title": "How to Build AI Software for Innovation & Seamless Integration",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/how-to-build-ai-software",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/how-to-build-ai-software",
+      "og:title": "How to Build AI Software for Innovation & Seamless Integration",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f0bd8af4-fde4-459e-b3ce-d150fc43f724/desola-lanre-ologun-IAXBj6u54nU-unsplash.jpg?t=1768532936",
+      "og:image:alt": "How to Build AI Software for Innovation & Seamless Integration"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/how-to-build-ai-software",
+      "twitter:title": "How to Build AI Software for Innovation & Seamless Integration",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f0bd8af4-fde4-459e-b3ce-d150fc43f724/desola-lanre-ologun-IAXBj6u54nU-unsplash.jpg?t=1768532936",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-12-28T09:57:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:02Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f0bd8af4-fde4-459e-b3ce-d150fc43f724/desola-lanre-ologun-IAXBj6u54nU-unsplash.jpg?t=1768532936",
+        "dhash": "4f6e6e56d4d8edd9",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f0bd8af4-fde4-459e-b3ce-d150fc43f724/desola-lanre-ologun-IAXBj6u54nU-unsplash.jpg?t=1768532936",
+        "dhash": "4f6e6e56d4d8edd9",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "how-to-build-ai-software",
+      "url": "https://labs.lamatic.ai/p/how-to-build-ai-software",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/how-to-build-ai-software"
+      },
+      "headline": "How to Build AI Software for Innovation & Seamless Integration",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-12-28T09:57:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f0bd8af4-fde4-459e-b3ce-d150fc43f724/desola-lanre-ologun-IAXBj6u54nU-unsplash.jpg?t=1768532936"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:02Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/how-to-build-ai-software",
+            "name": "How to Build AI Software for Innovation & Seamless Integration"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "AI is everywhere these days, with businesses scrambling to develop and integrate AI software to enhance operations. However, creating AI applications and AI app development can be challenging. For instance, let's say you want to build an AI solution to improve customer service. It can be tough to know where to start. This blog will show you how to build AI software that drives innovation, enhances business processes, and seamlessly fits into existing systems to deliver long-term value. Lamatic's solution, a generative AI tech stack, can help you achieve your goals. It enables users to create and integrate AI applications quickly and easily, ensuring you can build AI software that delivers value and meets your business needs. Why is AI Software Worth Investing In? Artificial intelligence is crucial across industries today, and it’s only gaining more importance over time. If you want to wow the investors or customers, you should shift your gaze to AI software. AI-powered software can automate your business processes, improve decision-making, and help you achieve your business goals faster. AI apps are already used to analyze customer behavior, predict sales trends, and automate marketing campaigns. Why Build AI Software? Here Are the Top Three Reasons Let’s highlight the top three reasons why building AI software is a great opportunity for tech startup founders and software product companies. 1. Build Solutions That Create More Value for Users AI can help create business solutions that reduce costs, save time, and increase revenue. These solutions can analyze large amounts of data to identify trends and patterns. For example, AI software can help personalize the customer experience to increase satisfaction and boost sales. 2. Stay Competitive in the Market AI is becoming a standard business operation, so companies that don’t utilize AI software will fall behind their competitors. By creating your AI solution, you can gain a competitive advantage, whether improving your business operations or offering your customers a more valuable product or service. 3. Higher Profit Margins AI software can significantly reduce operational costs and boost business revenue. Therefore, investing in AI will pay off in the long run. For instance, according to McKinsey, over 60% of companies that invest in AI have reported a moderate to substantial increase in their cash flow. In addition, AI solutions can create new business opportunities and revenue streams. Promising Statistics About AI Software Let’s look at the stats because it shows very promising numbers for those who want to make AI software.According to a report by Accenture, AI has the potential to double the economic growth rate of some developed countries by 2035. The global AI software market is expected to reach $126 billion by 2025. AI Software: Benefits and Use Cases AI algorithms can process large amounts of data faster than humans and provide more accurate results. For example, AI-powered chatbots can handle customer inquiries 24/7, freeing human resources to work on more complex tasks. AI software is already used to: Analyze customer behavior Predict sales trends Automate marketing campaigns With so many potential benefits, investing in AI software and partnering with AI development companies is a smart move for any startup looking to gain a competitive advantage. Related Reading Fine Tuning AI Models Artificial Intelligence in Web Applications How to Integrate AI Into an App AI API Integration How to Fine Tune GPT How to Use AI in an App How to Integrate ChatGPT Into an App How to Integrate AI Into Smart Home Application How to Build AI Software from Scratch 1. Planning and Strategy The first step to building AI software is to clarify your business objectives. Don’t just chase the shiny new trend. Analyze how emerging AI technologies can truly bring value to your business. Do they solve your pain points that cannot be solved otherwise? What are their genuine contributions? Many businesses fail in their AI undertakings because they let FOMO (fear of missing out) squander away their resources on costly but poorly fitted and futile AI projects. When it seems everyone else is doing it, think critically about why you want your own AI software. The above section may help. Evaluate Available Data Once you have nailed down the justifiable business objectives, consider your available data. Is your data siloed or inconsistent? The current state of your data will affect your choice of the tech stack and the skills you will need. Your business objectives and the available data significantly impact the scope of your project and the investment amount. Ensure the first two steps are properly done - they justify the “why” of your project. Choose The Right Tech Stack The right tech stack should satisfy your project requirements. This includes: Programming languages Development tools Testing tools Cloud services Big data solutions You can only narrow your options when you know your project requirements. Your AI team (see below) should be able to advise on these AI solutions. Invest in IT Infrastructure Training machine learning models eat up a lot of computational resources. You may need to invest in: extra servers Storage Network This is to ensure the AI operation does not disrupt your current operation. If your business already has updated technologies such as cloud computing and data analytics infrastructure, scaling them up to make space for AI capabilities is a reasonable expectation. Those with legacy systems will need to modernize before they can get started with AI projects. Having an AI-ready infrastructure makes attracting and building an AI team easier. Build an AI Team Three types of roles comprise a comprehensive AI team: Business Data analytics Software engineering The business and engineering people may be familiar with working together on previous non-AI projects, but the data specialists are likely new to the team. The AI team needs to figure out how best to work together by answering questions such as: How should AI projects be managed? Consider this within the context of your company. If your company favors the Waterfall project management methodology, will it be sustainable for high-risk AI projects? To manage the risks of AI project failure, how big is the expected learning curve for your organization? How experienced are my team members in working with AI? AI is still a new technology requiring a major shift in mindset. Adding to this is a global AI talent shortage. It is a big ask to expect that your company can compete against Big Tech for an entire team of AI experts. It is normal to have team members who will be working on an enterprise-level AI project for the first time. Ensure you have some experienced AI team members working alongside others willing to start their own AI journey. Key Roles in an AI Development Team Whether you intend to develop AI software using your in-house developers or hiring external resources to cover tasks, a typical AI team or department often consists of three key roles: business, data, and engineering. Data literacy is the leading quality that any AI team member needs, regardless of position. It is easy to get confused about new AI algorithms. Training programs should improve the team’s competencies in working with big data so that they share the same understanding and can communicate data as meaningful information to external stakeholders. In terms of soft skills, the most important ones are communication and teamwork because AI software projects demand team members to work with highly collaborative frameworks to be successful. Business Roles These are the project managers, product managers, product owners, and business analysts. They are responsible for: Keep the AI team focused on the project requirements Ensure the AI project satisfies the business objectives Stays within time and budget constraints. Work with stakeholders such as: Legal Accounting Marketing Investors While preventing the AI team from getting isolated from the rest of the company. Represent the interests of the end-users whose feedback and education will be crucial to the business success of the AI project. Data Specialists As mentioned above, depending on the state of your data, your AI software will need several data specialists: Data engineers Data scientists Data analysts Machine learning engineers This list is not exhaustive. Other roles may include database architect and data architect. They should have technical skills in: Maths Statistics Programming tools Cloud computing Database management Other data-related skills. AI Software Engineers You may be familiar with these software engineering roles: Front-end engineers Back-end engineers Testers QA engineers UI/UX designers, etc. More importantly, software engineers for AI projects should have experience with or are willing to adopt DevOps and MLOps. 2. Development and Implementation To illustrate the steps of data analytics that your data goes through before it can be deployed into AI software development, let’s consider the Data Science Hierarchy of Needs. Your company’s data goes through each pyramid level to reach the top AI software development. Depending on the state of your data, you will need to set up the following framework, with several data specialists moving your data from raw to AI deployment. A data engineer collects structured and unstructured data. A data scientist cleans and prepares the data for analysis. A data analyst interprets and visualizes data for insights and decision-making. A machine learning (ML) engineer trains ML models with data to make predictions. Deploy ML Models into AI Software Development The software engineers deploy ML models to create artificial intelligence software during this phase. Since the risks in AI projects are high, adopting Agile into the software development cycle is better to manage risks at every phase. The AI team should follow MLOps precisely. MLOps provides the framework for a software team to incorporate ML models into development. MLOps is an extension of DevOps, a practice that improves software quality with continuous feedback between operations and development. MLOps facilitates the collaboration between the AI software team and operations, enabling a comprehensive workflow that traverses software, hardware, and IT support. Its ability to break down silos between departments is a quality that will benefit AI software development. 3. Testing and Deployment Testing is crucial to ensure the AI software performs reliably and meets the defined objectives. When testing your AI system, consider these key areas: Evaluate Accuracy: Measure performance using metrics like precision, recall, and F1 scores. Test the software in various scenarios to validate its robustness. Address Bias and Ethics: Ensure your model doesn’t favor or exclude specific groups due to biased training data. Ethical AI practices build trust and transparency. Simulate Real-World Scenarios: Deploy the software in a controlled environment that mimics user interactions to identify potential issues. Transitioning to deployment requires a well-tested solution that easily delivers consistent performance. 4. Deployment and Maintenance The final step is operationalizing your AI software and ensuring it remains effective over time. When deploying and maintaining your AI solution, consider the following: Deploy Strategically: Use tools like Docker for containerization or Kubernetes to manage large-scale deployments. Monitor Performance: Track metrics like response time, accuracy, and user feedback to identify areas for improvement. Update Regularly: AI models need retraining and updates to stay relevant as data patterns evolve or user needs change. Transitioning from deployment to continuous improvement ensures your AI software remains effective and valuable. Related Reading List of Generative AI Tools Create Your Own AI Application Generative AI Applications ChatGPT Integration Services Custom ChatGPT Integration Services AI Integration Services Best Generative AI API AI Integration Strategies AI Integration Tools Best AI APIs Benefits of APIs Best Practices for AI Software Development Artificial intelligence can write code. But it doesn’t understand it like a human does. That means relying on AI to help you develop software without checking its work can lead to bugs and security issues. AI isn’t great at thinking about the future. Scalability and adaptability might not be their strong suits. Data Compliance Challenges: A New World of Rules Using AI in software development can bring a new world of data compliance rules. Depending on your industry, regulations like GDPR and HIPAA can come into play. Get ready to deal with issues related to data quality, accessibility, governance, and security. Your data should be highly quality and follow compliance regulations to avoid hefty fines and damaging your reputation. Handle Ethical and Legal Matters: A New Level of Responsibility Suppose you integrate generative AI into your banking, healthcare app, or any product that works with users' personal information (almost every product). You enter the ethical and legal landscape. When implementing AI systems, consider: Privacy Bias Transparency Accountability Slip-ups Happen: Be Prepared to Step In Even the most innovative AI can have a “duh” moment. It might cough up information that's not entirely accurate. That's when we, the human experts, come to the rescue. Attract and Keep Top Talent: The Great AI Worker Shortage Last but not least, finding and retaining top-notch AI professionals is a big challenge. Given the high demand for AI expertise, it can be challenging for businesses to find professionals dealing with AI tech. Related Reading Filestack Alternatives Amazon Lex Alternatives DeepBrain AI Alternatives Clarifai Alternatives Wit.ai Alternatives DeepAI Alternatives Anthropic API vs OpenAI API Anthropic API vs Claude Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a comprehensive managed generative AI tech stack that takes the guesswork of building AI software. Their platform automates workflows for a smooth user experience, reducing the likelihood of tech debt that comes with custom software development. With Lamatic, teams can easily build, test, and deploy AI applications that integrate seamlessly into existing software. The best part? You can start building AI applications for free with Lamatic’s managed generative AI tech stack. Managed GenAI Middleware: Generative AI for Everyone Building AI software that leverages generative AI capabilities doesn’t have to be complicated. Lamatic’s managed middleware handles the heavy lifting to help users get started quickly. The plug-and-play solution allows teams to focus on building applications instead of worrying about the underlying technology and infrastructure. Custom GenAI API (GraphQL): Tailored to Your Needs Lamatic offers a customized GraphQL API that helps to optimize performance for your specific generative AI application. Instead of a generic REST API, the GraphQL option allows your application to request only the data it needs, which can reduce load times, improve performance, and create a better user experience. Low Code Agent Builder: Build Custom AI Agents With the low code agent builder, users can create bespoke AI agents that cater to unique business needs or user demands. The intuitive interface allows users to build custom agents without extensive programming knowledge. Teams can leverage existing templates instead of starting from scratch to accelerate development. Automated GenAI Workflow (CI/CD): Streamline Development Processes Building and implementing a new software application can be arduous, especially if the goal is to integrate generative AI capabilities into an existing product. Lamatic’s automated workflows simplify development processes by streamlining AI applications' continuous integration and delivery (CI/CD). The computerized processes help teams reduce errors, accelerate development, and get applications into production faster so users can benefit from the new technology. GenOps (DevOps for GenAI): Optimize for Success With Lamatic, you won’t just build AI applications. You’ll optimize them for success. GenOps is the next evolution of DevOps, specifically for generative AI applications. The practice focuses on the unique challenges of AI software, including: Model performance Drift Continuous training By implementing GenOps, organizations can ensure their applications remain efficient and effective over time. Lamatic provides integrated tools to help teams monitor, evaluate, and retrain AI models as needed to keep applications running smoothly. Edge Deployment via Cloudflare Workers: Enhance Speed and Performance Lamatic’s platform enables organizations to deploy generative AI applications at the edge via Cloudflare workers. Edge deployment enhances application performance by reducing latency and load times. It also improves the overall user experience by allowing quick, on-site data processing instead of relying on distant cloud servers. Quickly deploying GenAI applications on the edge can have a huge impact on business operations by speeding up processes and improving task automation. Integrated Vector Database (Weaviate): Simplify Data Management Generative AI applications can require hefty datasets to function correctly. Lamatic features a built-in Weaviate vector database to help users quickly manage data. The integrated solution allows for quick, efficient data retrieval to optimize the performance of AI applications. The database is also highly scalable, accommodating growing business operations and evolving AI applications.",
+    "text_sha256": "e7808ea26dfbbd59a0f95ad0779bfc423a9842a995cf17d3c533796ae90ebada",
+    "word_count": 2715
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why is AI Software Worth Investing In?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Why Build AI Software? Here Are the Top Three Reasons",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Build Solutions That Create More Value for Users",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Stay Competitive in the Market",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. Higher Profit Margins",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Promising Statistics About AI Software",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AI Software: Benefits and Use Cases",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How to Build AI Software from Scratch",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "1. Planning and Strategy",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Evaluate Available Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Choose The Right Tech Stack",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Invest in IT Infrastructure",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Build an AI Team",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Key Roles in an AI Development Team",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Business Roles",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Specialists",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "AI Software Engineers",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "2. Development and Implementation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Deploy ML Models into AI Software Development",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "3. Testing and Deployment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "4. Deployment and Maintenance",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Best Practices for AI Software Development",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Data Compliance Challenges: A New World of Rules",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Handle Ethical and Legal Matters: A New Level of Responsibility",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Slip-ups Happen: Be Prepared to Step In",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Attract and Keep Top Talent: The Great AI Worker Shortage",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Managed GenAI Middleware: Generative AI for Everyone",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Custom GenAI API (GraphQL): Tailored to Your Needs",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Low Code Agent Builder: Build Custom AI Agents",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automated GenAI Workflow (CI/CD): Streamline Development Processes",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "GenOps (DevOps for GenAI): Optimize for Success",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Edge Deployment via Cloudflare Workers: Enhance Speed and Performance",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integrated Vector Database (Weaviate): Simplify Data Management",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8ac0a89d-6caa-4cca-a227-841f8be3dbe8/desola-lanre-ologun-IAXBj6u54nU-unsplash.jpg?t=1768532937",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "4f6e6e56fcfaedc9",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fea77a3a-fdb2-4a5b-8c06-581c992c1cff/kaleidico-RDYdOvk8ats-unsplash.jpg?t=1768532937",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "919bdb93b7d3e3a7",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/de2688dc-1253-405d-87ac-4b942f4cd7e5/tim-van-der-kuip-wqtDizNUOrM-unsplash--1-.jpg?t=1768532939",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1b26060f0d0f4e6e",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8c7de41a-5695-4831-a2fd-10cebe6c5955/christina-wocintechchat-com-FVgECvTjlBQ-unsplash.jpg?t=1768532940",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "f373ab2230149c8d",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5d050a6c-0dd8-41f4-ab80-3ffc48bd49d1/image-13.png?t=1768532941",
+      "alt": "",
+      "caption": null,
+      "width": 1730,
+      "height": 1003,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "237171b3dc9c9e9c",
+      "natural_width": 1730,
+      "natural_height": 1003
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-app-development/",
+      "text": "AI app development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.eweek.com/artificial-intelligence/is-ai-worth-the-investment/?ref=blog.lamatic.ai",
+      "text": "If you want to wow the investors or customers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://newsroom.accenture.com/news/2016/artificial-intelligence-poised-to-double-annual-economic-growth-rate-in-12-developed-economies-and-boost-labor-productivity-by-up-to-40-percent-by-2035-according-to-new-research-by-accenture?ref=blog.lamatic.ai",
+      "text": "double the economic growth rate",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/fine-tune-ai-models/",
+      "text": "Fine Tuning AI Models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/artificial-intelligence-in-web-applications/",
+      "text": "Artificial Intelligence in Web Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-api-integration/",
+      "text": "AI API Integration",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-fine-tune-gpt/",
+      "text": "How to Fine Tune GPT",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-ai-in-an-app/",
+      "text": "How to Use AI in an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-chatgpt-into-an-app/",
+      "text": "How to Integrate ChatGPT Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-smart-home-application/",
+      "text": "How to Integrate AI Into Smart Home Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.verywellmind.com/how-to-cope-with-fomo-4174664?ref=blog.lamatic.ai",
+      "text": "FOMO (fear of missing out)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.isltalent.com/insights/the-ai-talent-shortage-a-bottleneck-to-advancements-in-artificial-intelligence?ref=blog.lamatic.ai",
+      "text": "global AI talent shortage",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.datacamp.com/blog/what-is-data-analysis-expert-guide?ref=blog.lamatic.ai",
+      "text": "steps of data analytics",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?ref=blog.lamatic.ai",
+      "text": "MLOps",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/list-of-generative-ai-tools/",
+      "text": "List of Generative AI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/create-your-own-ai-application/",
+      "text": "Create Your Own AI Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-applications/",
+      "text": "Generative AI Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/chatgpt-integration-services/",
+      "text": "ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/custom-chatgpt-integration-services/",
+      "text": "Custom ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-services/",
+      "text": "AI Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-generative-ai-api/",
+      "text": "Best Generative AI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-strategies/",
+      "text": "AI Integration Strategies",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-tools/",
+      "text": "AI Integration Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-ai-apis/",
+      "text": "Best AI APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/benefits-of-apis/",
+      "text": "Benefits of APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://dsvgroup.medium.com/how-will-ai-affect-software-development-examining-its-impact-on-security-55bbd324195e?ref=blog.lamatic.ai",
+      "text": "relying on AI to help you develop software",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://gdpr.eu/what-is-gdpr/?ref=blog.lamatic.ai",
+      "text": "GDPR",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.hhs.gov/hipaa/index.html?ref=blog.lamatic.ai",
+      "text": "HIPAA",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/filestack-alternatives/",
+      "text": "Filestack Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/amazon-lex-alternatives/",
+      "text": "Amazon Lex Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepBrain AI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/clarifai-alternatives/",
+      "text": "Clarifai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/wit-ai-alternatives/",
+      "text": "Wit.ai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepAI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-openai-api",
+      "text": "Anthropic API vs OpenAI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-claude/",
+      "text": "Anthropic API vs Claude",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic’s automated workflows",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 82,
+    "ordered_lists": 0,
+    "unordered_lists": 18,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 37,
+    "paragraphs": 139,
+    "links": 41
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How to Build AI Software for Innovation & Seamless Integration",
+        "href": null
+      }
+    ],
+    "title": "How to Build AI Software for Innovation & Seamless Integration",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Dec 28, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/langchain-vs-langsmith",
+          "slug": "langchain-vs-langsmith",
+          "aria_label": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Feb 8, 2025",
+          "read_time_text": "24 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919",
+            "alt": "Breaking Down Langchain vs Langsmith for Smarter AI App Building"
+          }
+        },
+        {
+          "href": "/p/ai-integration-strategies",
+          "slug": "ai-integration-strategies",
+          "aria_label": "Top 7 AI Integration Strategies for Smarter GenAI Products",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Top 7 AI Integration Strategies for Smarter GenAI Products",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 3, 2025",
+          "read_time_text": "14 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d7b3f478-ed26-44dd-990d-384ed8ad3c4c/christina-wocintechchat-com-RMweULmCYxM-unsplash-1.jpg?t=1768532931",
+            "alt": "Top 7 AI Integration Strategies for Smarter GenAI Products"
+          }
+        },
+        {
+          "href": "/p/deepai-alternatives",
+          "slug": "deepai-alternatives",
+          "aria_label": "15 Best DeepAI Alternatives to Level up Your AI Projects",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "15 Best DeepAI Alternatives to Level up Your AI Projects",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 9, 2025",
+          "read_time_text": "21 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/23865335-4447-4df8-af3b-2c7537eca613/annie-spratt-AkftcHujUmk-unsplash--5-.jpg?t=1768532928",
+            "alt": "15 Best DeepAI Alternatives to Level up Your AI Projects"
+          }
+        }
+      ],
+      "slugs": [
+        "langchain-vs-langsmith",
+        "ai-integration-strategies",
+        "deepai-alternatives"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=ac62b96d-0728-43ed-ba73-35f5f5779e42",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

@@ -1,0 +1,983 @@
+{
+  "path": "/p/pre-seed-announcement",
+  "url": "https://labs.lamatic.ai/p/pre-seed-announcement",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/pre-seed-announcement",
+  "twin": {
+    "path": "/p/pre-seed-announcement/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/pre-seed-announcement/",
+    "error": null
+  },
+  "raw_html_sha256": "8466c125bdb1630dfea161e650cf536d90b1c8f28836883a1fc3af7e7ece552d",
+  "head": {
+    "title": "Lamatic.ai raises pre-seed round to build the future of GenAI development",
+    "meta_description": "Announcing our Pre-Seed Raise | Product & Vision | Early Access",
+    "canonical": "https://labs.lamatic.ai/p/pre-seed-announcement",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/pre-seed-announcement",
+      "og:title": "Lamatic.ai raises pre-seed round to build the future of GenAI development",
+      "og:description": "Announcing our Pre-Seed Raise | Product & Vision | Early Access",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de2a61c5-03d1-441c-b909-e5cc2c774253/Screenshot_2024-03-12_at_11.35.00_AM.png?t=1710275634",
+      "og:image:alt": "Lamatic.ai raises pre-seed round to build the future of GenAI development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/pre-seed-announcement",
+      "twitter:title": "Lamatic.ai raises pre-seed round to build the future of GenAI development",
+      "twitter:description": "Announcing our Pre-Seed Raise | Product & Vision | Early Access",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de2a61c5-03d1-441c-b909-e5cc2c774253/Screenshot_2024-03-12_at_11.35.00_AM.png?t=1710275634",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2024-03-12T20:49:16.906Z",
+      "article:modified_time": "2025-04-15T07:53:21Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de2a61c5-03d1-441c-b909-e5cc2c774253/Screenshot_2024-03-12_at_11.35.00_AM.png?t=1710275634",
+        "dhash": "28d4d460708ea929",
+        "natural_width": 1200,
+        "natural_height": 628
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de2a61c5-03d1-441c-b909-e5cc2c774253/Screenshot_2024-03-12_at_11.35.00_AM.png?t=1710275634",
+        "dhash": "28d4d460708ea929",
+        "natural_width": 1200,
+        "natural_height": 628
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "pre-seed-announcement",
+      "url": "https://labs.lamatic.ai/p/pre-seed-announcement",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/pre-seed-announcement"
+      },
+      "headline": "Lamatic.ai raises pre-seed round to build the future of GenAI development",
+      "description": "Announcing our Pre-Seed Raise | Product & Vision | Early Access",
+      "datePublished": "2024-03-12T20:49:16.906Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de2a61c5-03d1-441c-b909-e5cc2c774253/Screenshot_2024-03-12_at_11.35.00_AM.png?t=1710275634"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-04-15T07:53:21Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/pre-seed-announcement",
+            "name": "Lamatic.ai raises pre-seed round to build the future of GenAI development"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Table of Contents TL;DR Prologue Inspiration Vision and Mission Product Team The Future Join Our Waitlist Or Start Now TL;DR ⛳︎ Our big announcements: Lamatic.ai has raised its Pre-Seed round to build the world’s first fully managed No Code GenAI integration platform. Public-facing beta launching soon ( with Onboarding, VectorDB, 3 integrations and 7 Models ) … join Lamatic.ai's waitlist for early access. Need it sooner? We can accommodate a limited number of pre-release onboardings. Let’s talk. Prologue It’s been a year since we formed our company. Our original mission was to answer one of the world’s most frequently asked questions: “What’s for dinner?” … so families could have an easier time connecting around the dinner table more often. ❝ Our Motivation: At our core, we love building things that improve people’s lives. Our vision was to create something the whole family would have fun using - swiping likes & dislikes to create the perfect dinner “playlist”. Think Tinder meets Spotify. In addition, we wanted to automate the task of creating grocery lists, eliminate the need to go to the grocery store and build a supportive community that shared - recipes, tips, stories and causes. Under the hood, we knew the only practical way to achieve this vision was to power it all with AI. So today, when you open up Dinnerfy, everything you see and experience in the app is curated by an assortment of AI-powered systems and models. Every food image is AI-generated. Every recipe was either created or curated by AI. The dinner feed recommendations and sequencing all use AI. In total, Dinnerfy has 3 different AI subsystems and it uses 3 LLMs from 3 different vendors. We are so grateful to the thousands of people who’ve embraced Dinnerfy and we’re super excited to see this community continue to grow. If you’re interested in becoming a part of it, it’s easy and free to join .👇🏻 Dinnerfy - Put Dinner on Autopilot AI App that automated dinner menus and grocery shopping with few swipes and 3 clicks. dinnerfy.com Inspiration While Dinnerfy is a very simple app, it was surprisingly challenging to build. Collectively, our team has been building AI systems for nearly a decade. But as we sprinted to execute our product vision, it remained frustratingly time-consuming for our experienced Dev team to build the plumbing required to make Dinnerfy deliver the right content quickly and reliably. Checkout Aman’s blog : How we build dinnerfy in 6 months? 🥙 The Story of Dinnerfy : Automating Dinner and grocery ordering. 🛒 buildandscale.amanin.tech/p/built-consumer-ai-app-6-months Much of the work was foundational and would’ve been required regardless of the application we were building on top of it. Things like … Connecting, vectorizing and indexing data sources Connecting and testing different large language models Developing prompt management middleware Developing async request & response middleware Coding the API needed to inject AI results into the app Keeping up with and implementing a steady stream of updates As we worked to make our application easier to maintain and optimize, an idea began to form. ❝ We Wondered … Do other product teams want a managed GenAI platform as much as we do? We decided to find out. Our first call was to a CTO we knew who was running a SaaS business that made extensive use of AI. While the call ran 90 minutes, it was instantly clear that he wanted what we were describing even more than we did! Three weeks of validation netted us 5 paid subscriptions - for a product that didn’t even exist yet. 🤩 In addition to finding customers willing to pay us before we even had a product, we saw a few other promising signs: There was consensus on the problem to be solved People were spending a lot of time & money to solve the issue The platform would clearly be both integral and sticky (suggesting high lifetime value) Investor interest was strong Needless to say, this early validation made our decision to pivot almost an afterthought. Much bigger than whether to pivot was “What should we call it?” and “How should we finance it?” Deciding on the name Lamatic.ai took us 2 days. Assembling a group of smart investors who believed in our vision and getting the money into the bank took 60 🌪️ ❝ Why did you call it “Lamatic.ai”? Lamatic.ai combines “Lama” (pop lingo for LLMs) with “matic” (as in automatic). Not only did we love the idea of combining these two concepts in our name, we also like the way it alludes to the fields of mathematic and mechanics - both of which are fundamental to the performance of GenAI systems. Finally, we include .ai in our name to make clear our area of expertise and the business we’re in. Vision and Mission GenAI is evolving incredibly quickly and there’s nothing to suggest it will slow down any time soon. Its adoption has been faster than other foundational technologies (like blockchain and VR) because of its broader applicability and faster payback. The volume of AI hype right now illustrates just how strongly the world believes that GenAI will deliver game-changing benefits for businesses across the spectrum of industries. However, doing GenAI is not easy and keeping up may be even harder. At least 3 new models and around 400 published research papers are released each month. Each release might offer a critical enhancement to your application. Divert your attention for even a month and your application could fall behind or even break. Ensuring performance, quality, security and ongoing optimization should be at core of any company’s plan to create GenAI products. You need a strategy for keeping these systems current and for continuously optimizing them. Big companies are told to create a dedicated “GenAI Platform Team” with this as its sole responsibility. But for smaller companies this isn’t just impractical, with a managed GenAI platform like Lamatic.ai available, it will also be dumb. While there are other options available that can be used to address these challenges (like Langchain and lamaindex), they are designed to serve those that are already skilled GenAI developers. CTOs that abdicate responsibility for how this infrastructure gets built will find themselves saddled with an array of implementations and a ton of agility-killing technical debt. Speed and agility are enhanced when foundational capabilities are integrated into the operating system. Much like the WordPress and Shopify ecosystems accelerated value delivery in website publishing and ecommerce, Lamatic.ai is doing the same for GenAI. ★ Our North Star : To Support Cutting Edge AI Applications with Elegant Simplicity Abstract away GenAI engineering complexities with a No Code interface Support GenAI applications end-to-end (Build - Deploy - Observe) Eliminate overhead and complexity with a Fully Managed Solution Deliver value with an ecosystem of Models, Apps, Templates and Partners Support and secure proprietary customer assets Product Lamatic.ai is a fully managed end-to-end collaborative GenAI development platform. This means it delivers everything you need - both now and ongoing. Our powerfully simple platform gives you access to the latest AI capabilities by making them easy-to-use product features. ✦ Core Features Model Connectors ”Better than native” access to public models. Easily distribute your own models. Agent Workflow Design custom agents to perform complex tasks - with or without code. Data Connectors Ingest and automate data sync from multiple sources. Integrations Cross-connect your app with others to power limitless use cases. Templates Accelerate adoption and value creation with proven templates. DevTools GraphQL API and SDK for seamless developer experience and app integration. Lamatic.ai allows teams to add GenAI to products without changing the Product Roadmap. Launch features or entire apps in 5-10 days (instead of 3-4 months) while also eliminating development and ongoing maintenance costs. Its UI-based approach means configurations can be changed easily by business users - enabling much faster iteration and driving greater adoption. Lamatic.ai not only makes it easier and faster to build GenAI apps, it also ensures reliable world-class performance. Team Our team combines seasoned and complementary founders with young blooded engineers. Charles Whiteman, the business brains has scaled Divers Direct to the world’s largest SCUBA retailer and helped guide MotionPoint to a 70M exit. Aman Sharma, the tech half, has built and scaled 3 tech startups and an assortment of AI products used by millions. Our first two engineers, Naman and Vansh joined the team as interns on the Dinnerfy build and were key contributors to Lamatic.ai’s foundation. Arun and Maruthi joined later to turbo charge our nimble team that’s laser-focused on delivering Lamatic.ai’s product vision fast. Shameless Plug - if you’re interested in joining our rockstar team, Apply Here. The Future As we commit to bringing you the world’s best GenAI integration platform, we know we’re going to need your help - to encourage us, to guide us, and to help us share the Lamatic.ai story with the world. Soon we’ll launch our redesigned website and we can’t wait for you to see it. In the meantime, here’s a sneak peak. We’d love to hear your feedback! Sneak Peak of product and landing page. Soon after our new website, we’ll release the first public-facing version of Lamatic.ai. While it’ll be a major step toward the No Code interface we envision, there will be plenty left to do. Your feedback will be key in helping us sequence this work. ✦ Coming Soon! The features we’re most excited about in our upcoming release: End to End onboarding GraphQL API Managed VectorDB Integration with Google Drive, Slack, Whatsapp Availability to 7 Models ( 5 Text + 2 Images ) Join Our Waitlist Join Waitlist - If you like where we’re headed and would like regular updates as this journey unfolds, please join our waitlist. 👇🏻 Lamatic.ai Get AI ready within weeks. lamatic.ai Or Start Now Start Now - Do you have a current project and an urgent need to power your custom application with GenAI now? We can accommodate a limited number of pre-release onboardings. Let’s talk.",
+    "text_sha256": "48f88f474953b71228ac6678d3bd776ce43de23fc36e4036f9da2bfcbcc54b81",
+    "word_count": 1662
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Table of Contents",
+      "id": null
+    },
+    {
+      "level": 1,
+      "text": "TL;DR",
+      "id": "tldr"
+    },
+    {
+      "level": 1,
+      "text": "Prologue",
+      "id": "prologue"
+    },
+    {
+      "level": 1,
+      "text": "Inspiration",
+      "id": "inspiration"
+    },
+    {
+      "level": 1,
+      "text": "Vision and Mission",
+      "id": "vision-and-mission"
+    },
+    {
+      "level": 1,
+      "text": "Product",
+      "id": "product"
+    },
+    {
+      "level": 1,
+      "text": "Team",
+      "id": "team"
+    },
+    {
+      "level": 1,
+      "text": "The Future",
+      "id": "the-future"
+    },
+    {
+      "level": 1,
+      "text": "Join Our Waitlist",
+      "id": "join-our-waitlist"
+    },
+    {
+      "level": 1,
+      "text": "Or Start Now",
+      "id": "or-start-now"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/de2a61c5-03d1-441c-b909-e5cc2c774253/Screenshot_2024-03-12_at_11.35.00_AM.png?t=1710275634",
+      "alt": "Lamatic.ai raises pre-seed round to build the future of GenAI development",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "68d4d460708ea929",
+      "natural_width": 1292,
+      "natural_height": 677
+    },
+    {
+      "region": "main",
+      "src": "https://uploads-ssl.webflow.com/65573f6af6e5e7488775bdae/659cfb1f0f5c97b8b7268dc7_23.jpg",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://dinnerfy.com/",
+      "dhash": "686868babab2b292",
+      "natural_width": 1270,
+      "natural_height": 760
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b76118d5-5f03-4f6c-bd2c-0e2d20342f71/image.png?t=1710274853",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": null,
+      "link": null,
+      "dhash": "824898184ac82c23",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2453aae1-2354-4be2-b091-3958c934352e/image.png?t=1710274888",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "000196b692922401",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c82e6947-106d-4f26-b57e-3817f3e80344/image.png?t=1710274927",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 654,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "e0d0c694f0f0f8c8",
+      "natural_width": 1292,
+      "natural_height": 654
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6b17016c-51c1-4b07-93e6-25aac4329a18/image.png?t=1710275191",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 730,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2018a3a3e664651b",
+      "natural_width": 1292,
+      "natural_height": 730
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/13d91d5f-dad1-4335-84e4-20e026a9fe5b/image.png?t=1710275251",
+      "alt": "",
+      "caption": null,
+      "width": 1258,
+      "height": 1044,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2818149898081838",
+      "natural_width": 1258,
+      "natural_height": 1044
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5b470fdc-24a2-493e-a151-b15c30f6e83e/image.png?t=1710275323",
+      "alt": "",
+      "caption": "Sneak Peak of product and landing page.",
+      "width": 1292,
+      "height": 723,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "a2a26971f096a829",
+      "natural_width": 1292,
+      "natural_height": 723
+    },
+    {
+      "region": "main",
+      "src": "https://site.lamatic.ai/assets/images/card.jpg?v=a154f4d6",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/",
+      "dhash": null,
+      "natural_width": null,
+      "natural_height": null,
+      "hash_error": "HTTP 404"
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/announcements",
+      "text": "Announcements",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#tldr",
+      "text": "TL;DR",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#prologue",
+      "text": "Prologue",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#inspiration",
+      "text": "Inspiration",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#vision-and-mission",
+      "text": "Vision and Mission",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#product",
+      "text": "Product",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#team",
+      "text": "Team",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#the-future",
+      "text": "The Future",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#join-our-waitlist",
+      "text": "Join Our Waitlist",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#or-start-now",
+      "text": "Or Start Now",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai's",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Let’s talk",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://dinnerfy.com/",
+      "text": "Dinnerfy",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://dinnerfy.com/",
+      "text": "Dinnerfy - Put Dinner on AutopilotAI App that automated dinner menus and grocery shopping with few swipes and 3 clicks.dinnerfy.com",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://buildandscale.amanin.tech/p/built-consumer-ai-app-6-months",
+      "text": "Checkout Aman’s blog : How we build dinnerfy in 6 months?🥙 The Story of Dinnerfy : Automating Dinner and grocery ordering. 🛒buildandscale.amanin.tech/p/built-consumer-ai-app-6-months",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://amanin.tech/talent-network",
+      "text": "Apply Here",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/",
+      "text": "Lamatic.aiGet AI ready within weeks.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://dinnerfy.typeform.com/to/iNZRe2f4",
+      "text": "Let’s talk",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 8,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 38,
+    "ordered_lists": 5,
+    "unordered_lists": 11,
+    "blockquotes": 0,
+    "pull_quotes": 3,
+    "quotes_total": 3,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 10,
+    "paragraphs": 85,
+    "links": 30
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Lamatic.ai raises pre-seed round to build the future of GenAI development",
+        "href": null
+      }
+    ],
+    "title": "Lamatic.ai raises pre-seed round to build the future of GenAI development",
+    "subtitle": "Announcing our Pre-Seed Raise | Product & Vision | Early Access",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Mar 12, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Announcements",
+        "href": "/t/announcements"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/de2a61c5-03d1-441c-b909-e5cc2c774253/Screenshot_2024-03-12_at_11.35.00_AM.png?t=1710275634",
+      "alt": "Lamatic.ai raises pre-seed round to build the future of GenAI development"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/use-case-improved-debugger-and-wait-node",
+          "slug": "use-case-improved-debugger-and-wait-node",
+          "aria_label": "Introducing Use Case, Improved Debugger and wait node",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Introducing Use Case, Improved Debugger and wait node",
+          "subtitle": "Build your use case faster with one-click deployable projects, Build with improved debugger and wait node for flow control",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jul 4, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785",
+            "alt": "Introducing Use Case, Improved Debugger and wait node"
+          }
+        },
+        {
+          "href": "/p/lamatic-agentsnexus-india-2025",
+          "slug": "lamatic-agentsnexus-india-2025",
+          "aria_label": "Lamatic @ AgentsNexus India 2025",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic @ AgentsNexus India 2025",
+          "subtitle": "This September, join a vibrant gathering of developers, researchers, and technology leaders for an immersive experience dedicated to the next wave of AI-powered, autonomous systems.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Sep 12, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5a38f5d9-ff06-4493-9976-6e3a5674f5c4/Screenshot_2025-09-12_at_12.57.04_PM.png?t=1757696236",
+            "alt": "Lamatic @ AgentsNexus India 2025"
+          }
+        },
+        {
+          "href": "/p/soc-2-gdpr-compliance",
+          "slug": "soc-2-gdpr-compliance",
+          "aria_label": "Lamatic is SOC 2 & GDPR Compliance",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic is SOC 2 & GDPR Compliance",
+          "subtitle": "Our Continuing Commitment to Excellence in Security and Trust",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 12, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4ee18ef7-a716-4c9b-b111-806c4aa99ae1/secure_release.png?t=1754952161",
+            "alt": "Lamatic is SOC 2 & GDPR Compliance"
+          }
+        }
+      ],
+      "slugs": [
+        "use-case-improved-debugger-and-wait-node",
+        "lamatic-agentsnexus-india-2025",
+        "soc-2-gdpr-compliance"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=cbf3c034-2e6e-4f8d-b567-220d10886174",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

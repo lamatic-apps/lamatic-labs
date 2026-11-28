@@ -1,0 +1,899 @@
+{
+  "path": "/archive?page=13",
+  "url": "https://labs.lamatic.ai/archive?page=13",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=13",
+  "twin": {
+    "path": "/archive/?page=13",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=13",
+    "error": null
+  },
+  "raw_html_sha256": "39d6137c14e8dedda2437f738acdc7ed7270b637c623b3716e9b5081d55dffa0",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=13",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=13",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=13",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Guides Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions Mar 30, 2025 • 24 min read Launch Week +1 Introducing AI Agent & What’s Coming Next Aman Sharma Mar 28, 2025 • 4 min read Launch Week +1 🚀 Unlock AI Mastery, Learning & Building with Lamatic Aman Sharma Mar 27, 2025 • 2 min read Launch Week +1 Version Control & Secure Scaling with Lamatic 2.0 Aman Sharma Mar 26, 2025 • 2 min read Launch Week +1 Improving Developer Experience and Deployments Aman Sharma Mar 25, 2025 • 4 min read Launch Week +1 Introducing lamatic 2.0 Aman Sharma Mar 24, 2025 • 4 min read How-to Improving Large Language Model (LLM) Responses Mar 15, 2025 • 3 min read Guides What is Gen AI Architecture & How to Build it for Enterprise Success Mar 14, 2025 • 26 min read Launch Week Launch Week #2 Aman Sharma Mar 11, 2025 • 3 min read Load more",
+    "text_sha256": "8a6e412db7e604cf12e3cd012f63874169c4bfcf501b66b76ab9fcdecb6d80ec",
+    "word_count": 173
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing AI Agent & What’s Coming Next",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Version Control & Secure Scaling with Lamatic 2.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Improving Developer Experience and Deployments",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing lamatic 2.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Improving Large Language Model (LLM) Responses",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What is Gen AI Architecture & How to Build it for Enterprise Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Launch Week #2",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/51fbacbe-2f71-4f67-9fb1-d204e131c07e/vitaly-gariev-YuO3d4XS6yw-unsplash.jpg?t=1768532963",
+      "alt": "Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/slm-vs-llm",
+      "dhash": "8f37159d24f26a7f",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/288a4239-7331-4ac8-a090-caa1d17b78e2/Day_5.png?t=1743106464",
+      "alt": "Introducing AI Agent & What’s Coming Next",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/introducing-ai-agent-what-s-coming-next",
+      "dhash": "707064f0b2ca92d0",
+      "natural_width": 1292,
+      "natural_height": 856
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/introducing-ai-agent-what-s-coming-next",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9fa5b0fa-fbeb-4374-a8c0-cc25bd72ab28/Day_4.png?t=1742990774",
+      "alt": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/unlock-ai-mastery-learning-building-with-lamatic",
+      "dhash": "7070e0f0e4c494c8",
+      "natural_width": 1292,
+      "natural_height": 816
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/unlock-ai-mastery-learning-building-with-lamatic",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a141cf94-5e87-4083-b01b-28412ba280c4/Day_3.png?t=1742963580",
+      "alt": "Version Control & Secure Scaling with Lamatic 2.0",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/version-control-secure-scaling",
+      "dhash": "7070e0c09898e829",
+      "natural_width": 1292,
+      "natural_height": 827
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/version-control-secure-scaling",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3257cee2-7d1d-4c7f-bcf1-616e6f59e2a3/Day_22.png?t=1742848275",
+      "alt": "Improving Developer Experience and Deployments",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/improved-developer-experience",
+      "dhash": "707060bc4cc68dcc",
+      "natural_width": 1292,
+      "natural_height": 788
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/improved-developer-experience",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/56cf75e9-7345-40f5-ab75-ee8409361092/Day_1.png?t=1742798103",
+      "alt": "Introducing lamatic 2.0",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/introducing-lamatic-2-0",
+      "dhash": "b0e4e6b881193191",
+      "natural_width": 1080,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/introducing-lamatic-2-0",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+      "alt": "Improving Large Language Model (LLM) Responses",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/improving-large-language-model-llm-responses",
+      "dhash": "170b7747731b870f",
+      "natural_width": 1024,
+      "natural_height": 676
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7d38069f-664d-4381-b617-a954d979b9d7/uk-black-tech-kk64fjfupaa-unsplash.jpg?t=1768532964",
+      "alt": "What is Gen AI Architecture & How to Build it for Enterprise Success",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/gen-ai-architecture",
+      "dhash": "a5a7aa392d152261",
+      "natural_width": 1292,
+      "natural_height": 860
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/96701591-598b-4a90-b819-12fc57855e6e/image__2_.png?t=1741712178",
+      "alt": "Launch Week #2",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/launch-week-2",
+      "dhash": "9991c3cc6ccba234",
+      "natural_width": 719,
+      "natural_height": 415
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/launch-week-2",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/slm-vs-llm",
+      "text": "GuidesComplete SLM vs LLM Guide for Faster, Cost-Effective AI SolutionsMar 30, 2025•24 min read",
+      "aria_label": "Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/introducing-ai-agent-what-s-coming-next",
+      "text": "Launch Week+1Introducing AI Agent & What’s Coming NextAman SharmaMar 28, 2025•4 min read",
+      "aria_label": "Introducing AI Agent & What’s Coming Next",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/unlock-ai-mastery-learning-building-with-lamatic",
+      "text": "Launch Week+1🚀 Unlock AI Mastery, Learning & Building with LamaticAman SharmaMar 27, 2025•2 min read",
+      "aria_label": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/version-control-secure-scaling",
+      "text": "Launch Week+1Version Control & Secure Scaling with Lamatic 2.0Aman SharmaMar 26, 2025•2 min read",
+      "aria_label": "Version Control & Secure Scaling with Lamatic 2.0",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/improved-developer-experience",
+      "text": "Launch Week+1Improving Developer Experience and DeploymentsAman SharmaMar 25, 2025•4 min read",
+      "aria_label": "Improving Developer Experience and Deployments",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/introducing-lamatic-2-0",
+      "text": "Launch Week+1Introducing lamatic 2.0Aman SharmaMar 24, 2025•4 min read",
+      "aria_label": "Introducing lamatic 2.0",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/improving-large-language-model-llm-responses",
+      "text": "How-toImproving Large Language Model (LLM) ResponsesMar 15, 2025•3 min read",
+      "aria_label": "Improving Large Language Model (LLM) Responses",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/gen-ai-architecture",
+      "text": "GuidesWhat is Gen AI Architecture & How to Build it for Enterprise SuccessMar 14, 2025•26 min read",
+      "aria_label": "What is Gen AI Architecture & How to Build it for Enterprise Success",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/launch-week-2",
+      "text": "Launch WeekLaunch Week #2Aman SharmaMar 11, 2025•3 min read",
+      "aria_label": "Launch Week #2",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=14",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 15,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 41,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/slm-vs-llm",
+      "slug": "slm-vs-llm",
+      "aria_label": "Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Mar 30, 2025",
+      "read_time_text": "24 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/51fbacbe-2f71-4f67-9fb1-d204e131c07e/vitaly-gariev-YuO3d4XS6yw-unsplash.jpg?t=1768532963",
+        "alt": "Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions"
+      }
+    },
+    {
+      "href": "/p/introducing-ai-agent-what-s-coming-next",
+      "slug": "introducing-ai-agent-what-s-coming-next",
+      "aria_label": "Introducing AI Agent & What’s Coming Next",
+      "tag": "Launch Week",
+      "tag_more": null,
+      "title": "Introducing AI Agent & What’s Coming Next",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Mar 28, 2025",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/288a4239-7331-4ac8-a090-caa1d17b78e2/Day_5.png?t=1743106464",
+        "alt": "Introducing AI Agent & What’s Coming Next"
+      }
+    },
+    {
+      "href": "/p/unlock-ai-mastery-learning-building-with-lamatic",
+      "slug": "unlock-ai-mastery-learning-building-with-lamatic",
+      "aria_label": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+      "tag": "Launch Week",
+      "tag_more": null,
+      "title": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Mar 27, 2025",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9fa5b0fa-fbeb-4374-a8c0-cc25bd72ab28/Day_4.png?t=1742990774",
+        "alt": "🚀 Unlock AI Mastery, Learning & Building with Lamatic"
+      }
+    },
+    {
+      "href": "/p/version-control-secure-scaling",
+      "slug": "version-control-secure-scaling",
+      "aria_label": "Version Control & Secure Scaling with Lamatic 2.0",
+      "tag": "Launch Week",
+      "tag_more": null,
+      "title": "Version Control & Secure Scaling with Lamatic 2.0",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Mar 26, 2025",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a141cf94-5e87-4083-b01b-28412ba280c4/Day_3.png?t=1742963580",
+        "alt": "Version Control & Secure Scaling with Lamatic 2.0"
+      }
+    },
+    {
+      "href": "/p/improved-developer-experience",
+      "slug": "improved-developer-experience",
+      "aria_label": "Improving Developer Experience and Deployments",
+      "tag": "Launch Week",
+      "tag_more": null,
+      "title": "Improving Developer Experience and Deployments",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Mar 25, 2025",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3257cee2-7d1d-4c7f-bcf1-616e6f59e2a3/Day_22.png?t=1742848275",
+        "alt": "Improving Developer Experience and Deployments"
+      }
+    },
+    {
+      "href": "/p/introducing-lamatic-2-0",
+      "slug": "introducing-lamatic-2-0",
+      "aria_label": "Introducing lamatic 2.0",
+      "tag": "Launch Week",
+      "tag_more": null,
+      "title": "Introducing lamatic 2.0",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Mar 24, 2025",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/56cf75e9-7345-40f5-ab75-ee8409361092/Day_1.png?t=1742798103",
+        "alt": "Introducing lamatic 2.0"
+      }
+    },
+    {
+      "href": "/p/improving-large-language-model-llm-responses",
+      "slug": "improving-large-language-model-llm-responses",
+      "aria_label": "Improving Large Language Model (LLM) Responses",
+      "tag": "How-to",
+      "tag_more": null,
+      "title": "Improving Large Language Model (LLM) Responses",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Mar 15, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+        "alt": "Improving Large Language Model (LLM) Responses"
+      }
+    },
+    {
+      "href": "/p/gen-ai-architecture",
+      "slug": "gen-ai-architecture",
+      "aria_label": "What is Gen AI Architecture & How to Build it for Enterprise Success",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "What is Gen AI Architecture & How to Build it for Enterprise Success",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Mar 14, 2025",
+      "read_time_text": "26 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7d38069f-664d-4381-b617-a954d979b9d7/uk-black-tech-kk64fjfupaa-unsplash.jpg?t=1768532964",
+        "alt": "What is Gen AI Architecture & How to Build it for Enterprise Success"
+      }
+    },
+    {
+      "href": "/p/launch-week-2",
+      "slug": "launch-week-2",
+      "aria_label": "Launch Week #2",
+      "tag": "Launch Week",
+      "tag_more": null,
+      "title": "Launch Week #2",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Mar 11, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/96701591-598b-4a90-b819-12fc57855e6e/image__2_.png?t=1741712178",
+        "alt": "Launch Week #2"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Complete SLM vs LLM Guide for Faster, Cost-Effective AI Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing AI Agent & What’s Coming Next",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Version Control & Secure Scaling with Lamatic 2.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Improving Developer Experience and Deployments",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing lamatic 2.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Improving Large Language Model (LLM) Responses",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What is Gen AI Architecture & How to Build it for Enterprise Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Launch Week #2",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

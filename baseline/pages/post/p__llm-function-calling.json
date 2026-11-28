@@ -1,0 +1,1071 @@
+{
+  "path": "/p/llm-function-calling",
+  "url": "https://labs.lamatic.ai/p/llm-function-calling",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/llm-function-calling",
+  "twin": {
+    "path": "/p/llm-function-calling/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/llm-function-calling/",
+    "error": null
+  },
+  "raw_html_sha256": "d92b859340acbb15587f52ae1759542dc44f0a493c6068137a9583df4819ed6d",
+  "head": {
+    "title": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/llm-function-calling",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/llm-function-calling",
+      "og:title": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3ea87535-c2de-4d31-a530-f6b45f5814df/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951",
+      "og:image:alt": "What Is LLM Function Calling? A Guide to Models & Best Practices"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/llm-function-calling",
+      "twitter:title": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3ea87535-c2de-4d31-a530-f6b45f5814df/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-11-26T00:51:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:15Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3ea87535-c2de-4d31-a530-f6b45f5814df/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951",
+        "dhash": "22484d1d898184e4",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3ea87535-c2de-4d31-a530-f6b45f5814df/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951",
+        "dhash": "22484d1d898184e4",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "llm-function-calling",
+      "url": "https://labs.lamatic.ai/p/llm-function-calling",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/llm-function-calling"
+      },
+      "headline": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-11-26T00:51:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3ea87535-c2de-4d31-a530-f6b45f5814df/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:15Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/llm-function-calling",
+            "name": "What Is LLM Function Calling? A Guide to Models & Best Practices"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Have you ever noticed how using large language models feels like a chat with a good friend? They understand you, recall details from previous interactions, and even make your life easier by performing tasks for you. However, that intimate conversation can quickly turn chaotic in more complex scenarios, especially when multiple goals are at play. This is where the multimodal LLM function call comes in. LLM function call allows large language models to talk to external functions or applications to streamline operations and keep users on track. This article will explore function calling, its benefits, and how to implement it into your applications. Suppose you want to integrate LLM function calling into your product to enable seamless automation, enhance model interactivity, and improve efficiency in your application’s AI-driven features. In that case, Lamatic’s generative AI tech stack can help. Our tools simplify the process of getting LLMs to work for you so you can focus on your business instead of getting bogged down in the technical details. What is LLM Function Calling, and What Problem Does It Solve? LLM function calling, tool usage, or API calls allow large language models to access external functions or tools to improve their performance on complex tasks. Instead of merely generating text, LLMs can now execute actions, control devices, retrieve database information, and perform various functions by leveraging external tools and services. Due to their unique capabilities, LLMs have a fundamental weakness: they can’t do anything. They read a sequence of input tokens (the prompt) and produce a sequence of output tokens (one at a time) known as the completion. There are no side effects—just inputs and outputs. So, something else, such as the application you are building, has to take the LLM’s output and do something useful. Ensuring Reliable Outputs: Using Function Calls to Align LLM Responses with Application Requirements But how can we get an LLM to generate output that reliably conforms to our application’s requirements? Function calls, also known as tool usages, make it easier for your application to do something useful with an LLM’s output. What Problem Does LLM Function Calling Solve? Function calls, also known as tool use or API calls, is a technique that allows LLMs to interface with external systems, APIs, and tools. By providing the LLM with a set of functions or tools, along with their descriptions and usage instructions, the model can intelligently select and invoke the appropriate functions to accomplish a given task. This game-changer capability enables LLMs to break free from their text-based limitations and interact with the real world. Instead of merely generating text, LLMs can now execute actions, control devices, retrieve database information, and perform various tasks by leveraging external tools and services. Evaluating Function-Calling LLMs: Capabilities, Benchmarks, and Practical Applications Only some LLM are capable of utilizing function-calling capabilities. Those LLMs that are exclusively trained or fine-tuned possess the ability to determine whether the prompt demands function calling. The Berkeley Function-Calling Leaderboard provides insight into how LLMs perform across various programming languages and API scenarios, showing the versatility and robustness of function-calling models in handling multiple, parallel, and complex function executions​. This versatility is crucial for developing AI agents that can operate across different software ecosystems and handle tasks that require simultaneous actions. How Does LLM Function Calling Work? Applications typically invoke the LLM with function-calling capabilities twice: Once to map the prompt into the target function name and its input arguments Again to send the output of the invoked function to generate the final response. The workflow below shows how the application, function, and LLM exchange messages to complete the cycle. The user sends a prompt that may demand access to the function. For example, “What’s the current weather in New Delhi?” The application sends the prompt along with all the available functions. In our example, this may be the prompt and input schema of the function get_current_weather(city). The LLM determines whether the prompt requires function calling. If yes, it looks up the provided list of functions and their respective schemas and responds with a JSON dictionary populated with the set of functions and their input arguments. The application parses the LLM response. If it contains the functions, it invokes them sequentially or in parallel. The output from each function is then included in the final prompt and sent to the LLM. Since the model now has access to the data, it responds with an answer based on the factual data provided by the functions. Function Calling Misnomers and Misconceptions The name ‘function call’ is somewhat misleading because it sounds like the LLM will actually do something on your behalf (and thereby cause side effects). But it doesn’t. When the LLM decides to ‘call’ a function, it will generate output that represents a request to call that function. It’s still the responsibility of your application to handle that request and do something with it, but now you can trust the shape of the payload. Conceptual Function Definitions: Enhancing LLM Flexibility and Application Alignment For this reason, an LLM function doesn’t need to be directly mapped to any true function or method in your application or any real API. Instead, LLM functions can (and probably should) be defined as more conceptual from the perspective of the LLM. What are the Use Cases of Function Calling? The primary use cases of function calling fall into two major categories. 1. Agents Function calling allows you to create intelligent AI agents capable of interacting with external systems and performing complex tasks: Fetch data: AI agents can perform tasks such as: Web searches Fetch data from APIs Browse the Internet to provide real-time information For example, ChatGPT can retrieve the latest news or weather updates by invoking external services. Execute complex workflows: By leveraging function calling, agents can execute complex workflows that involve: Multiple Parallel Sequential tasks For example, all within a single multi-turn interaction, an agent might: Book a flight Update a calendar Send a confirmation email Implement agentic RAG:Function calling allows dynamically generating SQL queries or API calls, which means LLMs can fetch relevant information from databases or knowledge repositories. 2. Data extraction Function calling requires the LLM used to execute the function call in an exact format defined by the function’s signature and description. For example, JSON is often used as the representation for the function call, making function calling an effective tool for extracting structured data from unstructured data. For example, an LLM with function-calling capabilities can process large volumes of medical records, extracting key information such as: Patient names Diagnoses Prescribed medications Treatment plans Converting unstructured data into structured JSON objects allows healthcare providers to easily parse the information for further analysis, reporting, or integration into EHR systems. When to Use Function Calling for LLMs What are some examples of situations where using function calling for LLMs makes sense? When you need to send the output of a LLM call to another function or API. In general, the function calling feature was designed for situations where you need to extract information from a document and pass that information to another function or API call in mind. That means these situations are significant cases for use in function-calling features. Function calls can be used when you need to extract structured data from a freeform text document. For example, if you want to extract a specific name or date from an unstructured text, this is a great case for function calls. You should use function calls when operating in a situation where your outputs must have a consistent format. While it is sometimes possible to get an LLM to return an output in a structured format without using function calling, there are fewer guarantees about the consistency of the output format. When Not to Use Function Calling for LLMs Here are some examples of situations in which you may be better off investigating other techniques for optimizing LLMs. Function Calling for Structured Output When your goal is only to improve predictive performance. The magic of function calling comes from its ability to convert unstructured text to structured data. It is primarily used to ensure that models produce an appropriately formatted output rather than to enhance the accuracy of the information in the production itself. Suppose your main goal is to improve the predictive performance of your model rather than to ensure that the output is formatted correctly. In that case, you may be better off looking into techniques like: Retrieval augmented generation Prompt chaining Basic prompt engineering Avoiding Vendor Lock-In with Function Calling When you want to avoid vendor lock-in. Function calling capabilities are only built into a few models provided by one or two specific vendors. If you want to avoid landing yourself in a situation where you are tightly locked into using one specific vendor, then you may not want to leverage these capabilities. Related Reading LLM Security Risks What is an LLM Agent AI in Retail LLM Deployment How to Run LLM Locally How to Use LLM LLM Model Comparison AI-Powered Personalization How to Train Your Own LLM Open-Source vs. Proprietary Models for Function Calling Function calling is a powerful capability that enhances the utility of LLMs for automation tasks. Proprietary LLMs like GPT-4 have built-in support for function calling, making integration more straightforward. By contrast, using open-source models like Mistral or Llama 3.1 can be more complex and require additional customization. So, why choose open-source models for function calling? Let's take a look. Data Security and Privacy Many enterprises prioritize keeping sensitive data and processes in-house. Open-source LLMs provide greater control over data handling and privacy. This means organizations can feel more comfortable using these models for function calling with sensitive information. Proprietary Integration Many function-calling use cases involve accessing: Proprietary systems Data sources Knowledge bases For example, an LLM agent responsible for automating a business-critical process may need access to sensitive, organization-specific workflows and data. Private deployment with open-source models can keep proprietary information secure and private. Customization Open-source models can be fine-tuned to adapt to specific formats or domain-specific languages, often using proprietary and sensitive training data. This level of customization can prove invaluable for organizations that require tailored solutions to address their unique function-calling tasks. Challenges in Function Calling with Open-Source LLMs While open-source LLMs offer advantages in terms of flexibility and customization, you may find it difficult to implement function calling with these models given the following challenges: Constrained Output One of the primary difficulties is getting open-source LLMs to produce outputs in specific formats for function calls. Structured Outputs Function calling often relies on well-structured data formats like JSON or YAML that match the expected parameters of the function being called. This is essential to making function calling reliable, especially when the LLM is integrated into automated workflows. Open-source LLMs can sometimes deviate from the instructions and produce poorly formatted outputs or contain unnecessary information. Several tools and techniques, such as Outlines, Instructor, and Jsonformer, have been developed to address this challenge. Specialized Formats Specific tasks require LLMs to generate more specialized outputs, such as SQL queries or domain-specific languages. This is often implemented using grammar or regex modes, restricting the LLM’s output to match a predefined format. LLM Capabilities Different open-source LLMs have varied capabilities and limitations regarding supporting multiple types of function calls, such as: Single Parallel Nested (sequential) Building and Scaling Compound AI Systems An LLM application with function calling typically includes multiple components, such as: Model inference Custom business logic User-defined functions External API integrations Related Reading How to Fine Tune LLM How to Build Your Own LLM LLM Prompting What LLM Does Copilot Use LLM Evaluation Metrics LLM Use Cases LLM Sentiment Analysis LLM Evaluation Framework LLM Benchmarks Best LLM for Coding Choosing LLMs With Function Calling Support Function calling puts LLMs on steroids. By allowing the models to call external functions, the capabilities of LLMs are automatically enhanced. Selecting the right LLM for your function-calling project is critical for success. LLM Function Calling Basics Function calling lets LLMs interact with custom applications and external data sources to retrieve information and perform computations. This capability significantly enhances the performance of LLMs for many tasks. With function calling, LLMs can go beyond their trained knowledge and reduce hallucinations by accessing real-time data. The more robust an LLM’s function calling capabilities are, the better it will perform for your specific use case. Models with Advanced Function Calling Features Not all LLMs support function calling, and those that do can vary dramatically in performance. OpenAI’s GPT-4 and GPT-3.5 Turbo models are the most well-known commercial LLMs that support function calling. This allows developers to define custom functions that the LLM can call during inference to retrieve external data or perform computations. The LLM outputs a JSON object containing the function name and arguments. The developer’s code can execute this and return the function output to the LLM. Google’s Gemini LLM also supports function calling through the Vertex AI and Google AI Studio. Developers can define functions and descriptions, which the Gemini model can invoke during inference by returning structured JSON data. Anthropic’s Claude 3 family of LLMs has an API that enables function-calling capabilities similar to OpenAI’s models. Exploring Leading LLMs with Function-Calling Capabilities: From Cohere to Open-Source Models Cohere’s Command R and Command R+ LLMs also provide an API for function calling, allowing integration with external tools and data sources. The open-source Mistral 7B LLM has demonstrated function-calling capabilities, allowing developers to define custom functions the model can invoke during inference. NexusRaven is an open-source 13B LLM specifically designed for advanced function calling, surpassing even GPT-4 in some benchmarks for invoking cybersecurity tools and APIs. The Gorilla OpenFunctions model is a 7B LLM fine-tuned on API documentation. It can generate accurate function calls and API requests from natural language prompts. Comparing Advanced Function-Calling Models: FireFunction V1, Hermes 2 Pro, and Orion-14B-Chat-Plugin Fireworks FireFunction V1 is an open-source function calling model based on the Mixtral 8x7B model. It achieves near GPT-4 level quality for real-world use cases of structured information generation and routing decision-making. Hermes 2 Pro is a 7B parameter model that excels at function calling, JSON-structured outputs, and general tasks. It achieves 90% accuracy on function-calling evaluation and 81% on structured JSON output evaluation built with Fireworks.ai. Hermes 2 Pro is fine-tuned on the Mistral 7B and Llama 3 8B models, offering developers a choice. The Orion-14B-Chat-Plugin stands out in function calls due to its specialized design and impressive performance. It’s an excellent choice for those looking to leverage the power of large language models for plugin and function call tasks. Evaluation Criteria: What to Look For Function calling support is essential for creating agentic workflows and retrieval-augmented generation agents. The next step is to evaluate LLM options and choose the one that best fits your use case. Key criteria to consider include: Ease of Use Look for LLMs with function calling features that are easy to use and customize. A straightforward setup and execution process will save your team time and frustration. Customization Every use case is unique. Choose an LLM that lets you create tailored functions to suit your specific needs. This will help improve the overall performance of your function calling LLM. JSON Output Structure Function calling inherently relies on structured outputs to work effectively. Evaluate LLMs based on their ability to generate structured outputs, specifically in JSON format. The better an LLM is at this task, the more seamless your integration will be. Model Performance Consider the base performance of the LLM you choose. Before introducing function calling, read up on benchmarks and testing to assess how well the model performs for your intended use case. Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI Tech Stack. Our solution provides: Managed GenAI Middleware Custom GenAI API (GraphQL) Low Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge deployment via Cloudflare workers Integrated Vector Database (Weaviate) Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on the edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack. Related Reading LLM Quantization LLM Distillation LLM vs SLM Best LLM for Data Analysis Rag vs LLM Foundation Model vs LLM ML vs LLM LLM vs Generative AI LLM vs NLP",
+    "text_sha256": "c2ea003c7ebff2b42f85d70eed6f252bdb5f4112fde57add5af4c78c14b0cbca",
+    "word_count": 2744
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What is LLM Function Calling, and What Problem Does It Solve?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ensuring Reliable Outputs: Using Function Calls to Align LLM Responses with Application Requirements",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What Problem Does LLM Function Calling Solve?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Evaluating Function-Calling LLMs: Capabilities, Benchmarks, and Practical Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "How Does LLM Function Calling Work?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Function Calling Misnomers and Misconceptions",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Conceptual Function Definitions: Enhancing LLM Flexibility and Application Alignment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What are the Use Cases of Function Calling?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Agents",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Data extraction",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When to Use Function Calling for LLMs",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When Not to Use Function Calling for LLMs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Function Calling for Structured Output",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Avoiding Vendor Lock-In with Function Calling",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Open-Source vs. Proprietary Models for Function Calling",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Data Security and Privacy",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Proprietary Integration",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Customization",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Challenges in Function Calling with Open-Source LLMs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Structured Outputs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Specialized Formats",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LLM Capabilities",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Building and Scaling Compound AI Systems",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Choosing LLMs With Function Calling Support",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LLM Function Calling Basics",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Models with Advanced Function Calling Features",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Exploring Leading LLMs with Function-Calling Capabilities: From Cohere to Open-Source Models",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Comparing Advanced Function-Calling Models: FireFunction V1, Hermes 2 Pro, and Orion-14B-Chat-Plugin",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Evaluation Criteria: What to Look For",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Ease of Use",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Customization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "JSON Output Structure",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Model Performance",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ab48aa00-c743-4d40-942c-a6dcc442ebaf/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "22484d1d998184e4",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/123f52b1-ff81-4839-9673-9e88c9eefc7f/growtika-FQ3lFA4Zi58-unsplash--1-.jpg?t=1768532952",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "41606a62f8f9b070",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/22dc564c-3327-4321-acec-291e0aef8be4/mimi-thian-lp1AKIUV3yo-unsplash--2-.jpg?t=1768532953",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1440,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "acc9cdc9999b961e",
+      "natural_width": 1920,
+      "natural_height": 1440
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c2c23eea-9fc4-46b4-8c99-0aa7af4ff44f/christina-wocintechchat-com-HocFQHhGjDE-unsplash--1-.jpg?t=1768532954",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "69686961696868e9",
+      "natural_width": 1920,
+      "natural_height": 1282
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multimodal-llm/",
+      "text": "multimodal LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@danushidk507/function-calling-in-llm-e537b286a4fd?ref=blog.lamatic.ai",
+      "text": "LLM function calling",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.databricks.com/blog/unpacking-function-calling-eval?ref=blog.lamatic.ai#:~:text=Leaderboard%20(NFCL).-,Berkeley%20Function%20Calling%20Leaderboard,model%20built%20for%20function%20calling.",
+      "text": "Berkeley Function-Calling Leaderboard",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.googlecloudcommunity.com/gc/Community-Blogs/Function-calling-A-native-framework-to-connect-Gemini-to/ba-p/713612?ref=blog.lamatic.ai",
+      "text": "Function calling",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-security-risks/",
+      "text": "LLM Security Risks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-an-llm-agent/",
+      "text": "What is an LLM Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-in-retail/",
+      "text": "AI in Retail",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-deployment/",
+      "text": "LLM Deployment",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-run-llm-locally/",
+      "text": "How to Run LLM Locally",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-llm/",
+      "text": "How to Use LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-model-comparison",
+      "text": "LLM Model Comparison",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-powered-personalization",
+      "text": "AI-Powered Personalization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-train-your-own-llm",
+      "text": "How to Train Your Own LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/exploring-function-calling-llms-game-changer-enterprise-data-ziumc/?ref=blog.lamatic.ai",
+      "text": "Many function-calling",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-fine-tune-llm/",
+      "text": "How to Fine Tune LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-your-own-llm/",
+      "text": "How to Build Your Own LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-prompting/",
+      "text": "LLM Prompting",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-llm-does-copilot-use/",
+      "text": "What LLM Does Copilot Use",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-evaluation-metrics/",
+      "text": "LLM Evaluation Metrics",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-use-cases/",
+      "text": "LLM Use Cases",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-sentiment-analysis/",
+      "text": "LLM Sentiment Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-evaluation-framework/",
+      "text": "LLM Evaluation Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-benchmarks/",
+      "text": "LLM Benchmarks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-coding/",
+      "text": "Best LLM for Coding",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://time.com/7094931/cohese-command-r/?ref=blog.lamatic.ai",
+      "text": "Cohere’s Command R and Command R+",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@adnanbarwaniwala7/a-review-of-nexusraven-v2-13-b-d1ee7fe3381b?ref=blog.lamatic.ai",
+      "text": "NexusRaven",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/building-open-llm-app-using-hermes-2-pro-deployed-locally-msv-g6rmc/?ref=blog.lamatic.ai",
+      "text": "Hermes 2 Pro",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://towardsdatascience.com/enforcing-json-outputs-in-commercial-llms-3db590b9b3c8?ref=blog.lamatic.ai",
+      "text": "specifically in JSON format",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-quantization/",
+      "text": "LLM Quantization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-distillation/",
+      "text": "LLM Distillation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-slm/",
+      "text": "LLM vs SLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-data-analysis/",
+      "text": "Best LLM for Data Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rag-vs-llm/",
+      "text": "Rag vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/foundation-model-vs-llm/",
+      "text": "Foundation Model vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ml-vs-llm/",
+      "text": "ML vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-nlp/",
+      "text": "LLM vs NLP",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 72,
+    "ordered_lists": 0,
+    "unordered_lists": 17,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 37,
+    "paragraphs": 123,
+    "links": 40
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+        "href": null
+      }
+    ],
+    "title": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Nov 25, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/how-to-fine-tune-gpt",
+          "slug": "how-to-fine-tune-gpt",
+          "aria_label": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 21, 2024",
+          "read_time_text": "17 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1b499988-1362-4311-9f22-f96dc1e128aa/jud-mackrill-Of_m3hMsoAA-unsplash--2-.jpg?t=1768532943",
+            "alt": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps"
+          }
+        },
+        {
+          "href": "/p/sagemaker-alternatives",
+          "slug": "sagemaker-alternatives",
+          "aria_label": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+          "subtitle": "",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "May 9, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/313c5fb9-f954-47fe-ba9f-42c65c08bc02/fatemeh-rezvani-gXvsOquzSqE-unsplash.jpg?t=1766516334",
+            "alt": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions"
+          }
+        },
+        {
+          "href": "/p/rag-vs-llm",
+          "slug": "rag-vs-llm",
+          "aria_label": "A Practical Rag vs LLM Guide for Modern AI Applications",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "A Practical Rag vs LLM Guide for Modern AI Applications",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 8, 2024",
+          "read_time_text": "27 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ee1ae86-8b46-4560-a815-45a6090efe0f/google-deepmind-Uln4sEaUwGE-unsplash.jpg?t=1768532946",
+            "alt": "A Practical Rag vs LLM Guide for Modern AI Applications"
+          }
+        }
+      ],
+      "slugs": [
+        "how-to-fine-tune-gpt",
+        "sagemaker-alternatives",
+        "rag-vs-llm"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=cb425259-2baf-4de5-9afe-0abbd2d1579b",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

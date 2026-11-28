@@ -1,0 +1,232 @@
+---
+// Site layout for labs.lamatic.ai: lamatic.ai's header, frame and footer around
+// the Labs content. Keeps EmDash's head/body wiring (SEO, staging noindex, plugin
+// contributions) from the template's Base.astro.
+import { getSiteSettingsWithCacheHint } from "emdash";
+import { EmDashBodyEnd, EmDashBodyStart, EmDashHead } from "emdash/ui";
+import { createPublicPageContext } from "emdash/page";
+import { Font } from "astro:assets";
+import Icon from "../components/Icon.astro";
+import SubscribeForm from "../components/SubscribeForm.astro";
+import { FOOTER, HEADER_ACTIONS, HEADER_LOGO, HEADER_NAV, isGroup } from "../config/nav";
+import "../styles/labs.css";
+
+interface Props {
+	title: string;
+	description?: string | null;
+	image?: string | null;
+	canonical?: string | null;
+	robots?: string | null;
+	type?: "website" | "article";
+	publishedTime?: string | null;
+	modifiedTime?: string | null;
+	author?: string | null;
+	keywords?: string | null;
+	content?: { collection: string; id: string; slug?: string | null };
+}
+const { title, description, image, canonical, robots, type = "website", publishedTime, modifiedTime, author, keywords, content } = Astro.props;
+
+const settings = await getSiteSettingsWithCacheHint();
+if (Astro.cache?.enabled) Astro.cache.set(settings.cacheHint);
+const siteName = "Lamatic Labs";
+
+const pageCtx = createPublicPageContext({
+	Astro,
+	kind: content ? "content" : "custom",
+	pageType: type,
+	title,
+	pageTitle: title,
+	description,
+	canonical,
+	image,
+	content,
+	seo: { ogImage: image, robots },
+	articleMeta: { publishedTime, modifiedTime, author },
+	siteName,
+});
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#FAFAFA" />
+		<meta name="color-scheme" content="light" />
+		{keywords && <meta name="keywords" content={keywords} />}
+		<meta property="fb:app_id" content="1932054120322754" />
+		<Font cssVariable="--font-body" preload />
+		<Font cssVariable="--font-mono" />
+		<title>{title}</title>
+		<link rel="icon" href="/brand/favicon.png" type="image/png" />
+		<link rel="apple-touch-icon" href="/brand/favicon.png" />
+		<EmDashHead page={pageCtx} />
+		<link rel="alternate" type="application/rss+xml" title={`${siteName} RSS Feed`} href="/rss.xml" />
+	</head>
+	<body>
+		<EmDashBodyStart page={pageCtx} />
+		<a class="skip-link" href="#main">Skip to content</a>
+
+		<header class="site-header">
+			<div class="frame site-header__inner">
+				<a class="site-header__logo" href={HEADER_LOGO.href}>
+					<img src={HEADER_LOGO.src} alt={HEADER_LOGO.alt} width={HEADER_LOGO.width} height={HEADER_LOGO.height} />
+				</a>
+
+				<nav class="nav" aria-label="Main">
+					<ul class="nav__list">
+						{
+							HEADER_NAV.map((item) =>
+								isGroup(item) ? (
+									<li class="nav__item nav__item--group">
+										<button class="nav__trigger" type="button" aria-expanded="false">
+											{item.label}
+											<Icon name="caret-down" size={12} />
+										</button>
+										<div class="nav__panel">
+											{item.featured && (
+												<ul class:list={["nav__featured", { "nav__featured--grid": item.featured.length > 3 }]}>
+													{item.featured.map((f) => (
+														<li>
+															<a href={f.href} class="nav__card">
+																{f.icon && (
+																	<span class="nav__card-icon">
+																		<Icon name={f.icon} size={18} />
+																	</span>
+																)}
+																<span>
+																	<span class="nav__card-title">{f.label}</span>
+																	{f.description && <span class="nav__card-desc">{f.description}</span>}
+																</span>
+															</a>
+														</li>
+													))}
+												</ul>
+											)}
+											{item.links && (
+												<ul class="nav__links">
+													{item.links.map((l) => (
+														<li>
+															<a href={l.href}>{l.label}</a>
+														</li>
+													))}
+												</ul>
+											)}
+										</div>
+									</li>
+								) : (
+									<li class="nav__item">
+										<a class="nav__trigger" href={item.href}>
+											{item.label}
+										</a>
+									</li>
+								),
+							)
+						}
+					</ul>
+				</nav>
+
+				<div class="site-header__actions">
+					<a class="btn btn--grey" href={HEADER_ACTIONS.login.href}>{HEADER_ACTIONS.login.label}</a>
+					<a class="btn btn--red" href={HEADER_ACTIONS.demo.href}>{HEADER_ACTIONS.demo.label}</a>
+				</div>
+
+				<details class="mobile-nav">
+					<summary aria-label="Menu">
+						<Icon name="list" size={22} class="mobile-nav__open" />
+						<Icon name="x" size={22} class="mobile-nav__close" />
+					</summary>
+					<div class="mobile-nav__panel">
+						{
+							HEADER_NAV.map((item) =>
+								isGroup(item) ? (
+									<details class="mobile-nav__group">
+										<summary>
+											{item.label}
+											<Icon name="caret-down" size={14} />
+										</summary>
+										<ul>
+											{[...(item.featured ?? []), ...(item.links ?? [])].map((l) => (
+												<li>
+													<a href={l.href}>
+														{l.icon && <Icon name={l.icon} size={16} />}
+														{l.label}
+													</a>
+												</li>
+											))}
+										</ul>
+									</details>
+								) : (
+									<a class="mobile-nav__link" href={item.href}>
+										{item.label}
+									</a>
+								),
+							)
+						}
+						<div class="mobile-nav__actions">
+							<a class="btn btn--grey" href={HEADER_ACTIONS.login.href}>{HEADER_ACTIONS.login.label}</a>
+							<a class="btn btn--red" href={HEADER_ACTIONS.demo.href}>{HEADER_ACTIONS.demo.label}</a>
+						</div>
+					</div>
+				</details>
+			</div>
+		</header>
+
+		<main id="main" class="site-main">
+			<slot />
+		</main>
+
+		<footer class="site-footer band">
+			<div class="frame site-footer__inner">
+				<div class="site-footer__brand">
+					<a href={FOOTER.logo.href} class="site-footer__logo">
+						<img src={FOOTER.logo.src} alt={FOOTER.logo.alt} width={FOOTER.logo.width} height={FOOTER.logo.height} loading="lazy" />
+					</a>
+					<p class="site-footer__tagline">{FOOTER.tagline}</p>
+					<ul class="site-footer__social">
+						{
+							FOOTER.social.map((s) => (
+								<li>
+									<a href={s.href} aria-label={s.label}>
+										<Icon name={s.icon} size={18} />
+									</a>
+								</li>
+							))
+						}
+					</ul>
+				</div>
+				<div class="site-footer__subscribe">
+					<p class="eyebrow">Newsletter</p>
+					<p class="site-footer__cta">Get new Labs posts in your inbox.</p>
+					<SubscribeForm id="footer-subscribe" source="footer" />
+				</div>
+			</div>
+			<div class="frame site-footer__bar">
+				<span>© {year} {FOOTER.copyrightHolder}</span>
+			</div>
+		</footer>
+
+		<script>
+			// Desktop dropdowns: click toggles, Escape and outside clicks close. Hover is CSS.
+			const triggers = document.querySelectorAll<HTMLButtonElement>(".nav__item--group > .nav__trigger");
+			const closeAll = (except?: Element) =>
+				triggers.forEach((t) => {
+					if (t !== except) t.setAttribute("aria-expanded", "false");
+				});
+			triggers.forEach((t) =>
+				t.addEventListener("click", (e) => {
+					e.stopPropagation();
+					const open = t.getAttribute("aria-expanded") === "true";
+					closeAll(t);
+					t.setAttribute("aria-expanded", String(!open));
+				}),
+			);
+			document.addEventListener("click", () => closeAll());
+			document.addEventListener("keydown", (e) => {
+				if (e.key === "Escape") closeAll();
+			});
+		</script>
+		<EmDashBodyEnd page={pageCtx} />
+	</body>
+</html>

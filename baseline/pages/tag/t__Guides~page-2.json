@@ -1,0 +1,1148 @@
+{
+  "path": "/t/Guides?page=2",
+  "url": "https://labs.lamatic.ai/t/Guides?page=2",
+  "kind": "tag",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/t/guides?page=2",
+  "twin": {
+    "path": "/t/Guides/?page=2",
+    "status": 200,
+    "redirects": [
+      {
+        "from": "/t/Guides/?page=2",
+        "status": 301,
+        "to": "https://labs.lamatic.ai/t/guides?page=2"
+      }
+    ],
+    "final_url": "https://labs.lamatic.ai/t/guides?page=2",
+    "error": null
+  },
+  "raw_html_sha256": "367335c3ed04151dd8b7bec3167c4caeb65c9187cad61151b145e529d135108d",
+  "head": {
+    "title": "Guides | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/t/guides",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/t/guides",
+      "og:title": "Guides | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/t/guides",
+      "twitter:title": "Guides | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://labs.lamatic.ai/t/guides"
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Guides Guides Aug 17, 2026 • 6 min read Lamatic.AI: The Operating System for AI Agents Running an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it. Lamatic Labs, +1 Compare +1 Apr 27, 2026 • 19 min read n8n alternatives in 2026: Features, security, scaling & pricing. The best n8n alternatives for developers in 2026. Compare features, security, scaling & pricing across Lamatic, Pipedream, Temporal, ZenML and Airflow. Compare +1 Apr 21, 2026 • 18 min read Best n8n alternatives 2026: Beyond Zapier, Make.com The best n8n alternatives for non-technical teams in 2026. No self-hosting, no code required. Compare Make, Zapier, Gumloop, Lamatic and more. Guides Apr 9, 2026 • 23 min read Banking automation: AI agent workflow for asset servicing Asset servicing, as a discipline, is not broken. The logic is sound. The rules are well understood. But the execution across live, interconnected systems is where banks quietly accumulate operational cost. Research +1 Mar 19, 2026 • 19 min read Building AI Agents with Memory: Why LLMs Need External Storage LLMs forget by design. Here's how external memory make AI agents more personalized, consistent, and useful over time. Arun Addagatla Guides +1 Feb 4, 2026 • 6 min read Building Privacy-Safe & Compliant AI Agents with Lamatic Discover how Lamatic enables privacy-safe, compliant AI agents in sensitive domains like healthcare, with a modular approach to responsible AI development. Tanushree Ahir Guides +1 Feb 3, 2026 • 15 min read Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study Discover how AI agents transform raw data into actionable insights, using a trading advisor case study to explore reasoning, real-time analysis, and intelligent decision-making. Happiness Omale Research +1 Feb 2, 2026 • 9 min read Test-Driven Agent Development: Why Testing AI Workflows Matters Explore the critical importance of testing AI agent workflows, uncovering unique challenges and strategies for reliable, robust AI deployment beyond traditional software testing. Swastik Raj Vansh Singh Guides Feb 2, 2026 • 20 min read 10 Key Generative AI Challenges to Address for Responsible Use Explore 10 critical generative AI challenges and learn how to build responsible, ethical AI solutions that protect user trust, mitigate risks, and drive innovation. Guides Feb 2, 2026 • 21 min read 20 Generative AI Development Services for a Robust Tech Stack Discover 20 top generative AI development services to enhance your tech stack, drive innovation, and stay competitive in the rapidly evolving AI landscape. Guides Jan 21, 2026 • 8 min read Prompts to Agents : Empowering LLMs with Function Calling Explore how function calling empowers LLMs to interact with external systems, APIs, and actions through structured JSON, transforming AI capabilities beyond text generation. Naitik Kapadia Research +1 Jan 15, 2026 • 11 min read Why real AI systems need more than clever prompts? A complete guide to building reliable contextual Agentic Systems Arun Addagatla Guides Jan 13, 2026 • 6 min read 🤖 Understanding LLM Parameters: The Secret to Better LLM Results How to get more useful answers from ChatGPT or AI tools by tweaking a few key settings. Naitik Kapadia Guides Dec 30, 2025 • 4 min read Best Practices for Implementing RAG with Lamatic Guides Nov 6, 2025 • 16 min read You're Building Two Products (And Only Shipping One) When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms How-to +1 Oct 31, 2025 • 5 min read 4 ways SaaS teams collaborate to make AI feature at scale Explore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals. Ramandeep Singh Guides Jun 4, 2025 • 3 min read By-Step Guide on How to Build AI and AI Systems From Scratch Aman Sharma Guides May 30, 2025 • 3 min read 7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success Aman Sharma Guides May 19, 2025 • 27 min read Top 24 Gemini Alternatives for Superior GenAI App Deployment Guides May 9, 2025 • 3 min read 25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions Aman Sharma Guides May 5, 2025 • 41 min read How To Train a Generative AI Model for Custom Business Applications Guides May 5, 2025 • 32 min read 26 Top AI Cloud Business Management Platform Tools To Boost Productivity Guides May 5, 2025 • 40 min read Top 35 Generative AI Providers & How To Select the Right One Guides May 4, 2025 • 23 min read How To Build a Reliable and Scalable Generative AI Infrastructure Guides May 2, 2025 • 48 min read 39 Best Enterprise Gen AI Platforms for Fast Deployment",
+    "text_sha256": "b3feecd1909222bb69c2ad447bf12cf68c7c2bc87dba7dca50b1f455a84c62be",
+    "word_count": 789
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Guides",
+      "id": "9b3346d3-f669-40f6-9932-c3eff8a67c2e"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic.AI: The Operating System for AI Agents",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Best n8n alternatives 2026: Beyond Zapier, Make.com",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Banking automation: AI agent workflow for asset servicing",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Building AI Agents with Memory: Why LLMs Need External Storage",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Test-Driven Agent Development: Why Testing AI Workflows Matters",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "10 Key Generative AI Challenges to Address for Responsible Use",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "20 Generative AI Development Services for a Robust Tech Stack",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Prompts to Agents : Empowering LLMs with Function Calling",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Why real AI systems need more than clever prompts?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Best Practices for Implementing RAG with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "You're Building Two Products (And Only Shipping One)",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How To Train a Generative AI Model for Custom Business Applications",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 35 Generative AI Providers & How To Select the Right One",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+      "alt": "Lamatic.AI: The Operating System for AI Agents",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/lamatic-ai-the-operating-system-for-ai-agents",
+      "dhash": "a377676723373341",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/lamatic-ai-the-operating-system-for-ai-agents",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/lamatic-ai-the-operating-system-for-ai-agents",
+      "dhash": "026762602dce34b1",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/fe338ea2-e1a1-4114-ae6d-05802e836fc2/n8n_alternatives_2026_blog_header.webp?t=1776797916",
+      "alt": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/n8n-alternatives-in-2026-features-security-scaling-pricing",
+      "dhash": "82c2c27262b29282",
+      "natural_width": 2218,
+      "natural_height": 1156
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/fd7b44bb-01f7-4c75-b5cb-a093e695052f/n8n_alternatives_beyond_zapier_make_blog_header.webp?t=1776797931",
+      "alt": "Best n8n alternatives 2026: Beyond Zapier, Make.com",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/best-n8n-alternatives-2026-beyond-zapier-make",
+      "dhash": "92e2667242a29a82",
+      "natural_width": 2156,
+      "natural_height": 1156
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7aa5d3fe-1acf-4950-8f88-af701a552b5e/Banking_automation-_AI_agent_workflow_for_asset_servicing_banner.webp?t=1775149414",
+      "alt": "Banking automation: AI agent workflow for asset servicing ",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/banking-automation-ai-agent-workflow-for-asset-servicing",
+      "dhash": "f051616373565040",
+      "natural_width": 2752,
+      "natural_height": 1355
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826",
+      "alt": "Building AI Agents with Memory: Why LLMs Need External Storage",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/why-llms-need-memory",
+      "dhash": "00806575335be5e3",
+      "natural_width": 2740,
+      "natural_height": 1329
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/why-llms-need-memory",
+      "dhash": "026762602dce34b1",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+      "alt": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "dhash": "070721414f0b0b07",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/c3ccd3ae-8071-45a2-9bdc-2cb511128d24/IMG_20260202_200954.png",
+      "alt": "Tanushree Ahir",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "dhash": "58b96c6c6cecccdc",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+      "alt": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/building-reasoning-ai-agents-with-live",
+      "dhash": "07034347444b0b03",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/661297cd-60a9-4d35-8acd-c5d4d6edc202/Happiness_Omale_LinkedIn.jpeg",
+      "alt": "Happiness Omale",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/building-reasoning-ai-agents-with-live",
+      "dhash": "1839696d64664e4e",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7d8406fa-2aa7-4dff-94f5-7543bb13ffb3/Gemini_Generated_Image__34_.png?t=1770046898",
+      "alt": "Test-Driven Agent Development: Why Testing AI Workflows Matters",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/test-driven-agent-development",
+      "dhash": "072513537305070b",
+      "natural_width": 1015,
+      "natural_height": 576
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ba186b17-7e53-47c6-ad15-46c4de68cc7a/LinkedIn_Image__2_.png",
+      "alt": "Swastik Raj Vansh Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/test-driven-agent-development",
+      "dhash": "3271697171b2b031",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/795278b0-9a55-4184-a46e-f73fff74dea6/Gemini_Generated_Image__32_.png?t=1770046533",
+      "alt": "10 Key Generative AI Challenges to Address for Responsible Use",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/10-key-generative-ai-challenges-to-address-for-responsible-use",
+      "dhash": "0b05533331490517",
+      "natural_width": 1024,
+      "natural_height": 634
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0bf29fd0-5c05-4954-8ed4-5941112c4e4b/Gemini_Generated_Image__30_.png?t=1770046421",
+      "alt": "20 Generative AI Development Services for a Robust Tech Stack",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/20-generative-ai-development-services-for-a-robust-tech-stack",
+      "dhash": "0f0f25716125051b",
+      "natural_width": 1024,
+      "natural_height": 709
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5a05cd1b-49c7-42f5-b1f3-2e493ba3579c/Gemini_Generated_Image__27_.png?t=1769033580",
+      "alt": "Prompts to Agents : Empowering LLMs with Function Calling",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/prompts-to-agents",
+      "dhash": "090353737353478f",
+      "natural_width": 1019,
+      "natural_height": 581
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+      "alt": "Naitik Kapadia",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/prompts-to-agents",
+      "dhash": "e16b8dc8d8a1ab9b",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601",
+      "alt": "Why real AI systems need more than clever prompts?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/why-real-ai-systems-need-more-than-clever-prompts",
+      "dhash": "0f363b797374840a",
+      "natural_width": 1023,
+      "natural_height": 740
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/why-real-ai-systems-need-more-than-clever-prompts",
+      "dhash": "026762602dce34b1",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+      "alt": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-parameters-for-better-llm-results",
+      "dhash": "062745536767030f",
+      "natural_width": 1024,
+      "natural_height": 669
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+      "alt": "Naitik Kapadia",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/llm-parameters-for-better-llm-results",
+      "dhash": "e16b8dc8d8a1ab9b",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0fea4930-e6b7-472c-b032-14df255cac38/changelog_may_23.png?t=1748240257",
+      "alt": "Best Practices for Implementing RAG with Lamatic",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/best-practices-for-implementing-rag-with-lamatic-c106",
+      "dhash": "6870709898b84808",
+      "natural_width": 1292,
+      "natural_height": 745
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+      "alt": "You're Building Two Products (And Only Shipping One)",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/you-re-building-two-products-and-only-shipping-one",
+      "dhash": "4c754b2571716901",
+      "natural_width": 1200,
+      "natural_height": 636
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2213c22a-7537-4252-899a-255e21b2c40d/Gemini_Generated_Image__33_.png?t=1770046708",
+      "alt": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "dhash": "0e8337737735030f",
+      "natural_width": 1018,
+      "natural_height": 629
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png",
+      "alt": "Ramandeep Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "dhash": "f8fcbcfcf8f8fcf8",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6c172479-60b5-4f4c-87a3-e88d87ee9fbb/mapbox-wmhehhmea1o-unsplash.jpg?t=1766516334",
+      "alt": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-build-ai",
+      "dhash": "101616e2e3e74b71",
+      "natural_width": 1292,
+      "natural_height": 861
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/how-to-build-ai",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c55ace5-3c1b-4464-991d-6d307b4e0319/vagaro-5skdrjf5emw-unsplash__1.jpg?t=1766516334",
+      "alt": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/generative-ai-customer-experience",
+      "dhash": "9f9f569c989ce0e0",
+      "natural_width": 1292,
+      "natural_height": 861
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/generative-ai-customer-experience",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6c28a68d-c443-4deb-867f-6c524248a4ab/yulissa-tagle-FfNBO1SDE78-unsplash.jpg?t=1768532958",
+      "alt": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/gemini-alternatives",
+      "dhash": "373525b0999dc9c3",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/313c5fb9-f954-47fe-ba9f-42c65c08bc02/fatemeh-rezvani-gXvsOquzSqE-unsplash.jpg?t=1766516334",
+      "alt": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/sagemaker-alternatives",
+      "dhash": "47cf991d1cbce307",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/sagemaker-alternatives",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+      "alt": "How To Train a Generative AI Model for Custom Business Applications",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-train-a-generative-ai-model",
+      "dhash": "c3d1d1c1e1c1d086",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bdb6f538-b427-41c5-abbf-5b6978399ffa/dynamic-wang-vNCBkSX3Nbo-unsplash.jpg?t=1768532958",
+      "alt": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/top-ai-cloud-business-management-platform-tools",
+      "dhash": "3f2f0f17070f0d0d",
+      "natural_width": 1920,
+      "natural_height": 960
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/21d02610-61cf-4931-a774-e55449cd8fc7/google-deepmind-kKYDdRoTydk-unsplash--1-.jpg?t=1768532958",
+      "alt": "Top 35 Generative AI Providers & How To Select the Right One",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/generative-ai-providers",
+      "dhash": "0623a03cef27179f",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+      "alt": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/generative-ai-infrastructure",
+      "dhash": "65789d9d1dc39a18",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/100c4001-46d7-447c-990a-f6f697d110c4/google-deepmind-_HnJfS6WhA8-unsplash--1-.jpg?t=1768532882",
+      "alt": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/gen-ai-platforms",
+      "dhash": "8490c0b0cce8b838",
+      "natural_width": 1920,
+      "natural_height": 1080
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/lamatic-ai-the-operating-system-for-ai-agents",
+      "text": "GuidesAug 17, 2026•6 min readLamatic.AI: The Operating System for AI AgentsRunning an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it.Lamatic Labs, +1",
+      "aria_label": "Lamatic.AI: The Operating System for AI Agents",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/n8n-alternatives-in-2026-features-security-scaling-pricing",
+      "text": "Compare+1Apr 27, 2026•19 min readn8n alternatives in 2026: Features, security, scaling & pricing.The best n8n alternatives for developers in 2026. Compare features, security, scaling & pricing across Lamatic, Pipedream, Temporal, ZenML and Airflow.",
+      "aria_label": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/best-n8n-alternatives-2026-beyond-zapier-make",
+      "text": "Compare+1Apr 21, 2026•18 min readBest n8n alternatives 2026: Beyond Zapier, Make.comThe best n8n alternatives for non-technical teams in 2026. No self-hosting, no code required. Compare Make, Zapier, Gumloop, Lamatic and more.",
+      "aria_label": "Best n8n alternatives 2026: Beyond Zapier, Make.com",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/banking-automation-ai-agent-workflow-for-asset-servicing",
+      "text": "GuidesApr 9, 2026•23 min readBanking automation: AI agent workflow for asset servicing Asset servicing, as a discipline, is not broken. The logic is sound. The rules are well understood. But the execution across live, interconnected systems is where banks quietly accumulate operational cost.",
+      "aria_label": "Banking automation: AI agent workflow for asset servicing ",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/why-llms-need-memory",
+      "text": "Research+1Mar 19, 2026•19 min readBuilding AI Agents with Memory: Why LLMs Need External StorageLLMs forget by design. Here's how external memory make AI agents more personalized, consistent, and useful over time.Arun Addagatla",
+      "aria_label": "Building AI Agents with Memory: Why LLMs Need External Storage",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "text": "Guides+1Feb 4, 2026•6 min readBuilding Privacy-Safe & Compliant AI Agents with LamaticDiscover how Lamatic enables privacy-safe, compliant AI agents in sensitive domains like healthcare, with a modular approach to responsible AI development.Tanushree Ahir",
+      "aria_label": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/building-reasoning-ai-agents-with-live",
+      "text": "Guides+1Feb 3, 2026•15 min readBuilding Reasoning AI Agents with Live Data: A Trading Advisor Case StudyDiscover how AI agents transform raw data into actionable insights, using a trading advisor case study to explore reasoning, real-time analysis, and intelligent decision-making.Happiness Omale",
+      "aria_label": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/test-driven-agent-development",
+      "text": "Research+1Feb 2, 2026•9 min readTest-Driven Agent Development: Why Testing AI Workflows MattersExplore the critical importance of testing AI agent workflows, uncovering unique challenges and strategies for reliable, robust AI deployment beyond traditional software testing.Swastik Raj Vansh Singh",
+      "aria_label": "Test-Driven Agent Development: Why Testing AI Workflows Matters",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/10-key-generative-ai-challenges-to-address-for-responsible-use",
+      "text": "GuidesFeb 2, 2026•20 min read10 Key Generative AI Challenges to Address for Responsible UseExplore 10 critical generative AI challenges and learn how to build responsible, ethical AI solutions that protect user trust, mitigate risks, and drive innovation.",
+      "aria_label": "10 Key Generative AI Challenges to Address for Responsible Use",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/20-generative-ai-development-services-for-a-robust-tech-stack",
+      "text": "GuidesFeb 2, 2026•21 min read20 Generative AI Development Services for a Robust Tech StackDiscover 20 top generative AI development services to enhance your tech stack, drive innovation, and stay competitive in the rapidly evolving AI landscape.",
+      "aria_label": "20 Generative AI Development Services for a Robust Tech Stack",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/prompts-to-agents",
+      "text": "GuidesJan 21, 2026•8 min readPrompts to Agents : Empowering LLMs with Function CallingExplore how function calling empowers LLMs to interact with external systems, APIs, and actions through structured JSON, transforming AI capabilities beyond text generation.Naitik Kapadia",
+      "aria_label": "Prompts to Agents : Empowering LLMs with Function Calling",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/why-real-ai-systems-need-more-than-clever-prompts",
+      "text": "Research+1Jan 15, 2026•11 min readWhy real AI systems need more than clever prompts?A complete guide to building reliable contextual Agentic SystemsArun Addagatla",
+      "aria_label": "Why real AI systems need more than clever prompts?",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-parameters-for-better-llm-results",
+      "text": "GuidesJan 13, 2026•6 min read🤖 Understanding LLM Parameters: The Secret to Better LLM ResultsHow to get more useful answers from ChatGPT or AI tools by tweaking a few key settings.Naitik Kapadia",
+      "aria_label": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/best-practices-for-implementing-rag-with-lamatic-c106",
+      "text": "GuidesDec 30, 2025•4 min readBest Practices for Implementing RAG with Lamatic",
+      "aria_label": "Best Practices for Implementing RAG with Lamatic",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/you-re-building-two-products-and-only-shipping-one",
+      "text": "GuidesNov 6, 2025•16 min readYou're Building Two Products (And Only Shipping One)When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms",
+      "aria_label": "You're Building Two Products (And Only Shipping One)",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "text": "How-to+1Oct 31, 2025•5 min read4 ways SaaS teams collaborate to make AI feature at scaleExplore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals.Ramandeep Singh",
+      "aria_label": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-build-ai",
+      "text": "GuidesJun 4, 2025•3 min readBy-Step Guide on How to Build AI and AI Systems From ScratchAman Sharma",
+      "aria_label": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-customer-experience",
+      "text": "GuidesMay 30, 2025•3 min read7-Step Generative AI Customer Experience Strategy & 11 Best Tools for SuccessAman Sharma",
+      "aria_label": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/gemini-alternatives",
+      "text": "GuidesMay 19, 2025•27 min readTop 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "aria_label": "Top 24 Gemini Alternatives for Superior GenAI App Deployment",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/sagemaker-alternatives",
+      "text": "GuidesMay 9, 2025•3 min read25 Best AWS SageMaker Alternatives for Next-Gen GenAI SolutionsAman Sharma",
+      "aria_label": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-train-a-generative-ai-model",
+      "text": "GuidesMay 5, 2025•41 min readHow To Train a Generative AI Model for Custom Business Applications",
+      "aria_label": "How To Train a Generative AI Model for Custom Business Applications",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/top-ai-cloud-business-management-platform-tools",
+      "text": "GuidesMay 5, 2025•32 min read26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "aria_label": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-providers",
+      "text": "GuidesMay 5, 2025•40 min readTop 35 Generative AI Providers & How To Select the Right One",
+      "aria_label": "Top 35 Generative AI Providers & How To Select the Right One",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-infrastructure",
+      "text": "GuidesMay 4, 2025•23 min readHow To Build a Reliable and Scalable Generative AI Infrastructure",
+      "aria_label": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/gen-ai-platforms",
+      "text": "GuidesMay 2, 2025•48 min read39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "aria_label": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 38,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 26,
+    "paragraphs": 134,
+    "links": 25
+  },
+  "rendered": false
+}

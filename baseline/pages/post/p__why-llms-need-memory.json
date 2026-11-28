@@ -1,0 +1,839 @@
+{
+  "path": "/p/why-llms-need-memory",
+  "url": "https://labs.lamatic.ai/p/why-llms-need-memory",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/why-llms-need-memory",
+  "twin": {
+    "path": "/p/why-llms-need-memory/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/why-llms-need-memory/",
+    "error": null
+  },
+  "raw_html_sha256": "179910b87663a73aeffd8cce0897fb2bb77f86721989a62a77aab5be1ec5c08d",
+  "head": {
+    "title": "5 Ways External Memory Transforms LLM-Powered AI Agents",
+    "meta_description": "Discover why LLMs need external memory storage to build personalized AI agents. Learn hybrid approaches combining context, vector databases, and RAG techniques.",
+    "canonical": "https://labs.lamatic.ai/p/why-llms-need-memory",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Arun Addagatla",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/why-llms-need-memory",
+      "og:title": "5 Ways External Memory Transforms LLM-Powered AI Agents",
+      "og:description": "Discover why LLMs need external memory storage to build personalized AI agents. Learn hybrid approaches combining context, vector databases, and RAG techniques.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826",
+      "og:image:alt": "Building AI Agents with Memory: Why LLMs Need External Storage"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/why-llms-need-memory",
+      "twitter:title": "5 Ways External Memory Transforms LLM-Powered AI Agents",
+      "twitter:description": "Discover why LLMs need external memory storage to build personalized AI agents. Learn hybrid approaches combining context, vector databases, and RAG techniques.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@https://www.linkedin.com/in/arun-addagatla/"
+    },
+    "article": {
+      "article:author": "Arun Addagatla",
+      "article:published_time": "2026-03-19T21:00:00.000Z",
+      "article:modified_time": "2026-03-19T22:00:32Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826",
+        "dhash": "40906575735be5e3",
+        "natural_width": 1200,
+        "natural_height": 582
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826",
+        "dhash": "40906575735be5e3",
+        "natural_width": 1200,
+        "natural_height": 582
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "why-llms-need-memory",
+      "url": "https://labs.lamatic.ai/p/why-llms-need-memory",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/why-llms-need-memory"
+      },
+      "headline": "Building AI Agents with Memory: Why LLMs Need External Storage",
+      "description": "LLMs forget by design. Here's how external memory make AI agents more personalized, consistent, and useful over time.",
+      "datePublished": "2026-03-19T21:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Arun Addagatla",
+        "url": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/thumb_Screenshot_2025-12-17_at_4.11.41_AM.png"
+        },
+        "sameAs": [
+          "https://x.com/https://www.linkedin.com/in/arun-addagatla/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-03-19T22:00:32Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/why-llms-need-memory",
+            "name": "Building AI Agents with Memory: Why LLMs Need External Storage"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Large language Models (LLMs) are incredibly capable, but they have one major limitation: they are stateless. Each request is handled in isolation, so unless past interactions are included again in the prompt, the model has no built-in memory beyond its current context window.​ That creates real problems for applications that need continuity or personalisation. Over time, assistants can forget user preferences, earlier decisions, or ongoing tasks, which leads to conversational amnesia, higher token costs, and a weaker overall user experience.​ To solve this, modern LLM applications add an external memory layer around the model. This usually combines short-term conversational context, long-term storage such as vector databases, and retrieval techniques like RAG to bring the most relevant past information back into each new interaction. Research and practical system design both point to a hybrid approach, where episodic memory (short-term) captures detailed events and semantic memory stores higher-level user understanding for stronger personalization.​ Lamatic.ai offers a practical, low-code way to implement this pattern through three core building blocks: Memory Store, Memory Add Node, and Memory Retrieve Node. Together, these components help developers create production-ready, memory-augmented agents without having to build the entire memory infrastructure from scratch. Why Stateless LLMs Struggle with Long-Term Interaction Context Windows and Stateless Design Most LLMs operate within a fixed context window, which means they can only process a limited number of tokens at inference time. Within that window, the model predicts the next token based on patterns learned during pretraining, but it does not retain persistent state across separate requests. From a systems perspective, this makes LLMs stateless functions: every API call is independent, and any form of memory must be explicitly included in the prompt. If part of a conversation or workflow falls outside the context window, or is not sent again in the next request, the model effectively forgets it. This design makes systems easier to scale and deploy, but it does not match how people naturally expect assistants to behave. Users assume that an AI which remembers their name, preferences, and past decisions will continue to remember those details over time. Conversational Amnesia in Real Applications In production chatbots and AI agents, this statelessness often shows up as conversational amnesia. The system may repeatedly ask for the same information, lose track of long-running goals, or fail to reference decisions made days or even weeks earlier. A common workaround is to append the entire chat history to every prompt. But as conversations grow, that approach quickly becomes impractical. Three major problems usually appear: Context overflow: Once the token limit is reached, older messages must be dropped or compressed, which can remove information that is still relevant. Cost and latency: Re-sending large conversation histories increases token usage, slows response times, and raises inference costs. Noise: Long, unfiltered histories often contain irrelevant, redundant, or contradictory details that can confuse the model. ❝ A bigger context window alone is not enough. To support reliable long-term interaction, LLM-based systems need dedicated memory mechanisms. What “Memory” Means in LLM Systems In LLM systems, memory usually means information stored outside the model’s weights so the system can retain useful context without retraining the model. This matters because LLMs are stateless by default, which means they do not naturally remember past interactions unless that information is added back into the system.​ At a high level, memory in these systems usually works across two time horizons:​ Short-term memory holds the recent conversation, working context, and intermediate steps inside the active context window or a bounded buffer.​ Long-term memory stores information across sessions in external systems such as databases or vector stores, so it can be retrieved later when relevant.​ Long-term memory is also not just one thing. In practice, it often includes two complementary forms:​ Episodic memory keeps detailed records of specific interactions, such as chat transcripts, task runs, logs, timestamps, and metadata.​ Semantic memory stores distilled knowledge extracted from those interactions, such as user preferences, recurring goals, stable traits, or inferred skills.​ This split is useful because raw interaction history is often too large, noisy, or inefficient to inject directly into every prompt. Semantic memory gives the system a cleaner and faster way to personalize responses, while episodic memory remains the source of truth when exact recall is needed.​ ❝ In most production-grade systems, the best setup is a hybrid approach. Episodic logs preserve the full record, while semantic summaries and profiles are derived from them for retrieval, prompt conditioning, and personalization at runtime. That combination is what helps turn a stateless LLM into something that feels far more consistent, adaptive, and useful over time.​ Memory architecture in practice A robust LLM memory architecture usually contains more than just a model and a vector database. In production systems, memory works best as a pipeline with clearly separated responsibilities rather than a single retrieval step.​ A common architecture includes the following layers: Ingestion layer: Captures raw inputs such as user messages, tool outputs, decisions, summaries, or structured facts.​ Memory processing layer: Cleans, chunks, tags, summarizes, and classifies information before storage so the system does not retain every raw interaction indiscriminately.​ Storage layer: Persists memory in one or more backends, such as a vector store for semantic retrieval, a document store for raw logs, and a structured database for stable user attributes.​ Retrieval layer: Fetches relevant memory using similarity search, metadata filters, recency rules, and ranking logic.​ Context assembly layer: Combines the retrieved memory with the live user query, system instructions, and short-term conversation context before sending the final prompt to the LLM.​ Write-back layer: Decides what new information is worth storing after the model responds, helping the system continuously improve its future recall.​ This layered design matters because memory quality is rarely determined by embeddings alone. The real gains usually come from deciding what to store, how to represent it, when to retrieve it, and which memories deserve to be promoted into long-term storage.​ Design patterns for long-term memory Industry systems and research prototypes have converged on several recurring design patterns for long-term memory in LLM-powered applications: Conversation buffer or sliding window: Keep only the most recent NN messages in context as short-term memory. This is simple and useful for local coherence, but it does not provide true long-term recall once older messages fall out of the window.​ Raw vector memory store: Store important messages or facts as embeddings in a single index and retrieve them by similarity. This is the most straightforward long-term memory pattern and maps directly onto a classic RAG setup.​ Dual memory: episodic + semantic: Maintain one store for detailed event logs and another for distilled summaries, traits, or user profiles. At retrieval time, the system can pull both stable background knowledge and specific past episodes.​ Profile + episodic log: Keep a compact, always-relevant user profile for fast personalization, while preserving a deeper event history for situations that require detailed recall. This is often more efficient than searching every raw conversation turn.​ OS-style virtual context: Systems such as MemGPT or Letta treat the context window like fast memory and external storage like slower backing memory, with explicit policies for paging information in and out. This pattern is useful when the agent must reason over far more information than can fit into the active prompt at once.​ ❝ These patterns are not mutually exclusive. In practice, strong systems are usually hybrid: a short-term conversational buffer supports immediate coherence, a semantic store supports recall, and a profile layer supports personalization.​ Why naive memory fails A common mistake is to treat memory as “dump everything into a vector database and retrieve top-k”. That approach sounds simple, but it often produces noisy, weak, or misleading recall because not every message deserves to become durable memory.​ Effective memory systems need clear schemas and retrieval policies, such as: Storing different memory types separately, for example preferences, project state, task history, and general knowledge.​ Attaching metadata like timestamps, source, confidence, user ID, session ID, and topic.​ Using ranking strategies that combine semantic similarity with recency and relevance.​ Applying summarization or consolidation so repetitive conversations do not flood the index with near-duplicate entries.​ Defining rules for overwriting, decaying, or deleting stale memories over time.​ ❝ Good memory architecture is less about storing more and more about storing the right things in the right form.​ Common pitfalls Three challenges repeatedly appear when teams move from a demo to a real memory-enabled system: Noisy or irrelevant retrieval: The system may retrieve memories that are semantically close but contextually wrong, which confuses the model and lowers answer quality.​ Staleness and drift: User preferences, project status, and even factual assumptions change over time, so memories need update, replacement, and expiration strategies.​ Privacy and governance: Persistent memory introduces responsibilities around consent, retention limits, deletion workflows, and auditability, especially when user data is sensitive or regulated.​ Addressing these issues requires both technical controls and organizational discipline. On the technical side, teams need filters, decay functions, summarization, ranking, and memory management policies; on the organizational side, they need governance, retention rules, and user-facing controls over what is stored and forgotten. Lamatic’s Memory Model: Three Core Components Lamatic provides a low‑code environment for building LLM workflows using nodes that can be wired together visually. For memory, it offers three primary components that map closely to the architectural concepts above: Memory Store: the persistent, managed memory collection. Memory Add Node: the write path from workflows into the Memory Store. Memory Retrieve Node: the read path that retrieves relevant memories for the current execution. Together, these allow users to build persistent, personalised, and context‑aware agents without standing up separate vector databases or custom retrieval infrastructure. 1. Memory Store: persistent collections for users and sessions The Memory Store in Lamatic is a managed context database built for long-term memory in workflows.​ Key properties include: Persistent memory collections: It stores contextual data tied to unique identifiers such as user IDs and session IDs, helping maintain continuity across interactions.​ Scalability: It is designed to manage memory efficiently across multiple interactions without significant performance degradation.​ Efficient retrieval: It uses optimized indexing to quickly return relevant contextual data when needed.​ To create a Memory Store, a user can go to Context, selects Create New Memory Store, and defines the unique identifier used to associate memories with a user, session, or another entity.​ Memory Add Node: writing memories from workflows The Memory Add Node is Lamatic’s write‑side component for storing information in the Memory Store. It is an Action node that can be inserted anywhere in a workflow to persist context from that point onward. Key capabilities include:​ Persistent storage: Stores contextual information such as user preferences, conversation excerpts, decisions, or derived facts — so it can be reused in future runs. User and session management: Supports both user‑level and session‑specific storage, controlled by fields such as uniqueId (for user identity) and optional sessionId.​ Metadata support: Allows arbitrary metadata (e.g., source, tags, timestamps, categories) to be attached, which can later be used as filters during retrieval.​ A typical configuration flow is:​ Insert a Memory Add Node into the Lamatic workflow graph after an LLM node or any transformation step. Set the Unique Id to a user identifier (often from the trigger input, like {{trigger.userId}}). Select or create the Memory Store / collection where the memory should be written. Configure the embedding model and any generative settings if Lamatic is also summarizing or transforming the memory before storage. Map the Memory Value field to the text or structured data that should be stored (for example, a short LLM‑generated summary of the conversation, or a JSON object with \"name\": \"Alex\", \"likes\": \"Python\"). Optionally set sessionId and metadata for finer‑grained control. Deploy the project so new executions automatically write memories. Since the node is part of the normal workflow graph, users can decide what to store (raw text, structured facts, summaries) and when to store it (e.g., only after certain conditions are met or after human approval). Memory Retrieve Node: reading memories into workflows The Memory Retrieve Node is the read‑side component that fetches stored memories from the Memory Store for use in the current execution. It is also an Action node and is typically placed before an LLM node so that retrieved memories can be injected into the prompt. The Memory Retrieve Node supports several key functions:​ Semantic memory search: Use a natural language Search Query to retrieve the most relevant memories based on vector similarity. Filtering: Apply JSON‑based filters on fields such as uniqueId, sessionId, metadata, timestamp, and even raw memory text to restrict results to a specific user or context.​ Configurable result limits: Control how many memories are returned (for example, the top 3 matches). Dual output formats: Expose both processed memories (clean objects ready to pass into AI nodes) and rawMemories (including full metadata and embeddings) for advanced scenarios.​ A typical setup looks like this: Insert a Memory Retrieve Node early in the workflow. Set the Search Query to something derived from the user’s current message or task, such as \"What are the user's preferences?\" or the message itself. Select the appropriate Memory Store / collection to search. Configure the Embedding Model Name to match the model used for writing memories, ensuring vector dimensions are consistent. Add Filters that pin retrieval to the correct uniqueId and optionally sessionId (e.g., only retrieve memories for the current user). Choose a Limit for the maximum number of memories to return (e.g., 3). Connect the node’s memories output to downstream AI nodes. If retrieval fails or returns no results, check the same uniqueId and collection names are used across Add and Retrieve nodes, and verifying embedding configuration.​ Building a Memory-Augmented Agent in Lamatic With these three components, developers can implement a RAG-style memory architecture in Lamatic without writing backend code. A simple personalized agent can be built with just a few nodes. High-Level Flow A study assistant or preference-aware chatbot can follow this workflow: Trigger Node (Chat Trigger) receives the user’s message and userId. Memory Retrieve Node searches the Memory Store using the current message and returns the top-K relevant memories for that user. LLM Node uses the message and retrieved memories to generate a personalized reply. Memory Add Node stores a new memory, such as a summary of the latest interaction or an updated user preference. Response Node (Chat Response) sends the final answer back to the user. ❝ Example system prompt: You are a helpful assistant. Use the following memories about the user, if relevant, to personalize your answer: {{memoryRetrieve.memories}}. Then answer the user’s question: {{trigger.message}}. Copy the flow configuration below and paste it into the Flow Config section: triggerNode: nodeId: triggerNode_1 nodeType: chatTriggerNode nodeName: Chat Widget values: chat: '' domains: &ref_0 - '*' chatConfig: &ref_1 botName: Lamatic Bot imageUrl: >- https://img.freepik.com/premium-vector/robot-android-super-hero_111928-7.jpg?w=826 position: right policyUrl: https://lamatic.ai/docs/legal/privacy-policy displayMode: popup placeholder: Compose your message suggestions: - What is lamatic? - How do I add data to my chatbot? - Explain this product to me errorMessage: Oops! Something went wrong. Please try again. hideBranding: false primaryColor: '#ef4444' headerBgColor: '#000000' greetingMessage: Hi, I am Lamatic Bot. Ask me anything about Lamatic headerTextColor: '#FFFFFF' showEmojiButton: true suggestionBgColor: '#f1f5f9' userMessageBgColor: '#FEF2F2' agentMessageBgColor: '#f1f5f9' suggestionTextColor: '#334155' userMessageTextColor: '#d12323' agentMessageTextColor: '#334155' modes: {} allConfigs: Config A: chat: '' domains: *ref_0 nodeName: Chat Widget chatConfig: *ref_1 schema: {} nodes: - nodeId: memoryRetrieveNode_750 nodeType: memoryRetrieveNode nodeName: Memory Retrieve values: limit: 10 filters: |- { \"operator\": \"And\", \"operands\": [ { \"path\": [ \"sessionId\" ], \"operator\": \"Equal\", \"valueText\": \"{{triggerNode_1.output.sessionId}}\" } ] } searchQuery: What are the user's preferences? memoryCollection: Docs embeddingModelName: &ref_2 type: embedder/text params: {} model_name: text-embedding-ada-002 credentialId: 9135dfb3-3248-447f-a39e-955b22a7a81c provider_name: openai credential_name: LAMATIC_OPEN_AI modes: {} needs: - triggerNode_1 allConfigs: Config A: id: memoryRetrieveNode_750 limit: 10 filters: |- { \"operator\": \"And\", \"operands\": [ { \"path\": [ \"sessionId\" ], \"operator\": \"Equal\", \"valueText\": \"{{triggerNode_1.output.sessionId}}\" } ] } nodeName: Memory Retrieve searchQuery: What are the user's preferences? memoryCollection: Docs embeddingModelName: *ref_2 schema: memories: object rawMemories: object logic: [] - nodeId: LLMNode_848 nodeType: LLMNode nodeName: Generate Text values: tools: &ref_3 [] prompts: &ref_4 - id: 187c2f4b-c23d-4545-abef-73dc897d6b7b role: system content: >- You are an personal AI assistant for the user. You are given the history of the user so make sure to go through that as it is a continuous chat session - id: 187c2f4b-c23d-4545-abef-73dc897d6b7d role: user content: |- Current Message : {{triggerNode_1.output.chatMessage}} Chat History : {{triggerNode_1.output.chatHistory}} memories: '{{memoryRetrieveNode_750.output.memories}}' messages: '{{triggerNode_1.output.chatHistory}}' attachments: '' credentials: '' generativeModelName: &ref_5 - type: generator/text params: {} configName: configA model_name: gpt-4o-mini credentialId: 9135dfb3-3248-447f-a39e-955b22a7a81c provider_name: openai credential_name: LAMATIC_OPEN_AI modes: {} needs: - memoryRetrieveNode_750 allConfigs: Config A: id: LLMNode_848 tools: *ref_3 prompts: *ref_4 memories: '{{memoryRetrieveNode_750.output.memories}}' messages: '{{triggerNode_1.output.chatHistory}}' nodeName: Generate Text attachments: '' credentials: '' generativeModelName: *ref_5 schema: generatedResponse: string _meta: object tool_calls: object images: array - nodeId: memoryNode_530 nodeType: memoryNode nodeName: Memory Add values: uniqueId: '{{triggerNode_1.output.userId}}' sessionId: '{{triggerNode_1.output.sessionId}}' memoryValue: &ref_6 - role: user content: 'ASSISTANT : {{LLMNode_848.output.generatedResponse}}' - role: user content: 'USER : {{triggerNode_1.output.chatMessage}}' memoryCollection: Docs embeddingModelName: &ref_7 type: embedder/text params: {} model_name: text-embedding-ada-002 credentialId: 9135dfb3-3248-447f-a39e-955b22a7a81c provider_name: openai credential_name: LAMATIC_OPEN_AI generativeModelName: &ref_8 - type: generator/text params: {} configName: configA model_name: gpt-5-nano credentialId: 9135dfb3-3248-447f-a39e-955b22a7a81c provider_name: openai credential_name: LAMATIC_OPEN_AI modes: {} needs: - LLMNode_848 allConfigs: Config A: id: memoryNode_530 nodeName: Memory Add uniqueId: '{{triggerNode_1.output.userId}}' sessionId: '{{triggerNode_1.output.sessionId}}' memoryValue: *ref_6 memoryCollection: Docs embeddingModelName: *ref_7 generativeModelName: *ref_8 schema: memoryActions: object extractedFacts: object logic: [] responseNode: nodeId: responseNode_triggerNode_1 nodeType: chatResponseNode nodeName: Chat Response values: content: '{{LLMNode_848.output.generatedResponse}}' references: '' webhookUrl: '' webhookHeaders: '' needs: - memoryNode_530 modes: {} allConfigs: Config A: id: responseNode_triggerNode_1 content: '{{LLMNode_848.output.generatedResponse}}' nodeName: Chat Response references: '' webhookUrl: '' webhookHeaders: '' schema: {} For a new userId, no memories are retrieved, so the agent behaves like a standard chatbot. As more interactions are stored, the agent can use past context, such as user preferences or prior facts, to deliver more personalized responses. Best Practices for Memory with Lamatic To get the most out of Lamatic’s memory capabilities, follow these best practices: Align identifiers across nodes: Use the same uniqueId and collection names consistently across both Memory Add and Memory Retrieve nodes so that stored data can be retrieved correctly. Use filters aggressively: Narrow retrieval to the relevant user, session, timestamp range, or metadata tags to reduce noise and improve relevance. Store concise, meaningful memory items: Save short summaries, key facts, and user profiles instead of full transcripts. This improves retrieval quality and helps keep token usage under control. Keep retrieval limits small: Start with a low limit, such as 3 memories, and increase it only when necessary. Retrieving too many memories can clutter the prompt and hurt performance. Instrument and debug carefully: During development, inspect both rawMemories and memories to confirm that the right information is being stored and returned. Plan for change: If your schema evolves or embedding models are upgraded, prepare a migration strategy for existing Memory Stores to avoid compatibility issues. Conclusion LLMs are excellent at recognizing local patterns within a limited context window, but they do not possess true long-term memory on their own. To make assistants and agents behave like reliable, enduring collaborators rather than stateless chat interfaces, developers need to add explicit memory systems around the model. In practice, the most effective architectures combine short-term context, long-term external memory, and retrieval techniques such as RAG, often organized into episodic and semantic layers. These approaches improve personalization, continuity, and factual grounding, but they also introduce challenges such as poor retrieval quality, stale information, and data governance. Lamatic.ai addresses this gap by packaging memory into three composable building blocks: Memory Store, Memory Add Node, and Memory Retrieve Node. Integrated directly into its low-code workflow builder, these components help developers, students, and early-career professionals prototype and deploy memory-aware agents faster, allowing them to focus more on experience design and less on infrastructure. As LLM applications continue to mature, platform-level memory abstractions like these are likely to become a standard part of the AI engineering toolkit. Thanks for reading! 🙌 If you’ve made it this far, you’ve probably seen the bigger picture: powerful AI products are not built with prompting alone. They’re built by combining LLMs with the right memory, retrieval, and system design so they can stay grounded, useful, and reliable over time. Build your first workflow. See how much faster you can iterate when the infrastructure is solid.​ Then expand to the workflows that move the needle on revenue, cost, and customer experience. lamatic.ai",
+    "text_sha256": "a9b63d278e22ce62bb8ae49364eaa843e70ca796c5bb47d7ce034bbd290a5a99",
+    "word_count": 3366
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Stateless LLMs Struggle with Long-Term Interaction",
+      "id": "why-stateless-ll-ms-struggle-with-l"
+    },
+    {
+      "level": 3,
+      "text": "What “Memory” Means in LLM Systems",
+      "id": "what-memory-means-in-llm-systems"
+    },
+    {
+      "level": 3,
+      "text": "Memory architecture in practice",
+      "id": "memory-architecture-in-practice"
+    },
+    {
+      "level": 3,
+      "text": "Design patterns for long-term memory",
+      "id": "design-patterns-for-longterm-memory"
+    },
+    {
+      "level": 3,
+      "text": "Why naive memory fails",
+      "id": "why-naive-memory-fails"
+    },
+    {
+      "level": 3,
+      "text": "Common pitfalls",
+      "id": "common-pitfalls"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic’s Memory Model: Three Core Components",
+      "id": "lamatics-memory-model-three-core-co"
+    },
+    {
+      "level": 4,
+      "text": "1. Memory Store: persistent collections for users and sessions",
+      "id": "1-memory-store-persistent-collectio"
+    },
+    {
+      "level": 4,
+      "text": "Memory Add Node: writing memories from workflows",
+      "id": "memory-add-node-writing-memories-fr"
+    },
+    {
+      "level": 4,
+      "text": "Memory Retrieve Node: reading memories into workflows",
+      "id": "memory-retrieve-node-reading-memori"
+    },
+    {
+      "level": 3,
+      "text": "Building a Memory-Augmented Agent in Lamatic",
+      "id": "building-a-memory-augmented-agent-i"
+    },
+    {
+      "level": 4,
+      "text": "High-Level Flow",
+      "id": "high-level-flow"
+    },
+    {
+      "level": 3,
+      "text": "Best Practices for Memory with Lamatic",
+      "id": "best-practices-for-memory-with-lama"
+    },
+    {
+      "level": 3,
+      "text": "Conclusion",
+      "id": "conclusion"
+    },
+    {
+      "level": 4,
+      "text": "Thanks for reading! 🙌",
+      "id": "thanks-for-reading"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "016760602dce35b1",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826",
+      "alt": "Building AI Agents with Memory: Why LLMs Need External Storage",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "00202571331be5f3",
+      "natural_width": 2740,
+      "natural_height": 1329
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c28e1d75-1e61-45af-ad47-9b91e8806d1a/image.png?t=1773937914",
+      "alt": "",
+      "caption": null,
+      "width": 1210,
+      "height": 679,
+      "loading": null,
+      "link": null,
+      "dhash": "307894565b530000",
+      "natural_width": 1210,
+      "natural_height": 679
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/10849d02-1a1c-49f7-b0e4-8dd89b35feec/image.png?t=1773938031",
+      "alt": "",
+      "caption": null,
+      "width": 1206,
+      "height": 673,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1818787467767000",
+      "natural_width": 1206,
+      "natural_height": 673
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1e3e9a35-fc92-4eec-9391-afea34c4dad0/image.png?t=1773937983",
+      "alt": "",
+      "caption": null,
+      "width": 1210,
+      "height": 678,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "6068181852636300",
+      "natural_width": 1210,
+      "natural_height": 678
+    },
+    {
+      "region": "main",
+      "src": "https://cdn-images-1.medium.com/max/1280/1*7SMtSrDttDr34SOxYkUpeQ.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "e4b9f1f1614d0d31",
+      "natural_width": 1280,
+      "natural_height": 859
+    },
+    {
+      "region": "main",
+      "src": "https://cdn-images-1.medium.com/max/1280/1*VZEc4BMOGzGuzaPb2mbgZQ.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "599b9b9e9b9a9b31",
+      "natural_width": 1280,
+      "natural_height": 1122
+    },
+    {
+      "region": "main",
+      "src": "https://cdn-images-1.medium.com/max/1280/1*dmTkpSfRhts3T4Hxb6_adA.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "4933363637353e1d",
+      "natural_width": 1280,
+      "natural_height": 1117
+    },
+    {
+      "region": "main",
+      "src": "https://cdn.prod.website-files.com/68f8ccad7279343c42017bd3/6919f5be7535c4f23585f88a_Frame%202147259045.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/",
+      "dhash": "3030696107395939",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+      "text": "Arun Addagatla",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/research",
+      "text": "Research",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai",
+      "text": "Lamatic’s",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context/memory-store",
+      "text": "Memory Store:",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/data/memory-add-node",
+      "text": "Memory Add Node:",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/data/memory-retrieve-node",
+      "text": "Memory Retrieve Node:",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context/memory-store",
+      "text": "Memory Store",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/data/memory-add-node",
+      "text": "Memory Add Node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/data/memory-retrieve-node",
+      "text": "Memory Retrieve Node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/",
+      "text": "Build your first workflow.See how much faster you can iterate when the infrastructure is solid.​Then expand to the workflows that move the needle on revenue, cost, and customer experience.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 7,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 64,
+    "ordered_lists": 3,
+    "unordered_lists": 12,
+    "blockquotes": 0,
+    "pull_quotes": 5,
+    "quotes_total": 5,
+    "embeds": 0,
+    "code_blocks": 1,
+    "headings": 15,
+    "paragraphs": 121,
+    "links": 10
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Building AI Agents with Memory: Why LLMs Need External Storage",
+        "href": null
+      }
+    ],
+    "title": "Building AI Agents with Memory: Why LLMs Need External Storage",
+    "subtitle": "LLMs forget by design. Here's how external memory make AI agents more personalized, consistent, and useful over time.",
+    "authors": [
+      {
+        "name": "Arun Addagatla",
+        "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+      }
+    ],
+    "date_text": "Mar 19, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Research",
+        "href": "/t/research"
+      },
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/13b54914-e711-4d23-82fb-846f38ea30af/Gemini_Image_33_Building_AI_Agents.png?t=1773937826",
+      "alt": "Building AI Agents with Memory: Why LLMs Need External Storage"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/langgraph-vs-langchain",
+          "slug": "langgraph-vs-langchain",
+          "aria_label": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 31, 2025",
+          "read_time_text": "17 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+            "alt": "Expert Langgraph vs Langchain Guide to Master AI Automation"
+          }
+        },
+        {
+          "href": "/p/best-ai-coding-assistants",
+          "slug": "best-ai-coding-assistants",
+          "aria_label": "25 Best AI Coding Assistant Tools to Supercharge Your Coding Skills",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "25 Best AI Coding Assistant Tools to Supercharge Your Coding Skills",
+          "subtitle": "",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Apr 8, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/ac28bc09-878a-496f-8618-551f272ff973/rahul-mishra-msAJTkXweVk-unsplash.jpg?t=1768002173",
+            "alt": "25 Best AI Coding Assistant Tools to Supercharge Your Coding Skills"
+          }
+        },
+        {
+          "href": "/p/how-to-build-ai",
+          "slug": "how-to-build-ai",
+          "aria_label": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "By-Step Guide on How to Build AI and AI Systems From Scratch",
+          "subtitle": "",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jun 4, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6c172479-60b5-4f4c-87a3-e88d87ee9fbb/mapbox-wmhehhmea1o-unsplash.jpg?t=1766516334",
+            "alt": "By-Step Guide on How to Build AI and AI Systems From Scratch"
+          }
+        }
+      ],
+      "slugs": [
+        "langgraph-vs-langchain",
+        "best-ai-coding-assistants",
+        "how-to-build-ai"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=0e3b56d8-672a-451a-962c-cfc5a5616dc4",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

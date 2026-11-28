@@ -1,0 +1,671 @@
+{
+  "path": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+  "url": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+  "twin": {
+    "path": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems/",
+    "error": null
+  },
+  "raw_html_sha256": "43d68cb8283af84e2dc79c5dacf4c1084ccb733e0718eb2c0aeb5b1e319a3325",
+  "head": {
+    "title": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+    "meta_description": "Stop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows.",
+    "canonical": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Vrijraj Singh",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "og:title": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "og:description": "Stop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+      "og:image:alt": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "twitter:title": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "twitter:description": "Stop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@SVrijraj"
+    },
+    "article": {
+      "article:author": "Vrijraj Singh",
+      "article:published_time": "2026-02-21T20:00:00.000Z",
+      "article:modified_time": "2026-02-21T21:00:35Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+        "dhash": "0707214b4b0b0307",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+        "dhash": "0707214b4b0b0307",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "url": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems"
+      },
+      "headline": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "description": "Stop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows.",
+      "datePublished": "2026-02-21T20:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Vrijraj Singh",
+        "url": "https://labs.lamatic.ai/authors/vrijraj-singh",
+        "description": "Leading DevRel efforts to bridge product, engineering, and the developer community through documentation, SDKs, and integration guides.",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/thumb_Vrijraj_Singh_Profile.jpeg"
+        },
+        "sameAs": [
+          "https://x.com/SVrijraj",
+          "https://www.linkedin.com/in/vrijrajsingh/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-02-21T21:00:35Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+            "name": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Over the last year, AI agents have evolved at breakneck speed. They can reason, call APIs, browse the web, and execute complex tasks. On the surface, it feels like we’ve finally built truly intelligent systems. But under the hood, most of these agents have a secret: They are stateless. Every time a request comes in, the system starts from zero. It processes the prompt, generates a response, and then—poof—it forgets everything. This works fine for a quick weather check, but it’s a disaster for real-world business workflows. Stateless Agents Cannot Power Real Workflows To build AI that actually works for us, we have to understand the difference between these two \"brains.\" Stateless Agents: These treat every interaction like a first date. They don’t remember your preferences, your previous mistakes, or the data they found five minutes ago. They are simple to build but impossible to rely on for long projects. Stateful Agents: These maintain a \"continuous\" thread. They remember previous tool outputs, task progress, and historical decisions. State is what transforms an AI from a reactive chatbot into an operational partner. The Reality: Modern workflows aren't just single prompts. They involve multi-step reasoning, tool-calling chains, and human-in-the-loop reviews. Without memory, agents repeat the same mistakes and lose track of progress. Memory Is Infrastructure-Heavy If memory is so important, why isn't everyone using it? Because adding memory is hard. Usually, to give an agent long-term memory, you have to build a massive backend. You need to manage session IDs, set up vector databases, handle embeddings, and figure out how to \"inject\" that old data back into the AI's prompt without breaking it. Before you know it, you’re not building an AI agent anymore, you’re just building a complicated database. The Solution: Memory as a First-Class Layer To build durable AI, we need three distinct layers working together: Reasoning: The LLM (The \"Brain\") Execution: Tools and APIs (The \"Hands\") Memory: Persistent State (The \"Notebook\") Most platforms ignore the notebook. Lamatic.ai makes it the star of the show. How Lamatic Solves Long-Term Memory with the Memory Node Lamatic doesn't make you build external storage. Instead, it introduces the Memory Node, a plug-and-play component that sits directly inside your visual workflow. Instead of forcing developers to build custom storage layers, Lamatic introduces the Memory Node directly inside its workflow system. Memory is not external infrastructure. It is part of the flow. What the Memory Node Does The Memory Node enables you to: Persist structured or unstructured data Store conversation history Save intermediate reasoning steps Maintain user-level state Retrieve relevant memory before invoking a model All within your visual workflow. No separate database orchestration. No manual state stitching. Refer to the documentation for the Memory Add Node and Memory Retrieve Node. Intelligence isn’t just about how well you think; it’s about how much you remember. Stateless agents answer questions, but stateful agents complete objectives. By embedding memory directly into the workflow, Lamatic makes it possible to build AI that grows smarter with every interaction, without the infrastructure headache.",
+    "text_sha256": "4fe1f4b513b5bb3572ffdafd36b6c58d73dd9e9b54c88baf456d9ae90afcc5ad",
+    "word_count": 503
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Stateless Agents Cannot Power Real Workflows",
+      "id": "stateless-agents-cannot-power-real-"
+    },
+    {
+      "level": 2,
+      "text": "Memory Is Infrastructure-Heavy",
+      "id": "memory-is-infrastructure-heavy"
+    },
+    {
+      "level": 3,
+      "text": "The Solution: Memory as a First-Class Layer",
+      "id": "the-solution-memory-as-a-first-clas"
+    },
+    {
+      "level": 2,
+      "text": "How Lamatic Solves Long-Term Memory with the Memory Node",
+      "id": "how-lamatic-solves-long-term-memory"
+    },
+    {
+      "level": 3,
+      "text": "What the Memory Node Does",
+      "id": "what-the-memory-node-does"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+      "alt": "Vrijraj Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "c7c6d2c8c9e5c8d6",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+      "alt": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "0707210b0b0b0707",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a0f2b4a8-5921-417d-b3e7-d19156d1aaee/image.png?t=1771679924",
+      "alt": "",
+      "caption": null,
+      "width": 1024,
+      "height": 559,
+      "loading": null,
+      "link": null,
+      "dhash": "b68a88cca6cc8ccc",
+      "natural_width": 1024,
+      "natural_height": 559
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1c9a04ad-d073-436b-b9d7-bc310ecd8b58/image.png?t=1771680110",
+      "alt": "",
+      "caption": null,
+      "width": 1024,
+      "height": 559,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0f0f0f131f0f3317",
+      "natural_width": 1024,
+      "natural_height": 559
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bdb09149-53f8-4f9f-bcac-5b11715ce018/image.png?t=1771680312",
+      "alt": "",
+      "caption": null,
+      "width": 3458,
+      "height": 2160,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "e48d8b8d0f0fcf0c",
+      "natural_width": 3458,
+      "natural_height": 2160
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/vrijraj-singh",
+      "text": "Vrijraj Singh",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/data/memory-add-node",
+      "text": "Memory Add Node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://lamatic.ai/docs/nodes/data/memory-retrieve-node",
+      "text": "Memory Retrieve Node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 3,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 10,
+    "ordered_lists": 1,
+    "unordered_lists": 2,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 5,
+    "paragraphs": 28,
+    "links": 3
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+        "href": null
+      }
+    ],
+    "title": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+    "subtitle": "Stop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows.",
+    "authors": [
+      {
+        "name": "Vrijraj Singh",
+        "href": "https://labs.lamatic.ai/authors/vrijraj-singh",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg"
+      }
+    ],
+    "date_text": "Feb 21, 2026",
+    "read_time_text": null,
+    "tags": [],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+      "alt": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/alerts",
+          "slug": "alerts",
+          "aria_label": "Errors don't wait for you to check the logs. Now you don't have to either.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+          "subtitle": "We built error alerts so you're never the last to know something broke.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Jun 25, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+            "alt": "Errors don't wait for you to check the logs. Now you don't have to either."
+          }
+        },
+        {
+          "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+          "slug": "lamatic-cli-and-real-time-cost-in-logs",
+          "aria_label": "Lamatic CLI and real-time cost in logs",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Lamatic CLI and real-time cost in logs",
+          "subtitle": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 22, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+            "alt": "Lamatic CLI and real-time cost in logs"
+          }
+        },
+        {
+          "href": "/p/multiple-mcp-servers-break-node",
+          "slug": "multiple-mcp-servers-break-node",
+          "aria_label": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+          "subtitle": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Himanshu Kaushik",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/41b449ff-12eb-4262-837a-cf9ffc390d78/image.png"
+            }
+          ],
+          "date_text": "Nov 13, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+            "alt": "Connect AI nodes to multiple MCP servers, plus a new Break node"
+          }
+        }
+      ],
+      "slugs": [
+        "alerts",
+        "lamatic-cli-and-real-time-cost-in-logs",
+        "multiple-mcp-servers-break-node"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=98423c0a-8eef-4d86-89a4-e9d41e8309ad",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

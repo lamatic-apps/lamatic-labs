@@ -1,0 +1,1373 @@
+{
+  "path": "/p/generative-ai-applications",
+  "url": "https://labs.lamatic.ai/p/generative-ai-applications",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/generative-ai-applications",
+  "twin": {
+    "path": "/p/generative-ai-applications/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/generative-ai-applications/",
+    "error": null
+  },
+  "raw_html_sha256": "03146f9b042c460aa6a6b40a5b96182d6ea2180e6c00d57500ded2a956446d44",
+  "head": {
+    "title": "Top 6 Design Principles for Effective Generative AI Applications",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/generative-ai-applications",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/generative-ai-applications",
+      "og:title": "Top 6 Design Principles for Effective Generative AI Applications",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/229ffc3b-9f10-490c-9deb-fa40bad9ec3f/sigmund-AIIC6wCqkQc-unsplash.jpg?t=1768532936",
+      "og:image:alt": "Top 6 Design Principles for Effective Generative AI Applications"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/generative-ai-applications",
+      "twitter:title": "Top 6 Design Principles for Effective Generative AI Applications",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/229ffc3b-9f10-490c-9deb-fa40bad9ec3f/sigmund-AIIC6wCqkQc-unsplash.jpg?t=1768532936",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-12-27T09:33:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:01Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/229ffc3b-9f10-490c-9deb-fa40bad9ec3f/sigmund-AIIC6wCqkQc-unsplash.jpg?t=1768532936",
+        "dhash": "980c9f13018106a7",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/229ffc3b-9f10-490c-9deb-fa40bad9ec3f/sigmund-AIIC6wCqkQc-unsplash.jpg?t=1768532936",
+        "dhash": "980c9f13018106a7",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "generative-ai-applications",
+      "url": "https://labs.lamatic.ai/p/generative-ai-applications",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/generative-ai-applications"
+      },
+      "headline": "Top 6 Design Principles for Effective Generative AI Applications",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-12-27T09:33:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/229ffc3b-9f10-490c-9deb-fa40bad9ec3f/sigmund-AIIC6wCqkQc-unsplash.jpg?t=1768532936"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:01Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/generative-ai-applications",
+            "name": "Top 6 Design Principles for Effective Generative AI Applications"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Imagine you’ve created a new product that leverages the latest advancements in artificial intelligence. It looks great, works well, and incorporates generative AI to create unique content. Yet, despite your team's best efforts, users seem confused and dissatisfied. Why? Because instead of enhancing their experience, the generative AI applications you integrated into your product are slow, clunky, and erratic. Suppose you want to avoid a scenario like this one. In that case, it’s crucial to plan to integrate generative AI applications and follow key design principles to enhance efficiency, scalability, and user experience. This article will help you achieve these goals and ensure seamless performance and responsible use and efficient generative AI app development. Lamatic's generative AI tech stack can help you integrate generative AI applications into your product by following key design principles to enhance efficiency, scalability, and user experience while ensuring seamless performance and responsible use. What Can We Expect from Generative AI In 2025? Generative AI tools, like OpenAI’s GPT-4, MidJourney, and DALL-E 3, are already available to millions of people, and access to this technology will only improve. Major companies are investing heavily in making these tools user-friendly for non-technical users. The trend is clear: More businesses will integrate generative AI into everyday workflows so employees with little to no technical knowledge can leverage AI-powered productivity and creativity tools.According to Analytics Insights, by 2025, businesses in the U.S. intend to invest more than $67 million in generative AI implementation, up from the global average of $47 million. This investment will boost creativity using data and AI-based content creation or automation of day-to-day processes. Soon, tools previously only accessible to data scientists and AI researchers will become available to marketing teams, customer support agents, and designers. Generative AI Applications Hyper-Personalize Customer Experiences Generative AI is already personalizing content, ads, and customer interactions. By 2025, personalization will take on new heights. Generative models will help companies create hyper-personal marketing campaigns in which every message, visual, or product recommendation is tailored to each customer based on real-time data. In a BCG survey of CMOs, 67 percent of respondents said they are exploring generative AI for personalization. Today, personalized recommendations are led mainly by Netflix and Spotify, which use AI to recommend content to users. Online shopping, healthcare, education, and entertainment will increasingly benefit from this personalization. Generative AI Applications Are Revolutionizing Creative Industries With generative AI on the horizon, the creative industry is about to be massively disrupted. The global market for generative AI in the creative industries was valued at $1.7 billion in 2022 and is projected to reach $21.6 billion by 2032, growing at a CAGR of 29.6 percent from 2023 to 2032. Realistic content creation tools, such as graphics, video, sound, and even poetry-generating applications, will help artists create better-quality material quickly. Generative AI Applications Are Accelerating Scientific Discovery Aside from the arts, there is evidence that generative AI speeds up the scientific process. For instance, DeepMind's AlphaFold has revolutionized biology by predicting the 3D structures of proteins, aiding in understanding diseases and developing treatments. AI models also replicate chemical reactions, forecast protein folding—essential in drug development—and generate new materials. Generative AI Applications Are Creating New Ethical Guidelines and Regulations With the rise of generative AI comes a demand for ethical guidelines and regulations. Meanwhile, as generative models grow ever more powerful, so does concern over spreading misinformation, using deepfakes, and privacy violations. For example, AI-generated content can look indistinguishable from human-generated content and be misused in the political arena; media perspective takes, and more.Governments and regulations worldwide must enforce stricter rules for implementing AI-generated content. For example, the European Union’s AI Act will more strictly regulate AI development and deployment. Generative AI Applications Are Creating AI-Augmented Workplaces AI will not replace workers but augment their capabilities. Generative AI, specifically, will help developers create emails in fields like: Customer service Legal Finance Develop legal documents Perform data analysis A hybrid workforce combining humans and machines will make us more efficient and free employees to do more strategic work. The nature of many jobs will change—people will have to learn new skills to work with AI. To reap all the potential that comes from AI, employers must invest in upskilling their workforce. Generative AI Applications Can Help Improve Sustainability The influence of generative AI on sustainability hasn’t been overlooked. AI will play a role in making these practices more sustainable in various industries. For instance, AI could minimize energy consumption in data centers renowned for their energy use. AI models can also predict and command the environmental effects of industries like: Agriculture Logistics Manufacturing For example, according to McKinsey & Company, AI-driven predictive analytics could enable farmers to optimize resource use, increasing crop yields and reducing environmental impact. Generative AI Applications Are Revolutionizing Cybersecurity Cyberattacks will only grow more frequent and sophisticated. This means that AI systems will only become more straightforward to implement when detecting potential breaches and anomalies and automating cybersecurity systems to mitigate threats before they cause critical damage. Enhancing Cybersecurity: How AI Automates Threat Detection and Real-Time Response in Hybrid Cloud Environments In IBM’s 2023 AI report, AI was predicted to disrupt the cybersecurity industry’s data protection across the hybrid cloud. The report suggests that AI can help build security through automatic threat identification, malware detection, and real-time response mitigation. AI will enable more detailed risk analysis so cybersecurity systems will generate detailed incident summaries and automatic responses when they detect threats. Related Reading Fine Tuning AI Models Artificial Intelligence in Web Applications How to Integrate AI Into an App AI API Integration How to Fine Tune GPT How to Use AI in an App How to Integrate ChatGPT Into an App How to Integrate AI Into Smart Home Application 6 Key Design Principles for Efficient Generative AI Applications What Makes Generative AI Applications Efficient? Generative AI applications have unique traits that distinguish them from traditional software applications. One of the most critical features of generative AI is its ability to create new content, whether: A piece of music An image A block of text Instead of relying on a pre-defined set of outputs, these applications leverage existing data to produce entirely original responses that vary greatly even when the same prompt is used. What makes a generative AI application truly efficient is how well it does this while delivering a seamless user experience, allowing the application to scale effectively and optimizing resource use. Implementing Responsible Design in Generative AI: Key Strategies and Real-World Examples for Ethical AI Development These principles are not complex rules you must follow when designing generative AI UX. Instead, it is up to you—the designer—to use your best judgment of whether and how a principle applies to their particular use case. To make the principles actionable, we coupled each with four specific design strategies that exemplify how to implement the principle (through UX capabilities or the design process itself). We also identified real-world examples of each design strategy in action. 1. Design Responsibly Creating responsibly is the most crucial principle when designing generative AI systems. Unfortunately, using all AI systems, including those incorporating generative capabilities, may lead to diverse forms of harm, especially for people in vulnerable situations. As designers, we must adopt a socio-technical perspective toward designing responsibly: when technologists recommend new technical mechanisms to incorporate into a generative AI system, we should question how those mechanisms will improve the user’s experience, provide them with new capabilities, or address their pain points. Strategy 1: Use a Human-Centered Approach Design for the user by understanding their needs and pain points, not for the technology or its capabilities. Example: Human-centered approaches such as design thinking and participatory methods allow you to observe users’ workflows and pain points to ensure that the proposed uses of generative AI align with users’ actual needs. Strategy 2: Identify and Resolve Value Tensions Consider and balance the different values of the people involved in creating, adopting, and using the AI system. Example: Value-sensitive design (VSD) is a method for helping designers identify the important stakeholders and navigate their value tensions. Strategy 3: Expose or Limit Emergent Behaviors Determine whether generative capabilities beyond the intended use case should be surfaced to the user or restricted. Example: Conversational interfaces that enable open-ended interactions will allow such emergent behaviors to surface. For example, a user may discover that ChatGPT can perform sentiment analysis, a task that it (likely) wasn’t explicitly trained to do. By contrast, graphical user interfaces (GUIs), such as AIVA, can limit a user’s interaction with the underlying generative model by only exposing selected functionality. Strategy 4: Test & Monitor for User Harms Identify relevant user harms (e.g., bias, toxic content, misinformation) and include testing and monitoring mechanisms. Example: One way to test for harm is by benchmarking models on known hate speech and bias data sets. After deploying an application, harm can be flagged through mechanisms that allow users to report problematic model outputs. 2. Design for Mental Models A mental model is a simplified representation of the world that people use to process new information and make predictions. They understand how something works and how their actions affect it. Generative AI poses new challenges to users, and designers must carefully consider how to impart applicable mental models to help users understand how a system works and how their actions affect it. They must also consider users’ backgrounds and goals and how to help the AI form “mental models” of them. Strategy 1: Orient the User to Generative Variability Help the user understand the AI system’s behavior and that it may produce multiple, varied outputs for the same input. Example: Google Gemini provides answers in multiple drafts, indicating that it came up with numerous, varied answers for the same question. Strategy 2: Teach Effective Use Explain features and examples through in-context mechanisms and documentation to help the user learn to use the AI system effectively. Example: DALL-E provides curated examples of generated outputs and the prompts used to generate them. Adobe Photoshop introduces users to its Generative Fill feature with pop-ups and tooltips. Strategy 3: Understand the User’s Mental Model Build upon the users’ existing mental models and evaluate how they think about your application, including its capabilities and limitations and how to work with it effectively. Example: In evaluating a Q&A application, you might ask the user, “How did the system answer your question about who the current President is?” Answers such as “It looked it up on the web” might indicate a need to educate users about hallucination issues. Users’ existing mental models of other applications can also be helpful to understand. For example, Github Copilot builds on users’ mental models by following the same interaction pattern as its existing code completion features, which are familiar to many developers and ease their learning curve. Strategy 4: Teach the AI System About the User Capture the user’s expectations, behaviors, and preferences to improve the AI system’s interactions with them. Example: ChatGPT provides a form for “Custom Instructions” in which users provide answers to questions such as, “Where are you based?”’ “What do you do for work?” “What subjects can you talk about for hours?” This way, users can teach ChatGPT about themselves and receive more personalized responses. 3. Design for Appropriate Trust & Reliance Trustworthy generative AI applications produce high-quality, practical, and (where applicable) factual outputs that are faithful to a source of truth. Calibrating users’ trust is crucial for establishing appropriate reliance: teaching users to scrutinize a model’s outputs for: Quality issues Inaccuracies Biases Underrepresentation Other issues It determines whether they are acceptable (e.g., because they achieve a particular quality or veracity) or should be modified or rejected. Strategy 1: Calibrate Trust Using Explanations Be clear and upfront about how well the AI system performs different tasks by explaining its capabilities and limitations. Example: ChatGPT explains its capabilities (e.g., “answer questions, help you learn, write code, brainstorm together”) and limitations (e.g., “ChatGPT may give you inaccurate information. It’s not intended to give advice.”) directly on its introduction screen. Strategy 2: Provide Rationales for Outputs Show the user why a particular output was generated by identifying the source materials used. Example: Google Gemini provides a list of sources that are used to produce answers to questions. Adobe discloses that its Generative Fill feature was trained on “stock imagery, openly licensed work, and public domain content where the copyright has expired.” Strategy 3: Use Friction to Avoid Overreliance Encourage users to review and think critically about outputs by designing mechanisms that slow them down at key decision-making points. Example: Google Gemini displays multiple drafts for users to review, which can encourage them to slow down and consider which drafts may be of lower or higher quality. Strategy 4: Signify the Role of the AI Determine the role the AI system will take within the user’s workflow. Example: Github Copilot’s tagline is “Your AI pair programmer,” which elicits the role of a partner. Copilot fulfills this role by proactively making suggestions as the user writes code. It also possesses a limited form of agency by making autocompletion suggestions directly in the user’s code editor. The user must explicitly accept or reject those suggestions (e.g., by pressing the tab or escaping). 4. Design for Generative Variability One distinguishing characteristic of generative AI systems is that they can produce multiple outputs that vary in character or quality, even when the user’s input does not change. This characteristic raises essential design considerations: to what extent should multiple outputs be visible to users, and how might we help users organize and select amongst varied outputs? Strategy 1: Leverage Multiple Outputs Generate multiple outputs that are either hidden or visible to the user to increase the chance of producing one that fits their needs. Example: DreamStudio, DALL-E, and Midjourney all generate multiple distinct outputs for a given prompt; for example, DreamStudio produces four images by default and can be configured to produce up to 10. ChatGPT allows the user to regenerate a response to see more options. Strategy 2: Visualize the User’s Journey Show the user the outputs they have created and guide them to new output possibilities. Example: DreamStudio, DALL-E, and Midjourney all show a history of the user’s inputs and resulting image outputs. A research prototype extends the idea of “visualizing the user’s journey” by showing a 2D visualization of parameter configuration options with indicators of which combinations the user has tried. Strategy 3: Enable Curation & Annotation Design user-driven or automated mechanisms for organizing, labeling, filtering, and/or sorting outputs. Example: DALL-E allows the user to mark images as favorites and store them within groups called collections. Users may create and name multiple public or private collections to organize their work. Strategy 4: Draw Attention to Differences or Variations Across Outputs Help the user identify how outputs generated from the same prompt differ. Example: DreamStudio, DALL-E, and Midjourney all display multiple outputs grid-like to allow the user to identify differences, but fine-grained differences between outputs are not explicitly highlighted. A prototype source code translation interface visualizes the differences across multiple generated code translations through granular highlights and a list of alternate translations. 5. Design for Co-Creation Generative AI offers new co-creative capabilities. Help the user create outputs that meet their needs by providing controls that enable them to influence the generative process and work collaboratively with the AI. Strategy 1: Help the User Craft Effective Outcome Specifications Assist the user in prompting effectively to produce outputs that fit their needs. Example: The IBM watsonx.ai Prompt Lab documentation includes tips and examples to help users improve their prompts. Strategy 2: Provide Generic Input Parameters Let the user control generic aspects of the generative process, such as the number of outputs and the random seed used to produce those outputs. Example: DreamStudio provides a slider for users to indicate the number of images they want to produce for a given prompt, along with an input field for random seeds. Strategy 3: Provide Controls Relevant to the Use Case and Technology Let users control parameters specific to their use case, domain, or the generative AI’s model architecture. Example: AIVA allows the user to customize domain-specific characteristics of the musical compositions it generates, such as the type of ensemble and emotion. Strategy 4: Support Co-Editing of Generated Outputs Allow both the user and the AI system to improve generated outputs. Example: Adobe Photoshop exposes generative AI capabilities within the same design surface as its other image editing tools, enabling the user and the generative AI model to co-edit an image. 6. Design for Imperfection Users must understand that generative model outputs may be imperfect according to objective metrics (e.g., untruthful or misleading answers, violations of prompt specifications) or subjective metrics (e.g., the user doesn’t like the output). Provide transparency by identifying or highlighting possible imperfections. This will help the user understand and work with outputs that may not align with their expectations. Strategy 1: Make Uncertainty Visible Caution the user that outputs may not align with their expectations and identify detectable uncertainties or flaws. Example: Google Gemini’s interface states, “Gemini may display inaccurate info, including about people, so double-check its responses.” This disclaimer alerts the user of uncertainties or imperfections in its outputs. A prototype source code translation interface makes the generative model’s uncertainty visible to the user by highlighting source code tokens based on the degree to which the underlying model is confident that they were correctly translated. Strategy 2: Evaluate Outputs Using Domain-Specific Metrics Help the user identify outputs that satisfy measurable quality criteria. Example: Molecular candidates generated by CogMol, a prototype generative application for drug design, are evaluated with a molecular simulator to compute domain-specific attributes such as: Molecular weight Water solubility Toxicity Strategy 3: Offer Ways to Improve Outputs Provide ways for the user to fix flaws and improve output quality, such as: Editing Regenerating Providing alternatives Example: DALL-E and DreamStudio allow users to refine outputs by erasing and regenerating parts of an image (inpainting) or generating new parts beyond its boundaries (outpainting). Google Gemini offers users options to modify outputs to be: Shorter Longer Simpler More casual More professional Strategy 4: Provide Feedback Mechanisms Collect user feedback to improve the training of the AI system. Example: ChatGPT offers the user the option to provide a thumbs-up or thumbs-down rating for its responses, along with open-ended textual feedback. Related Reading List of Generative AI Tools Create Your Own AI Application How to Build AI Software ChatGPT Integration Services Custom ChatGPT Integration Services AI Integration Services Best Generative AI API AI Integration Strategies AI Integration Tools Best AI APIs Benefits of APIs Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic's managed generative AI tech stack provides a comprehensive solution for teams looking to implement generative AI seamlessly into their products. The platform's approach offers many features designed to reduce tech debt and simplify workflows for teams looking to deploy generative AI applications. The tech stack enables users to eliminate tedious manual processes and speed up development time for generative AI applications, ensuring their production is ready and optimized for performance on edge networks. Lamatic's Generative AI Middleware The platform's managed generative AI middleware allows teams to build generative AI applications immediately without worrying about the underlying infrastructure. Lamatic handles everything on the back end so developers can focus on creating custom features for their AI applications instead of getting bogged down with configuration and setup. This allows for a faster and more efficient development process that is less prone to technical debt. Custom Generative AI APIs (GraphQL) Lamatic's managed tech stack also comes with custom GraphQL APIs tailored to the needs of your specific generative AI application. These customizable APIs allow for smooth communication between your application and the generative AI model, ensuring optimal performance and user experience. Developers can build unique queries that pull only the data they need for their applications, allowing faster load times and enhanced performance. Low Code Agent Builder Building generative AI applications also requires creating the AI's unique behaviors and functions. Lamatic's low-code agent builder allows teams to create custom agents for their applications with little to no coding experience. The low-code solution helps developers build, test, and deploy robust agents that will power their applications quickly, reducing time to market. Automated Generative AI Workflows (CI/CD) Like many modern software applications, generative AI applications require regular updates and maintenance to ensure continued performance and accuracy. Lamatic's automated workflows for CI/CD (Continuous Integration and Continuous Delivery) help teams streamline the process of updating their applications as needed. This reduces the technical debt associated with generative AI applications and helps ensure optimal performance for end users. GenOps: DevOps for Generative AI The Lamatic platform also introduces the concept of GenOps (or DevOps for generative AI) to help teams establish better protocols for managing the development and operations of their generative AI applications. GenOps helps create better organizational structures and processes for managing the unique lifecycle of generative AI applications to reduce technical debt and improve application performance. Edge Deployment via Cloudflare Workers Using Cloudflare Workers, applications built on Lamatic's managed generative AI tech stack can be easily deployed on edge networks. Edge computing improves application performance and user experience by reducing latency and load times. This is especially beneficial for generative AI applications that rely on real-time data to produce responses. Deploying on-edge networks also improves application security by reducing the attack surface area of traditional cloud deployments. Integrated Vector Database (Weaviate) Lamatic's managed tech stack also has a built-in vector database (Weaviate) to help teams manage and store data more efficiently for their generative AI applications. Vector databases are becoming the industry standard for managing unstructured data for AI applications. They allow faster and more accurate data retrieval to improve application performance and reduce latency. Related Reading Filestack Alternatives Amazon Lex Alternatives DeepBrain AI Alternatives Clarifai Alternatives Wit.ai Alternatives DeepAI Alternatives Anthropic API vs OpenAI API Anthropic API vs Claude",
+    "text_sha256": "b2ec73ca69c2719ef6b738247b5f55166012debd79870e01756abde5f5474fbb",
+    "word_count": 3663
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What Can We Expect from Generative AI In 2025?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Applications Hyper-Personalize Customer Experiences",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Applications Are Revolutionizing Creative Industries",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Applications Are Accelerating Scientific Discovery",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Applications Are Creating New Ethical Guidelines and Regulations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Applications Are Creating AI-Augmented Workplaces",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Applications Can Help Improve Sustainability",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Applications Are Revolutionizing Cybersecurity",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Enhancing Cybersecurity: How AI Automates Threat Detection and Real-Time Response in Hybrid Cloud Environments",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "6 Key Design Principles for Efficient Generative AI Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Implementing Responsible Design in Generative AI: Key Strategies and Real-World Examples for Ethical AI Development",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Design Responsibly",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 1: Use a Human-Centered Approach",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 2: Identify and Resolve Value Tensions",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 3: Expose or Limit Emergent Behaviors",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 4: Test & Monitor for User Harms",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Design for Mental Models",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 1: Orient the User to Generative Variability",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 2: Teach Effective Use",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 3: Understand the User’s Mental Model",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 4: Teach the AI System About the User",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. Design for Appropriate Trust & Reliance",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 1: Calibrate Trust Using Explanations",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 2: Provide Rationales for Outputs",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 3: Use Friction to Avoid Overreliance",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 4: Signify the Role of the AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "4. Design for Generative Variability",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 1: Leverage Multiple Outputs",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 2: Visualize the User’s Journey",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 3: Enable Curation & Annotation",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 4: Draw Attention to Differences or Variations Across Outputs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "5. Design for Co-Creation",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 1: Help the User Craft Effective Outcome Specifications",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 2: Provide Generic Input Parameters",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 3: Provide Controls Relevant to the Use Case and Technology",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 4: Support Co-Editing of Generated Outputs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "6. Design for Imperfection",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 1: Make Uncertainty Visible",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 2: Evaluate Outputs Using Domain-Specific Metrics",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 3: Offer Ways to Improve Outputs",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Strategy 4: Provide Feedback Mechanisms",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Lamatic's Generative AI Middleware",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Custom Generative AI APIs (GraphQL)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Low Code Agent Builder",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automated Generative AI Workflows (CI/CD)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "GenOps: DevOps for Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Edge Deployment via Cloudflare Workers",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integrated Vector Database (Weaviate)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ca379917-a0ee-4c1c-9268-1b02553f3b7b/sigmund-AIIC6wCqkQc-unsplash.jpg?t=1768532937",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "980c9f13018106a7",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/42c97830-a918-49b4-b90b-1b1c3130a2a5/sigmund-Fa9b57hffnM-unsplash--1-.jpg?t=1768532938",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2d2c2c85adb0b065",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/decc3715-7547-45a6-858d-ce8fdb202c86/sigmund-Im_cQ6hQo10-unsplash--2-.jpg?t=1768532939",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "e4a793cbc3c3c7c6",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d3ecfae1-e58e-4c6a-9d1b-bd5262d2a2f8/image-12.png?t=1768532940",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 873,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "ba007871505032b2",
+      "natural_width": 1920,
+      "natural_height": 873
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-app-development/",
+      "text": "AI app development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.coursera.org/articles/what-is-generative-ai?ref=blog.lamatic.ai",
+      "text": "Generative AI tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.analyticsinsight.net/generative-ai/generative-ai-adoption-in-the-usa-key-trends?ref=blog.lamatic.ai",
+      "text": "Analytics Insights",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.bcg.com/publications/2023/exploring-the-implementation-of-ai-for-personalization?ref=blog.lamatic.ai",
+      "text": "BCG survey of CMOs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.alliedmarketresearch.com/generative-ai-in-creative-industries-market-A320240?ref=blog.lamatic.ai",
+      "text": "$1.7 billion in 2022",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.nature.com/articles/s41586-021-03819-2?ref=blog.lamatic.ai",
+      "text": "DeepMind's AlphaFold",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en?ref=blog.lamatic.ai",
+      "text": "Governments and regulations worldwide",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://hbr.org/2021/03/ai-should-augment-human-intelligence-not-replace-it?ref=blog.lamatic.ai",
+      "text": "but augment their capabilities",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.mckinsey.com/industries/agriculture/our-insights/from-bytes-to-bushels-how-gen-ai-can-shape-the-future-of-agriculture?ref=blog.lamatic.ai",
+      "text": "according to McKinsey & Company",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/ai-cybersecurity?ref=blog.lamatic.ai",
+      "text": "IBM’s 2023 AI report",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/fine-tune-ai-models/",
+      "text": "Fine Tuning AI Models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/artificial-intelligence-in-web-applications/",
+      "text": "Artificial Intelligence in Web Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-api-integration/",
+      "text": "AI API Integration",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-fine-tune-gpt/",
+      "text": "How to Fine Tune GPT",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-ai-in-an-app/",
+      "text": "How to Use AI in an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-chatgpt-into-an-app/",
+      "text": "How to Integrate ChatGPT Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-smart-home-application/",
+      "text": "How to Integrate AI Into Smart Home Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.gartner.com/en/topics/generative-ai?ref=blog.lamatic.ai#:~:text=Generative%20AI%20can%20learn%20from,software%20code%20and%20product%20designs.",
+      "text": "its ability to create new content",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://academic.oup.com/iwc/article/23/1/4/693091?login=false&ref=blog.lamatic.ai",
+      "text": "we must adopt a socio-technical perspective",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/sites/sap/2015/05/10/what-is-design-thinking/?ref=blog.lamatic.ai",
+      "text": "design thinking",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/computer-science/participatory-method?ref=blog.lamatic.ai",
+      "text": "participatory methods",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://ndl.ethernet.edu.et/bitstream/123456789/18272/1/87..Neelke%20Doorn.pdf?ref=blog.lamatic.ai#page=67",
+      "text": "Value-sensitive design (VSD)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.indeed.com/career-advice/career-development/gui-meaninghttps://www.indeed.com/career-advice/career-development/gui-meaning?ref=blog.lamatic.ai",
+      "text": "graphical user interfaces (GUIs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/aiva-revolution-artificial-intelligence-musical-miconi-%E7%B1%B3%E6%AD%87%E5%B0%94-%E7%B1%B3%E7%A7%91%E5%B0%BC--qplsf/?ref=blog.lamatic.ai",
+      "text": "AIVA",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/science/article/pii/S030645732300170X?ref=blog.lamatic.ai",
+      "text": "known hate speech",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://joanacerejo.medium.com/understanding-user-mental-models-around-ai-96d7bfa0e83e?ref=blog.lamatic.ai",
+      "text": "A mental model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techradar.com/computing/artificial-intelligence/what-is-google-gemini?ref=blog.lamatic.ai",
+      "text": "Google Gemini provides answers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.coursera.org/articles/what-is-dall-e?ref=blog.lamatic.ai",
+      "text": "DALL-E provides curated",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.geeksforgeeks.org/github-copilot/?ref=blog.lamatic.ai",
+      "text": "Github Copilot",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.coursera.org/articles/chatgpt?ref=blog.lamatic.ai",
+      "text": "ChatGPT",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/science/article/pii/S0747563224002206?ref=blog.lamatic.ai",
+      "text": "establishing appropriate reliance",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/photoshops-new-feature-generative-fill-hasna-mariyam-vp/?ref=blog.lamatic.ai",
+      "text": "Adobe discloses that its Generative Fill feature",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://rockcontent.com/blog/generative-ai/?ref=blog.lamatic.ai",
+      "text": "characteristic of generative AI systems",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@jan.matusiewicz/dreamstudio-from-stability-ai-ce31b74732de?ref=blog.lamatic.ai",
+      "text": "DreamStudio",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/sites/robsalkowitz/2022/09/16/midjourney-founder-david-holz-on-the-impact-of-ai-on-art-imagination-and-the-creative-economy/?ref=blog.lamatic.ai",
+      "text": "Midjourney",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.nature.com/articles/s41598-024-69423-2?ref=blog.lamatic.ai",
+      "text": "Generative AI offers new co-creative",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/sites/moorinsights/2023/07/07/ibm-watsonx-empowers-businesses-to-build-tune-and-deploy-reliable-generative-ai-models/?ref=blog.lamatic.ai",
+      "text": "IBM watsonx.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.business.com/articles/photoshop-reigns-supreme-how-the-software-has-maintained-market-dominance/?ref=blog.lamatic.ai",
+      "text": "Adobe Photoshop",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.researchgate.net/publication/276492765_Source-to-Source_Translation_and_Software_Engineering?ref=blog.lamatic.ai",
+      "text": "source code translation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://research.ibm.com/publications/cogmol-target-specific-and-selective-drug-design-for-covid-19-using-deep-generative-models?ref=blog.lamatic.ai",
+      "text": "Molecular candidates generated by CogMol",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/0/what-best-open-ended-survey-questions-gather-feedback?ref=blog.lamatic.ai",
+      "text": "open-ended textual feedback",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/list-of-generative-ai-tools/",
+      "text": "List of Generative AI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/create-your-own-ai-application/",
+      "text": "Create Your Own AI Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-ai-software/",
+      "text": "How to Build AI Software",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/chatgpt-integration-services/",
+      "text": "ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/custom-chatgpt-integration-services/",
+      "text": "Custom ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-services/",
+      "text": "AI Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-generative-ai-api/",
+      "text": "Best Generative AI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-strategies/",
+      "text": "AI Integration Strategies",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-tools/",
+      "text": "AI Integration Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-ai-apis/",
+      "text": "Best AI APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/benefits-of-apis/",
+      "text": "Benefits of APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/storm-reply/ai-devops-usage-of-generative-ai-for-unique-automation-experience-0dff3e1ad675?ref=blog.lamatic.ai",
+      "text": "the concept of GenOps",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/introduction-weaviate-vector-database-feat-bob-van-luijt-snowpal-rg1re/?ref=blog.lamatic.ai",
+      "text": "ector database (Weaviate)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/filestack-alternatives/",
+      "text": "Filestack Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/amazon-lex-alternatives/",
+      "text": "Amazon Lex Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepBrain AI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/clarifai-alternatives/",
+      "text": "Clarifai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/wit-ai-alternatives/",
+      "text": "Wit.ai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepAI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-openai-api",
+      "text": "Anthropic API vs OpenAI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-claude/",
+      "text": "Anthropic API vs Claude",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 57,
+    "ordered_lists": 0,
+    "unordered_lists": 11,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 52,
+    "paragraphs": 158,
+    "links": 69
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Top 6 Design Principles for Effective Generative AI Applications",
+        "href": null
+      }
+    ],
+    "title": "Top 6 Design Principles for Effective Generative AI Applications",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Dec 27, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/llm-benchmarks",
+          "slug": "llm-benchmarks",
+          "aria_label": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 2, 2024",
+          "read_time_text": "25 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/94f13850-3107-409d-ad26-f06ce9ec81b3/blackcreek-corporate-7K2i9iaBp80-unsplash.jpg?t=1768532947",
+            "alt": "25 Best LLM Benchmarks to Test AI Models for Reliable Results"
+          }
+        },
+        {
+          "href": "/p/llm-use-cases",
+          "slug": "llm-use-cases",
+          "aria_label": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 30, 2024",
+          "read_time_text": "9 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cb7913b3-58d3-4bb8-8f1d-b826575353cb/mina-rad-TRNRxPvnF_g-unsplash.jpg?t=1768532950",
+            "alt": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation"
+          }
+        },
+        {
+          "href": "/p/generative-ai-infrastructure",
+          "slug": "generative-ai-infrastructure",
+          "aria_label": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "May 4, 2025",
+          "read_time_text": "23 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+            "alt": "How To Build a Reliable and Scalable Generative AI Infrastructure"
+          }
+        }
+      ],
+      "slugs": [
+        "llm-benchmarks",
+        "llm-use-cases",
+        "generative-ai-infrastructure"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=a0b88874-6fc5-46f9-bb90-aea9ff8b5b2e",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

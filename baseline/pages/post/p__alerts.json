@@ -1,0 +1,717 @@
+{
+  "path": "/p/alerts",
+  "url": "https://labs.lamatic.ai/p/alerts",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/alerts",
+  "twin": {
+    "path": "/p/alerts/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/alerts/",
+    "error": null
+  },
+  "raw_html_sha256": "469b5217b54e6a46dc37767ce0d8500694d4b9cb19556067c85cf55be78c4c84",
+  "head": {
+    "title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+    "meta_description": "Get instant error alerts via email and in-app notifications. Know exactly when flows break with one-click access to failing logs—never miss a production issue again.",
+    "canonical": "https://labs.lamatic.ai/p/alerts",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/alerts",
+      "og:title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "og:description": "Get instant error alerts via email and in-app notifications. Know exactly when flows break with one-click access to failing logs—never miss a production issue again.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+      "og:image:alt": "Errors don't wait for you to check the logs. Now you don't have to either."
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/alerts",
+      "twitter:title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "twitter:description": "Get instant error alerts via email and in-app notifications. Know exactly when flows break with one-click access to failing logs—never miss a production issue again.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-06-26T00:00:00.000Z",
+      "article:modified_time": "2026-06-26T01:02:37Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+        "dhash": "01606969696970fc",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+        "dhash": "01606969696970fc",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "alerts",
+      "url": "https://labs.lamatic.ai/p/alerts",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/alerts"
+      },
+      "headline": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "description": "We built error alerts so you're never the last to know something broke.",
+      "datePublished": "2026-06-26T00:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Ian D'souza",
+          "url": "https://labs.lamatic.ai/authors/ian-d-souza",
+          "description": "Founding Engineer @Lamatic.ai",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/thumb_Screenshot_2026-03-31_at_4.19.16_PM.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-06-26T01:02:37Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/alerts",
+            "name": "Errors don't wait for you to check the logs. Now you don't have to either."
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "The second a deployed flow throws an error, you get pinged by email, in-app, or both. The alert tells you exactly which flow, which project, what broke, and gives you a one-click link straight to the failing log. How it works Deploy a project or flow, and Lamatic starts watching it. If any flow errors out, you get notified within minutes, not when you happen to check back in. Email alerts Include the flow name, the project, the exact error, and a \"Check Log\" button that takes you straight to the failing run. In-app alerts Show up in the bell icon, stacked in order, so you can group multiple errors without leaving Studio. Alerts fire per error within a 5-minute window, close to real time, without spamming you with retries. You can also set a delivery schedule right from the notification bell. Pick which days you want email alerts to reach you, and set the time range for each day. Mute emails overnight or on weekends without missing a thing. Outside that window, email pauses. Critical notifications still reach you every time, regardless of the schedule. You're in control Not every alert needs to reach every person, so we built that in too. Your profile Has its own notification switch; turn email or in-app alerts on or off for yourself, across every project you're part of. Project settings Each project has its own Notifications settings: toggle channels for the whole team and choose exactly which teammates get pinged and on which channel. Three people on the project? Decide individually if each one gets an email, an in-app ping, both, or neither. Try it in Studio",
+    "text_sha256": "dc03674deeae11d8f2c1f13607acf7f6d7f2e2d1c0e5339e8bc1c9979f03fba5",
+    "word_count": 275
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "How it works",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Email alerts",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "In-app alerts",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "You're in control",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Your profile",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Project settings",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png",
+      "alt": "Ian D'souza",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b379793333979652",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+      "alt": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "01606969696970fc",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e271306d-0476-4000-b85e-0809c5881274/Day_23.png?t=1782403657",
+      "alt": "",
+      "caption": null,
+      "width": 7680,
+      "height": 4320,
+      "loading": null,
+      "link": null,
+      "dhash": "9696969696969696",
+      "natural_width": 7680,
+      "natural_height": 4320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0160b0c3-6b83-4c0b-8efc-180cb53af8c1/Day_21.png?t=1782404460",
+      "alt": "",
+      "caption": null,
+      "width": 7680,
+      "height": 4320,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "f065a6a7a7a78d11",
+      "natural_width": 7680,
+      "natural_height": 4320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/383bad77-ca94-47f6-b5d7-c4779b1f8361/Day_18.png?t=1782404548",
+      "alt": "",
+      "caption": null,
+      "width": 7680,
+      "height": 4320,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "008069686425f9f8",
+      "natural_width": 7680,
+      "natural_height": 4320
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9a61aebb-b2b8-411a-8598-3730a562d635/Day_19.png?t=1782403743",
+      "alt": "",
+      "caption": null,
+      "width": 7680,
+      "height": 4320,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2830b6a0a0303007",
+      "natural_width": 7680,
+      "natural_height": 4320
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/ian-d-souza",
+      "text": "Ian D'souza",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog",
+      "text": "Try it in Studio",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 6,
+    "paragraphs": 9,
+    "links": 1
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Errors don't wait for you to check the logs. Now you don't have to either.",
+        "href": null
+      }
+    ],
+    "title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+    "subtitle": "We built error alerts so you're never the last to know something broke.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      },
+      {
+        "name": "Ian D'souza",
+        "href": "https://labs.lamatic.ai/authors/ian-d-souza",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+      }
+    ],
+    "date_text": "Jun 25, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+      "alt": "Errors don't wait for you to check the logs. Now you don't have to either."
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/new-onboarding-mailhook-and-enhanced-branch-node",
+          "slug": "new-onboarding-mailhook-and-enhanced-branch-node",
+          "aria_label": "New Onboarding, Mailhook and Enhanced Branch Node",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "New Onboarding, Mailhook and Enhanced Branch Node",
+          "subtitle": "Experience a smoother onboarding process to help you get started quickly. Plus, Mailhook transforms emails into instant flows and enhanced branch controls and UI improvements offer greater flexibility.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Mar 3, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/907836e4-3897-4a44-a33c-3ecdb0fe93b7/ch22.png?t=1772548598",
+            "alt": "New Onboarding, Mailhook and Enhanced Branch Node"
+          }
+        },
+        {
+          "href": "/p/huggingface-custom-models-improved-crawler",
+          "slug": "huggingface-custom-models-improved-crawler",
+          "aria_label": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes.",
+          "subtitle": "Flexible AI integration with custom models and HuggingFace support. Improved change tracking and async improvements in the Crawler Node. Consistent dev experience with unified status codes. Enhanced logs, editor reliability, and UI components across the platform.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jun 20, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d376ab4b-19da-4275-90ae-b8d3ca23bf01/Changelog_JUNE_19.png?t=1750336220",
+            "alt": "🤗 Introducing HuggingFace models, an enhanced crawler node, and unified status codes."
+          }
+        },
+        {
+          "href": "/p/product-hunt-launch-ai-assistant",
+          "slug": "product-hunt-launch-ai-assistant",
+          "aria_label": "Product Hunt Launch & AI Assistant",
+          "tag": "Launch Week",
+          "tag_more": null,
+          "title": "Product Hunt Launch & AI Assistant",
+          "subtitle": "Releasing family of AI Assistant to help you vibe build your agent",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Nov 21, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+            "alt": "Product Hunt Launch & AI Assistant"
+          }
+        }
+      ],
+      "slugs": [
+        "new-onboarding-mailhook-and-enhanced-branch-node",
+        "huggingface-custom-models-improved-crawler",
+        "product-hunt-launch-ai-assistant"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=75e57c51-d34b-4042-b3b6-b0b561bd6e56",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

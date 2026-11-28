@@ -1,0 +1,15 @@
+{
+  "source": "beehiiv MCP (read-only): list_automations(per_page=100)",
+  "captured_at": "2026-11-27",
+  "total": 6,
+  "active_count": 0,
+  "note": "No automation is live: all 6 are in state 'draft' with 0 enrolled. There are no active automation emails to capture.",
+  "automations": [
+    { "id": "aut_054c8e0b-c7bb-4097-8a73-9b54b783e73f", "name": "Community welcome message", "state": "draft", "trigger_events": ["community_join"], "enrolled_count": 0, "created_at": "2026-09-30T14:34:26Z" },
+    { "id": "aut_b0632a5e-546e-4e64-9c6e-d676064c36fc", "name": "Community welcome message", "state": "draft", "trigger_events": ["community_join"], "enrolled_count": 0, "created_at": "2026-08-25T11:35:14Z" },
+    { "id": "aut_9efb2e3d-b47d-46fd-8607-348476fe50d2", "name": "New Automation", "state": "draft", "trigger_events": [], "enrolled_count": 0, "created_at": "2026-05-11T13:52:27Z" },
+    { "id": "aut_7066a80b-5f9a-4257-bca1-bd5bc9c7ce7b", "name": "Test", "state": "draft", "trigger_events": [], "enrolled_count": 0, "created_at": "2024-09-23T16:31:53Z" },
+    { "id": "aut_5e572d0c-b10f-472a-bfab-41bd792a5b07", "name": "something", "state": "draft", "trigger_events": [], "enrolled_count": 0, "created_at": "2024-03-18T13:29:19Z" },
+    { "id": "aut_928ca42b-955f-4449-b39d-1a61029c9695", "name": "New Waitlists users", "state": "draft", "trigger_events": [], "enrolled_count": 0, "created_at": "2024-03-16T18:59:10Z" }
+  ]
+}

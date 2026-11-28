@@ -1,0 +1,899 @@
+{
+  "path": "/archive?page=26",
+  "url": "https://labs.lamatic.ai/archive?page=26",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=26",
+  "twin": {
+    "path": "/archive/?page=26",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=26",
+    "error": null
+  },
+  "raw_html_sha256": "0a48086733170e7e2d653e298aebddfaa574ab7b89977965691e8b78dd848cb6",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=26",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=26",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=26",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Product Updates Multimodal Generator, Low Code, Hybrid Search and Logs Improvements Aman Sharma Oct 15, 2024 • 5 min read Guides 16 Key Generative AI Challenges to Address for Responsible Use Sep 26, 2024 • 26 min read Product Updates 👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More Aman Sharma Sep 21, 2024 • 5 min read Announcements Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆 Aman Sharma Sep 5, 2024 • 3 min read Product Updates 🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release. Aman Sharma Aug 28, 2024 • 5 min read Product Updates New Release from Lamatic.ai - v1.2 Aman Sharma Aug 11, 2024 • 4 min read Product Updates New Release from Lamatic.ai - v1.1.0 Jul 25, 2024 • 4 min read How to deliver GenAI faster in 4 simple steps? Jul 9, 2024 • 6 min read Product Updates Lamatic.ai Genesis Release - 1.0.0 Aman Sharma Jun 20, 2024 • 4 min read Load more",
+    "text_sha256": "fd6d4546003598928715d5d3579858216aa7416e856ddc3e0c2f3018fd2e339c",
+    "word_count": 181
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "16 Key Generative AI Challenges to Address for Responsible Use",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Release from Lamatic.ai - v1.2",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Release from Lamatic.ai - v1.1.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to deliver GenAI faster in 4 simple steps?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic.ai Genesis Release - 1.0.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/268f2d3d-ac6e-4144-a2ee-71069249a09a/Produce_release.png?t=1729005881",
+      "alt": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+      "dhash": "00b1361646c8c1c0",
+      "natural_width": 1292,
+      "natural_height": 678
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/502d21ae-7efc-44ec-9aae-115bad80c90b/vitaly-gariev-s24ssp6QyFI-unsplash--1-.jpg?t=1768532958",
+      "alt": "16 Key Generative AI Challenges to Address for Responsible Use",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/generative-ai-challenges",
+      "dhash": "31213534a6941c3d",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/33323332-c1e4-4769-92c9-c492320d9f1c/Screenshot_2024-09-21_at_11.07.25_AM.png?t=1726931260",
+      "alt": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/code-and-prompt-ide-sheets-integration-condition-node-more",
+      "dhash": "8096ba92888c8924",
+      "natural_width": 1292,
+      "natural_height": 675
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/code-and-prompt-ide-sheets-integration-condition-node-more",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/lamaticai-top-ai-devtool-startup-battlefield-finalist",
+      "dhash": "20c4828244f069e9",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/lamaticai-top-ai-devtool-startup-battlefield-finalist",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6fc86a84-7a64-4bc6-bbba-94f6ecfd0396/Newsletter_1200x630__3_.png?t=1724815171",
+      "alt": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/search-widget-structure-generator-scheduled-jobs-much-release",
+      "dhash": "6470725b5b181898",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/search-widget-structure-generator-scheduled-jobs-much-release",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898",
+      "alt": "New Release from Lamatic.ai - v1.2",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/new-release-lamaticai-v12",
+      "dhash": "8a995c9c98dacaf2",
+      "natural_width": 1292,
+      "natural_height": 677
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/new-release-lamaticai-v12",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1b52848b-0a2a-46b7-a51b-d25409acd61e/1.jpg?t=1721908247",
+      "alt": "New Release from Lamatic.ai - v1.1.0",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/new-release-lamaticai-v110",
+      "dhash": "1080c88a90239af2",
+      "natural_width": 1292,
+      "natural_height": 854
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "How to deliver GenAI faster in 4 simple steps?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/deliver-ai-features-faster",
+      "dhash": "20c4828244f069e9",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3c7b5f6e-b3f6-42bc-91d0-558e13e0ea2b/tom_biglysales.com_guptaayush9040_gmail.com_ben_thelandinggroup.com_sarojhritik_gmail.com_jayant00002_gmail.com_satwikloka321_gmail.com_whitney.meer_niceincontact.com_sean_sensey.ai_sidjain2901_gm.png?t=1718912639",
+      "alt": "Lamatic.ai Genesis Release - 1.0.0",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/lamaticai-genesis-release-100",
+      "dhash": "08b2f29090a2cab2",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/lamaticai-genesis-release-100",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+      "text": "Product UpdatesMultimodal Generator, Low Code, Hybrid Search and Logs ImprovementsAman SharmaOct 15, 2024•5 min read",
+      "aria_label": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-challenges",
+      "text": "Guides16 Key Generative AI Challenges to Address for Responsible UseSep 26, 2024•26 min read",
+      "aria_label": "16 Key Generative AI Challenges to Address for Responsible Use",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/code-and-prompt-ide-sheets-integration-condition-node-more",
+      "text": "Product Updates👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & MoreAman SharmaSep 21, 2024•5 min read",
+      "aria_label": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/lamaticai-top-ai-devtool-startup-battlefield-finalist",
+      "text": "AnnouncementsLamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆Aman SharmaSep 5, 2024•3 min read",
+      "aria_label": "Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/search-widget-structure-generator-scheduled-jobs-much-release",
+      "text": "Product Updates🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.Aman SharmaAug 28, 2024•5 min read",
+      "aria_label": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/new-release-lamaticai-v12",
+      "text": "Product UpdatesNew Release from Lamatic.ai - v1.2Aman SharmaAug 11, 2024•4 min read",
+      "aria_label": "New Release from Lamatic.ai - v1.2",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/new-release-lamaticai-v110",
+      "text": "Product UpdatesNew Release from Lamatic.ai - v1.1.0Jul 25, 2024•4 min read",
+      "aria_label": "New Release from Lamatic.ai - v1.1.0",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/deliver-ai-features-faster",
+      "text": "How to deliver GenAI faster in 4 simple steps?Jul 9, 2024•6 min read",
+      "aria_label": "How to deliver GenAI faster in 4 simple steps?",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/lamaticai-genesis-release-100",
+      "text": "Product UpdatesLamatic.ai Genesis Release - 1.0.0Aman SharmaJun 20, 2024•4 min read",
+      "aria_label": "Lamatic.ai Genesis Release - 1.0.0",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=27",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 15,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 35,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+      "slug": "multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+      "aria_label": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Oct 15, 2024",
+      "read_time_text": "5 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/268f2d3d-ac6e-4144-a2ee-71069249a09a/Produce_release.png?t=1729005881",
+        "alt": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements"
+      }
+    },
+    {
+      "href": "/p/generative-ai-challenges",
+      "slug": "generative-ai-challenges",
+      "aria_label": "16 Key Generative AI Challenges to Address for Responsible Use",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "16 Key Generative AI Challenges to Address for Responsible Use",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Sep 26, 2024",
+      "read_time_text": "26 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/502d21ae-7efc-44ec-9aae-115bad80c90b/vitaly-gariev-s24ssp6QyFI-unsplash--1-.jpg?t=1768532958",
+        "alt": "16 Key Generative AI Challenges to Address for Responsible Use"
+      }
+    },
+    {
+      "href": "/p/code-and-prompt-ide-sheets-integration-condition-node-more",
+      "slug": "code-and-prompt-ide-sheets-integration-condition-node-more",
+      "aria_label": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Sep 21, 2024",
+      "read_time_text": "5 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/33323332-c1e4-4769-92c9-c492320d9f1c/Screenshot_2024-09-21_at_11.07.25_AM.png?t=1726931260",
+        "alt": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More"
+      }
+    },
+    {
+      "href": "/p/lamaticai-top-ai-devtool-startup-battlefield-finalist",
+      "slug": "lamaticai-top-ai-devtool-startup-battlefield-finalist",
+      "aria_label": "Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆",
+      "tag": "Announcements",
+      "tag_more": null,
+      "title": "Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Sep 5, 2024",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "alt": "Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆"
+      }
+    },
+    {
+      "href": "/p/search-widget-structure-generator-scheduled-jobs-much-release",
+      "slug": "search-widget-structure-generator-scheduled-jobs-much-release",
+      "aria_label": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Aug 28, 2024",
+      "read_time_text": "5 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6fc86a84-7a64-4bc6-bbba-94f6ecfd0396/Newsletter_1200x630__3_.png?t=1724815171",
+        "alt": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release."
+      }
+    },
+    {
+      "href": "/p/new-release-lamaticai-v12",
+      "slug": "new-release-lamaticai-v12",
+      "aria_label": "New Release from Lamatic.ai - v1.2",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "New Release from Lamatic.ai - v1.2",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Aug 11, 2024",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898",
+        "alt": "New Release from Lamatic.ai - v1.2"
+      }
+    },
+    {
+      "href": "/p/new-release-lamaticai-v110",
+      "slug": "new-release-lamaticai-v110",
+      "aria_label": "New Release from Lamatic.ai - v1.1.0",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "New Release from Lamatic.ai - v1.1.0",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jul 25, 2024",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1b52848b-0a2a-46b7-a51b-d25409acd61e/1.jpg?t=1721908247",
+        "alt": "New Release from Lamatic.ai - v1.1.0"
+      }
+    },
+    {
+      "href": "/p/deliver-ai-features-faster",
+      "slug": "deliver-ai-features-faster",
+      "aria_label": "How to deliver GenAI faster in 4 simple steps?",
+      "tag": null,
+      "tag_more": null,
+      "title": "How to deliver GenAI faster in 4 simple steps?",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jul 9, 2024",
+      "read_time_text": "6 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "alt": "How to deliver GenAI faster in 4 simple steps?"
+      }
+    },
+    {
+      "href": "/p/lamaticai-genesis-release-100",
+      "slug": "lamaticai-genesis-release-100",
+      "aria_label": "Lamatic.ai Genesis Release - 1.0.0",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Lamatic.ai Genesis Release - 1.0.0",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jun 20, 2024",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3c7b5f6e-b3f6-42bc-91d0-558e13e0ea2b/tom_biglysales.com_guptaayush9040_gmail.com_ben_thelandinggroup.com_sarojhritik_gmail.com_jayant00002_gmail.com_satwikloka321_gmail.com_whitney.meer_niceincontact.com_sean_sensey.ai_sidjain2901_gm.png?t=1718912639",
+        "alt": "Lamatic.ai Genesis Release - 1.0.0"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "16 Key Generative AI Challenges to Address for Responsible Use",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic.ai: Top AI DevTool 🧰 | Startup Battlefield 🏆",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Release from Lamatic.ai - v1.2",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Release from Lamatic.ai - v1.1.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to deliver GenAI faster in 4 simple steps?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic.ai Genesis Release - 1.0.0",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

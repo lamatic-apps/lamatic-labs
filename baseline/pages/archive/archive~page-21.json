@@ -1,0 +1,845 @@
+{
+  "path": "/archive?page=21",
+  "url": "https://labs.lamatic.ai/archive?page=21",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=21",
+  "twin": {
+    "path": "/archive/?page=21",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=21",
+    "error": null
+  },
+  "raw_html_sha256": "2e9e963ed062db2cfe1fcd85bed1f3bb8d787e566d56797c3068487bbccd3c5c",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=21",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=21",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=21",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Guides Top 10 Ways to Integrate Artificial Intelligence in Web Applications Aman Sharma Dec 17, 2024 • 3 min read Guides How to Fine-Tune AI Models with Your Data for Maximum Performance Dec 16, 2024 • 30 min read Guides The Beginner’s Roadmap to AI App Development Success Dec 15, 2024 • 21 min read Product Updates 🔔 Product Updates → Web Search Nodes, Improved Logs and Exports Aman Sharma Dec 13, 2024 • 2 min read Guides Comparative LLM VS NLP Analysis for Superior AI Integration Dec 13, 2024 • 18 min read Guides LLM vs Generative AI Insights for a Robust AI Tech Stack Dec 12, 2024 • 20 min read Guides ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices Dec 11, 2024 • 15 min read Guides Foundation Model vs LLM Insights for Better Gen AI Decisions Aman Sharma Dec 10, 2024 • 3 min read Guides A Practical Rag vs LLM Guide for Modern AI Applications Dec 8, 2024 • 27 min read Load more",
+    "text_sha256": "6b16a8b814e5c69b71b4762fea193cde1fc96c57abca19ee9486da5efb0e8659",
+    "word_count": 184
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "The Beginner’s Roadmap to AI App Development Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Comparative LLM VS NLP Analysis for Superior AI Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Foundation Model vs LLM Insights for Better Gen AI Decisions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Practical Rag vs LLM Guide for Modern AI Applications",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/18aef22b-937a-46cb-bd6b-0c1673bb3755/christina-wocintechchat-com-YVT21p6pO_g-unsplash.jpg?t=1768002186",
+      "alt": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/artificial-intelligence-in-web-applications",
+      "dhash": "723a333b1b9c506c",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/artificial-intelligence-in-web-applications",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945",
+      "alt": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/fine-tune-ai-models",
+      "dhash": "11199d9d2c0c1f9c",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a8cf82e5-3a25-4cbe-bdbc-bc088a3715af/clay-banks-kpmwxeDoNR4-unsplash.jpg?t=1768532944",
+      "alt": "The Beginner’s Roadmap to AI App Development Success",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/ai-app-development",
+      "dhash": "3e3e4e8e8e8e8e8e",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b0d858dd-f653-4215-9e8a-9ace94b2422b/Screenshot_2024-12-13_at_3.18.05_PM.png?t=1734121988",
+      "alt": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/product-updates-web-search-nodes-improved-logs-and-exports",
+      "dhash": "30d09cd5754e6a7a",
+      "natural_width": 1288,
+      "natural_height": 676
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/product-updates-web-search-nodes-improved-logs-and-exports",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2efdbdba-7e42-4169-a1db-417964840fc2/growtika-MZqb_wFT6bE-unsplash.jpg?t=1768532945",
+      "alt": "Comparative LLM VS NLP Analysis for Superior AI Integration",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-vs-nlp",
+      "dhash": "0f17230b0b27370f",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/acd63f0c-f3bf-4d6e-9e8f-e5e99d03a980/insung-yoon-wINr8sBcGbw-unsplash.jpg?t=1768532945",
+      "alt": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-vs-generative-ai",
+      "dhash": "301a189e8b0527b3",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/383bce22-b69f-4d67-ae11-01e808cbb709/walls-io-_0GIT1k3zls-unsplash.jpg?t=1768532946",
+      "alt": "ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/ml-vs-llm",
+      "dhash": "b5b1b332332b2727",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/727ae121-6827-47d9-9f63-203cb9fb3213/david-hahn-bB7GmZRFavs-unsplash.jpg?t=1768002200",
+      "alt": "Foundation Model vs LLM Insights for Better Gen AI Decisions",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/foundation-model-vs-llm",
+      "dhash": "2464644ccc44ec8c",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/foundation-model-vs-llm",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ee1ae86-8b46-4560-a815-45a6090efe0f/google-deepmind-Uln4sEaUwGE-unsplash.jpg?t=1768532946",
+      "alt": "A Practical Rag vs LLM Guide for Modern AI Applications",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/rag-vs-llm",
+      "dhash": "6c61c34ab7ad09b3",
+      "natural_width": 1920,
+      "natural_height": 1440
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/artificial-intelligence-in-web-applications",
+      "text": "GuidesTop 10 Ways to Integrate Artificial Intelligence in Web ApplicationsAman SharmaDec 17, 2024•3 min read",
+      "aria_label": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/fine-tune-ai-models",
+      "text": "GuidesHow to Fine-Tune AI Models with Your Data for Maximum PerformanceDec 16, 2024•30 min read",
+      "aria_label": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ai-app-development",
+      "text": "GuidesThe Beginner’s Roadmap to AI App Development SuccessDec 15, 2024•21 min read",
+      "aria_label": "The Beginner’s Roadmap to AI App Development Success",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/product-updates-web-search-nodes-improved-logs-and-exports",
+      "text": "Product Updates🔔 Product Updates → Web Search Nodes, Improved Logs and ExportsAman SharmaDec 13, 2024•2 min read",
+      "aria_label": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-vs-nlp",
+      "text": "GuidesComparative LLM VS NLP Analysis for Superior AI IntegrationDec 13, 2024•18 min read",
+      "aria_label": "Comparative LLM VS NLP Analysis for Superior AI Integration",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-vs-generative-ai",
+      "text": "GuidesLLM vs Generative AI Insights for a Robust AI Tech StackDec 12, 2024•20 min read",
+      "aria_label": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ml-vs-llm",
+      "text": "GuidesML VS LLM Decision Matrix Explained for Smarter Gen AI ChoicesDec 11, 2024•15 min read",
+      "aria_label": "ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/foundation-model-vs-llm",
+      "text": "GuidesFoundation Model vs LLM Insights for Better Gen AI DecisionsAman SharmaDec 10, 2024•3 min read",
+      "aria_label": "Foundation Model vs LLM Insights for Better Gen AI Decisions",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/rag-vs-llm",
+      "text": "GuidesA Practical Rag vs LLM Guide for Modern AI ApplicationsDec 8, 2024•27 min read",
+      "aria_label": "A Practical Rag vs LLM Guide for Modern AI Applications",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=22",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 12,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 36,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/artificial-intelligence-in-web-applications",
+      "slug": "artificial-intelligence-in-web-applications",
+      "aria_label": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Dec 17, 2024",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/18aef22b-937a-46cb-bd6b-0c1673bb3755/christina-wocintechchat-com-YVT21p6pO_g-unsplash.jpg?t=1768002186",
+        "alt": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications"
+      }
+    },
+    {
+      "href": "/p/fine-tune-ai-models",
+      "slug": "fine-tune-ai-models",
+      "aria_label": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 16, 2024",
+      "read_time_text": "30 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945",
+        "alt": "How to Fine-Tune AI Models with Your Data for Maximum Performance"
+      }
+    },
+    {
+      "href": "/p/ai-app-development",
+      "slug": "ai-app-development",
+      "aria_label": "The Beginner’s Roadmap to AI App Development Success",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "The Beginner’s Roadmap to AI App Development Success",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 15, 2024",
+      "read_time_text": "21 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a8cf82e5-3a25-4cbe-bdbc-bc088a3715af/clay-banks-kpmwxeDoNR4-unsplash.jpg?t=1768532944",
+        "alt": "The Beginner’s Roadmap to AI App Development Success"
+      }
+    },
+    {
+      "href": "/p/product-updates-web-search-nodes-improved-logs-and-exports",
+      "slug": "product-updates-web-search-nodes-improved-logs-and-exports",
+      "aria_label": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Dec 13, 2024",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b0d858dd-f653-4215-9e8a-9ace94b2422b/Screenshot_2024-12-13_at_3.18.05_PM.png?t=1734121988",
+        "alt": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports"
+      }
+    },
+    {
+      "href": "/p/llm-vs-nlp",
+      "slug": "llm-vs-nlp",
+      "aria_label": "Comparative LLM VS NLP Analysis for Superior AI Integration",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Comparative LLM VS NLP Analysis for Superior AI Integration",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 13, 2024",
+      "read_time_text": "18 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2efdbdba-7e42-4169-a1db-417964840fc2/growtika-MZqb_wFT6bE-unsplash.jpg?t=1768532945",
+        "alt": "Comparative LLM VS NLP Analysis for Superior AI Integration"
+      }
+    },
+    {
+      "href": "/p/llm-vs-generative-ai",
+      "slug": "llm-vs-generative-ai",
+      "aria_label": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 12, 2024",
+      "read_time_text": "20 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/acd63f0c-f3bf-4d6e-9e8f-e5e99d03a980/insung-yoon-wINr8sBcGbw-unsplash.jpg?t=1768532945",
+        "alt": "LLM vs Generative AI Insights for a Robust AI Tech Stack"
+      }
+    },
+    {
+      "href": "/p/ml-vs-llm",
+      "slug": "ml-vs-llm",
+      "aria_label": "ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 11, 2024",
+      "read_time_text": "15 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/383bce22-b69f-4d67-ae11-01e808cbb709/walls-io-_0GIT1k3zls-unsplash.jpg?t=1768532946",
+        "alt": "ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices"
+      }
+    },
+    {
+      "href": "/p/foundation-model-vs-llm",
+      "slug": "foundation-model-vs-llm",
+      "aria_label": "Foundation Model vs LLM Insights for Better Gen AI Decisions",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Foundation Model vs LLM Insights for Better Gen AI Decisions",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Dec 10, 2024",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/727ae121-6827-47d9-9f63-203cb9fb3213/david-hahn-bB7GmZRFavs-unsplash.jpg?t=1768002200",
+        "alt": "Foundation Model vs LLM Insights for Better Gen AI Decisions"
+      }
+    },
+    {
+      "href": "/p/rag-vs-llm",
+      "slug": "rag-vs-llm",
+      "aria_label": "A Practical Rag vs LLM Guide for Modern AI Applications",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "A Practical Rag vs LLM Guide for Modern AI Applications",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 8, 2024",
+      "read_time_text": "27 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ee1ae86-8b46-4560-a815-45a6090efe0f/google-deepmind-Uln4sEaUwGE-unsplash.jpg?t=1768532946",
+        "alt": "A Practical Rag vs LLM Guide for Modern AI Applications"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "The Beginner’s Roadmap to AI App Development Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Comparative LLM VS NLP Analysis for Superior AI Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "ML VS LLM Decision Matrix Explained for Smarter Gen AI Choices",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Foundation Model vs LLM Insights for Better Gen AI Decisions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Practical Rag vs LLM Guide for Modern AI Applications",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

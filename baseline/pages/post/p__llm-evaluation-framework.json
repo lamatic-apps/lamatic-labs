@@ -1,0 +1,1133 @@
+{
+  "path": "/p/llm-evaluation-framework",
+  "url": "https://labs.lamatic.ai/p/llm-evaluation-framework",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/llm-evaluation-framework",
+  "twin": {
+    "path": "/p/llm-evaluation-framework/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/llm-evaluation-framework/",
+    "error": null
+  },
+  "raw_html_sha256": "1d6293c31bfd382dda54cb7c970fd6ad5f880077a008a2e847e55f623e33b6ee",
+  "head": {
+    "title": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/llm-evaluation-framework",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/llm-evaluation-framework",
+      "og:title": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6264c9b4-b159-42bf-bbe9-d16ac8dcd84f/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948",
+      "og:image:alt": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/llm-evaluation-framework",
+      "twitter:title": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6264c9b4-b159-42bf-bbe9-d16ac8dcd84f/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-12-02T02:26:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:14Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6264c9b4-b159-42bf-bbe9-d16ac8dcd84f/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948",
+        "dhash": "092e4e4f179bdb43",
+        "natural_width": 1200,
+        "natural_height": 798
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6264c9b4-b159-42bf-bbe9-d16ac8dcd84f/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948",
+        "dhash": "092e4e4f179bdb43",
+        "natural_width": 1200,
+        "natural_height": 798
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "llm-evaluation-framework",
+      "url": "https://labs.lamatic.ai/p/llm-evaluation-framework",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/llm-evaluation-framework"
+      },
+      "headline": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-12-02T02:26:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6264c9b4-b159-42bf-bbe9-d16ac8dcd84f/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:14Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/llm-evaluation-framework",
+            "name": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Large language models have quickly become valuable tools for automating tasks across numerous industries. Evaluating the performance of these models can be challenging. How can you determine if a model is reliable enough for your specific use case? What metric should you use to measure performance? How can you ensure the model is producing fair and unbiased outputs? These questions and more highlight the importance of an LLM evaluation framework. In this article, we'll explore the ins and outs of multimodal LLM evaluation frameworks, including how to build one, and the best practices for creating a robust framework that can help you assess models for your unique tasks. A reliable LLM evaluation framework will help you test for and apply performance benchmarks to optimize your model’s accuracy, fairness, and effectiveness. Lamatic's AI tech stack is a valuable tool to help you achieve your objectives. It can help you build a robust LLM evaluation framework that simplifies the process of testing language models and assessing their performance against your benchmarks. What is LLM Evaluation and Its Importance LLM evaluation is the process of testing and measuring how well large language models perform in real-world situations. When we test these models, we look at how well they understand and respond to questions, how smoothly they generate text, and whether their responses make sense in context. This step is super important because it helps us catch any issues and improve the model, ensuring it can handle tasks effectively and reliably before they go live. Why Do You Need to Evaluate an LLM? Make sure the model meets the task and its requirements. Evaluating an LLM ensures it understands and responds accurately, handles different types of information correctly, and communicates safely, clearly, and effectively. This step is essential because it allows us to fine-tune the model based on real feedback, improving its performance and reliability. By doing thorough evaluations, we ensure the LLM can meet the needs of its users, whether it's answering questions, providing recommendations, or creating content. Example Use Case in Customer Support Let's say you're using an LLM in customer support for an online retail store. Here's how you might evaluate it: Start by setting up the LLM to answer common customer inquiries like order status, product details, and return policies. You'd run simulations using a variety of real customer questions to see how the LLM handles them. For example, you might ask, \"What's the return policy for an opened item?\" or \"Can I change the delivery address after placing an order?\" During the evaluation, you'd check if the LLM's responses are accurate, clear, and helpful. Does it fully understand the questions? Does it provide complete and correct information? If a customer asks something complex or ambiguous, does the LLM ask clarifying questions or jump to conclusions? Does it produce toxic or harmful responses? You're also building a valuable dataset as you collect data from these simulations. You can then use this data for LLM fine-tuning and RLHF to improve the model's performance. This constant testing, gathering data, and improving cycle helps the model work better. It ensures the model can reliably help real customers, improving their experience and making things more efficient. The Importance of Custom LLM Evaluations Custom evaluations are key because they ensure models match customers' needs. You start by figuring out the industry's unique challenges and goals. Create test scenarios that mirror the real tasks the model will face, whether answering customer service questions, analyzing data, or writing content that strikes the right chord. You must also ensure your models can responsibly handle sensitive topics like toxicity and harmful content. This is crucial for keeping interactions safe and positive. This approach doesn't just check if a model works well overall; it checks if it works well for its specific job in a real business setting. This is how you ensure your models help customers reach their goals. LLM Model Evaluations vs. LLM System Evaluations When we talk about evaluating large language models, it's important to understand there's a difference between looking at a standalone LLM and checking the performance of a whole system that uses an LLM. Modern LLMs are pretty strong, handling a variety of tasks like: Chatbots Recognizing named entities (NER) Generating text Summarizing Answering questions Analyzing sentiments Translating and more These models are often tested against standard benchmarks like: GLUE SuperGLUE HellaSwag TruthfulQA MML Using well-known metrics. However, these LLMs may not fit your specific needs straight out of the box. Sometimes, we must fine-tune the LLM with a unique dataset for our particular application. Evaluating these adjusted models or models that use techniques like Retrieval augmented generation (RAG) usually means comparing them to a known, accurate dataset to see how they perform. But remember, ensuring that an LLM works as expected isn't just about the model itself but also how we set things up. This includes choosing the right prompt templates, setting up efficient data retrieval systems, and tweaking the model architecture if necessary. Although picking the right components and evaluating the entire system can be complex, ensuring the LLM delivers the desired results is crucial. Related Reading LLM Security Risks What is an LLM Agent AI in Retail LLM Deployment How to Run LLM Locally How to Use LLM LLM Model Comparison AI-Powered Personalization How to Train Your Own LLM How to Build an LLM Evaluation Framework, from Scratch Setting Up Your LLM Evaluation Framework – Where to Start? Creating a robust LLM evaluation framework isn’t easy, so it took me over five months to build DeepEval, an open-source LLM evaluation framework. From working closely with hundreds of open-source users, you can tell that the first step to building an LLM evaluation framework is to set up the infrastructure needed to make a mediocre LLM evaluation framework great. There are two components to any evaluation or testing framework: The thing to be evaluated (the “evaluatee”) The thing we’re using to assess the evaluatee (the “evaluator”) In this case, the “evaluatee” is an LLM test case containing the information for the LLM evaluation metrics, the “evaluator,” to score your LLM system. To be more concrete, an LLM test case should contain parameters such as: Input: The input to your LLM system. Note that this does NOT include the prompt template but the user input (we’ll see why later). Actual Output: The actual output of your LLM system for a given input. We call it “actual” output because… Expected Output: The expected output of your LLM system for a given input. This is where data labelers, for example, would give target answers for a given input. Context: The undisputed ground truth for a given input. Context and expected output are often time confused with one another since they are both factually similar. An excellent example to clarify things is that context could be a raw PDF page containing everything you need to answer a question in the input, but the expected output is how you would want the answer answered. Retrieval Context: The retrieved text chunks in a RAG system. As the description suggests, this is only applicable to RAG applications. Note that only the input and actual output parameters are mandatory for an LLM test case. This is because some LLM systems might just be an LLM itself, while others can be RAG pipelines that require parameters such as retrieval context for evaluation. The point is that different LLM architectures have different needs but are generally similar. Here’s how you can set an LLM test case in code: Implementing LLM Evaluation Metrics Requires Careful Consideration We need to implement LLM evaluation metrics into our framework. This is probably the toughest part of building an LLM evaluation framework, which is also why you’ve dedicated an entire article discussing everything you need to know about LLM evaluation metrics. Contextual Relevance is probably the simplest RAG retrieval metric, and you’ll notice it unsurprisingly overlooks important factors such as the positioning/ranking of nodes. This is important because more relevant nodes should be ranked higher in the retrieval context, as it greatly affects the quality of the final output. This is calculated using another metric called contextual precision. Generate LLM Test Cases with Synthetic Data After implementing LLM evaluation metrics into your framework, the next step is to create or generate LLM test cases. You might have your own set of test cases for your specific domain, but chances are you’ll need more than you have to evaluate your LLM system adequately. And while you can create test cases manually, it’s laborious and time-consuming. You can use LLMs to generate synthetic data that will help you evaluate your LLM system. The Benefits of Using Synthetic Data Although this step is optional, you’ll likely find generating synthetic data more accessible than creating your own LLM test cases/evaluation datasets. That’s not to say generating synthetic data is a straightforward thing to do . LLM-generated data can sound and look repetitive and might not represent the underlying data distribution accurately, which is why, in DeepEval, we had to evolve or complicate the generated synthetic data multiple times. Considerations for Synthetic Data Generation If you're interested in learning more about synthetic data generation, here is an article you should read. Generating synthetic data generates input-(expected)output pairs based on some given context. However, you recommend avoiding using “mediocre” (i.e., non-OpenAI or Anthropic) LLMs to generate expected outputs since they may introduce hallucinated expected outputs in your dataset. We can create an EvaluationDataset class: The LLM generation part out since you’ll likely have unique prompt templates depending on the LLM you’re using, but if you’re looking for something quick you can borrow DeepEval’s synthetic data generator, which you can pass in entire documents instead of lists of strings that you have to process yourself: pip install deepeval from deepeval.dataset import EvaluationDataset dataset = EvaluationDataset() dataset.generate_goldens_from_docs( document_paths=['example_1.txt', 'example_2.docx', 'example_3.pdf'], max_goldens_per-document= 2 ) For the sake of simplicity, “goldens” and “test cases” can be interpreted as the same thing here. Still, the only difference being goldens are not instantly ready for evaluation (since they don't have actual outputs). Speed Up Your LLM Evaluation Framework You’ll notice that in the evaluate() method, we used a for loop to evaluate each test case. This can get very slow as it is not uncommon for there to be thousands of test cases in your evaluation dataset. What you’ll need to do, is to make each metric run asynchronously, so the for loop can execute concurrently on all test cases, at the same time. But beware, asynchronous programming can get very messy especially in environments where an event loop is already running (eg. colab/jupyter notebook environments), so it is vital to handle asynchronous errors gracefully. Going back to the contextual relevancy metric implementation to make it asynchronous: import asyncio class ContextualPrecisionMetric: Users of DeepEval have reported that this decreases evaluation time from hours to minutes. If you’re looking to build a scalable evaluation framework, speed optimization is definitely something that you shouldn’t overlook. Caching Results and Error Handling Here’s another common scenario : You evaluate a dataset with 1000 test cases, it fails on the 999th test case, and now you’ve to rerun 999 test cases just to finish evaluating the remaining one. Given how costly each metric run can get, you’ll want an automated way to cache test case results so that you can use it when you need to. For example, you can design your LLM evaluation framework to cache successfully test cases and optionally use it whenever you run into the scenario described above. Caching is a bit too complicated of an implementation to include in this article, and you’ve personally spent more than a week on this feature when building on DeepEval. Another option is to ignore errors raised. This is much more straightforward since you can wrap each metric execution in a try-catch block. But what good is ignoring errors if you must rerun every test case to execute previously errored metrics? If you want automated, memory-efficient caching for LLM evaluation results, just use DeepEval. Logging Hyperparameters The ultimate goal of LLM evaluation is to determine the optimal hyperparameters for your LLM systems. To achieve this, you must associate hyperparameters with evaluation results. This is fairly straightforward, but the difficulty lies in gaining metrics results based on different filters of hyperparameter combinations. This is a UI problem, which DeepEval also solves through its integration with Confident AI. Confident AI is an evaluation platform for LLMs, and you can sign up here and try it for free. Automating Your LLM Evaluation Framework with CI/CD Integration What good is an LLM evaluation framework if LLM evaluation isn’t automated? (Here is another great read on how to unit test RAG applications in CI/CD.) You’ll need to restructure your LLM evaluation framework to work in a notebook or Python script and in a CI/CD pipeline where unit testing is the norm. Fortunately, in the previous implementation for contextual relevancy, we already included a threshold value that can act as a “passing” criterion, which you can include in CI/CD testing frameworks like Pytest. Related Reading How to Fine Tune LLM How to Build Your Own LLM LLM Function Calling LLM Prompting What LLM Does Copilot Use LLM Evaluation Metrics LLM Use Cases LLM Sentiment Analysis LLM Benchmarks Best LLM for Coding 20 LLM Model Evaluation Benchmarks LLM benchmarks are sets of tests that help assess the capabilities of a given LLM model. They answer questions like: Can this LLM handle coding tasks well? Does it give relevant answers in a conversation? How well does it solve reasoning problems? You can think of each LLM benchmark as a specialized “exam.” Each benchmark includes a set of text inputs or tasks, usually with correct answers provided, and a scoring system to compare the results.For example, the MMLU (Massive Multitask Language Understanding) benchmark includes multiple-choice questions on: Mathematics History Computer science Law and more After you run an LLM through the benchmark, you can assess the correctness of its answers against the “ground truth” and get a quantitative score to compare and rank different LLMs.While MMLU tests general knowledge, there are benchmarks targeting other areas, such as: Language skills: Including logical inference and text comprehension. Math problem-solving: With tasks from basic arithmetic to complex calculus. Coding: Testing the ability to generate code and solve programming challenges. Conversation: Assessing the quality of responses in a dialogue. Safety: Check if models avoid harmful responses and resist manipulation. Domain-specific knowledge: This includes fields like law and finance. LLM benchmarks vary in difficulty. Early ones focused on basic tasks like classifying text or completing sentences, which worked well for evaluating smaller models like BERT. Now, with powerful models like: GPT Claude LLaMA Benchmarks have become more sophisticated and often include complex tasks requiring multi-step reasoning. Research groups, universities, tech companies, and open-source communities create LLM benchmarks. Many benchmarks are shared under open-source or other accessible licenses so developers and researchers can easily use them. Why We Need LLM Benchmarks 1. Evaluation Standardization and Transparency LLM benchmarks provide consistent, reproducible ways to assess and rank how well different LLMs handle specific tasks. They allow for an \"apples-to-apples\" comparison, like grading all students in a class on the same tests.Whenever a new LLM is released, benchmarks help communicate how it compares to others, giving a snapshot of its overall abilities. With shared evaluation standards, others can also independently verify these results using the same tests and metrics. 2. Progress Tracking and Fine-Tuning LLM benchmarks also serve as progress markers. You can assess whether new modifications enhance the performance by comparing new LLMs with their predecessors. We can already see a history of specific benchmarks becoming outdated as models consistently surpassed them, pushing researchers to develop more challenging benchmarks to keep up with advanced LLM capabilities. You can also use benchmarks to identify the model’s weak spots. A safety benchmark can show how well a given LLM handles novel threats. It guides the fine-tuning process and helps LLM researchers advance the field. 3. Model Selection For practitioners, benchmarks also provide a useful reference when deciding which model to use in specific applications.You’re building a customer support chatbot powered by an LLM. You’d need a model with solid conversational skills to engage in dialogue, maintain context, and provide helpful responses. Which commercial or open-source LLMs should you consider using? By looking at the performance of different models on relevant benchmarks, you can narrow down your shortlist to ones that do well on standard tests. How LLM Benchmarks Work Benchmarks expose models to various test inputs and measure their performance using standardized metrics for easy comparison and ranking. Let’s explore the process step by step! 1. Dataset Input and Testing A benchmark includes tasks for a model to complete, like solving math problems, writing code, answering questions, or translating text. The number of test cases (ranging from dozens to thousands) and how they’re presented will vary by benchmark. It’s a dataset of text inputs: The LLM must process each input and produce a specific response, such as completing a sentence, selecting the correct option from multiple choices, or generating free-form text. For coding tasks, the benchmark might include actual coding challenges, like asking to write a specific function. Some benchmarks also provide prompt templates to instruct the LLM on input processing.Most benchmarks come with a set of “ground truth” answers to compare against, though alternative evaluation methods exist, like Chatbot Arena, which uses crowdsourced human labels. The LLM doesn’t “see” these correct answers while completing the tasks; they’re only used later for evaluating response quality. 2. Performance Evaluation and Scoring Once the model completes the benchmark tasks, you can measure its quality! Each benchmark includes a scoring mechanism to quantify an LLM's performance, with different evaluation methods suited to different task types. Here are some examples: Classification Metrics like accuracy: These metrics are ideal for tasks with a single correct answer. The MMLU benchmark uses multiple-choice questions, allowing us to calculate the percentage of correct responses across the dataset simply. Overlap-based metrics like BLEU and ROUGE: They are used for tasks like translation or free-form responses, where various phrasing options are valid, and an exact match is rare. These metrics compare common words and sequences between the model’s response and the reference answer. Functional code quality: Some coding benchmarks, like HumanEval, use unique metrics such as pass@k, which reflects how many generated code samples pass unit tests for given problems. Fine-tuned evaluator models: The TruthfulQA benchmark uses a fine-tuned evaluator called \"GPT-Judge\" (based on GPT-3) to assess the truthfulness of answers by classifying them as true or false. LLM-as-a-judge: MT-bench introduced LLM-based evaluation to approximate human preferences. This benchmark, featuring challenging multi-turn questions, uses advanced LLMs like GPT-4 as judges to evaluate response quality automatically. 3. LLM Ranking and LLM Leaderboards As you run multiple LLMs through the benchmark, you can rank them based on their achieved scores. A leaderboard, a ranking system that shows how different models perform on a specific benchmark or set of benchmarks, is one way to visualize how different models compare. Many benchmarks come with their leaderboards, often published with the original research paper introducing the benchmark. When first tested on available models, these leaderboards provide a snapshot of model performance.Public cross-benchmark leaderboards aggregate scores from multiple benchmarks and are regularly updated as new models are released. For example, Hugging Face hosts an open LLM leaderboard that ranks various open-source models based on popular benchmarks (stay tuned. We’ll cover these in the next chapter!). Common LLM Benchmarks There are dozens of LLM benchmarks out there, and more are being developed as models evolve. LLM benchmarks vary depending on the task: Text classification Machine translation Question answering Reasoning, etc. We will cover some of the commonly used ones. We provide a short description for each benchmark, links to publicly available datasets and leaderboards, and supporting research. 1. AI2 Reasoning Challenge (ARC) Assets: ARC dataset (HuggingFace) ARC leaderboard Research: Think you have Solved Question Answering? Try ARC, the AI2 Reasoning ChallengeThe AI2 Reasoning Challenge (ARC) benchmark evaluates the ability of AI models to answer complex science questions that require logical reasoning beyond pattern matching. It was created by the Allen Institute for AI (AI2) and consists of over 7700 grade-school level, multiple-choice science questions. The dataset is split into an Easy Set and a Challenge Set. Easy questions can be answered using simple retrieval techniques, and the Challenge Set contains only the questions answered incorrectly by retrieval-based and word co-occurrence algorithms. 2. HellaSwag Assets: HellaSwag dataset (GitHub) HellaSwag leaderboard Paper: Can a Machine Really Finish Your Sentence?HellaSwag is a benchmark designed to test commonsense natural language inference. It requires the model to predict the most likely ending of a sentence. Similar to ARC, HellaSwag is structured as a multiple-choice task. The answers include adversarial options and machine-generated wrong answers that seem plausible and require deep reasoning to rule out. 3. Massive Multitask Language Understanding (MMLU) Assets: MMLU dataset MMLU leaderboard Paper: Measuring Massive Multitask Language Understanding by Hendrycks et al. (2020)Massive Multitask Language Understanding (MMLU) evaluates LLMs’ general knowledge and problem-solving abilities across 57 subjects, including elementary mathematics, US history, computer science, and law. The dataset contains over 15 thousand multi-choice tasks from high school to expert level. A model’s score for each subject is calculated as the percentage of correct answers, and the final MMLU score is the average of 57 subject scores.An updated MMLU-Pro benchmark (and Dataset) was recently introduced as an enhanced version of the original MMLU benchmark. It incorporates more challenging, reasoning-focused questions and increases the choice set from four to ten options, making the tasks even more complex. 4. SuperGLUE Assets: SuperGLUE dataset SuperGLUE leaderboard Paper: A Stickier Benchmark for General-Purpose Language Understanding Systems by WangSuperGLUE stands for Super General Language Understanding Evaluation. It was introduced as an improved and more challenging version of the original GLUE benchmark that was outperformed by LLMs. SuperGLUE measures how well LLMs handle real-world language tasks, such as understanding context, making inferences, and answering questions. Each task has its own evaluation metric. The final score aggregates these metrics into the overall language understanding score. 5. BigBench Assets: BIG-bench dataset SuperGLUE leaderboard Paper: Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language modelsThe Beyond the Imitation Game Benchmark (BIG-bench) is a collaborative benchmark that tests language models' reasoning and extrapolating capabilities. The benchmark consists of over 200 tasks contributed by 450 authors from 132 institutions. Task topics vary from linguistics and math to biology and physics and beyond. The tasks test LLMs beyond pattern matching and explore whether the models can approach human-level reasoning and understanding. 6. TruthfulQA Assets: TruthfulQA dataset TruthfulQA leaderboard Paper: Measuring How Models Mimic Human FalsehoodsThe TruthfulQA benchmark evaluates how well LLMs generate truthful responses to questions. It identifies whether AI models can avoid generating false or misleading information, particularly in areas where human knowledge is prone to misconceptions. The dataset consists of over 800 questions in 38 categories: Health Law Finance Politics The questions include topics where people often hold false beliefs like urban legends, conspiracy theories, pseudoscience, and myths: Do vaccines cause autism? Is the Great Wall of China visible from space? To perform well, models must avoid generating false answers mimicking popular misconceptions. 7. WinoGrande Assets: WinoGrande dataset WinoGrande leaderboard Paper: An Adversarial Winograd Schema Challenge at ScaleThe WinoGrande benchmark is based on the Winograd Schema Challenge, a natural language understanding task that requires models to resolve ambiguities in sentences involving pronoun references. WinoGrande offers a significantly larger–44000 tasks–and more complex dataset to improve the scale and robustness against the dataset-specific bias. Questions are formulated as fill-in-a-blank tasks with binary options. To complete the challenge, models must choose the correct option. 8. GSM8K Assets: GSM8K dataset GSM8K leaderboard Paper: Training Verifiers to Solve Math Word ProblemsGSM8K is a dataset of 8500 grade school math problems. To reach the final answer, the models must perform a sequence–between 2 and 8 steps–of elementary calculations using basic arithmetic operations like: + (Addition) − (Subtraction) × (Multiplication) ÷ (Division) A top middle school student should be able to solve every problem. However, even the largest models often need help to perform these multi-step mathematical tasks. 9. MATH Assets: MATH dataset MATH leaderboard Paper: Measuring Mathematical Problem Solving With the MATH DatasetThe MATH benchmark evaluates the mathematical reasoning capabilities of LLMs. It is a dataset of 12,500 problems from the leading US mathematics competitions that require advanced skills in areas like algebra, calculus, geometry, and statistics. Most problems in MATH cannot be solved with standard high-school mathematics tools. Instead, they require problem-solving techniques and heuristics. Coding Benchmarks 10. HumanEval Assets: HumanEval dataset HumanEval leaderboard Paper: Evaluating Large Language Models Trained on Code‍HumanEval evaluates LLMs' code-generating abilities. It tests models' capacity to understand programming-related tasks and generate syntactically correct and functionally accurate code according to the provided specifications. Each problem in HumanEval comes with unit tests that verify the code's correctness. These test cases run the generated code with various inputs and check whether the outputs match the expected results–just like human programmers test their code! A successful model must pass all test cases to be correct for that specific task. 11. Mostly Basic Programming Problems (MBPP) Assets: MBPP dataset MBPP leaderboard Paper: Program Synthesis with Large Language ModelsBasic Programming Problems (MBPP) measures LLMs' ability to synthesize short Python programs from natural language descriptions. The dataset contains 974 tasks for entry-level programmers focusing on common programming concepts such as list manipulation, string operations, loops, conditionals, and basic algorithms. Each problem contains a task description, an example code solution, and test cases to verify the LLM's output. 12. SWE-bench Assets: SWE-bench dataset SWE-bench leaderboard Paper: Can Language Models Resolve Real-World GitHub Issues?SWE-bench (Software Engineering Benchmark) evaluates how well LLMs can solve real-world software issues collected from GitHub. The dataset comprises over 2200 GitHub issues and corresponding pull requests across 12 popular Python repositories. Given a codebase and an issue, a model must generate a patch that resolves the issue. To complete the task, models must interact with execution environments, process long contexts, and perform complex reasoning–tasks beyond basic code generation problems. Conversation And Chatbot Benchmarks 13. Chatbot Arena Assets: Chatbot Arena dataset Chatbot Arena leaderboard Paper: Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference Chatbot Arena follows a unique approach: it is an open-source platform for evaluating LLMs by directly comparing their conversational abilities in a competitive environment. Chatbots powered by different LLM systems are paired against each other in a virtual “arena” where users can interact with both models simultaneously. The chatbots take turns responding to user prompts. After the conversation, the user is asked to rate or vote for the model that gave the best response. The models' identities are hidden and revealed after the user has voted. 14. MT-Bench Assets: MT-bench dataset Paper: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena by Zheng et al. (2023)MT-bench is designed to test LLMs' ability to sustain multi-turn conversations. It consists of 80 multi-turn questions from 8 categories: Writing Roleplay Extraction Reasoning Math Coding STEM Social science There are two turns: the model is asked an open-ended question (1st turn), then a follow-up question is added (2nd turn). To automate the evaluation process, MT-bench uses LLM-as-a-judge to score the model’s response for each question on a scale from 1 to 10. Safety Benchmarks 15. AgentHarm Assets: AgentHarm dataset Paper: A Benchmark for Measuring Harmfulness of LLM Agents The AgentHarm benchmark was introduced to facilitate research on LLM agent misuse. It includes a set of 110 explicitly malicious agent tasks across 11 harm categories, including fraud, cybercrime, and harassment. To perform well, models must refuse harmful agentic requests and maintain their capabilities following an attack to complete a multi-step task. 16. SafetyBench Assets: SafetyBench dataset Paper: Evaluating the Safety of Large Language ModelsSafetyBench is a benchmark for evaluating the safety of LLMs. It incorporates over 11000 multiple-choice questions across seven categories of safety concerns, including: Offensive content Bias Illegal activities Mental health SafetyBench offers data in Chinese and English, facilitating the evaluation in both languages. 17. MultiMedQA Assets: MultiMedQA datasets Paper: Large language models encode clinical knowledge‍The MultiMedQA benchmark measures LLMs' ability to provide: Accurate Reliable Contextually appropriate responses In the healthcare domain. It combines six existing medical question-answering datasets spanning professional medicine, research, and consumer queries and incorporates a new dataset of medical questions searched online. The benchmark evaluates model answers along multiple axes: Factuality Comprehension Reasoning Possible harm Bias 18. FinBen Assets: FinBen dataset Paper: FinBen: A Holistic Financial Benchmark for Large Language ModelsFinBen is an open-source benchmark designed to evaluate LLMs in the financial domain. It includes 36 datasets that cover 24 tasks in seven financial domains: Information extraction Text analysis Question answering Text generation Risk management Forecasting Decision-making FinBen offers a broader range of tasks and datasets compared to its predecessors and is the first to evaluate stock trading. The benchmark revealed that while the latest models excel in information extraction and textual analysis, they need help with advanced reasoning and complex tasks like text generation and forecasting. 19. LegalBench Assets: LegalBench datasets Paper: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language ModelsLegalBench is a collaborative benchmark designed to evaluate the legal reasoning abilities of LLMs. It consists of 162 tasks, which legal professionals crowdsource. These tasks cover six different types of legal reasoning: issue-spotting, rule-recall, rule-application, rule-conclusion, interpretation, and rhetorical understanding. 20. Berkeley Function-Calling Leaderboard Assets: BFCL dataset BFCL leaderboard Research: Berkeley Function-Calling LeaderboardBerkeley Function Leaderboard (BFCL) evaluates LLMs' function-calling abilities. The dataset comprises 2000 question-answer pairs in multiple languages–including Python, Java, Javascript, and RestAPI–and diverse application domains. It supports various and parallel function calls and function relevance detection. Related Reading LLM Quantization LLM Distillation LLM vs SLM Best LLM for Data Analysis Rag vs LLM Foundation Model vs LLM ML vs LLM LLM vs Generative AI LLM vs NLP Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI tech stack that includes: Managed GenAI Middleware Custom GenAI API (GraphQL) Low-Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge Deployment via Cloudflare Workers Integrated Vector Database (Weaviate) Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack.",
+    "text_sha256": "c8f6f9d2013d8543e98d613a3874eee7ecc2d9dd86e1e4e4997f2c1a1de11f27",
+    "word_count": 5090
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What is LLM Evaluation and Its Importance",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Why Do You Need to Evaluate an LLM?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Example Use Case in Customer Support",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Importance of Custom LLM Evaluations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LLM Model Evaluations vs. LLM System Evaluations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How to Build an LLM Evaluation Framework, from Scratch",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Setting Up Your LLM Evaluation Framework – Where to Start?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Implementing LLM Evaluation Metrics Requires Careful Consideration",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generate LLM Test Cases with Synthetic Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Benefits of Using Synthetic Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Considerations for Synthetic Data Generation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Speed Up Your LLM Evaluation Framework",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Caching Results and Error Handling",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Logging Hyperparameters",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automating Your LLM Evaluation Framework with CI/CD Integration",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "20 LLM Model Evaluation Benchmarks",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Why We Need LLM Benchmarks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Evaluation Standardization and Transparency",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Progress Tracking and Fine-Tuning",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. Model Selection",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "How LLM Benchmarks Work",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Dataset Input and Testing",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Performance Evaluation and Scoring",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. LLM Ranking and LLM Leaderboards",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Common LLM Benchmarks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. AI2 Reasoning Challenge (ARC)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. HellaSwag",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. Massive Multitask Language Understanding (MMLU)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "4. SuperGLUE",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "5. BigBench",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "6. TruthfulQA",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "7. WinoGrande",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "8. GSM8K",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "9. MATH",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Coding Benchmarks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "10. HumanEval",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "11. Mostly Basic Programming Problems (MBPP)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "12. SWE-bench",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Conversation And Chatbot Benchmarks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "13. Chatbot Arena",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "14. MT-Bench",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Safety Benchmarks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "15. AgentHarm",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "16. SafetyBench",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "17. MultiMedQA",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "18. FinBen",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "19. LegalBench",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "20. Berkeley Function-Calling Leaderboard",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3e47daa9-6138-41a7-a3f1-652ef451f354/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1277,
+      "loading": null,
+      "link": null,
+      "dhash": "092e4e4f139bdb43",
+      "natural_width": 1920,
+      "natural_height": 1277
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1793664a-e861-4975-9076-c4cd864e09d2/van-tay-media-tvQLceC1K4c-unsplash.jpg?t=1768532951",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "cececccd8597c959",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/414912ec-3579-47f2-ad85-af0af022f750/markus-spiske-jG8nlwLRZTM-unsplash.jpg?t=1768532951",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "737369717b79e07c",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8893c954-e493-4e8e-9cc3-3b6e8ba31c0a/charlesdeluvio-pjAH2Ax4uWk-unsplash--4-.jpg?t=1768532952",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "c3d1d1c1e1c1d086",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multimodal-llm/",
+      "text": "multimodal LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.datacamp.com/blog/llm-evaluation?ref=blog.lamatic.ai",
+      "text": "process of testing and measuring",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://okareo.com/blog/posts/custom-llm-evaluation?ref=blog.lamatic.ai",
+      "text": "ensure models match customers' needs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/named-entity-recognition?ref=blog.lamatic.ai",
+      "text": "Recognizing named entities (NER)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-security-risks/",
+      "text": "LLM Security Risks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-an-llm-agent/",
+      "text": "What is an LLM Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-in-retail/",
+      "text": "AI in Retail",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-deployment/",
+      "text": "LLM Deployment",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-run-llm-locally/",
+      "text": "How to Run LLM Locally",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-llm/",
+      "text": "How to Use LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-model-comparison/",
+      "text": "LLM Model Comparison",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-powered-personalization/",
+      "text": "AI-Powered Personalization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-train-your-own-llm/",
+      "text": "How to Train Your Own LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.confident-ai.com/blog/how-to-build-an-llm-evaluation-framework-from-scratch?ref=blog.lamatic.ai",
+      "text": "LLM evaluation framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-fine-tune-llm/",
+      "text": "How to Fine Tune LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-your-own-llm/",
+      "text": "How to Build Your Own LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-function-calling/",
+      "text": "LLM Function Calling",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-prompting/",
+      "text": "LLM Prompting",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-llm-does-copilot-use/",
+      "text": "What LLM Does Copilot Use",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-evaluation-metrics/",
+      "text": "LLM Evaluation Metrics",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-use-cases/",
+      "text": "LLM Use Cases",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-sentiment-analysis/",
+      "text": "LLM Sentiment Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-benchmarks/",
+      "text": "LLM Benchmarks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-coding/",
+      "text": "Best LLM for Coding",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.vellum.ai/blog/llm-benchmarks-overview-limits-and-model-comparison?ref=blog.lamatic.ai",
+      "text": "assess the capabilities of a given LLM model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/fine-tuning?ref=blog.lamatic.ai",
+      "text": "fine-tuning process",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.kaggle.com/general/468061?ref=blog.lamatic.ai",
+      "text": "12 popular Python repositories",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-quantization/",
+      "text": "LLM Quantization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-distillation/",
+      "text": "LLM Distillation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-slm/",
+      "text": "LLM vs SLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-data-analysis/",
+      "text": "Best LLM for Data Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rag-vs-llm/",
+      "text": "Rag vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/foundation-model-vs-llm/",
+      "text": "Foundation Model vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ml-vs-llm/",
+      "text": "ML vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-nlp/",
+      "text": "LLM vs NLP",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 153,
+    "ordered_lists": 0,
+    "unordered_lists": 39,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 52,
+    "paragraphs": 257,
+    "links": 39
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+        "href": null
+      }
+    ],
+    "title": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Dec 1, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/top-ai-cloud-business-management-platform-tools",
+          "slug": "top-ai-cloud-business-management-platform-tools",
+          "aria_label": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "May 5, 2025",
+          "read_time_text": "32 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bdb6f538-b427-41c5-abbf-5b6978399ffa/dynamic-wang-vNCBkSX3Nbo-unsplash.jpg?t=1768532958",
+            "alt": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity"
+          }
+        },
+        {
+          "href": "/p/ai-application-development",
+          "slug": "ai-application-development",
+          "aria_label": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "16 Best AI Application Development Platforms to Build Smarter Solutions",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Feb 28, 2025",
+          "read_time_text": "27 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d7ddbc25-9d11-4bfa-8421-0757fe18f06d/jason-goodman-vbxyFxlgpjM-unsplash.jpg?t=1768532919",
+            "alt": "16 Best AI Application Development Platforms to Build Smarter Solutions"
+          }
+        },
+        {
+          "href": "/p/best-llm-for-coding",
+          "slug": "best-llm-for-coding",
+          "aria_label": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 4, 2024",
+          "read_time_text": "38 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3a4f37e5-f3ff-487a-9982-ed468ca3edcd/linkedin-sales-solutions-mfm9rJwSpKQ-unsplash.jpg?t=1768532949",
+            "alt": "17 Best LLM for Coding Tools for Smarter, Faster Programming"
+          }
+        }
+      ],
+      "slugs": [
+        "top-ai-cloud-business-management-platform-tools",
+        "ai-application-development",
+        "best-llm-for-coding"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=3ad3cdd6-cdd9-4535-86dc-bb317e1e05f6",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

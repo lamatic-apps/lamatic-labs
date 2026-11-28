@@ -1,0 +1,31 @@
+---
+// Inline Phosphor icon (regular weight), the icon set labs.lamatic.ai uses.
+// Icons are read at build time from @phosphor-icons/core, so no runtime fetch.
+interface Props {
+	name: string;
+	size?: number;
+	class?: string;
+	label?: string;
+}
+const { name, size = 20, class: className, label } = Astro.props;
+const icons = import.meta.glob("/node_modules/@phosphor-icons/core/assets/regular/*.svg", {
+	query: "?raw",
+	import: "default",
+	eager: true,
+}) as Record<string, string>;
+const raw = icons[`/node_modules/@phosphor-icons/core/assets/regular/${name}.svg`] ?? "";
+const inner = raw.replace(/^[\s\S]*?<svg[^>]*>/, "").replace(/<\/svg>\s*$/, "");
+---
+
+<svg
+	xmlns="http://www.w3.org/2000/svg"
+	viewBox="0 0 256 256"
+	width={size}
+	height={size}
+	fill="currentColor"
+	class:list={["icon", className]}
+	aria-hidden={label ? undefined : "true"}
+	aria-label={label}
+	role={label ? "img" : undefined}
+	set:html={inner}
+/>

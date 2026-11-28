@@ -1,0 +1,953 @@
+{
+  "path": "/archive?page=4",
+  "url": "https://labs.lamatic.ai/archive?page=4",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=4",
+  "twin": {
+    "path": "/archive/?page=4",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=4",
+    "error": null
+  },
+  "raw_html_sha256": "df8522dc0db6c7e8fcb03e0522593b800d1490e0be078b1218d2a53b419d9cc2",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=4",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=4",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=4",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Product Updates MySQL Integration for AI Workflows: Direct Database Connections Lamatic Labs Mar 18, 2026 • 2 min read Product Updates Introducing Ask Widget 💬 Lamatic Labs Mar 14, 2026 • 2 min read Product Updates Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements Lamatic Labs Mar 6, 2026 • 3 min read Product Updates New Onboarding, Mailhook and Enhanced Branch Node Lamatic Labs Mar 3, 2026 • 3 min read Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems Vrijraj Singh Feb 21, 2026 • 4 min read Product Updates Google Drive Actions, Lamatic Agentkits and Template Lamatic Labs Feb 14, 2026 • 2 min read Community Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup Vrijraj Singh Feb 6, 2026 • 7 min read Guides +1 Building Privacy-Safe & Compliant AI Agents with Lamatic Tanushree Ahir Feb 4, 2026 • 6 min read Guides +1 Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study Happiness Omale Feb 3, 2026 • 15 min read Load more",
+    "text_sha256": "34800e88d7ad85110e61b77b59a62953654b85874a65009d0defbf0d066b8b21",
+    "word_count": 188
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing Ask Widget 💬",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Onboarding, Mailhook and Enhanced Branch Node",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Google Drive Actions, Lamatic Agentkits and Template",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+      "alt": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/mysql",
+      "dhash": "01843e7b59797f3c",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/mysql",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+      "alt": "Introducing Ask Widget 💬",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/ask-widget",
+      "dhash": "118f4d353f370f91",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/ask-widget",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+      "alt": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/webflow-integration",
+      "dhash": "098d5b1b1b592d86",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/webflow-integration",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/907836e4-3897-4a44-a33c-3ecdb0fe93b7/ch22.png?t=1772548598",
+      "alt": "New Onboarding, Mailhook and Enhanced Branch Node",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/new-onboarding-mailhook-and-enhanced-branch-node",
+      "dhash": "854d6737270f190c",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/new-onboarding-mailhook-and-enhanced-branch-node",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+      "alt": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "dhash": "0707210b0b0b0707",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+      "alt": "Vrijraj Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "dhash": "c7c6c2c8c9f5c892",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c5cca8a-a3fc-4d2f-88eb-3aa52c189441/ch31.png?t=1769801778",
+      "alt": "Google Drive Actions, Lamatic Agentkits and Template",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/google-drive-actions",
+      "dhash": "0125373737273716",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/google-drive-actions",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/035cf0f5-d7d5-4721-aedd-1fd4ccd47b57/ChatGPT_Image_Feb_3__2026__02_28_39_AM.png?t=1770065934",
+      "alt": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/mcp",
+      "dhash": "0707616565050b07",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+      "alt": "Vrijraj Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/mcp",
+      "dhash": "c7c6c2c8c9f5c892",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+      "alt": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "dhash": "070721414f0b0b07",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/c3ccd3ae-8071-45a2-9bdc-2cb511128d24/IMG_20260202_200954.png",
+      "alt": "Tanushree Ahir",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "dhash": "58b96c6c6cecccdc",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+      "alt": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/building-reasoning-ai-agents-with-live",
+      "dhash": "07034347444b0b03",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/661297cd-60a9-4d35-8acd-c5d4d6edc202/Happiness_Omale_LinkedIn.jpeg",
+      "alt": "Happiness Omale",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/building-reasoning-ai-agents-with-live",
+      "dhash": "1839696d64664e4e",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/mysql",
+      "text": "Product UpdatesMySQL Integration for AI Workflows: Direct Database ConnectionsLamatic LabsMar 18, 2026•2 min read",
+      "aria_label": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ask-widget",
+      "text": "Product UpdatesIntroducing Ask Widget 💬Lamatic LabsMar 14, 2026•2 min read",
+      "aria_label": "Introducing Ask Widget 💬",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/webflow-integration",
+      "text": "Product UpdatesWebflow Integration, Draft Credentials, SharePoint Upgrades & DevX ImprovementsLamatic LabsMar 6, 2026•3 min read",
+      "aria_label": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/new-onboarding-mailhook-and-enhanced-branch-node",
+      "text": "Product UpdatesNew Onboarding, Mailhook and Enhanced Branch NodeLamatic LabsMar 3, 2026•3 min read",
+      "aria_label": "New Onboarding, Mailhook and Enhanced Branch Node",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "text": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent SystemsVrijraj SinghFeb 21, 2026•4 min read",
+      "aria_label": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/google-drive-actions",
+      "text": "Product UpdatesGoogle Drive Actions, Lamatic Agentkits and TemplateLamatic LabsFeb 14, 2026•2 min read",
+      "aria_label": "Google Drive Actions, Lamatic Agentkits and Template",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/mcp",
+      "text": "CommunityBeyond Custom API: Why MCPs are the \"USB-C moment\" for AI StartupVrijraj SinghFeb 6, 2026•7 min read",
+      "aria_label": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "text": "Guides+1Building Privacy-Safe & Compliant AI Agents with LamaticTanushree AhirFeb 4, 2026•6 min read",
+      "aria_label": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/building-reasoning-ai-agents-with-live",
+      "text": "Guides+1Building Reasoning AI Agents with Live Data: A Trading Advisor Case StudyHappiness OmaleFeb 3, 2026•15 min read",
+      "aria_label": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=5",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 18,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 37,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/mysql",
+      "slug": "mysql",
+      "aria_label": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "Mar 18, 2026",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+        "alt": "MySQL Integration for AI Workflows: Direct Database Connections"
+      }
+    },
+    {
+      "href": "/p/ask-widget",
+      "slug": "ask-widget",
+      "aria_label": "Introducing Ask Widget 💬",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Introducing Ask Widget 💬",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "Mar 14, 2026",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f820f1c4-e76e-44b1-a5bd-c683c9f2631f/thumchhh13.png?t=1773375846",
+        "alt": "Introducing Ask Widget 💬"
+      }
+    },
+    {
+      "href": "/p/webflow-integration",
+      "slug": "webflow-integration",
+      "aria_label": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "Mar 6, 2026",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+        "alt": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements"
+      }
+    },
+    {
+      "href": "/p/new-onboarding-mailhook-and-enhanced-branch-node",
+      "slug": "new-onboarding-mailhook-and-enhanced-branch-node",
+      "aria_label": "New Onboarding, Mailhook and Enhanced Branch Node",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "New Onboarding, Mailhook and Enhanced Branch Node",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "Mar 3, 2026",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/907836e4-3897-4a44-a33c-3ecdb0fe93b7/ch22.png?t=1772548598",
+        "alt": "New Onboarding, Mailhook and Enhanced Branch Node"
+      }
+    },
+    {
+      "href": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "slug": "long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "aria_label": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "tag": null,
+      "tag_more": null,
+      "title": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "subtitle": null,
+      "authors_text": "Vrijraj Singh",
+      "author_avatars": [
+        {
+          "name": "Vrijraj Singh",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg"
+        }
+      ],
+      "date_text": "Feb 21, 2026",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+        "alt": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems"
+      }
+    },
+    {
+      "href": "/p/google-drive-actions",
+      "slug": "google-drive-actions",
+      "aria_label": "Google Drive Actions, Lamatic Agentkits and Template",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Google Drive Actions, Lamatic Agentkits and Template",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "Feb 14, 2026",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c5cca8a-a3fc-4d2f-88eb-3aa52c189441/ch31.png?t=1769801778",
+        "alt": "Google Drive Actions, Lamatic Agentkits and Template"
+      }
+    },
+    {
+      "href": "/p/mcp",
+      "slug": "mcp",
+      "aria_label": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "tag": "Community",
+      "tag_more": null,
+      "title": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "subtitle": null,
+      "authors_text": "Vrijraj Singh",
+      "author_avatars": [
+        {
+          "name": "Vrijraj Singh",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg"
+        }
+      ],
+      "date_text": "Feb 6, 2026",
+      "read_time_text": "7 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/035cf0f5-d7d5-4721-aedd-1fd4ccd47b57/ChatGPT_Image_Feb_3__2026__02_28_39_AM.png?t=1770065934",
+        "alt": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup"
+      }
+    },
+    {
+      "href": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "slug": "building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "aria_label": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "subtitle": null,
+      "authors_text": "Tanushree Ahir",
+      "author_avatars": [
+        {
+          "name": "Tanushree Ahir",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/c3ccd3ae-8071-45a2-9bdc-2cb511128d24/IMG_20260202_200954.png"
+        }
+      ],
+      "date_text": "Feb 4, 2026",
+      "read_time_text": "6 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+        "alt": "Building Privacy-Safe & Compliant AI Agents with Lamatic"
+      }
+    },
+    {
+      "href": "/p/building-reasoning-ai-agents-with-live",
+      "slug": "building-reasoning-ai-agents-with-live",
+      "aria_label": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "subtitle": null,
+      "authors_text": "Happiness Omale",
+      "author_avatars": [
+        {
+          "name": "Happiness Omale",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/661297cd-60a9-4d35-8acd-c5d4d6edc202/Happiness_Omale_LinkedIn.jpeg"
+        }
+      ],
+      "date_text": "Feb 3, 2026",
+      "read_time_text": "15 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+        "alt": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Introducing Ask Widget 💬",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Onboarding, Mailhook and Enhanced Branch Node",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Google Drive Actions, Lamatic Agentkits and Template",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

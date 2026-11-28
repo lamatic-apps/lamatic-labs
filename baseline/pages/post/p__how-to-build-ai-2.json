@@ -1,0 +1,1294 @@
+{
+  "path": "/p/how-to-build-ai-2",
+  "url": "https://labs.lamatic.ai/p/how-to-build-ai-2",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/how-to-build-ai-2",
+  "twin": {
+    "path": "/p/how-to-build-ai-2/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/how-to-build-ai-2/",
+    "error": null
+  },
+  "raw_html_sha256": "70f30b89e4df729d1c68b9cd2caec3521143efe26c9e99f1d038cda7b97ae268",
+  "head": {
+    "title": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/how-to-build-ai-2",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/how-to-build-ai-2",
+      "og:title": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f5cb9aca-f289-4717-9f6b-6bad932a1b3f/mapbox-wmhehhmea1o-unsplash.jpg?t=1768532958",
+      "og:image:alt": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/how-to-build-ai-2",
+      "twitter:title": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f5cb9aca-f289-4717-9f6b-6bad932a1b3f/mapbox-wmhehhmea1o-unsplash.jpg?t=1768532958",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-10-17T02:46:55.000Z",
+      "article:modified_time": "2026-01-16T03:09:25Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f5cb9aca-f289-4717-9f6b-6bad932a1b3f/mapbox-wmhehhmea1o-unsplash.jpg?t=1768532958",
+        "dhash": "101616e2e3e74b71",
+        "natural_width": 1200,
+        "natural_height": 799
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f5cb9aca-f289-4717-9f6b-6bad932a1b3f/mapbox-wmhehhmea1o-unsplash.jpg?t=1768532958",
+        "dhash": "101616e2e3e74b71",
+        "natural_width": 1200,
+        "natural_height": 799
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "how-to-build-ai-2",
+      "url": "https://labs.lamatic.ai/p/how-to-build-ai-2",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/how-to-build-ai-2"
+      },
+      "headline": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-10-17T02:46:55.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f5cb9aca-f289-4717-9f6b-6bad932a1b3f/mapbox-wmhehhmea1o-unsplash.jpg?t=1768532958"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:25Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/how-to-build-ai-2",
+            "name": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Imagine you’re a small business owner. The company has been doing well, but you want to find new ways to improve your operations and boost your bottom line. You read online that artificial intelligence can help you accomplish this goal, so you do a bit of research. You quickly discover several types of AI, and they all have different applications. You’re not sure which one will best address your needs, and you’re even less confident about how to build AI. If this scenario resonates with you, you’re not alone. Many people interested in AI for business feel overwhelmed by the technical jargon and complexity surrounding this technology. This blog will help you cut through the noise and understand how to build AI to implement a fully functional system tailored to your business goals.Lamatic's generative AI tech stack can help you achieve your objectives by providing the tools and templates you need to confidently design, develop, and implement a fully functional AI system from the ground up, even with limited prior experience. What is Artificial Intelligence? Artificial intelligence refers to machines' simulation of human intelligence, particularly computer systems. AI enables computers and machines to perform tasks that typically require human intelligence. Applications and devices equipped with AI can see and identify objects. They can understand and respond to human language. They can learn from new information and experience. They can make detailed recommendations to users and experts. They can act independently, replacing the need for human intelligence or intervention (a classic example being a self-driving car).But in 2024, most AI researchers, practitioners, and AI-related headlines focus on generative AI (gen AI) breakthroughs. This technology can create original text, images, video, and other content. To fully understand generative AI, it’s important to understand the technologies on which generative AI tools are built: machine learning (ML) and deep learning. The History of AI: Milestones in a Changing Field The idea of a machine that thinks dates back to ancient Greece. But since the advent of electronic computing (and relative to some of the topics discussed in this article) important events and milestones in the evolution of AI include the following: 1950 Alan Turing publishes Computing Machinery and Intelligence (link resides outside ibm.com). In this paper, Turing, famous for breaking the German ENIGMA code during WWII and often called the father of computer science, asks, Can machines think? From there, he offers a test, now famously known as the Turing Test, where a human interrogator would try to distinguish between a computer and a human text response. While this test has undergone much scrutiny since it was published, it remains an important part of the history of AI and an ongoing concept within philosophy as it uses ideas around linguistics. 1956 John McCarthy coined the term artificial intelligence at the first-ever AI conference at Dartmouth College. (McCarthy went on to invent the Lisp language.) Later that year, Allen Newell, J.C. Shaw, and Herbert Simon created the Logic Theorist, the first-ever running AI computer program. 1967 Frank Rosenblatt built the Mark 1 Perceptron, the first computer based on a neural network that learned through trial and error. Just a year later, Marvin Minsky and Seymour Papert published a book titled Perceptrons, which became both the landmark work on neural networks and, at least for a while, an argument against future neural network research initiatives. 1980 Neural networks, which use a backpropagation algorithm to train itself, became widely used in AI applications. 1995 Stuart Russell and Peter Norvig published Artificial Intelligence: A Modern Approach (link resides outside ibm.com), which became one of the leading textbooks in the study of AI. In it, they delve into four potential goals or definitions of AI, which differentiate computer systems based on rationality and thinking versus acting. 1997 IBM's Deep Blue beat then-world chess champion Garry Kasparov in a chess match (and rematch). 2004 John McCarthy writes a paper, What Is Artificial Intelligence? (link resides outside ibm.com), and proposes an often-cited definition of AI. By this time, the era of big data and cloud computing is underway, enabling organizations to manage ever-larger data estates, which will one day be used to train AI models. 2011 IBM Watson® beats champions Ken Jennings and Brad Rutter at Jeopardy! Also, data science begins to emerge as a popular discipline around this time. 2015 Baidu's Minwa supercomputer uses a special deep neural network called a convolutional neural network to identify and categorize images with a higher accuracy rate than the average human. 2016 DeepMind's AlphaGo program, powered by a deep neural network, beats Lee Sodol, the world champion Go player, in a five-game match. The victory is significant given the huge number of possible moves as the game progresses (over 14.5 trillion after just four moves). Later, Google purchased DeepMind for a reported USD 400 million. 2022 A rise in large language models or LLMs, such as OpenAI’s ChatGPT, is creating an enormous change in AI performance and its potential to drive enterprise value. Deep-learning models can be trained on large amounts of data with these new generative AI practices. 2024 The latest AI trends point to a continuing AI renaissance. Multimodal models that can take multiple data types as input provide richer, more robust experiences. These models bring together computer vision image recognition and NLP speech recognition capabilities. Smaller models are also making strides in an age of diminishing returns with massive models with large parameter counts. Machine Learning vs. Deep Learning: What’s The Difference? Directly underneath AI, we have machine learning, which involves creating models by training an algorithm to make predictions or decisions based on data. It encompasses a broad range of techniques that enable computers to learn from and make inferences based on data without being explicitly programmed for specific tasks. Many machine learning techniques or algorithms exist, including: Linear regression Logistic regression Decision trees Random forest Support vector machines (SVMs) K-nearest neighbor (KNN) Clustering and more Neural Networks and Supervised Learning Each approach is suited to different kinds of problems and data. But one of the most popular types of machine learning algorithms is a neural network (or artificial neural network). Neural networks are modeled after the human brain's structure and function. They consist of interconnected layers of nodes (analogous to neurons) that work together to process and analyze complex data. Neural networks are well suited to tasks that involve identifying complex patterns and relationships in large amounts of data. Supervised Learning The simplest form of machine learning is supervised learning, which involves using labeled data sets to train algorithms to classify data or predict outcomes accurately. In supervised learning, humans pair each training example with an output label. The model aims to learn the mapping between inputs and outputs in the training data to predict new, unseen data labels. What is Deep Learning? Deep learning is a subset of machine learning that uses multilayered neural networks, called deep neural networks, that more closely simulate the complex decision-making power of the human brain. Deep neural networks include an input layer, at least three but usually hundreds of hidden layers, and an output layer, unlike neural networks used in classic machine learning models, which usually have only one or two hidden layers.These multiple layers enable unsupervised learning: They can automate the extraction of features from large Unlabeled and unstructured data sets Make their predictions about what the data represents Because deep learning doesn’t require human intervention, it enables machine learning at a tremendous scale. It is well suited to natural language processing (NLP), computer vision, and other tasks involving fast, accurate identification of complex patterns and relationships in large amounts of data. Some form of deep learning powers most artificial intelligence (AI) applications in our lives today.Deep learning also enables the following: Semi-supervised learning: combines supervised and unsupervised learning by using labeled and unlabeled data to train AI models for classification and regression tasks. Self-supervised learning generates implicit labels from unstructured data rather than relying on labeled data sets for supervisory signals. Reinforcement learning: which learns by trial-and-error and reward functions rather than by extracting information from hidden patterns. Transfer learning: knowledge gained through one task or data set is used to improve model performance on another related task or different data set. What is Generative AI? Generative AI, sometimes called gen AI, refers to deep learning models that can create complex original content, such as long-form text, high-quality images, realistic video or audio, and more, in response to a user’s prompt or request.At a high level, generative models encode a simplified representation of their training data and then draw from that representation to create new work similar to the original data but not identical. Generative models have been used for years in statistics to analyze numerical data. However, over the last decade, they have evolved to analyze and generate more complex data types. This evolution coincided with the emergence of three sophisticated deep-learning model types: Variational autoencoders, or VAEs: were introduced in 2013 and enabled models that could generate multiple variations of content in response to a prompt or instruction. Diffusion models: first seen in 2014, which add \"noise\" to images until they are unrecognizable and then remove the noise to generate original images in response to prompts. Transformers (also called transformer models): are trained on sequenced data to generate extended sequences of content (such as words in sentences, shapes in an image, video frames, or commands in software code). Transformers are at the core of most of today’s headline-making generative AI tools, including ChatGPT and GPT-4, Copilot, BERT, Bard, and Midjourney. Why is Artificial Intelligence Important? Artificial intelligence is transforming everyday life and business operations. AI can analyze data at incredible speeds, making it easier for humans to solve complex problems and automate repetitive tasks. Some AI systems can even perform these functions independently without human intervention. Organizations can eliminate mundane activities to boost productivity and empower employees to focus on high-value work that drives business growth. At home, AI-enabled devices like smart speakers and security systems learn user preferences over time to make life easier and improve home safety. AI can analyze customer data to personalize interactions and improve services for better satisfaction and retention. End-to-End Efficiency AI improves operations by eliminating friction across processes to enhance analytics and resource utilization, significantly reducing costs. It can also automate complex processes and minimize downtime by predicting maintenance needs. Improved Accuracy and Decision-Making AI augments human intelligence with rich analytics and pattern prediction capabilities to improve employee decisions' quality, effectiveness, and creativity. Intelligent Offerings Machines think differently than humans. They can uncover gaps and opportunities in the market more quickly, helping you introduce new products, services, channels, and business models with speed and quality that wasn’t possible before. Automating Repetitive Tasks AI technology can automate repetitive tasks such as data entry, factory work, and customer service conversations, allowing humans to focus on other priorities. Solving Complex Problems AI’s ability to process large amounts of data at once allows it to quickly find patterns and solve complex problems that may be too difficult for humans, such as predicting financial outlooks or optimizing energy solutions. Empowered Employees AI can tackle mundane activities while employees spend time on more fulfilling high-value tasks. By fundamentally changing the way work is done and reinforcing the role of people to drive growth, AI is projected to boost labor productivity. Using AI can also unlock the incredible potential of disabled talent while helping all workers thrive. Superior Customer Service Continuous machine learning provides a steady flow of 360-degree customer insights for hyper-personalization. From 24/7 chatbots to faster help desk routing, businesses can use AI to curate real-time information and provide high-touch experiences that drive growth, retention, and overall satisfaction. AI is used in many ways, but the prevailing truth is that your AI strategy is your business strategy. To maximize your return on AI investments, identify your business priorities and determine how AI can help. Related Reading Enterprise Generative AI Tools Generative AI Automation GenAI Applications Gen AI vs AI AI Product Development Generative AI Customer Experience Generative AI Risks GenAI Tools How to Create an AI App Generative AI Development Services Types of Artificial Intelligence Artificial intelligence can be classified in several different ways. The two broad categories of AI are weak AI and strong AI. Weak AI (or narrow AI) Weak AI (or narrow AI) is AI that automates specific tasks. It typically outperforms humans but operates within a limited context and is applied to a narrowly defined problem. For now, all AI systems are examples of weak AI, ranging from email inbox spam filters to recommendation engines to chatbots. Strong AI Strong AI, often called artificial general intelligence (AGI), is a hypothetical benchmark at which AI could possess human-like intelligence and adaptability, solving problems it’s never been trained to work on. AGI does not exist yet, and whether it ever will is unclear. Superintelligent AI Like AGI, this is purely hypothetical. It’s a concept in which AI could become self-aware and surpass human cognitive abilities. But superintelligent AI is still the stuff of science fiction. The Four Types of AI: From Robots to Self-Aware Beings AI can then be further categorized into four main types: Reactive machines Limited memory Theory of mind Self-awareness Reactive machines Reactive machines perceive and react to the world around them. They can carry out specific commands and requests but cannot store memory or rely on past experiences to inform their real-time decision-making. This makes reactive machines helpful in completing a limited number of specialized duties. Examples include Netflix’s recommendation engine and IBM’s Deep Blue (used to play chess). Limited memory AI Limited memory AI can store previous data and predictions when gathering information and making decisions. It looks into the past for clues to predict what may come next. Limited memory AI is created when a team continuously trains a model to analyze and utilize new data or an AI environment is built so models can be automatically trained and renewed. Examples include ChatGPT and self-driving cars. Theory of mind The theory of mind is a type of AI that does not exist yet. Still, it describes an AI system that can perceive and understand human emotions and then use that information to predict future actions and make decisions on its own. Self-aware AI Self-aware AI refers to artificial intelligence that is self-aware or has a sense of self. This type of AI does not currently exist. In theory, though, self-aware AI possesses human-like consciousness and understands its existence in the world and the emotional state of others. How Does AI Work? AI works by combining large data sets with intuitive processing algorithms. AI can manipulate these algorithms by learning behavior patterns within the data set. It’s crucial to understand that AI is not just one algorithm. Instead, it is a machine learning system that can solve problems and suggest outcomes. Let’s look at how AI works step-by-step. What are the Steps Involved in AI Processing? 1. Input The first step of AI is input. An engineer must collect the data for AI to perform properly. Data does not necessarily have to be a text input; it can also be images or speech. It’s important to ensure the algorithms can read inputted data. It’s also necessary to clearly define the context of the data and the desired outcomes in this step. 2. Processing The processing step is when AI takes the data and decides what to do with it. While processing, AI interprets the pre-programmed data and uses the behaviors it has learned to recognize the same or similar behavior patterns in real-time data, depending upon the particular AI technology. 3. Data Outcomes After AI technology has processed the data, the outcomes are predicted. This step determines if the data and its given predictions are a failure or a success. 4. Adjustments If the data set produces a failure, AI technology can learn from the mistake and repeat the process differently. The algorithms’ rules may need to be adjusted or changed to fit the data set. Outcomes may also shift during adjustment to reflect a more desired or appropriate outcome. 5. Assessments Once AI has finished its assigned task, the last step is assessment. The assessment phase allows the technology to analyze the data and make inferences and predictions. It can also provide necessary, helpful feedback before rerunning the algorithms. How Does Generative AI Work? Generative AI operates in three phases: Training to create a foundation model. Tuning to adapt the model to a specific application. Generation, evaluation, and more tuning to improve accuracy. Training Training Generative AI begins with a foundation, a deep learning model that is the basis for multiple generative AI applications. Today's most common foundation models are large language models (LLMs) created for text generation applications. However, there are foundation models for: Image Video Sound, music generation Multimodal foundation models That supports several kinds of content. To create a foundation model, practitioners train a deep learning algorithm on huge volumes of relevant raw, unstructured, unlabeled data, such as: Terabytes or petabytes of data Text images Video from the internet The training yields a neural network of billions of parameters encoded representations of the data's entities, patterns, and relationships that can generate content autonomously in response to prompts. This is the foundation model. This training process is compute-intensive, time-consuming, and expensive. It requires thousands of clustered graphics processing units (GPUs) and weeks of processing, typically costing millions of dollars. Open-source foundation model projects like Meta's Llama-2 enable gen AI developers to avoid this step and its costs. Tuning Tuning the model must be tuned to a specific content generation task. This can be done in various ways, including: Fine-tuning: This involves feeding the model application-specific labeled data, questions, or prompts the application will likely receive and corresponding correct answers in the desired format. Reinforcement learning with human feedback (RLHF): Involves human users evaluating the accuracy or relevance of model outputs so that the model can improve itself. This can be as simple as having people type or talk back corrections to a chatbot or virtual assistant. Generation Generation, evaluation, and more tuning Developers and users regularly assess the outputs of their generative AI apps and further tune the model even as often as once a week for greater accuracy or relevance. The foundation model is updated less frequently, every year or 18 months. Another option for improving a gen AI app's performance is retrieval augmented generation (RAG), a technique for extending the foundation model to use relevant sources outside the training data to refine the parameters for greater accuracy or relevance. Artificial Intelligence Applications Artificial intelligence has numerous applications in healthcare that can help improve patient outcomes. For example, AI can assist in diagnosing medical conditions, predicting patient risks, personalizing treatment, and optimizing hospital operations. AI can analyze medical images for abnormalities, process patient data to flag critical information, recommend precise treatment plans, and even automate routine tasks to reduce the burden on healthcare workers. The technology can also help power medical robots, which can assist with surgeries or provide therapy to patients recovering from injuries. AI in Retail: Enhancing the Customer Experience AI in retail amplifies the customer experience by powering user personalization, product recommendations, shopping assistants, and facial recognition for payments. AI helps retailers and suppliers: Automate retail marketing Identify counterfeit products on marketplaces Manage product inventories Pull online data to identify product trends Revolutionizing Customer Service with AI In the customer service industry, AI enables faster and more personalized support. AI-powered chatbots and virtual assistants can handle routine customer inquiries, provide product recommendations, and troubleshoot common issues in real-time. Through natural language processing, AI systems can understand and respond to customer inquiries more humanistically, improving overall satisfaction and reducing response times. Streamlining Manufacturing Operations with AI AI in manufacturing can reduce assembly errors and production times while increasing worker safety. AI systems may monitor factory floors to help identify incidents, track quality control, and predict potential equipment failure. AI also drives factory and warehouse robots, automating manufacturing workflows and handling dangerous tasks. Powering Finance with AI The finance industry utilizes AI to detect fraud in banking activities, assess financial credit standings, predict financial risk for businesses, and manage stock and bond trading based on market patterns. AI is also implemented across fintech and banking apps, working to personalize banking and provide 24/7 customer service support. AI in Marketing: Understanding Customer Behavior AI is crucial in enhancing customer engagement and driving more targeted advertising campaigns in the marketing industry. Advanced data analytics allows marketers to gain deeper insights into customer behavior, preferences, and trends, while AI content generators help them create more personalized content and recommendations at scale. AI can also automate repetitive tasks like email marketing and social media management. Leveling Up Gaming with AI Video game developers apply AI to make gaming experiences more immersive. Non-playable characters (NPCs) in video games use AI to respond accordingly to player interactions and the surrounding environment, creating game scenarios that can be more realistic, enjoyable, and unique to each player. Using AI to Aid Military Operations AI assists militaries on and off the battlefield, whether it's to help process military intelligence data faster, detect cyberwarfare attacks, or automate military weaponry, defense systems, and vehicles. Drones and robots, in particular, may be imbued with AI, making them applicable for autonomous combat or search and rescue operations. Related Reading AI Middleware Generative AI Challenges Top AI Cloud Business Management Platform Tools Generative AI Providers Gen AI Architecture Gen AI Platforms Generative AI Infrastructure How to Train a Generative AI Model AI Frameworks Generative AI Implementation AI Tech Stack 10 Best Practices for Securely Developing With AI 1. Beware of Prompt Injection Attacks Applications that leverage AI and huge language models can be vulnerable to prompt injection attacks. This occurs when an attacker manipulates the prompts given to the AI model to elicit a response that benefits the attacker. For example, suppose a chatbot in your application has been trained to help users with specific tasks or answer questions. An attacker may try to manipulate the input to the AI model by injecting malicious prompts that make the chatbot reveal sensitive information about other users. Safeguarding against such attacks is crucial to protecting the integrity of your application and your users’ data. 2. Limit Access to Data When developing AI applications, it’s important to restrict access to sensitive data. Large language models, or LLMs, often need to read and manipulate data. The best practice is to provide LLMs with only the data necessary to perform their functions. If the LLM must access sensitive data, ensure strong security controls are in place to protect the information. Implement checks before and after LLM interactions to validate that the requested and returned data is appropriate. 3. Understand the OWASP Top 10 for LLMs The Open Web Application Security Project is a nonprofit organization focused on improving software security. The OWASP Top 10 for LLMs project educates organizations on the potential security risks when deploying and managing LLMs, providing a list of the top 10 most critical vulnerabilities often seen in LLM applications. Reviewing and understanding the list can help developers, designers, architects, managers, and organizations mitigate these risks. 4. Keep a Human in the Loop AI is smart, but it should only operate partially on its own. Keeping humans in the loop to oversee AI systems is crucial for security, ethical, and validation purposes. Human intervention can help assess the security of AI applications and ensure the protection of sensitive data. They can also evaluate the ethical implications of AI-powered actions and validate AI outputs to reduce the risk of unwanted consequences. 5. Identify and Fix Security Vulnerabilities in Generated Code AI can greatly speed up development by generating code. However, this generated code can sometimes contain security vulnerabilities. You mean way more often than you'd want. The output of an LLM will only be as good as the input it’s given. You hate to burst the bubble here, but the average quality of open source code isn’t that great, especially regarding security, since OSS is often unpaid/labor of love. The suggested code generated will also contain software vulnerabilities if training data contains software vulnerabilities. LLMs don’t know they’re suggesting vulnerable code because an LLM doesn’t really understand the context of the code. It doesn’t truly understand the code paths, the data flows, etc. 6. Don’t Give IP or Other Private Info to Public GPT Engines When using public GPT engines for AI-assisted development, it's essential to avoid giving them any intellectual property (IP) or private information since the public will use the GPT. Sometimes, we might want an LLM to analyze our code, perhaps to understand what it’s doing or to refactor it. Whatever the reason, it’s essential to ensure you’re following the correct IP policies outlined by your organization. 7. Use Hybrid AI Models Where You Can Hybrid AI models combine different AI techniques and offer better performance and security. Let’s start with the LLM models initially. They’re great for the generative use of AI because they take vast amounts of data in and can reasonably accurately construct a perfect answer as a response, which is understandable. Does the LLM understand what it just wrote? Does it know the semantics of code or the appropriate pairings in a recipe based on flavor combinations? This is crucial when considering the accuracy or validity of the response it provides. 8. Use Good Training Data AI models can also exhibit bias based on their training data. It's essential to be aware of this and take steps to reduce bias in your models. Bias in AI refers to systematic and unfair discrimination or favoritism in the decisions and predictions in AI output. It occurs when these systems produce results that are consistently skewed or inaccurate in a way that reflects unfair prejudice, stereotypes, or disparities, often due to the data used to train the AI or the design of the algorithms. Even reading this blog will bias your views of AI, and you might be thinking of going home and watching The Terminator tonight. Here are some examples of bias: 9. Beware of Hallucinations and Misleading Data AI models can sometimes produce hallucinations or be misled by incorrect data. The dangers of hallucinations and misleading data as output from an LLM can be very great, and developers should be acutely aware and concerned about these risks. Hallucinations refer to instances where the AI generates entirely fabricated or inaccurate information. At the same time, misleading data can be more subtle, involving outputs that may appear plausible but are ultimately incorrect or biased. 10. Keep Track of Your AI Supply Chain Supply chain vulnerabilities are easy to overlook in this Top 10, as you would most commonly think about third-party open-source libraries or frameworks you pull in when you hear the supply chain. During the training of an LLM, it’s common to use training data from third parties. It’s important to, first of all, have trust in the integrity of the third parties you’re dealing with and attest that you’re getting the right training data that hasn’t been tampered with. OWASP also mentions that LLM plugin extensions can also pose additional risks. Start Building GenAI Apps for Free Today with Our Generative AI Tech Stack Lamatic's Managed GenAI Middleware Eases Integration Experience seamless integration with our Managed generative AI tech stack. Lamatic automates communication between your systems and generative AI models so you can focus on building innovative apps without the hassle of managing complex connections. Custom GenAI API (GraphQL) for Tailored Applications Build GenAI apps that match your needs with Lamatic's custom GraphQL API. Customize data flows specifically for your application to optimize performance, boost security, and reduce technical debt. Low-Code Agent Builder Empower your team to create and customize GenAI apps effortlessly with our Low-Code Agent Builder. Design intuitive conversation flows, define tasks, and personalize user interactions without needing deep programming skills. Automated GenAI Workflows (CI/CD) Speed up your deployment timelines using Lamatic’s Automated Workflows for GenAI. Continuous integration and deployment (CI/CD) practices automate testing and launching processes, ensuring your apps are launch-ready without delays. GenOps: DevOps for GenAI Simplify your generative AI operations with GenOps. Lamatic’s DevOps-inspired approach to GenAI helps streamline workflows, reduce maintenance burden, and optimize app performance through automated updates and testing. Edge Deployment via Cloudflare Workers Achieve faster, more responsive applications by deploying at the edge with Cloudflare Workers. Edge deployment ensures minimal latency, even during high traffic, for a smoother user experience. Integrated Vector Database (Weaviate) Store and manage unstructured data effortlessly with Lamatic's integrated vector database. Our solution, Using Weaviate, specializes in handling text, images, and audio to support your GenAI apps’ data needs efficiently. Transform your app development experience with Lamatic’s generative AI tech stack",
+    "text_sha256": "44d79a1d346ae2bc98c54d3d4a7a91c7e4b77ce2df7087935aecade005a01182",
+    "word_count": 4811
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What is Artificial Intelligence?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The History of AI: Milestones in a Changing Field",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1950",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1956",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1967",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1980",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1995",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1997",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2004",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2011",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2015",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2016",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2022",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2024",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Machine Learning vs. Deep Learning: What’s The Difference?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Neural Networks and Supervised Learning",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Supervised Learning",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What is Deep Learning?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What is Generative AI?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Why is Artificial Intelligence Important?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "End-to-End Efficiency",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Improved Accuracy and Decision-Making",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Intelligent Offerings",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automating Repetitive Tasks",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Solving Complex Problems",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Empowered Employees",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Superior Customer Service",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Types of Artificial Intelligence",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Weak AI (or narrow AI)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Strong AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Superintelligent AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Four Types of AI: From Robots to Self-Aware Beings",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Reactive machines",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Limited memory AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Theory of mind",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Self-aware AI",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How Does AI Work?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What are the Steps Involved in AI Processing?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Input",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Processing",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. Data Outcomes",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "4. Adjustments",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "5. Assessments",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "How Does Generative AI Work?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Tuning",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Generation",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Artificial Intelligence Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AI in Retail: Enhancing the Customer Experience",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Revolutionizing Customer Service with AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Streamlining Manufacturing Operations with AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Powering Finance with AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AI in Marketing: Understanding Customer Behavior",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Leveling Up Gaming with AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Using AI to Aid Military Operations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "10 Best Practices for Securely Developing With AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "1. Beware of Prompt Injection Attacks",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "2. Limit Access to Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "3. Understand the OWASP Top 10 for LLMs",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "4. Keep a Human in the Loop",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "5. Identify and Fix Security Vulnerabilities in Generated Code",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "6. Don’t Give IP or Other Private Info to Public GPT Engines",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "7. Use Hybrid AI Models Where You Can",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "8. Use Good Training Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "9. Beware of Hallucinations and Misleading Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "10. Keep Track of Your AI Supply Chain",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Lamatic's Managed GenAI Middleware Eases Integration",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Custom GenAI API (GraphQL) for Tailored Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Low-Code Agent Builder",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automated GenAI Workflows (CI/CD)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "GenOps: DevOps for GenAI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Edge Deployment via Cloudflare Workers",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integrated Vector Database (Weaviate)",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/541b434f-6b0a-4c07-9c95-2d4f8967906d/mapbox-wmhehhmea1o-unsplash.jpg?t=1768532958",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 861,
+      "loading": null,
+      "link": null,
+      "dhash": "101612e2e3e74bf1",
+      "natural_width": 1292,
+      "natural_height": 861
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e3d86fef-584e-4c7c-9d74-22ac8562fe57/boliviainteligente-uurnvkj00ye-unsplash.jpg?t=1768532959",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 808,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "dcdc6c0e8dddd6e9",
+      "natural_width": 1292,
+      "natural_height": 808
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/56fc7c2f-c628-4caa-a99c-7dd0473678de/google-deepmind-anajn3dzsie-unsplash__1.jpg?t=1768532960",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1b5b9d4d5b170a1a",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fc131423-5c05-4e22-b6a1-e8fe7756d418/good-faces-dsj40n6begk-unsplash__1.jpg?t=1768532960",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 861,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "041818193979796d",
+      "natural_width": 1292,
+      "natural_height": 861
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e36477e0-55a5-4790-a143-8c089fd7f3ad/google-deepmind-gvgnkgeomlw-unsplash__1.jpg?t=1768532961",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "5486e2a6a6e0a484",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/41179854-c460-479e-b1b3-8a9be52dfdeb/google-deepmind-ryxy5haw8xg-unsplash.jpg?t=1768532961",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "6a786c6725c04980",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1bf65c52-e548-4eac-8a15-a108dc52f87b/icons8-team-olzlxzm_mow-unsplash__3.jpg?t=1768532964",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 862,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0d1c1469cbc6643c",
+      "natural_width": 1292,
+      "natural_height": 862
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2309dc16-6e83-48ab-a231-4b1393ae86c5/image.png?t=1768532964",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 407,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "016961697198d8f0",
+      "natural_width": 1292,
+      "natural_height": 407
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/artificial-intelligence?ref=blog.lamatic.ai",
+      "text": "simulation of human intelligence",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-2023-generative-ais-breakout-year?ref=blog.lamatic.ai",
+      "text": "generative AI (gen AI) breakthroughs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techtarget.com/searchenterpriseai/tip/The-history-of-artificial-intelligence-Complete-AI-timeline?ref=blog.lamatic.ai",
+      "text": "idea of a machine that thinks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://ibm.com/?ref=blog.lamatic.ai",
+      "text": "ibm.com",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://plato.stanford.edu/entries/turing-test/?ref=blog.lamatic.ai",
+      "text": "Turing Test",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://ibm.com/?ref=blog.lamatic.ai",
+      "text": "ibm.com",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.nytimes.com/2024/01/31/books/review/artificial-intelligence-best-books.html?ref=blog.lamatic.ai",
+      "text": "leading textbooks in the study of AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://ibm.com/?ref=blog.lamatic.ai",
+      "text": "ibm.com",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/machine-learning?ref=blog.lamatic.ai",
+      "text": "machine learning",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/artificial-intelligence?ref=blog.lamatic.ai",
+      "text": "deep learning models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.accenture.com/us-en/insights/artificial-intelligence-summary-index?ref=blog.lamatic.ai",
+      "text": "transforming everyday life and business operations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.insidehighered.com/events/editorial-webcast/reducing-points-friction-ai-making-institutional-processes-more-accessible?ref=blog.lamatic.ai",
+      "text": "eliminating friction across processes",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/uncovering-gaps-assessing-current-state-ai-work-worldwide-singh-rlllf?ref=blog.lamatic.ai",
+      "text": "uncover gaps and opportunities",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/ai-thrives-mundane-emily-campbell-lfltf?ref=blog.lamatic.ai",
+      "text": "AI can tackle mundane activities",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://go.psmj.com/blog/two-types-of-ai?ref=blog.lamatic.ai",
+      "text": "two broad categories of AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://builtin.com/artificial-intelligence?ref=blog.lamatic.ai",
+      "text": "four main types",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.hubspot.com/marketing/how-does-ai-work?ref=blog.lamatic.ai",
+      "text": "learning behavior patterns within the data set",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/first-steps-artificial-intelligence-introduction-chiara-angori?ref=blog.lamatic.ai",
+      "text": "The first step of AI is input",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/artificial-intelligence?ref=blog.lamatic.ai",
+      "text": "AI operates",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/large-language-models?ref=blog.lamatic.ai",
+      "text": "large language models (LLMs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/?ref=blog.lamatic.ai",
+      "text": "retrieval augmented generation (RAG)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7325854/?ref=blog.lamatic.ai",
+      "text": "numerous applications in healthcar",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://neontri.com/blog/ai-retail-trends/?ref=blog.lamatic.ai",
+      "text": "amplifies the customer experience",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/sites/bernardmarr/2024/01/26/how-generative-ai-is-revolutionizing-customer-service/?ref=blog.lamatic.ai",
+      "text": "AI enables faster and more personalized support",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.simplilearn.com/growing-role-of-ai-in-manufacturing-industry-article?ref=blog.lamatic.ai",
+      "text": "AI in manufacturing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.datacamp.com/blog/ai-in-finance?ref=blog.lamatic.ai",
+      "text": "utilizes AI to detect fraud in banking activities",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/science/article/pii/S1877050922012509?ref=blog.lamatic.ai",
+      "text": "enhancing customer engagement",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/sites/bernardmarr/2024/04/18/the-role-of-generative-ai-in-video-game-development/?ref=blog.lamatic.ai",
+      "text": "Video game developers apply AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://unu.edu/article/militarization-ai-has-severe-implications-global-security-and-warfare?ref=blog.lamatic.ai",
+      "text": "AI assists militaries",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techtarget.com/searchsecurity/tip/Types-of-prompt-injection-attacks-and-how-they-work?ref=blog.lamatic.ai",
+      "text": "prompt injection attacks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/developing-ai-applications-step-by-step-guide-ashutosh-shashi-pq9ce?ref=blog.lamatic.ai",
+      "text": "When developing AI applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.cloudflare.com/learning/security/threats/owasp-top-10/?ref=blog.lamatic.ai",
+      "text": "Open Web Application Security Project",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/ai-hallucinations?ref=blog.lamatic.ai",
+      "text": "produce hallucinations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://snyk.io/blog/10-best-practices-for-securely-developing-with-ai/?ref=blog.lamatic.ai",
+      "text": "overlook in this Top 10",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic’s generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 8,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 57,
+    "ordered_lists": 0,
+    "unordered_lists": 12,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 76,
+    "paragraphs": 146,
+    "links": 37
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch",
+        "href": null
+      }
+    ],
+    "title": "Step-By-Step Guide on How to Build AI and AI Systems From Scratch",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Oct 16, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/generative-ai-customer-experience",
+          "slug": "generative-ai-customer-experience",
+          "aria_label": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success",
+          "subtitle": "",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "May 30, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c55ace5-3c1b-4464-991d-6d307b4e0319/vagaro-5skdrjf5emw-unsplash__1.jpg?t=1766516334",
+            "alt": "7-Step Generative AI Customer Experience Strategy & 11 Best Tools for Success"
+          }
+        },
+        {
+          "href": "/p/autogen-vs-langchain",
+          "slug": "autogen-vs-langchain",
+          "aria_label": "A Comparative Autogen vs Langchain Overview for Powerful AI Apps",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "A Comparative Autogen vs Langchain Overview for Powerful AI Apps",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 8, 2025",
+          "read_time_text": "12 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cf1d9d7e-fb7c-4a1c-9238-d3cdd6f0a33d/thomas-lefebvre-gp8BLyaTaA0-unsplash--2-.jpg?t=1768532914",
+            "alt": "A Comparative Autogen vs Langchain Overview for Powerful AI Apps"
+          }
+        },
+        {
+          "href": "/p/banking-automation-ai-agent-workflow-for-asset-servicing",
+          "slug": "banking-automation-ai-agent-workflow-for-asset-servicing",
+          "aria_label": "Banking automation: AI agent workflow for asset servicing ",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Banking automation: AI agent workflow for asset servicing",
+          "subtitle": "Asset servicing, as a discipline, is not broken. The logic is sound. The rules are well understood. But the execution across live, interconnected systems is where banks quietly accumulate operational cost.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 9, 2026",
+          "read_time_text": "23 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7aa5d3fe-1acf-4950-8f88-af701a552b5e/Banking_automation-_AI_agent_workflow_for_asset_servicing_banner.webp?t=1775149414",
+            "alt": "Banking automation: AI agent workflow for asset servicing "
+          }
+        }
+      ],
+      "slugs": [
+        "generative-ai-customer-experience",
+        "autogen-vs-langchain",
+        "banking-automation-ai-agent-workflow-for-asset-servicing"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=cb07921f-43bd-46e8-8fb7-0f07f002b506",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

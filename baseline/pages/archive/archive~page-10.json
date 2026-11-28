@@ -1,0 +1,845 @@
+{
+  "path": "/archive?page=10",
+  "url": "https://labs.lamatic.ai/archive?page=10",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=10",
+  "twin": {
+    "path": "/archive/?page=10",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=10",
+    "error": null
+  },
+  "raw_html_sha256": "bb9a7ff93643dd1ec5f06a36bf352d4a5d13320fcb3673077db7715bac89484f",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=10",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=10",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=10",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. 33 Best GenAI Tools for Product Managers and Product Teams May 15, 2025 • 3 min read How-to How to Choose the Right AI Agent Stack? Aman Sharma May 14, 2025 • 7 min read Product Updates Model Reliability, Widget Customisation and new guides Aman Sharma May 12, 2025 • 3 min read Guides 25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions Aman Sharma May 9, 2025 • 3 min read Guides How To Train a Generative AI Model for Custom Business Applications May 5, 2025 • 41 min read Guides 26 Top AI Cloud Business Management Platform Tools To Boost Productivity May 5, 2025 • 32 min read Guides Top 35 Generative AI Providers & How To Select the Right One May 5, 2025 • 40 min read Guides How To Build a Reliable and Scalable Generative AI Infrastructure May 4, 2025 • 23 min read Guides 39 Best Enterprise Gen AI Platforms for Fast Deployment May 2, 2025 • 48 min read Load more",
+    "text_sha256": "358f0d1d870a282e2d2c473ef504fe7ab2514df54fdf6348bf48f0b5d10bd9ce",
+    "word_count": 179
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "33 Best GenAI Tools for Product Managers and Product Teams",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Choose the Right AI Agent Stack?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Model Reliability, Widget Customisation and new guides",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How To Train a Generative AI Model for Custom Business Applications",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 35 Generative AI Providers & How To Select the Right One",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0c4794fa-8937-4e5c-abda-8886d2e1d9dd/icons8-team-ytwxplo5haa-unsplash__1.jpg?t=1766516551",
+      "alt": "33 Best GenAI Tools for Product Managers and Product Teams",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/genai-tools",
+      "dhash": "27db587c7ef6f6e2",
+      "natural_width": 1292,
+      "natural_height": 861
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+      "alt": "How to Choose the Right AI Agent Stack?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/how-to-choose-the-right-ai-agent-stack",
+      "dhash": "8b757b7b73657307",
+      "natural_width": 1024,
+      "natural_height": 692
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/how-to-choose-the-right-ai-agent-stack",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a3e2329f-3c48-4fdc-b8ef-a2cbba445157/Changelog_May.png?t=1747048494",
+      "alt": "Model Reliability, Widget Customisation and new guides",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/model-reliability-widget-customisation",
+      "dhash": "30d186c696c6ca31",
+      "natural_width": 1292,
+      "natural_height": 745
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/model-reliability-widget-customisation",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/313c5fb9-f954-47fe-ba9f-42c65c08bc02/fatemeh-rezvani-gXvsOquzSqE-unsplash.jpg?t=1766516334",
+      "alt": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/sagemaker-alternatives",
+      "dhash": "47cf991d1cbce307",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/sagemaker-alternatives",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+      "alt": "How To Train a Generative AI Model for Custom Business Applications",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-train-a-generative-ai-model",
+      "dhash": "c3d1d1c1e1c1d086",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bdb6f538-b427-41c5-abbf-5b6978399ffa/dynamic-wang-vNCBkSX3Nbo-unsplash.jpg?t=1768532958",
+      "alt": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/top-ai-cloud-business-management-platform-tools",
+      "dhash": "3f2f0f17070f0d0d",
+      "natural_width": 1920,
+      "natural_height": 960
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/21d02610-61cf-4931-a774-e55449cd8fc7/google-deepmind-kKYDdRoTydk-unsplash--1-.jpg?t=1768532958",
+      "alt": "Top 35 Generative AI Providers & How To Select the Right One",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/generative-ai-providers",
+      "dhash": "0623a03cef27179f",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+      "alt": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/generative-ai-infrastructure",
+      "dhash": "65789d9d1dc39a18",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/100c4001-46d7-447c-990a-f6f697d110c4/google-deepmind-_HnJfS6WhA8-unsplash--1-.jpg?t=1768532882",
+      "alt": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/gen-ai-platforms",
+      "dhash": "8490c0b0cce8b838",
+      "natural_width": 1920,
+      "natural_height": 1080
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/genai-tools",
+      "text": "33 Best GenAI Tools for Product Managers and Product TeamsMay 15, 2025•3 min read",
+      "aria_label": "33 Best GenAI Tools for Product Managers and Product Teams",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-choose-the-right-ai-agent-stack",
+      "text": "How-toHow to Choose the Right AI Agent Stack?Aman SharmaMay 14, 2025•7 min read",
+      "aria_label": "How to Choose the Right AI Agent Stack?",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/model-reliability-widget-customisation",
+      "text": "Product UpdatesModel Reliability, Widget Customisation and new guidesAman SharmaMay 12, 2025•3 min read",
+      "aria_label": "Model Reliability, Widget Customisation and new guides",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/sagemaker-alternatives",
+      "text": "Guides25 Best AWS SageMaker Alternatives for Next-Gen GenAI SolutionsAman SharmaMay 9, 2025•3 min read",
+      "aria_label": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-train-a-generative-ai-model",
+      "text": "GuidesHow To Train a Generative AI Model for Custom Business ApplicationsMay 5, 2025•41 min read",
+      "aria_label": "How To Train a Generative AI Model for Custom Business Applications",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/top-ai-cloud-business-management-platform-tools",
+      "text": "Guides26 Top AI Cloud Business Management Platform Tools To Boost ProductivityMay 5, 2025•32 min read",
+      "aria_label": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-providers",
+      "text": "GuidesTop 35 Generative AI Providers & How To Select the Right OneMay 5, 2025•40 min read",
+      "aria_label": "Top 35 Generative AI Providers & How To Select the Right One",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-infrastructure",
+      "text": "GuidesHow To Build a Reliable and Scalable Generative AI InfrastructureMay 4, 2025•23 min read",
+      "aria_label": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/gen-ai-platforms",
+      "text": "Guides39 Best Enterprise Gen AI Platforms for Fast DeploymentMay 2, 2025•48 min read",
+      "aria_label": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=11",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 12,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 35,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/genai-tools",
+      "slug": "genai-tools",
+      "aria_label": "33 Best GenAI Tools for Product Managers and Product Teams",
+      "tag": null,
+      "tag_more": null,
+      "title": "33 Best GenAI Tools for Product Managers and Product Teams",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 15, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0c4794fa-8937-4e5c-abda-8886d2e1d9dd/icons8-team-ytwxplo5haa-unsplash__1.jpg?t=1766516551",
+        "alt": "33 Best GenAI Tools for Product Managers and Product Teams"
+      }
+    },
+    {
+      "href": "/p/how-to-choose-the-right-ai-agent-stack",
+      "slug": "how-to-choose-the-right-ai-agent-stack",
+      "aria_label": "How to Choose the Right AI Agent Stack?",
+      "tag": "How-to",
+      "tag_more": null,
+      "title": "How to Choose the Right AI Agent Stack?",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "May 14, 2025",
+      "read_time_text": "7 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+        "alt": "How to Choose the Right AI Agent Stack?"
+      }
+    },
+    {
+      "href": "/p/model-reliability-widget-customisation",
+      "slug": "model-reliability-widget-customisation",
+      "aria_label": "Model Reliability, Widget Customisation and new guides",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Model Reliability, Widget Customisation and new guides",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "May 12, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a3e2329f-3c48-4fdc-b8ef-a2cbba445157/Changelog_May.png?t=1747048494",
+        "alt": "Model Reliability, Widget Customisation and new guides"
+      }
+    },
+    {
+      "href": "/p/sagemaker-alternatives",
+      "slug": "sagemaker-alternatives",
+      "aria_label": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "May 9, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/313c5fb9-f954-47fe-ba9f-42c65c08bc02/fatemeh-rezvani-gXvsOquzSqE-unsplash.jpg?t=1766516334",
+        "alt": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions"
+      }
+    },
+    {
+      "href": "/p/how-to-train-a-generative-ai-model",
+      "slug": "how-to-train-a-generative-ai-model",
+      "aria_label": "How To Train a Generative AI Model for Custom Business Applications",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How To Train a Generative AI Model for Custom Business Applications",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 5, 2025",
+      "read_time_text": "41 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+        "alt": "How To Train a Generative AI Model for Custom Business Applications"
+      }
+    },
+    {
+      "href": "/p/top-ai-cloud-business-management-platform-tools",
+      "slug": "top-ai-cloud-business-management-platform-tools",
+      "aria_label": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 5, 2025",
+      "read_time_text": "32 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bdb6f538-b427-41c5-abbf-5b6978399ffa/dynamic-wang-vNCBkSX3Nbo-unsplash.jpg?t=1768532958",
+        "alt": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity"
+      }
+    },
+    {
+      "href": "/p/generative-ai-providers",
+      "slug": "generative-ai-providers",
+      "aria_label": "Top 35 Generative AI Providers & How To Select the Right One",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Top 35 Generative AI Providers & How To Select the Right One",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 5, 2025",
+      "read_time_text": "40 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/21d02610-61cf-4931-a774-e55449cd8fc7/google-deepmind-kKYDdRoTydk-unsplash--1-.jpg?t=1768532958",
+        "alt": "Top 35 Generative AI Providers & How To Select the Right One"
+      }
+    },
+    {
+      "href": "/p/generative-ai-infrastructure",
+      "slug": "generative-ai-infrastructure",
+      "aria_label": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 4, 2025",
+      "read_time_text": "23 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+        "alt": "How To Build a Reliable and Scalable Generative AI Infrastructure"
+      }
+    },
+    {
+      "href": "/p/gen-ai-platforms",
+      "slug": "gen-ai-platforms",
+      "aria_label": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "May 2, 2025",
+      "read_time_text": "48 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/100c4001-46d7-447c-990a-f6f697d110c4/google-deepmind-_HnJfS6WhA8-unsplash--1-.jpg?t=1768532882",
+        "alt": "39 Best Enterprise Gen AI Platforms for Fast Deployment"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "33 Best GenAI Tools for Product Managers and Product Teams",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Choose the Right AI Agent Stack?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Model Reliability, Widget Customisation and new guides",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "25 Best AWS SageMaker Alternatives for Next-Gen GenAI Solutions",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How To Train a Generative AI Model for Custom Business Applications",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "26 Top AI Cloud Business Management Platform Tools To Boost Productivity",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 35 Generative AI Providers & How To Select the Right One",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "39 Best Enterprise Gen AI Platforms for Fast Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

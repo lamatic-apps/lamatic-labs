@@ -1,0 +1,791 @@
+{
+  "path": "/archive?page=22",
+  "url": "https://labs.lamatic.ai/archive?page=22",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=22",
+  "twin": {
+    "path": "/archive/?page=22",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=22",
+    "error": null
+  },
+  "raw_html_sha256": "fbbbc34d2ad1d927f789f4850b523b2c9377797bd330c5754298d39ef620b9c7",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=22",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=22",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=22",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Guides Complete LLM vs SLM Comparison Guide for Smarter AI Models Dec 8, 2024 • 28 min read Guides Top 22 Platforms with the Best LLM for Data Analysis Tools Dec 7, 2024 • 26 min read Guides Step-By-Step Guide to Effective LLM Distillation for Scalable AI Dec 5, 2024 • 21 min read Guides Ultimate Guide to LLM Quantization for Faster, Leaner AI Models Dec 5, 2024 • 27 min read Guides 17 Best LLM for Coding Tools for Smarter, Faster Programming Dec 4, 2024 • 38 min read Guides 25 Best LLM Benchmarks to Test AI Models for Reliable Results Dec 2, 2024 • 25 min read Guides How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks Dec 1, 2024 • 30 min read Guides Ultimate Guide to LLM Sentiment Analysis for Smarter Insights Dec 1, 2024 • 22 min read Guides Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation Nov 30, 2024 • 9 min read Load more",
+    "text_sha256": "70c51f510a772e5705aaad11161bb84e9d85d26d39ff5dcc299acece52996ec5",
+    "word_count": 180
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Complete LLM vs SLM Comparison Guide for Smarter AI Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 22 Platforms with the Best LLM for Data Analysis Tools",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Quantization for Faster, Leaner AI Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Sentiment Analysis for Smarter Insights",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f89ffb79-f877-4bba-9962-e0ff5dab1976/tim-van-der-kuip-wqtDizNUOrM-unsplash.jpg?t=1768532946",
+      "alt": "Complete LLM vs SLM Comparison Guide for Smarter AI Models",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/llm-vs-slm",
+      "dhash": "1b26060f0d0f4e6e",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/40515865-2aeb-4928-a5e6-12ba5d788000/christin-hume-Hcfwew744z4-unsplash--1-.jpg?t=1768532946",
+      "alt": "Top 22 Platforms with the Best LLM for Data Analysis Tools",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/best-llm-for-data-analysis",
+      "dhash": "4606864423b39b9f",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/de6794fd-c244-4b23-af1b-4e090ac60339/jona-ft6TweD_VPU-unsplash--1-.jpg?t=1768532946",
+      "alt": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/llm-distillation",
+      "dhash": "0c0c0c161e160400",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9a6a8eb6-3841-4e37-9614-49bed50886f0/growtika-nV4Ks6WN-KQ-unsplash.jpg?t=1768532948",
+      "alt": "Ultimate Guide to LLM Quantization for Faster, Leaner AI Models",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-quantization",
+      "dhash": "474f4b47cb8d878f",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3a4f37e5-f3ff-487a-9982-ed468ca3edcd/linkedin-sales-solutions-mfm9rJwSpKQ-unsplash.jpg?t=1768532949",
+      "alt": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/best-llm-for-coding",
+      "dhash": "d5c3c0cde7e6e6f7",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/94f13850-3107-409d-ad26-f06ce9ec81b3/blackcreek-corporate-7K2i9iaBp80-unsplash.jpg?t=1768532947",
+      "alt": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-benchmarks",
+      "dhash": "d3d393a787878585",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6264c9b4-b159-42bf-bbe9-d16ac8dcd84f/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948",
+      "alt": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-evaluation-framework",
+      "dhash": "092e4e4f139bdb43",
+      "natural_width": 1920,
+      "natural_height": 1277
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5e270984-62b3-497f-9524-59ce812d26de/anastassia-anufrieva-3yb7ZsaY0LY-unsplash.jpg?t=1768532948",
+      "alt": "Ultimate Guide to LLM Sentiment Analysis for Smarter Insights",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-sentiment-analysis",
+      "dhash": "ddcf2b1919274fdd",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cb7913b3-58d3-4bb8-8f1d-b826575353cb/mina-rad-TRNRxPvnF_g-unsplash.jpg?t=1768532950",
+      "alt": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-use-cases",
+      "dhash": "9f39a9ad8fcf9d0d",
+      "natural_width": 1920,
+      "natural_height": 1282
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/llm-vs-slm",
+      "text": "GuidesComplete LLM vs SLM Comparison Guide for Smarter AI ModelsDec 8, 2024•28 min read",
+      "aria_label": "Complete LLM vs SLM Comparison Guide for Smarter AI Models",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/best-llm-for-data-analysis",
+      "text": "GuidesTop 22 Platforms with the Best LLM for Data Analysis ToolsDec 7, 2024•26 min read",
+      "aria_label": "Top 22 Platforms with the Best LLM for Data Analysis Tools",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-distillation",
+      "text": "GuidesStep-By-Step Guide to Effective LLM Distillation for Scalable AIDec 5, 2024•21 min read",
+      "aria_label": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-quantization",
+      "text": "GuidesUltimate Guide to LLM Quantization for Faster, Leaner AI ModelsDec 5, 2024•27 min read",
+      "aria_label": "Ultimate Guide to LLM Quantization for Faster, Leaner AI Models",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/best-llm-for-coding",
+      "text": "Guides17 Best LLM for Coding Tools for Smarter, Faster ProgrammingDec 4, 2024•38 min read",
+      "aria_label": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-benchmarks",
+      "text": "Guides25 Best LLM Benchmarks to Test AI Models for Reliable ResultsDec 2, 2024•25 min read",
+      "aria_label": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-evaluation-framework",
+      "text": "GuidesHow to Build an LLM Evaluation Framework & Top 20 Performance BenchmarksDec 1, 2024•30 min read",
+      "aria_label": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-sentiment-analysis",
+      "text": "GuidesUltimate Guide to LLM Sentiment Analysis for Smarter InsightsDec 1, 2024•22 min read",
+      "aria_label": "Ultimate Guide to LLM Sentiment Analysis for Smarter Insights",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-use-cases",
+      "text": "GuidesTop 20+ LLM Use Cases & 4 Key Tips for Better ImplementationNov 30, 2024•9 min read",
+      "aria_label": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=23",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 9,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 36,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/llm-vs-slm",
+      "slug": "llm-vs-slm",
+      "aria_label": "Complete LLM vs SLM Comparison Guide for Smarter AI Models",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Complete LLM vs SLM Comparison Guide for Smarter AI Models",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 8, 2024",
+      "read_time_text": "28 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f89ffb79-f877-4bba-9962-e0ff5dab1976/tim-van-der-kuip-wqtDizNUOrM-unsplash.jpg?t=1768532946",
+        "alt": "Complete LLM vs SLM Comparison Guide for Smarter AI Models"
+      }
+    },
+    {
+      "href": "/p/best-llm-for-data-analysis",
+      "slug": "best-llm-for-data-analysis",
+      "aria_label": "Top 22 Platforms with the Best LLM for Data Analysis Tools",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Top 22 Platforms with the Best LLM for Data Analysis Tools",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 7, 2024",
+      "read_time_text": "26 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/40515865-2aeb-4928-a5e6-12ba5d788000/christin-hume-Hcfwew744z4-unsplash--1-.jpg?t=1768532946",
+        "alt": "Top 22 Platforms with the Best LLM for Data Analysis Tools"
+      }
+    },
+    {
+      "href": "/p/llm-distillation",
+      "slug": "llm-distillation",
+      "aria_label": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 5, 2024",
+      "read_time_text": "21 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/de6794fd-c244-4b23-af1b-4e090ac60339/jona-ft6TweD_VPU-unsplash--1-.jpg?t=1768532946",
+        "alt": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI"
+      }
+    },
+    {
+      "href": "/p/llm-quantization",
+      "slug": "llm-quantization",
+      "aria_label": "Ultimate Guide to LLM Quantization for Faster, Leaner AI Models",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Ultimate Guide to LLM Quantization for Faster, Leaner AI Models",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 5, 2024",
+      "read_time_text": "27 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9a6a8eb6-3841-4e37-9614-49bed50886f0/growtika-nV4Ks6WN-KQ-unsplash.jpg?t=1768532948",
+        "alt": "Ultimate Guide to LLM Quantization for Faster, Leaner AI Models"
+      }
+    },
+    {
+      "href": "/p/best-llm-for-coding",
+      "slug": "best-llm-for-coding",
+      "aria_label": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 4, 2024",
+      "read_time_text": "38 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3a4f37e5-f3ff-487a-9982-ed468ca3edcd/linkedin-sales-solutions-mfm9rJwSpKQ-unsplash.jpg?t=1768532949",
+        "alt": "17 Best LLM for Coding Tools for Smarter, Faster Programming"
+      }
+    },
+    {
+      "href": "/p/llm-benchmarks",
+      "slug": "llm-benchmarks",
+      "aria_label": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 2, 2024",
+      "read_time_text": "25 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/94f13850-3107-409d-ad26-f06ce9ec81b3/blackcreek-corporate-7K2i9iaBp80-unsplash.jpg?t=1768532947",
+        "alt": "25 Best LLM Benchmarks to Test AI Models for Reliable Results"
+      }
+    },
+    {
+      "href": "/p/llm-evaluation-framework",
+      "slug": "llm-evaluation-framework",
+      "aria_label": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 1, 2024",
+      "read_time_text": "30 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6264c9b4-b159-42bf-bbe9-d16ac8dcd84f/maranda-vandergriff-WgsO3gfvXlo-unsplash.jpg?t=1768532948",
+        "alt": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks"
+      }
+    },
+    {
+      "href": "/p/llm-sentiment-analysis",
+      "slug": "llm-sentiment-analysis",
+      "aria_label": "Ultimate Guide to LLM Sentiment Analysis for Smarter Insights",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Ultimate Guide to LLM Sentiment Analysis for Smarter Insights",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Dec 1, 2024",
+      "read_time_text": "22 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5e270984-62b3-497f-9524-59ce812d26de/anastassia-anufrieva-3yb7ZsaY0LY-unsplash.jpg?t=1768532948",
+        "alt": "Ultimate Guide to LLM Sentiment Analysis for Smarter Insights"
+      }
+    },
+    {
+      "href": "/p/llm-use-cases",
+      "slug": "llm-use-cases",
+      "aria_label": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 30, 2024",
+      "read_time_text": "9 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cb7913b3-58d3-4bb8-8f1d-b826575353cb/mina-rad-TRNRxPvnF_g-unsplash.jpg?t=1768532950",
+        "alt": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Complete LLM vs SLM Comparison Guide for Smarter AI Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 22 Platforms with the Best LLM for Data Analysis Tools",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Quantization for Faster, Leaner AI Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "17 Best LLM for Coding Tools for Smarter, Faster Programming",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build an LLM Evaluation Framework & Top 20 Performance Benchmarks",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Sentiment Analysis for Smarter Insights",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Top 20+ LLM Use Cases & 4 Key Tips for Better Implementation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

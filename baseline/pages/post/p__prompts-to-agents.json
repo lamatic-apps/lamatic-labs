@@ -1,0 +1,715 @@
+{
+  "path": "/p/prompts-to-agents",
+  "url": "https://labs.lamatic.ai/p/prompts-to-agents",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/prompts-to-agents",
+  "twin": {
+    "path": "/p/prompts-to-agents/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/prompts-to-agents/",
+    "error": null
+  },
+  "raw_html_sha256": "2dfad65e65002395ac177cbe7f4c86a5e304be8190f1820c7a99d1f83f096e05",
+  "head": {
+    "title": "Function Calling and MCP's : Bridging LLMs with Real-World Actions and APIs",
+    "meta_description": "Explore how function calling empowers LLMs to interact with external systems, APIs, and actions through structured JSON, transforming AI capabilities beyond text generation.",
+    "canonical": "https://labs.lamatic.ai/p/prompts-to-agents",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Naitik Kapadia",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/prompts-to-agents",
+      "og:title": "Function Calling: Bridging LLMs with Real-World Actions and APIs",
+      "og:description": "Explore how function calling empowers LLMs to interact with external systems, APIs, and actions through structured JSON, transforming AI capabilities beyond text generation.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5a05cd1b-49c7-42f5-b1f3-2e493ba3579c/Gemini_Generated_Image__27_.png?t=1769033580",
+      "og:image:alt": "Prompts to Agents : Empowering LLMs with Function Calling"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/prompts-to-agents",
+      "twitter:title": "Function Calling: Bridging LLMs with Real-World Actions and APIs",
+      "twitter:description": "Explore how function calling empowers LLMs to interact with external systems, APIs, and actions through structured JSON, transforming AI capabilities beyond text generation.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5a05cd1b-49c7-42f5-b1f3-2e493ba3579c/Gemini_Generated_Image__27_.png?t=1769033580",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Naitik Kapadia",
+      "article:published_time": "2026-01-21T22:19:38.001Z",
+      "article:modified_time": "2026-01-21T22:19:41Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5a05cd1b-49c7-42f5-b1f3-2e493ba3579c/Gemini_Generated_Image__27_.png?t=1769033580",
+        "dhash": "090353737353478f",
+        "natural_width": 1019,
+        "natural_height": 581
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5a05cd1b-49c7-42f5-b1f3-2e493ba3579c/Gemini_Generated_Image__27_.png?t=1769033580",
+        "dhash": "090353737353478f",
+        "natural_width": 1019,
+        "natural_height": 581
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "prompts-to-agents",
+      "url": "https://labs.lamatic.ai/p/prompts-to-agents",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/prompts-to-agents"
+      },
+      "headline": "Prompts to Agents : Empowering LLMs with Function Calling",
+      "description": "Explore how function calling empowers LLMs to interact with external systems, APIs, and actions through structured JSON, transforming AI capabilities beyond text generation.",
+      "datePublished": "2026-01-21T22:19:38.001Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5a05cd1b-49c7-42f5-b1f3-2e493ba3579c/Gemini_Generated_Image__27_.png?t=1769033580"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Naitik Kapadia",
+        "url": "https://labs.lamatic.ai/authors/naitik-kapadia",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/thumb_Screenshot_2026-01-13_at_3.42.19_PM.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-21T22:19:41Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/prompts-to-agents",
+            "name": "Prompts to Agents : Empowering LLMs with Function Calling"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Header Image Modern Large Language Models (LLMs) can generate and understand natural language, powering impressive conversational abilities. But by default, they’re limited to “text-in, text-out.” They can’t check stock prices, start a workflow, or send notifications unless you give them the capability to interact with external software. Function calling (sometimes called tool calling) is how you connect LLMs to the outside world. It lets them interact with your APIs, systems, and actions in a controlled, auditable way, bridging the gap between language understanding and real operations. What is Function (Tool) Calling in LLMs? Instead of outputting only plain text, an LLM can request an action by emitting structured JSON specifying: The tool or function to invoke (e.g. get_weather, check_stock_price, create_refund) The arguments to send (parameter names & values) Your application receives this JSON, validates and executes the action (such as querying a database or calling an API), and can then return the result back to the LLM. Why Does This Matter? Actionable AI: LLMs become operational agents. They can now actually retrieve market prices, trigger reports, run workflows, or send alerts. Deterministic, safe actions: Prompts become structured, explicit calls, not just text to interpret. Auditability and control: The host decides which actions are exposed, and how they’re checked. Complex workflows: Multiple tools can be chained, results combined, and custom logic woven in. Tool Calling, Step by Step 1. Define and Register Tools Expose each tool/function with: Name and description Argument names, types, and constraints (often via JSON Schema) Examples: get_weather(city: string, country_code: string) check_stock_price(ticker: string, exchange: string) create_refund(order_id: string, reason: string) list_orders(customer_id: string) send_message(channel_id: string, text: string) schedule_meeting(participants: [string], time: string) Detailed stock tool JSON example: { \"name\": \"check_stock_price\", \"description\": \"Get the latest trading price for a given stock ticker symbol from a specified exchange.\", \"parameters\": { \"ticker\": { \"type\": \"string\", \"description\": \"The stock ticker symbol, e.g., AAPL, TSLA\" }, \"exchange\": { \"type\": \"string\", \"description\": \"The stock exchange, e.g., NASDAQ, NYSE\" } } } 2. Describe Tools to the LLM When a new task/conversation starts, send the LLM the list of available tools and their schemas. The LLM now “knows” what it can do and how to call each tool. 3. LLM Selects a Tool Call Example user input: ❝ “What was Apple’s closing price today on NASDAQ?” LLM emits: { \"tool\": \"check_stock_price\", \"arguments\": { \"ticker\": \"AAPL\", \"exchange\": \"NASDAQ\" } } 4. Application Executes, Validates and Secures Validate tool calls (types, permissions, abuse checks) Execute the action (run API, DB query, workflow, etc.) Log each call for auditing & debugging (Optional) Require human sign-off on sensitive actions 5. Return Results and Repeat Results are returned (structured, often as JSON) LLM decides follow-up: inform user, chain further tools, summarize results, etc. Tool-Calling in Action: Example Suppose the user says: ❝ “Show me the price of Tesla (TSLA) on NASDAQ.” Host sends tool schema (check_stock_price) to LLM LLM generates: Backend executes, fetches price from stock API: LLM then produces a friendly report: “Tesla (TSLA) closed at $698.54 USD today on NASDAQ.” Chaining Example ❝ “If Google drops more than 5% in a day, send me an SMS and news summary.” Tool sequence: check_stock_price(\"GOOGL\", \"NASDAQ\") get_stock_change_percentage(\"GOOGL\", \"1d\") (if drop > 5%) a. get_stock_news(\"GOOGL\") b. send_sms(number=\"...\", text=\"Google dropped by X%. News: ...\") Creating Tools in Lamatic Getting started with tools in Lamatic is quick and developer-friendly. 1. Access the Tools Section Go to Lamatic Studio Navigate to Connections > MCP/Tools Click \"+ Add Tool\" 2. Configure Your Tool INR to USD tool in Lamatic Name: Descriptive function name (e.g., convertINRtoUSD) Description: Clear statement of what the tool does Parameters: Use JSON Schema to define input types & requirements Code: Implement the function (Node.js/TypeScript or JS snippet) Example parameter schema for a currency conversion tool: Currency Converter Params in Lamatic { \"amount\": { \"type\": \"number\", \"required\": true, \"description\": \"Amount in INR to convert\" } } Example code: const response = await fetch('https://api.exchangerate-api.com/v4/latest/INR'); const data = await response.json(); const usdRate = data.rates.USD; const result = input.amount * usdRate; output = result; Currency Coverter Tool Code in Lamatic Lamatic handles code execution, just supply your logic. Model Context Protocol (MCP): Standardizing LLM Tool Access As tool-calling has grown, LLM ecosystems began adopting their own protocols which made integrating new tools and reusing them across products a challenge. The Model Context Protocol (MCP) solves this with a unified, open standard for connecting LLM hosts (the apps) to tool providers (the servers). MCP at a Glance MCP Host: The environment embedding the LLM and interacting with users (web app, IDE, chat client, etc). Hosts connect to MCP servers and expose tools. MCP Server: A standalone process providing tools (and sometimes resources/prompts), such as integrations for Git, Jira, billing APIs, custom internal tools, etc. Communication: JSON-RPC 2.0 over transports like STDIO or HTTP/SSE. Server advertises tools and schemas; hosts surface these as function-calling options to LLMs. Types of MCP Interactions Tools: Callable actions, e.g. “create ticket”, “run SQL query” Resources: Standardized file, URL, or knowledge base access Sampling: Enables advanced/agentic requests while host-side safety is enforced With MCP, you build an integration as a server only once. Any compatible host (editor, chat, agent framework) can use your tools enabling truly portable, composable, and reusable AI capabilities. Adding MCP to Lamatic Lamatic makes integrating MCP seamless: here’s how to add an MCP server to your workflows: Navigate to MCP/Tools Integration In Lamatic Studio, go to Connections > MCP/Tools Add MCP Server Github MCP Configuration in Lamatic Click the \"+ Add MCP Server\" button Enter: Server endpoint Type of MCP Server - SSE or HTTP Authentication Header if needed (API keys, secrets) Save the configuration Discover and Use Tools Notion MCP Tools Fetched for Selection Lamatic will fetch and display available tools/resources exposed by the MCP server in MCP node or you can use it directly in AI Nodes. You can now use these tools in your workflows, or enable them for LLM/agent backends Benefits: Instantly connect to a growing ecosystem of MCP-compatible tools and servers Reuse integration logic across teams or projects Mix and match internal and third-party tools in one standardized interface Best Practices for Tool-Centric Applications Design tools to be granular and single-purpose Add permissions and approval flows as needed Log every invocation for compliance/debugging Test with both real and adversarial prompts for security Unlocking True Agency With LLMs Function (tool) calling is the essential pattern for moving from simple conversation to truly actionable, reliable AI. When combined with open standards like MCP, you unlock a future where: LLMs observe live data (market prices, CRM records, news, system state) LLMs take secure, audited actions (alerts, trades, API calls) Workflows become composable and portable across hosts, users, and organizations The key: harness LLM creativity with precise, secure, application-controlled tool invocation. This is the foundation for trustworthy operational AI agents, ready to handle your most valuable and complex use cases. 👇🏻 To continue learning attend our upcoming webinar",
+    "text_sha256": "cff2c75a1857bee3fb83792d72ed6671ca6486bf6d317edddf6c0ccb76593354",
+    "word_count": 1147
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What is Function (Tool) Calling in LLMs?",
+      "id": "what-is-function-tool-calling-in-ll"
+    },
+    {
+      "level": 2,
+      "text": "Why Does This Matter?",
+      "id": "why-does-this-matter"
+    },
+    {
+      "level": 2,
+      "text": "Tool Calling, Step by Step",
+      "id": "tool-calling-step-by-step"
+    },
+    {
+      "level": 3,
+      "text": "1. Define and Register Tools",
+      "id": "1-define-and-register-tools"
+    },
+    {
+      "level": 3,
+      "text": "2. Describe Tools to the LLM",
+      "id": "2-describe-tools-to-the-llm"
+    },
+    {
+      "level": 3,
+      "text": "3. LLM Selects a Tool Call",
+      "id": "3-llm-selects-a-tool-call"
+    },
+    {
+      "level": 3,
+      "text": "4. Application Executes, Validates and Secures",
+      "id": "4-application-executes-validates-an"
+    },
+    {
+      "level": 3,
+      "text": "5. Return Results and Repeat",
+      "id": "5-return-results-and-repeat"
+    },
+    {
+      "level": 3,
+      "text": "Tool-Calling in Action: Example",
+      "id": "tool-calling-in-action-example"
+    },
+    {
+      "level": 4,
+      "text": "Chaining Example",
+      "id": "chaining-example"
+    },
+    {
+      "level": 2,
+      "text": "Creating Tools in Lamatic",
+      "id": "creating-tools-in-lamatic"
+    },
+    {
+      "level": 2,
+      "text": "Model Context Protocol (MCP): Standardizing LLM Tool Access",
+      "id": "model-context-protocol-mcp-standard"
+    },
+    {
+      "level": 3,
+      "text": "MCP at a Glance",
+      "id": "mcp-at-a-glance"
+    },
+    {
+      "level": 2,
+      "text": "Adding MCP to Lamatic",
+      "id": "adding-mcp-to-lamatic"
+    },
+    {
+      "level": 2,
+      "text": "Best Practices for Tool-Centric Applications",
+      "id": "best-practices-for-tool-centric-app"
+    },
+    {
+      "level": 2,
+      "text": "Unlocking True Agency With LLMs",
+      "id": "unlocking-true-agency-with-ll-ms"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+      "alt": "Naitik Kapadia",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "e1eb8dc8d8a1ab9b",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5a05cd1b-49c7-42f5-b1f3-2e493ba3579c/Gemini_Generated_Image__27_.png?t=1769033444",
+      "alt": "",
+      "caption": "Header Image",
+      "width": 1019,
+      "height": 581,
+      "loading": null,
+      "link": null,
+      "dhash": "090353737353478f",
+      "natural_width": 1019,
+      "natural_height": 581
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3afba416-12f2-4ba0-a62e-fae365f482c7/image.png?t=1769010531",
+      "alt": "",
+      "caption": "INR to USD tool in Lamatic",
+      "width": 1464,
+      "height": 878,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "aa9e8e8e8e9e9eba",
+      "natural_width": 1464,
+      "natural_height": 878
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9d0d4c49-54be-4c22-bf42-fb4d1ec9b1ff/image.png?t=1769010482",
+      "alt": "",
+      "caption": "Currency Converter Params in Lamatic",
+      "width": 1464,
+      "height": 333,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "13131b490911013c",
+      "natural_width": 1464,
+      "natural_height": 333
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fa853b6f-b7f1-43fb-8a36-6fab2c0a8ad0/image.png?t=1769010501",
+      "alt": "",
+      "caption": "Currency Coverter Tool Code in Lamatic",
+      "width": 1464,
+      "height": 827,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2b0b030b2b232323",
+      "natural_width": 1464,
+      "natural_height": 827
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/495f62e7-6ded-499f-b628-b440ac28a30b/image.png?t=1769010897",
+      "alt": "",
+      "caption": "Github MCP Configuration in Lamatic",
+      "width": 890,
+      "height": 912,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "918983a12501888c",
+      "natural_width": 890,
+      "natural_height": 912
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d85a4751-c611-42c7-b66b-712f941d4688/image.png?t=1769013465",
+      "alt": "",
+      "caption": "Notion MCP Tools Fetched for Selection",
+      "width": 1760,
+      "height": 1118,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "88ac89495dcdcd0e",
+      "natural_width": 1760,
+      "natural_height": 1118
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/naitik-kapadia",
+      "text": "Naitik Kapadia",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 57,
+    "ordered_lists": 3,
+    "unordered_lists": 16,
+    "blockquotes": 0,
+    "pull_quotes": 3,
+    "quotes_total": 3,
+    "embeds": 0,
+    "code_blocks": 5,
+    "headings": 16,
+    "paragraphs": 97,
+    "links": 0
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Prompts to Agents : Empowering LLMs with Function Calling",
+        "href": null
+      }
+    ],
+    "title": "Prompts to Agents : Empowering LLMs with Function Calling",
+    "subtitle": "Explore how function calling empowers LLMs to interact with external systems, APIs, and actions through structured JSON, transforming AI capabilities beyond text generation.",
+    "authors": [
+      {
+        "name": "Naitik Kapadia",
+        "href": "https://labs.lamatic.ai/authors/naitik-kapadia",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png"
+      }
+    ],
+    "date_text": "Jan 21, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/n8n-alternatives-in-2026-features-security-scaling-pricing",
+          "slug": "n8n-alternatives-in-2026-features-security-scaling-pricing",
+          "aria_label": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+          "tag": "Compare",
+          "tag_more": null,
+          "title": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+          "subtitle": "The best n8n alternatives for developers in 2026. Compare features, security, scaling & pricing across Lamatic, Pipedream, Temporal, ZenML and Airflow.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 27, 2026",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/fe338ea2-e1a1-4114-ae6d-05802e836fc2/n8n_alternatives_2026_blog_header.webp?t=1776797916",
+            "alt": "n8n alternatives in 2026: Features, security, scaling & pricing."
+          }
+        },
+        {
+          "href": "/p/test-driven-agent-development",
+          "slug": "test-driven-agent-development",
+          "aria_label": "Test-Driven Agent Development: Why Testing AI Workflows Matters",
+          "tag": "Research",
+          "tag_more": null,
+          "title": "Test-Driven Agent Development: Why Testing AI Workflows Matters",
+          "subtitle": "Explore the critical importance of testing AI agent workflows, uncovering unique challenges and strategies for reliable, robust AI deployment beyond traditional software testing.",
+          "authors_text": "Swastik Raj Vansh Singh",
+          "author_avatars": [
+            {
+              "name": "Swastik Raj Vansh Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ba186b17-7e53-47c6-ad15-46c4de68cc7a/LinkedIn_Image__2_.png"
+            }
+          ],
+          "date_text": "Feb 2, 2026",
+          "read_time_text": "9 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7d8406fa-2aa7-4dff-94f5-7543bb13ffb3/Gemini_Generated_Image__34_.png?t=1770046898",
+            "alt": "Test-Driven Agent Development: Why Testing AI Workflows Matters"
+          }
+        },
+        {
+          "href": "/p/you-re-building-two-products-and-only-shipping-one",
+          "slug": "you-re-building-two-products-and-only-shipping-one",
+          "aria_label": "You're Building Two Products (And Only Shipping One)",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "You're Building Two Products (And Only Shipping One)",
+          "subtitle": "When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 6, 2025",
+          "read_time_text": "16 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+            "alt": "You're Building Two Products (And Only Shipping One)"
+          }
+        }
+      ],
+      "slugs": [
+        "n8n-alternatives-in-2026-features-security-scaling-pricing",
+        "test-driven-agent-development",
+        "you-re-building-two-products-and-only-shipping-one"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=88ca8cb5-900a-412b-84d6-5493d925e5c1",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

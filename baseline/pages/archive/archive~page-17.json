@@ -1,0 +1,845 @@
+{
+  "path": "/archive?page=17",
+  "url": "https://labs.lamatic.ai/archive?page=17",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=17",
+  "twin": {
+    "path": "/archive/?page=17",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=17",
+    "error": null
+  },
+  "raw_html_sha256": "27377fe05396f654de2760a33365d3044ee6ef84967e3a3cdb0318821a7fcf45",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=17",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=17",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=17",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Product Updates Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema Aman Sharma Jan 31, 2025 • 2 min read Guides 11 Best Application Integration Frameworks to Future-Proof Your Tech Stack Jan 31, 2025 • 19 min read Guides How to Build a Generative AI Tech Stack for Scalable Innovation Jan 29, 2025 • 22 min read Guides How to Integrate AI Into an App for Smarter User Experiences Jan 29, 2025 • 25 min read Guides What is Agentic AI & Its Role in Next-Gen Technology Jan 28, 2025 • 18 min read Guides How to Build a Multi-Agent AI System That Solves Complex Challenges Jan 27, 2025 • 24 min read Product Updates IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program Aman Sharma Jan 24, 2025 • 3 min read Product Updates Process and Extract information from Unstructured Documents Aman Sharma Jan 17, 2025 • 2 min read Guides A Complete Guide to the Anthropic API vs Claude Web Interface Jan 14, 2025 • 16 min read Load more",
+    "text_sha256": "3298e2abf4e0adb29394015bdeecca36c2f301ea4ff086b2a232bbfa18342610",
+    "word_count": 192
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Integrate AI Into an App for Smarter User Experiences",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What is Agentic AI & Its Role in Next-Gen Technology",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build a Multi-Agent AI System That Solves Complex Challenges",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Process and Extract information from Unstructured Documents",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Complete Guide to the Anthropic API vs Claude Web Interface",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5d6e66be-e4cc-4567-b9b5-4ca5d91b6b2e/changelog.png?t=1738336927",
+      "alt": "Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/agent-tools-model-parameters-support-and-enhanced-api-node-zod-schema",
+      "dhash": "3481b187e7e36464",
+      "natural_width": 1292,
+      "natural_height": 680
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/agent-tools-model-parameters-support-and-enhanced-api-node-zod-schema",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b7841df-a215-41fa-803e-987a44322412/mohammad-rahmani-gA396xahf-Q-unsplash--1-.jpg?t=1768532920",
+      "alt": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/application-integration-framework",
+      "dhash": "100f47430586a7d2",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/eab47c29-c881-48d3-9740-36a8b1d67878/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921",
+      "alt": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/generative-ai-tech-stack",
+      "dhash": "97c7f3527b374e47",
+      "natural_width": 1920,
+      "natural_height": 1281
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b6fe4a23-cbb4-4343-93a0-16a8052e2086/charlesdeluvio-pjAH2Ax4uWk-unsplash--5-.jpg?t=1768532924",
+      "alt": "How to Integrate AI Into an App for Smarter User Experiences",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-integrate-ai-into-an-app",
+      "dhash": "c3d1d1c1e1c1d086",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b3f5b41f-c577-48fb-b132-555e0eb194ca/vitaly-gariev-k-BbpcdZVMg-unsplash-1.jpg?t=1768532925",
+      "alt": "What is Agentic AI & Its Role in Next-Gen Technology",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/what-is-agentic-ai",
+      "dhash": "571b1a19d91d1c6d",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e1249053-5e15-43b7-bc86-135ccd66fae3/jefferson-santos-9SoCnyQmkzI-unsplash.jpg?t=1768532926",
+      "alt": "How to Build a Multi-Agent AI System That Solves Complex Challenges",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/multi-agent-ai",
+      "dhash": "b1b62727252c1629",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+      "alt": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "dhash": "9a85cd9793626363",
+      "natural_width": 1292,
+      "natural_height": 746
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b6ebb07-a2dd-41d9-9fe1-045a55f7b7de/File_Extract_nODE.png?t=1737128909",
+      "alt": "Process and Extract information from Unstructured Documents",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/process-and-extract-information-from-unstructured-documents",
+      "dhash": "58aca49c9c9abe7e",
+      "natural_width": 1292,
+      "natural_height": 486
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/process-and-extract-information-from-unstructured-documents",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/39fc7775-02da-4509-a0c8-2704c9ad1d38/nicole-wolf-CZ9AjMGKIFI-unsplash.jpg?t=1768532926",
+      "alt": "A Complete Guide to the Anthropic API vs Claude Web Interface",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/anthropic-api-vs-claude",
+      "dhash": "7149c9c9c260e072",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/agent-tools-model-parameters-support-and-enhanced-api-node-zod-schema",
+      "text": "Product UpdatesAgent Tools, Model Parameters Support and Enhanced API Node, Zod SchemaAman SharmaJan 31, 2025•2 min read",
+      "aria_label": "Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/application-integration-framework",
+      "text": "Guides11 Best Application Integration Frameworks to Future-Proof Your Tech StackJan 31, 2025•19 min read",
+      "aria_label": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/generative-ai-tech-stack",
+      "text": "GuidesHow to Build a Generative AI Tech Stack for Scalable InnovationJan 29, 2025•22 min read",
+      "aria_label": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-integrate-ai-into-an-app",
+      "text": "GuidesHow to Integrate AI Into an App for Smarter User ExperiencesJan 29, 2025•25 min read",
+      "aria_label": "How to Integrate AI Into an App for Smarter User Experiences",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/what-is-agentic-ai",
+      "text": "GuidesWhat is Agentic AI & Its Role in Next-Gen TechnologyJan 28, 2025•18 min read",
+      "aria_label": "What is Agentic AI & Its Role in Next-Gen Technology",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/multi-agent-ai",
+      "text": "GuidesHow to Build a Multi-Agent AI System That Solves Complex ChallengesJan 27, 2025•24 min read",
+      "aria_label": "How to Build a Multi-Agent AI System That Solves Complex Challenges",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "text": "Product UpdatesIBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty ProgramAman SharmaJan 24, 2025•3 min read",
+      "aria_label": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/process-and-extract-information-from-unstructured-documents",
+      "text": "Product UpdatesProcess and Extract information from Unstructured DocumentsAman SharmaJan 17, 2025•2 min read",
+      "aria_label": "Process and Extract information from Unstructured Documents",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/anthropic-api-vs-claude",
+      "text": "GuidesA Complete Guide to the Anthropic API vs Claude Web InterfaceJan 14, 2025•16 min read",
+      "aria_label": "A Complete Guide to the Anthropic API vs Claude Web Interface",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=18",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 12,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 36,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/agent-tools-model-parameters-support-and-enhanced-api-node-zod-schema",
+      "slug": "agent-tools-model-parameters-support-and-enhanced-api-node-zod-schema",
+      "aria_label": "Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jan 31, 2025",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5d6e66be-e4cc-4567-b9b5-4ca5d91b6b2e/changelog.png?t=1738336927",
+        "alt": "Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema"
+      }
+    },
+    {
+      "href": "/p/application-integration-framework",
+      "slug": "application-integration-framework",
+      "aria_label": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jan 31, 2025",
+      "read_time_text": "19 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b7841df-a215-41fa-803e-987a44322412/mohammad-rahmani-gA396xahf-Q-unsplash--1-.jpg?t=1768532920",
+        "alt": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack"
+      }
+    },
+    {
+      "href": "/p/generative-ai-tech-stack",
+      "slug": "generative-ai-tech-stack",
+      "aria_label": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jan 29, 2025",
+      "read_time_text": "22 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/eab47c29-c881-48d3-9740-36a8b1d67878/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921",
+        "alt": "How to Build a Generative AI Tech Stack for Scalable Innovation"
+      }
+    },
+    {
+      "href": "/p/how-to-integrate-ai-into-an-app",
+      "slug": "how-to-integrate-ai-into-an-app",
+      "aria_label": "How to Integrate AI Into an App for Smarter User Experiences",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Integrate AI Into an App for Smarter User Experiences",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jan 29, 2025",
+      "read_time_text": "25 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b6fe4a23-cbb4-4343-93a0-16a8052e2086/charlesdeluvio-pjAH2Ax4uWk-unsplash--5-.jpg?t=1768532924",
+        "alt": "How to Integrate AI Into an App for Smarter User Experiences"
+      }
+    },
+    {
+      "href": "/p/what-is-agentic-ai",
+      "slug": "what-is-agentic-ai",
+      "aria_label": "What is Agentic AI & Its Role in Next-Gen Technology",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "What is Agentic AI & Its Role in Next-Gen Technology",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jan 28, 2025",
+      "read_time_text": "18 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b3f5b41f-c577-48fb-b132-555e0eb194ca/vitaly-gariev-k-BbpcdZVMg-unsplash-1.jpg?t=1768532925",
+        "alt": "What is Agentic AI & Its Role in Next-Gen Technology"
+      }
+    },
+    {
+      "href": "/p/multi-agent-ai",
+      "slug": "multi-agent-ai",
+      "aria_label": "How to Build a Multi-Agent AI System That Solves Complex Challenges",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Build a Multi-Agent AI System That Solves Complex Challenges",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jan 27, 2025",
+      "read_time_text": "24 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e1249053-5e15-43b7-bc86-135ccd66fae3/jefferson-santos-9SoCnyQmkzI-unsplash.jpg?t=1768532926",
+        "alt": "How to Build a Multi-Agent AI System That Solves Complex Challenges"
+      }
+    },
+    {
+      "href": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "slug": "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "aria_label": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jan 24, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+        "alt": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program"
+      }
+    },
+    {
+      "href": "/p/process-and-extract-information-from-unstructured-documents",
+      "slug": "process-and-extract-information-from-unstructured-documents",
+      "aria_label": "Process and Extract information from Unstructured Documents",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Process and Extract information from Unstructured Documents",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jan 17, 2025",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b6ebb07-a2dd-41d9-9fe1-045a55f7b7de/File_Extract_nODE.png?t=1737128909",
+        "alt": "Process and Extract information from Unstructured Documents"
+      }
+    },
+    {
+      "href": "/p/anthropic-api-vs-claude",
+      "slug": "anthropic-api-vs-claude",
+      "aria_label": "A Complete Guide to the Anthropic API vs Claude Web Interface",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "A Complete Guide to the Anthropic API vs Claude Web Interface",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jan 14, 2025",
+      "read_time_text": "16 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/39fc7775-02da-4509-a0c8-2704c9ad1d38/nicole-wolf-CZ9AjMGKIFI-unsplash.jpg?t=1768532926",
+        "alt": "A Complete Guide to the Anthropic API vs Claude Web Interface"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Agent Tools, Model Parameters Support and Enhanced API Node, Zod Schema",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Integrate AI Into an App for Smarter User Experiences",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What is Agentic AI & Its Role in Next-Gen Technology",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build a Multi-Agent AI System That Solves Complex Challenges",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Process and Extract information from Unstructured Documents",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "A Complete Guide to the Anthropic API vs Claude Web Interface",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

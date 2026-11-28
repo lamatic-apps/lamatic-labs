@@ -1,0 +1,736 @@
+{
+  "path": "/p/new-release-lamaticai-v12",
+  "url": "https://labs.lamatic.ai/p/new-release-lamaticai-v12",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/new-release-lamaticai-v12",
+  "twin": {
+    "path": "/p/new-release-lamaticai-v12/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/new-release-lamaticai-v12/",
+    "error": null
+  },
+  "raw_html_sha256": "75ca88ac83f68191771c47b69bfa13688c5df6d2c84832959f56d42f73f3a881",
+  "head": {
+    "title": "New Release from Lamatic.ai - v1.2",
+    "meta_description": "Postgres Integration, Support for 100+ models (Claude Sonnet 3.5, GPT-4o And many more ... )",
+    "canonical": "https://labs.lamatic.ai/p/new-release-lamaticai-v12",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/new-release-lamaticai-v12",
+      "og:title": "New Release from Lamatic.ai - v1.2",
+      "og:description": "Postgres Integration, Support for 100+ models (Claude Sonnet 3.5, GPT-4o And many more ... )",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898",
+      "og:image:alt": "New Release from Lamatic.ai - v1.2"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/new-release-lamaticai-v12",
+      "twitter:title": "New Release from Lamatic.ai - v1.2",
+      "twitter:description": "Postgres Integration, Support for 100+ models (Claude Sonnet 3.5, GPT-4o And many more ... )",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2024-08-11T22:00:00.000Z",
+      "article:modified_time": "2025-04-14T20:25:52Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898",
+        "dhash": "88995c9c98dacab2",
+        "natural_width": 1200,
+        "natural_height": 628
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898",
+        "dhash": "88995c9c98dacab2",
+        "natural_width": 1200,
+        "natural_height": 628
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "new-release-lamaticai-v12",
+      "url": "https://labs.lamatic.ai/p/new-release-lamaticai-v12",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/new-release-lamaticai-v12"
+      },
+      "headline": "New Release from Lamatic.ai - v1.2",
+      "description": "Postgres Integration, Support for 100+ models (Claude Sonnet 3.5, GPT-4o And many more ... )",
+      "datePublished": "2024-08-11T22:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-04-14T20:25:52Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/new-release-lamaticai-v12",
+            "name": "New Release from Lamatic.ai - v1.2"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "We continue to improve the products while adding more functionality making Lamatic.ai useful for a wide variety of use cases. This release major highlights are the Postgres Data connector and adding support for more models. In this release ✨ Top Highlights Support for new models Postgres connector Create Scheduled Workflows ♦️ Additional Features 🛠️ Fixes & Improvements ✨ Top Highlights Support for new models We have extended support to 100+ new models including many new providers. This includes some of the industry leading models such as: Anthropic Claude Sonnet 3.5 OpenAI GPT-4o Gemini Pro OpenSource Models from Providers AWS Bedrock Perplexity DeepInfra AnyScale Replicate And many many more … Postgres connector Lamatic has now enhanced its capabilities by establishing a direct connection with Postgres. This development is particularly crucial for the implementation of complex Generative AI (GenAI) applications. With this new feature, users can seamlessly synchronize data from their Postgres tables and views directly into Lamatic. This integration allows for the automatic execution of workflows, streamlining processes. Create Scheduled Workflows When discussing the automation of running workflows, we are excited to announce that we have introduced a more user-friendly method for scheduling jobs. This new feature allows you to effortlessly set up periodic jobs, enabling workflows to run automatically in the background at specified intervals. With this enhancement, managing and automating your tasks has never been simpler, ensuring ♦ Additional Features Delete Organizations and Projects Update name of Nodes: Instructor → JSON Generate LLM → Text Generate Agents → AI Added help info to fields Sending invite to new team members Improved naming of ProjectID and Organization ID Allow Locking Workflows Duplicate option for Test Suites Ability to pause and delete projects Option to cancel and trigger re-deployment 🛠 Fixes & Improvements Improve: Only allow trigger nodes in trigger area Improve: Google Drive LFS (Large File Support) Improve: UI for API Key Page Improve: Performance of log page Improve: Log view loading with Pagination Improve: Demarkation for Optional and Required Fields Improve: Variable added with a single click Improve: Set first model as default model Fix: Restrict Test payload adding without Name Fix: Deployment Page UI Fix: Sometime CORS issue in edge deployment Fix: Auto Formatting workflow caused Trigger node to crash Fix: Bugs Fixes and Error Handling in Vectorization & Index Node Thank you so much for your continued support and invaluable feedback! We truly appreciate your engagement and are thrilled to share these exciting improvements with you. Your insights have been instrumental in guiding our enhancements, and we eagerly anticipate hearing your thoughts and experiences with the new updates. Skip the Queue and get an instant demo. We might ask for feedback as a bribe. 🥺 lamatic.ai/docs/demo",
+    "text_sha256": "129185406d8c8008d2c18f9039825e8ed4c547c99a9bb8d69a389cd47ca0a131",
+    "word_count": 449
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "In this release",
+      "id": null
+    },
+    {
+      "level": 1,
+      "text": "✨ Top Highlights",
+      "id": "top-highlights"
+    },
+    {
+      "level": 2,
+      "text": "Support for new models",
+      "id": "support-for-new-models"
+    },
+    {
+      "level": 2,
+      "text": "Postgres connector",
+      "id": "postgres-connector"
+    },
+    {
+      "level": 2,
+      "text": "Create Scheduled Workflows",
+      "id": "create-scheduled-workflows"
+    },
+    {
+      "level": 1,
+      "text": "♦ Additional Features",
+      "id": "additional-features"
+    },
+    {
+      "level": 1,
+      "text": "🛠 Fixes & Improvements",
+      "id": "fixes-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ef18e2db-1901-407b-b706-10fd85dc15fc/Screenshot_2024-08-11_at_1.57.40_PM.png?t=1723364898",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 677,
+      "loading": null,
+      "link": null,
+      "dhash": "8a995c9c98dacab2",
+      "natural_width": 1292,
+      "natural_height": 677
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/55ab7286-a318-4ff6-ba17-e1f649085a69/models_support.gif?t=1723362303",
+      "alt": "",
+      "caption": null,
+      "width": 632,
+      "height": 476,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "05656133114565e5",
+      "natural_width": 632,
+      "natural_height": 476
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/306de2b4-dadd-4b79-a27d-46ad7896f960/Postgres.gif?t=1723362700",
+      "alt": "",
+      "caption": null,
+      "width": 620,
+      "height": 480,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "4449495c58585c43",
+      "natural_width": 620,
+      "natural_height": 480
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2cbbd253-3898-47b9-8691-6e0512797bb2/Jobs.gif?t=1723362888",
+      "alt": "",
+      "caption": null,
+      "width": 620,
+      "height": 480,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0365717171717161",
+      "natural_width": 620,
+      "natural_height": 480
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8ebbdd4e-344b-4a7d-912d-2dce3ab280f0/664dee7490305e7dbb2fcde3_Collaborate_flow_1_1x-25fps__1_.gif?t=1723365463",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/demo",
+      "dhash": "2866762553626262",
+      "natural_width": 560,
+      "natural_height": 420
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "#top-highlights",
+      "text": "✨ Top Highlights",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#support-for-new-models",
+      "text": "Support for new models",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#postgres-connector",
+      "text": "Postgres connector",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#create-scheduled-workflows",
+      "text": "Create Scheduled Workflows",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#additional-features",
+      "text": "♦️ Additional Features",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#fixes-improvements",
+      "text": "🛠️ Fixes & Improvements",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/demo",
+      "text": "Skip the Queue and get an instant demo.We might ask for feedback as a bribe. 🥺lamatic.ai/docs/demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 40,
+    "ordered_lists": 2,
+    "unordered_lists": 10,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 7,
+    "paragraphs": 50,
+    "links": 8
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "New Release from Lamatic.ai - v1.2",
+        "href": null
+      }
+    ],
+    "title": "New Release from Lamatic.ai - v1.2",
+    "subtitle": "Postgres Integration, Support for 100+ models (Claude Sonnet 3.5, GPT-4o And many more ... )",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Aug 11, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/loop-node-security-enhancement",
+          "slug": "loop-node-security-enhancement",
+          "aria_label": "Loop Node, Security Enhancement",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Loop Node, Security Enhancement",
+          "subtitle": "Execute more complex flows reliably",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Feb 7, 2025",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/df83df58-c58d-4470-b270-44f46b2a5375/Loop_node_ann.png?t=1738954532",
+            "alt": "Loop Node, Security Enhancement"
+          }
+        },
+        {
+          "href": "/p/your-lamatic-flows-are-now-callable-from-any-ai-agent",
+          "slug": "your-lamatic-flows-are-now-callable-from-any-ai-agent",
+          "aria_label": "Your Lamatic flows are now callable from any AI agent",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Your Lamatic flows are now callable from any AI agent",
+          "subtitle": "Two new MCPs in this release. Graph MCP turns your deployed flows into tools your AI agent can call directly. Dev MCP gives Claude, Cursor, and Copilot full control over your Lamatic org projects, flows, credentials, and deployments, all from natural language. And deployment details now show flow tags so you always know what's live.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 3, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/24620b85-bbd1-4c76-864d-773d4aa751bb/main_banner.png?t=1780495480",
+            "alt": "Your Lamatic flows are now callable from any AI agent"
+          }
+        },
+        {
+          "href": "/p/schedule-agents-with-cron-trigger",
+          "slug": "schedule-agents-with-cron-trigger",
+          "aria_label": "Schedule Agents with CRON Trigger ",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Schedule Agents with CRON Trigger",
+          "subtitle": "Schedule millions of agents effortlessly with Lamatic's CRON node - automate background tasks, set flexible intervals, and ensure reliable workflow execution without complex configurations.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jan 30, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c5cca8a-a3fc-4d2f-88eb-3aa52c189441/ch31.png?t=1769801778",
+            "alt": "Schedule Agents with CRON Trigger "
+          }
+        }
+      ],
+      "slugs": [
+        "loop-node-security-enhancement",
+        "your-lamatic-flows-are-now-callable-from-any-ai-agent",
+        "schedule-agents-with-cron-trigger"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=66c69717-766e-4f81-829d-8db0231cf594",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

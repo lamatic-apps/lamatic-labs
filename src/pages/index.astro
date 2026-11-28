@@ -1,194 +1,508 @@
 ---
-import {
-	getEmDashCollection,
-	getTermsForEntries,
-	getSiteSettings,
-} from "emdash";
-import Base from "../layouts/Base.astro";
-import PostCard from "../components/PostCard.astro";
-import { resolveBlogSiteIdentity } from "../utils/site-identity";
+// Home: labs.lamatic.ai's sections in its order (hero, Featured, Product Updates,
+// Research, Latest Posts + Tags) in lamatic.ai's landing-page design.
+import { getEmDashCollection, getEmDashEntry, getMenuWithCacheHint, getTaxonomyTerms } from "emdash";
+import Labs from "../layouts/Labs.astro";
+import LabsCard from "../components/LabsCard.astro";
+import Icon from "../components/Icon.astro";
+import SubscribeForm from "../components/SubscribeForm.astro";
+import { HOME } from "../config/nav";
+import { toCards, type Post } from "../lib/cards";
 
-// Limit to what we render (1 featured + 6 grid). The DB does the slicing
-// instead of fetching every post and discarding the tail in JS.
-const POSTS_PER_PAGE = 7;
+const visible = (p: Post) => !(p.data as any).hidden_from_feed;
+const byDate = (a: Post, b: Post) => +new Date(b.data.publishedAt ?? 0) - +new Date(a.data.publishedAt ?? 0);
+const hints: unknown[] = [];
+const collect = <T extends { cacheHint?: unknown }>(r: T) => {
+	if (r.cacheHint) hints.push(r.cacheHint);
+	return r;
+};
 
-const [{ entries: posts, cacheHint }, settings] = await Promise.all([
-	getEmDashCollection("posts", {
-		orderBy: { published_at: "desc" },
-		limit: POSTS_PER_PAGE + 1, // +1 to detect "view all" need
-	}),
-	getSiteSettings(),
+const [recent, productUpdates, research, howTo, tagMenu, allTags] = await Promise.all([
+	getEmDashCollection("posts", { status: "published", orderBy: { published_at: "desc" }, limit: 40 }).then(collect),
+	getEmDashCollection("posts", { status: "published", where: { tag: "product-updates" }, orderBy: { published_at: "desc" }, limit: 12 }).then(collect),
+	getEmDashCollection("posts", { status: "published", where: { tag: "research" }, orderBy: { published_at: "desc" }, limit: 6 }).then(collect),
+	getEmDashCollection("posts", { status: "published", where: { tag: "how-to" }, orderBy: { published_at: "desc" }, limit: 6 }).then(collect),
+	getMenuWithCacheHint("home-tags").then(collect),
+	getTaxonomyTerms("tag"),
 ]);
-const { siteTitle, siteTagline } = resolveBlogSiteIdentity(settings);
 
-if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+// Featured: posts an editor marked `featured` (by `featured_order`), else the live picks.
+let featuredPosts = recent.entries.filter((p) => (p.data as any).featured).sort((a, b) => ((a.data as any).featured_order ?? 99) - ((b.data as any).featured_order ?? 99));
+if (featuredPosts.length < 4) {
+	const picks = await Promise.all(HOME.featuredFallback.map((slug) => getEmDashEntry("posts", slug).then((r) => r.entry)));
+	featuredPosts = [...featuredPosts, ...picks.filter((p): p is Post => !!p && !featuredPosts.some((f) => f.id === p.id))];
+}
+featuredPosts = featuredPosts.slice(0, 4);
 
-// Trim the lookahead post used to detect overflow
-const visiblePosts = posts.slice(0, POSTS_PER_PAGE);
-const hasMorePosts = posts.length > POSTS_PER_PAGE;
-
-// Find the first post with a featured image for the hero
-const featuredPost = visiblePosts.find((p) => p.data.featured_image);
-const featuredIndex = featuredPost ? visiblePosts.indexOf(featuredPost) : -1;
-
-// Get remaining posts (exclude featured if found, limit to 6 for grid)
-const gridPosts = visiblePosts
-	.filter((_, i) => i !== featuredIndex)
+// Research section: Research and How-to posts together, newest first.
+const researchPosts = [...research.entries, ...howTo.entries]
+	.filter((p, i, all) => visible(p) && all.findIndex((q) => q.id === p.id) === i)
+	.sort(byDate)
 	.slice(0, 6);
+const updatePosts = productUpdates.entries.filter(visible).slice(0, 9);
 
-// Single batched query for tags across the featured post + grid posts.
-// Avoids the N+1 pattern of calling getEntryTerms() per entry.
-// Bylines are already hydrated on entry.data.bylines by getEmDashCollection.
-const tagEntryIds = [
-	...(featuredPost ? [featuredPost.data.id] : []),
-	...gridPosts.map((p) => p.data.id),
-];
-const tagsByEntry = await getTermsForEntries("posts", tagEntryIds, "tag");
+const [featuredCards, updateCards, researchCards, recentCards] = await Promise.all([
+	toCards(featuredPosts, Astro.locals),
+	toCards(updatePosts, Astro.locals, ["product-updates"]),
+	toCards(researchPosts, Astro.locals, ["research", "how-to"]),
+	// The live Latest Posts chip ranks a post's tags Research > How-to > Guides.
+	toCards(recent.entries.filter(visible), Astro.locals, ["research", "how-to", "guides"]),
+]);
+// Latest Posts: the newest tagged posts outside the Product Updates stream (it has its own
+// row); untagged changelog notes stay out, as on the live site.
+const latestCards = recentCards.filter((c) => c.tags.length > 0 && !c.tags.some((t) => t.slug === "product-updates")).slice(0, 6);
+if (Astro.cache?.enabled) for (const h of hints) Astro.cache.set(h as any);
 
-const featuredTags = featuredPost
-	? (tagsByEntry.get(featuredPost.data.id) ?? []).map((t) => ({
-			slug: t.slug,
-			label: t.label,
-		}))
-	: [];
+// Tags list: the `home-tags` menu when an editor has filled it, else the live list.
+const labelOf = new Map(allTags.map((t: any) => [t.slug, t.label]));
+const menuItems = (tagMenu.data?.items ?? []) as Array<{ label: string; url: string }>;
+const tagLinks = menuItems.length
+	? menuItems.map((m) => ({ label: m.label, href: m.url }))
+	: HOME.tagsFallback.filter((s) => labelOf.has(s)).map((s) => ({ label: labelOf.get(s)!, href: `/t/${s}` }));
 
-const gridPostsWithTags = gridPosts.map((post) => ({
-	post,
-	tags: (tagsByEntry.get(post.data.id) ?? []).map((t) => ({
-		slug: t.slug,
-		label: t.label,
-	})),
-}));
+const latest = recent.entries.find(visible);
+const heroTags = ["product-updates", "research", "guides", "how-to"].filter((s) => labelOf.has(s));
+const [hero, ...sideFeatured] = featuredCards;
 ---
 
-<Base title={siteTitle} description={siteTagline}>
-	<header class="band intro">
-		<div class="frame home-intro">
-			<div>
-				<p class="eyebrow">Blog</p>
-				<h1 class="intro__title">{siteTitle}</h1>
-				{siteTagline && <p class="intro__subtitle">{siteTagline}</p>}
-			</div>
-			<a
-				href="/rss.xml"
-				type="application/rss+xml"
-				class="btn btn--ghost btn--sm home-intro__rss"
-			>
-				<svg
-					viewBox="0 0 24 24"
-					fill="none"
-					stroke="currentColor"
-					stroke-width="1.75"
-					stroke-linecap="round"
-					stroke-linejoin="round"
-					aria-hidden="true"
-				>
-					<path d="M4 11a9 9 0 0 1 9 9"></path>
-					<path d="M4 4a16 16 0 0 1 16 16"></path>
-					<circle cx="5" cy="19" r="1"></circle>
-				</svg>
-				RSS feed
-			</a>
+<Labs title={HOME.metaTitle} description={HOME.metaDescription} keywords="software engineering, artificial intelligence, technology" image="/brand/og-default.png">
+	<section class="band hero" aria-labelledby="hero-title">
+		<div class="hero__bg" aria-hidden="true">
+			<img src="/brand/hero-background.png" alt="" width="1920" height="591" fetchpriority="high" />
 		</div>
-	</header>
+		<div class="frame hero__inner">
+			{
+				latest && (
+					<a class="hero__pill" href={`/p/${latest.id}`}>
+						<span class="hero__pill-label">New</span>
+						<span class="hero__pill-text">{latest.data.title}</span>
+						<span class="hero__pill-arrow">
+							<Icon name="arrow-right" size={12} />
+						</span>
+					</a>
+				)
+			}
+			<img class="hero__mark" src="/brand/labs-mark.png" alt="" width="64" height="64" />
+			<h1 id="hero-title" class="hero__title">Lamatic <em>Labs</em></h1>
+			<p class="hero__tagline">{HOME.tagline}</p>
+			<SubscribeForm id="hero-subscribe" source="home-hero" variant="hero" />
+			<ul class="hero__chips">
+				{
+					heroTags.map((s) => (
+						<li>
+							<a href={`/t/${s}`} class="hero__chip">
+								<Icon name={{ "product-updates": "rocket-launch", research: "test-tube", guides: "path", "how-to": "chart-line" }[s] ?? "path"} size={16} />
+								{labelOf.get(s)}
+							</a>
+						</li>
+					))
+				}
+			</ul>
+			<p class="hero__note">
+				<Icon name="test-tube" size={14} /> Free, weekly, written by the team building Lamatic.
+			</p>
+		</div>
+	</section>
 
 	{
-		posts.length === 0 ? (
-			<section class="band section">
+		hero && (
+			<section class="band section" aria-labelledby="featured-title">
 				<div class="frame">
-					<div class="empty-state">
-						<h2 class="empty-state__title">No posts yet</h2>
-						<p class="empty-state__text">
-							Create your first post in the admin panel.
-						</p>
-						<div class="empty-state__actions">
-							<a href="/_emdash/admin/content/posts/new" class="btn">
-								Create a post
-							</a>
+					<div class="section-head">
+						<div>
+							<p class="eyebrow">Editor’s picks</p>
+							<h2 id="featured-title" class="section-head__title">Featured</h2>
+						</div>
+					</div>
+					<div class="featured">
+						<div class="featured__hero">
+							<LabsCard card={hero} variant="hero" priority />
+						</div>
+						<div class="featured__side">
+							{sideFeatured.map((c) => <LabsCard card={c} variant="compact" />)}
 						</div>
 					</div>
 				</div>
 			</section>
-		) : (
-			<>
-				{featuredPost && (
-					<section class="band section">
-						<div class="frame">
-							<PostCard
-								post={featuredPost}
-								tags={featuredTags}
-								variant="feature"
-								headingLevel={2}
-								priority
-							/>
-						</div>
-					</section>
-				)}
-
-				{gridPostsWithTags.length > 0 && (
-					<section class="band section" aria-labelledby="latest-posts">
-						<div class="frame">
-							<div class="section-head">
-								<h2 id="latest-posts" class="section-head__title">
-									Latest posts
-								</h2>
-								{hasMorePosts && (
-									<a href="/posts" class="arrow-link">
-										View all<span class="sr-only"> posts</span>
-										<svg
-											viewBox="0 0 24 24"
-											fill="none"
-											stroke="currentColor"
-											stroke-width="1.75"
-											stroke-linecap="round"
-											stroke-linejoin="round"
-											aria-hidden="true"
-										>
-											<path d="M5 12h14" />
-											<path d="m12 5 7 7-7 7" />
-										</svg>
-									</a>
-								)}
-							</div>
-							<div class="post-grid">
-								{gridPostsWithTags.map(({ post, tags }) => (
-									<PostCard
-										post={post}
-										tags={tags}
-										variant="card"
-										headingLevel={3}
-									/>
-								))}
-							</div>
-						</div>
-					</section>
-				)}
-			</>
 		)
 	}
-</Base>
+
+	{
+		updateCards.length > 0 && (
+			<section class="band section" aria-labelledby="updates-title">
+				<div class="frame">
+					<div class="section-head">
+						<div>
+							<p class="eyebrow">Changelog</p>
+							<h2 id="updates-title" class="section-head__title">Product Updates</h2>
+						</div>
+						<div class="section-head__actions">
+							<button class="carousel__btn" type="button" data-carousel-prev="updates" aria-label="Previous updates">
+								<Icon name="arrow-left" size={16} />
+							</button>
+							<button class="carousel__btn" type="button" data-carousel-next="updates" aria-label="Next updates">
+								<Icon name="arrow-right" size={16} />
+							</button>
+							<a class="btn btn--outline" href="/t/product-updates">
+								Explore All <Icon name="arrow-right" size={14} />
+							</a>
+						</div>
+					</div>
+					<div class="carousel" id="updates" tabindex="0" aria-label="Product updates">
+						{updateCards.map((c) => (
+							<div class="carousel__slide">
+								<LabsCard card={c} variant="tile" />
+							</div>
+						))}
+					</div>
+				</div>
+			</section>
+		)
+	}
+
+	{
+		researchCards.length > 0 && (
+			<section class="band section" aria-labelledby="research-title">
+				<div class="frame">
+					<div class="section-head">
+						<div>
+							<p class="eyebrow">Deep dives</p>
+							<h2 id="research-title" class="section-head__title">Research</h2>
+						</div>
+						<a class="btn btn--outline" href="/t/research">
+							Explore All <Icon name="arrow-right" size={14} />
+						</a>
+					</div>
+					<div class="grid-3">
+						{researchCards.map((c) => <LabsCard card={c} variant="tile" />)}
+					</div>
+				</div>
+			</section>
+		)
+	}
+
+	<section class="band section" aria-labelledby="latest-title">
+		<div class="frame latest">
+			<div class="latest__posts">
+				<div class="section-head">
+					<div>
+						<p class="eyebrow">From the lab</p>
+						<h2 id="latest-title" class="section-head__title">Latest Posts</h2>
+					</div>
+				</div>
+				<div class="latest__grid">
+					{latestCards.map((c) => <LabsCard card={c} variant="row" />)}
+				</div>
+				<a class="btn btn--red latest__all" href="/archive">
+					Explore All <Icon name="arrow-right" size={14} />
+				</a>
+			</div>
+			<aside class="latest__tags" aria-labelledby="tags-title">
+				<div class="section-head">
+					<div>
+						<p class="eyebrow">Browse</p>
+						<h2 id="tags-title" class="section-head__title">Tags</h2>
+					</div>
+				</div>
+				<ul class="tag-list">
+					{
+						tagLinks.map((t) => (
+							<li>
+								<a href={t.href}>
+									{t.label}
+									<Icon name="arrow-right" size={14} />
+								</a>
+							</li>
+						))
+					}
+				</ul>
+			</aside>
+		</div>
+	</section>
+</Labs>
+
+<script>
+	document.querySelectorAll<HTMLButtonElement>("[data-carousel-prev],[data-carousel-next]").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			const id = btn.dataset.carouselPrev ?? btn.dataset.carouselNext;
+			const track = document.getElementById(id!);
+			if (!track) return;
+			const dir = btn.dataset.carouselPrev ? -1 : 1;
+			track.scrollBy({ left: dir * track.clientWidth * 0.9, behavior: "smooth" });
+		});
+	});
+</script>
 
 <style>
-	.home-intro {
+	/* hero: lamatic.ai's grid canvas with the Labs illustration behind it */
+	.hero {
+		position: relative;
+		overflow: hidden;
+		background:
+			linear-gradient(var(--labs-border) 1px, transparent 1px) 0 0 / 48px 48px,
+			linear-gradient(90deg, var(--labs-border) 1px, transparent 1px) 0 0 / 48px 48px,
+			var(--labs-bg);
+	}
+	.hero::before,
+	.hero::after {
+		z-index: 2;
+	}
+	.hero__bg {
+		position: absolute;
+		inset: 0;
 		display: grid;
-		grid-template-columns: minmax(0, 1fr) auto;
-		align-items: end;
-		gap: var(--spacing-6) var(--spacing-8);
+		place-items: center;
+		pointer-events: none;
+		-webkit-mask-image: radial-gradient(ellipse 70% 80% at 50% 45%, transparent 25%, #000 75%);
+		mask-image: radial-gradient(ellipse 70% 80% at 50% 45%, transparent 25%, #000 75%);
+	}
+	.hero__bg img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		opacity: 0.55;
+		filter: grayscale(0.2);
+	}
+	.hero__inner {
+		position: relative;
+		z-index: 1;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		padding: 72px 24px 64px;
+		border-inline: 1px solid var(--labs-border);
+		background: radial-gradient(ellipse 60% 65% at 50% 45%, rgba(250, 250, 250, 0.96) 40%, rgba(250, 250, 250, 0) 100%);
+	}
+	.hero__pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		max-width: min(100%, 520px);
+		padding: 6px 8px 6px 6px;
+		margin-bottom: 28px;
+		font-size: 13px;
+		text-decoration: none;
+		background: var(--labs-surface);
+		border: 1px solid var(--labs-border);
+		border-radius: var(--labs-radius-sm);
+	}
+	.hero__pill:hover {
+		border-color: var(--labs-border-strong);
+	}
+	.hero__pill-label {
+		padding: 3px 6px;
+		font-size: 11px;
+		font-weight: 600;
+		color: var(--labs-red);
+		background: rgba(243, 55, 54, 0.08);
+		border-radius: 3px;
+	}
+	.hero__pill-text {
+		overflow: hidden;
+		white-space: nowrap;
+		text-overflow: ellipsis;
+	}
+	.hero__pill-arrow {
+		display: grid;
+		place-items: center;
+		flex: none;
+		width: 18px;
+		height: 18px;
+		color: #fff;
+		background: #000;
+		border-radius: 3px;
+	}
+	.hero__mark {
+		width: 56px;
+		height: 56px;
+		margin-bottom: 16px;
+	}
+	.hero__title {
+		margin: 0;
+		font-size: clamp(44px, 7vw, 72px);
+		font-weight: 500;
+		line-height: 1;
+		letter-spacing: -0.035em;
+	}
+	.hero__title em {
+		font-style: normal;
+		color: var(--labs-red);
+	}
+	.hero__tagline {
+		max-width: 560px;
+		margin: 18px 0 32px;
+		font-size: 17px;
+		line-height: 1.55;
+		color: var(--labs-text-2);
+	}
+	.hero :global(.subscribe--hero) {
+		position: relative;
+	}
+	.hero__chips {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 8px;
+		margin: 40px 0 0;
+		padding: 0;
+		list-style: none;
+	}
+	.hero__chip {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 8px 14px;
+		font-size: 14px;
+		color: #333;
+		text-decoration: none;
+		background: var(--labs-surface);
+		border: 1px solid var(--labs-border);
+		border-radius: 999px;
+	}
+	.hero__chip:hover {
+		border-color: var(--labs-red);
+		color: var(--labs-red);
+	}
+	.hero__note {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		margin: 18px 0 0;
+		font-size: 13px;
+		color: var(--labs-muted);
 	}
 
-	/* Lifts the pill from the line box's bottom onto the last line's baseline */
-	.home-intro__rss {
-		margin-block-end: var(--spacing-2);
+	/* Featured: one large card and three compact cards */
+	.featured {
+		display: grid;
+		grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+		gap: 12px;
+	}
+	.featured__hero {
+		display: flex;
+		min-height: 440px;
+	}
+	.featured__hero > :global(*) {
+		flex: 1;
+	}
+	.featured__side {
+		display: grid;
+		gap: 12px;
 	}
 
-	@media (max-width: 720px) {
-		.home-intro {
+	/* Product Updates carousel */
+	.section-head__actions {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+	}
+	.carousel__btn {
+		display: grid;
+		place-items: center;
+		width: 36px;
+		height: 36px;
+		color: #000;
+		background: var(--labs-surface);
+		border: 1px solid var(--labs-border);
+		border-radius: var(--labs-radius-sm);
+		cursor: pointer;
+	}
+	.carousel__btn:hover {
+		border-color: #000;
+	}
+	.carousel {
+		display: grid;
+		grid-auto-flow: column;
+		grid-auto-columns: calc((100% - 32px) / 3);
+		gap: 16px;
+		overflow-x: auto;
+		scroll-snap-type: x mandatory;
+		scrollbar-width: none;
+		padding-bottom: 4px;
+	}
+	.carousel::-webkit-scrollbar {
+		display: none;
+	}
+	.carousel__slide {
+		display: flex;
+		scroll-snap-align: start;
+	}
+	.carousel__slide > :global(*) {
+		flex: 1;
+	}
+
+	/* Latest Posts + Tags */
+	.latest {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 280px;
+		gap: 40px;
+	}
+	.latest__grid {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 12px;
+	}
+	.latest__all {
+		width: 100%;
+		margin-top: 16px;
+		padding-block: 14px;
+	}
+	.tag-list {
+		display: grid;
+		gap: 8px;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.tag-list a {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 14px 16px;
+		font-size: 15px;
+		font-weight: 500;
+		text-decoration: none;
+		background: var(--labs-surface);
+		border: 1px solid var(--labs-border);
+		border-radius: var(--labs-radius);
+	}
+	.tag-list a .icon {
+		color: var(--labs-muted);
+		transition: transform 0.15s, color 0.15s;
+	}
+	.tag-list a:hover {
+		border-color: var(--labs-red);
+	}
+	.tag-list a:hover .icon {
+		color: var(--labs-red);
+		transform: translateX(2px);
+	}
+
+	@media (max-width: 1024px) {
+		.featured,
+		.latest {
 			grid-template-columns: minmax(0, 1fr);
 		}
-
-		.home-intro__rss {
-			justify-self: start;
-			margin-block-end: 0;
+		.carousel {
+			grid-auto-columns: calc((100% - 16px) / 2);
+		}
+	}
+	@media (max-width: 640px) {
+		.latest__grid {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		.carousel {
+			grid-auto-columns: 85%;
+		}
+		.section-head {
+			flex-wrap: wrap;
+		}
+		.hero__inner {
+			padding-block: 48px;
+		}
+		.featured__hero {
+			min-height: 420px;
 		}
 	}
 </style>

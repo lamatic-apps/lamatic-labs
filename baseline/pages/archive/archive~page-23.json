@@ -1,0 +1,791 @@
+{
+  "path": "/archive?page=23",
+  "url": "https://labs.lamatic.ai/archive?page=23",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=23",
+  "twin": {
+    "path": "/archive/?page=23",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=23",
+    "error": null
+  },
+  "raw_html_sha256": "5761eb774b866b34022c212b3766f72f1c96d1c52da852bdc49fd7cfecdd4221",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=23",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=23",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=23",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Guides Ultimate Guide to LLM Evaluation Metrics for AI Optimization Nov 29, 2024 • 22 min read Guides What LLM Does Copilot Use? How AI Transforms Your Workflow Nov 28, 2024 • 13 min read Guides Ultimate Guide to LLM Prompting for Superior AI Performance Nov 27, 2024 • 27 min read Guides What Is LLM Function Calling? A Guide to Models & Best Practices Nov 25, 2024 • 18 min read Guides How to Build Your Own LLM From Scratch and Scale It Right Nov 25, 2024 • 33 min read Guides How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide) Nov 24, 2024 • 21 min read Guides How to Train Your Own LLM & 4 Key Considerations for Success Nov 23, 2024 • 25 min read Guides How to Use LLM for Product Innovation & 6 Best Models to Consider Nov 21, 2024 • 33 min read Guides How to Run LLM Locally & 10+ Tools for Seamless Deployment Nov 21, 2024 • 29 min read Load more",
+    "text_sha256": "2f49f3404b4a5f06c5aa7826cb6f60990aa474385d1a300bbc8609bd6919ae47",
+    "word_count": 184
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Prompting for Superior AI Performance",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build Your Own LLM From Scratch and Scale It Right",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Run LLM Locally & 10+ Tools for Seamless Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d93d95b7-ff08-4dd7-9470-c542146d5c26/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950",
+      "alt": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/llm-evaluation-metrics",
+      "dhash": "ff9793b3b397591e",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3d1f4098-7504-45cb-a12a-a478d1ff8990/boitumelo-fP9VEkZ-L0s-unsplash--1-.jpg?t=1768532951",
+      "alt": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/what-llm-does-copilot-use",
+      "dhash": "42474647c9c97206",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/542556a4-323f-477f-9b66-4d652470e0d0/christina-wocintechchat-com-zrEkb4ILymM-unsplash.jpg?t=1768532951",
+      "alt": "Ultimate Guide to LLM Prompting for Superior AI Performance",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/llm-prompting",
+      "dhash": "cce9f272e8c8d8f0",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ea87535-c2de-4d31-a530-f6b45f5814df/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951",
+      "alt": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/llm-function-calling",
+      "dhash": "22484d1d998184e4",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ea60485-23b0-4807-9760-d149b162d7b0/lara-far-PKTSHQMm-5c-unsplash.jpg?t=1768532952",
+      "alt": "How to Build Your Own LLM From Scratch and Scale It Right",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-build-your-own-llm",
+      "dhash": "68697173e3c1459a",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7184563d-6cbc-4012-bf03-1568b7dfbd43/marek-levak-eHL0KfDgQRs-unsplash.jpg?t=1768532953",
+      "alt": "How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-fine-tune-llm",
+      "dhash": "72323c3c165cd197",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b12671b2-8de2-48ca-9924-6e95873f8a61/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953",
+      "alt": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-train-your-own-llm",
+      "dhash": "9b9b93b3e361c221",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/02c1e8b4-c391-488d-a759-3cc709231f35/christina-wocintechchat-com-r1dsQ4-cTqI-unsplash.jpg?t=1768532953",
+      "alt": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-use-llm",
+      "dhash": "8da2eededcc28693",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/65ad0461-5bc4-4500-8d40-d824e82c067d/mohammad-rahmani-1bNQVGzuy0U-unsplash--1-.jpg?t=1768532953",
+      "alt": "How to Run LLM Locally & 10+ Tools for Seamless Deployment",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/how-to-run-llm-locally",
+      "dhash": "ececbc7c7868d999",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/llm-evaluation-metrics",
+      "text": "GuidesUltimate Guide to LLM Evaluation Metrics for AI OptimizationNov 29, 2024•22 min read",
+      "aria_label": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/what-llm-does-copilot-use",
+      "text": "GuidesWhat LLM Does Copilot Use? How AI Transforms Your WorkflowNov 28, 2024•13 min read",
+      "aria_label": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-prompting",
+      "text": "GuidesUltimate Guide to LLM Prompting for Superior AI PerformanceNov 27, 2024•27 min read",
+      "aria_label": "Ultimate Guide to LLM Prompting for Superior AI Performance",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/llm-function-calling",
+      "text": "GuidesWhat Is LLM Function Calling? A Guide to Models & Best PracticesNov 25, 2024•18 min read",
+      "aria_label": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-build-your-own-llm",
+      "text": "GuidesHow to Build Your Own LLM From Scratch and Scale It RightNov 25, 2024•33 min read",
+      "aria_label": "How to Build Your Own LLM From Scratch and Scale It Right",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-fine-tune-llm",
+      "text": "GuidesHow to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)Nov 24, 2024•21 min read",
+      "aria_label": "How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-train-your-own-llm",
+      "text": "GuidesHow to Train Your Own LLM & 4 Key Considerations for SuccessNov 23, 2024•25 min read",
+      "aria_label": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-use-llm",
+      "text": "GuidesHow to Use LLM for Product Innovation & 6 Best Models to ConsiderNov 21, 2024•33 min read",
+      "aria_label": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-to-run-llm-locally",
+      "text": "GuidesHow to Run LLM Locally & 10+ Tools for Seamless DeploymentNov 21, 2024•29 min read",
+      "aria_label": "How to Run LLM Locally & 10+ Tools for Seamless Deployment",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=24",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 9,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 36,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/llm-evaluation-metrics",
+      "slug": "llm-evaluation-metrics",
+      "aria_label": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 29, 2024",
+      "read_time_text": "22 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d93d95b7-ff08-4dd7-9470-c542146d5c26/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950",
+        "alt": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization"
+      }
+    },
+    {
+      "href": "/p/what-llm-does-copilot-use",
+      "slug": "what-llm-does-copilot-use",
+      "aria_label": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 28, 2024",
+      "read_time_text": "13 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3d1f4098-7504-45cb-a12a-a478d1ff8990/boitumelo-fP9VEkZ-L0s-unsplash--1-.jpg?t=1768532951",
+        "alt": "What LLM Does Copilot Use? How AI Transforms Your Workflow"
+      }
+    },
+    {
+      "href": "/p/llm-prompting",
+      "slug": "llm-prompting",
+      "aria_label": "Ultimate Guide to LLM Prompting for Superior AI Performance",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "Ultimate Guide to LLM Prompting for Superior AI Performance",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 27, 2024",
+      "read_time_text": "27 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/542556a4-323f-477f-9b66-4d652470e0d0/christina-wocintechchat-com-zrEkb4ILymM-unsplash.jpg?t=1768532951",
+        "alt": "Ultimate Guide to LLM Prompting for Superior AI Performance"
+      }
+    },
+    {
+      "href": "/p/llm-function-calling",
+      "slug": "llm-function-calling",
+      "aria_label": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 25, 2024",
+      "read_time_text": "18 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ea87535-c2de-4d31-a530-f6b45f5814df/fatemeh-rezvani-MnPWB-ybjHQ-unsplash.jpg?t=1768532951",
+        "alt": "What Is LLM Function Calling? A Guide to Models & Best Practices"
+      }
+    },
+    {
+      "href": "/p/how-to-build-your-own-llm",
+      "slug": "how-to-build-your-own-llm",
+      "aria_label": "How to Build Your Own LLM From Scratch and Scale It Right",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Build Your Own LLM From Scratch and Scale It Right",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 25, 2024",
+      "read_time_text": "33 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ea60485-23b0-4807-9760-d149b162d7b0/lara-far-PKTSHQMm-5c-unsplash.jpg?t=1768532952",
+        "alt": "How to Build Your Own LLM From Scratch and Scale It Right"
+      }
+    },
+    {
+      "href": "/p/how-to-fine-tune-llm",
+      "slug": "how-to-fine-tune-llm",
+      "aria_label": "How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 24, 2024",
+      "read_time_text": "21 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7184563d-6cbc-4012-bf03-1568b7dfbd43/marek-levak-eHL0KfDgQRs-unsplash.jpg?t=1768532953",
+        "alt": "How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)"
+      }
+    },
+    {
+      "href": "/p/how-to-train-your-own-llm",
+      "slug": "how-to-train-your-own-llm",
+      "aria_label": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 23, 2024",
+      "read_time_text": "25 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b12671b2-8de2-48ca-9924-6e95873f8a61/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953",
+        "alt": "How to Train Your Own LLM & 4 Key Considerations for Success"
+      }
+    },
+    {
+      "href": "/p/how-to-use-llm",
+      "slug": "how-to-use-llm",
+      "aria_label": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 21, 2024",
+      "read_time_text": "33 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/02c1e8b4-c391-488d-a759-3cc709231f35/christina-wocintechchat-com-r1dsQ4-cTqI-unsplash.jpg?t=1768532953",
+        "alt": "How to Use LLM for Product Innovation & 6 Best Models to Consider"
+      }
+    },
+    {
+      "href": "/p/how-to-run-llm-locally",
+      "slug": "how-to-run-llm-locally",
+      "aria_label": "How to Run LLM Locally & 10+ Tools for Seamless Deployment",
+      "tag": "Guides",
+      "tag_more": null,
+      "title": "How to Run LLM Locally & 10+ Tools for Seamless Deployment",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Nov 21, 2024",
+      "read_time_text": "29 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/65ad0461-5bc4-4500-8d40-d824e82c067d/mohammad-rahmani-1bNQVGzuy0U-unsplash--1-.jpg?t=1768532953",
+        "alt": "How to Run LLM Locally & 10+ Tools for Seamless Deployment"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Ultimate Guide to LLM Prompting for Superior AI Performance",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "What Is LLM Function Calling? A Guide to Models & Best Practices",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Build Your Own LLM From Scratch and Scale It Right",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Fine Tune LLM for Maximum Performance (Step-by-Step Guide)",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Use LLM for Product Innovation & 6 Best Models to Consider",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How to Run LLM Locally & 10+ Tools for Seamless Deployment",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

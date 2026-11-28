@@ -1,0 +1,783 @@
+{
+  "path": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+  "url": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+  "twin": {
+    "path": "/p/building-privacy-safe-compliant-ai-agents-with-lamatic/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic/",
+    "error": null
+  },
+  "raw_html_sha256": "965a12f20ab3ba3d05f9eb127e4679d938c1af12abd9544963a5b585d6b56f4f",
+  "head": {
+    "title": "Privacy-Safe AI Agents - Building Compliant Solutions for Sensitive Domains",
+    "meta_description": "Discover how Lamatic's modular AI agent framework ensures privacy, compliance, and reliability in sensitive domains like healthcare, transforming responsible AI development.",
+    "canonical": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Tanushree Ahir",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "og:title": "Privacy-Safe AI Agents: Building Compliant Solutions for Sensitive Domains",
+      "og:description": "Discover how Lamatic's modular AI agent framework ensures privacy, compliance, and reliability in sensitive domains like healthcare, transforming responsible AI development.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+      "og:image:alt": "Building Privacy-Safe & Compliant AI Agents with Lamatic"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "twitter:title": "Privacy-Safe AI Agents: Building Compliant Solutions for Sensitive Domains",
+      "twitter:description": "Discover how Lamatic's modular AI agent framework ensures privacy, compliance, and reliability in sensitive domains like healthcare, transforming responsible AI development.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Tanushree Ahir",
+      "article:published_time": "2026-02-04T20:00:09.217Z",
+      "article:modified_time": "2026-02-04T21:05:03Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+        "dhash": "070721490f0b0b07",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+        "dhash": "070721490f0b0b07",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "url": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic"
+      },
+      "headline": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "description": "Discover how Lamatic enables privacy-safe, compliant AI agents in sensitive domains like healthcare, with a modular approach to responsible AI development.",
+      "datePublished": "2026-02-04T20:00:09.217Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Tanushree Ahir",
+        "url": "https://labs.lamatic.ai/authors/tanushree-ahir",
+        "description": "Frontend-Focused Software Engineer | React & TypeScript | Open Source Contributor | Available for Global Remote Role\r\n",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/c3ccd3ae-8071-45a2-9bdc-2cb511128d24/IMG_20260202_200954.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/c3ccd3ae-8071-45a2-9bdc-2cb511128d24/thumb_IMG_20260202_200954.png"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/tanushree-ahir4321/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-02-04T21:05:03Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/building-privacy-safe-compliant-ai-agents-with-lamatic",
+            "name": "Building Privacy-Safe & Compliant AI Agents with Lamatic"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "As AI agents are increasingly used in sensitive domains like healthcare, finance, and law, privacy, compliance, and reliability are no longer optional — they are fundamental requirements. Many AI workflows fail not because models are weak, but because: User input is not properly controlled External data sources are unsafe or opaque Generated responses lack guardrails and disclaimers There is no clear separation between reasoning, data retrieval, and response generation Lamatic.ai addresses these challenges by enabling agent-based AI workflows where each responsibility is clearly isolated using modular components such as triggers, nodes, and widgets. In this blog, we focus on how Lamatic’s core components enable privacy-safe and compliant AI agents, using a Medical Information Assistant as a real-world case study — without diving into low-level implementation steps. Why Medical AI Is a good compliance case Healthcare is one of the most regulation-heavy AI domains because it involves: Sensitive personal data High risk of misinformation Legal and ethical constraints A medical assistant must: Avoid diagnosis and treatment advice Use only public, non-personal data sources Clearly communicate limitations Maintain explainability and traceability This makes it an ideal example to demonstrate responsible AI agent design. Core Lamatic Components That Enable Responsible AI Rather than focusing on code, Lamatic encourages architectural clarity. Each part of the agent has a single, well-defined responsibility. 1. Chat Widget as a Controlled Entry Point The Chat Widget in Lamatic serves as the user-facing interface and the controlled trigger for the AI workflow. Why this matters: User input is captured in a structured and predictable way No backend or session management is required Enables enforcing guardrails right at the first interaction This is especially critical for compliance-sensitive use cases, ensuring that uncontrolled input cannot lead to unsafe or non-compliant outputs. 2. Generate Text Node for Intent Isolation Instead of directly responding to a user’s message, Lamatic uses a Generate Text (AI/LLM) Node to first interpret and normalize intent In a medical assistant: The AI extracts only the core medical term from the user input Removes personal context, emotional phrasing, or sensitive data Outputs a clean, normalized concept that can be safely used downstream This separation ensures: No accidental inference about the user’s health No assumptions or diagnoses Safer, privacy-first processing of sensitive queries This pattern is essential for privacy-first agent design. 3. API Node for Transparent Data Retrieval Lamatic’s API Node allows the agent to fetch data from public, auditable, and verifiable sources. In this medical assistant example: Only public medical summaries are retrieved No personal or patient data is sent or stored All external calls are visible and trackable within the workflow Why this matters for compliance: Data provenance is explicit — you always know where the data comes from No hidden scraping or hallucinated sources Easy to audit or swap data providers if requirements change This ensures the workflow adheres to responsible AI practices and regulatory expectations, making the system trustworthy and transparent. 4. Generate Text Node for Safe Response Synthesis After data retrieval, Lamatic uses a second Generate Text (AI/LLM) Node to convert raw information into user-friendly, safe responses. Key safety characteristics: Educational, non-diagnostic tone Cautious phrasing (e.g., “commonly associated with…”) Mandatory medical disclaimer Clear boundaries on what the agent can and cannot do This node acts as a policy-enforcing layer, ensuring that the AI output remains ethical, legally compliant, and privacy-safe. It prevents accidental advice or unsafe interpretations from reaching the user. 5. Chat Response Node for Controlled Output The Chat Response Node ensures that only the final, validated response is delivered to the user. Why this matters: Intermediate reasoning or raw data is never exposed Maintains a clean, understandable user experience Critical in regulated environments, where internal logic or reasoning should remain internal and auditable This node acts as the final compliance checkpoint, making sure outputs are safe, reliable, and appropriate for sensitive use cases. Why This Architecture Matters Beyond Healthcare While this example uses a medical assistant, the same Lamatic architecture applies to: Legal information bots Financial education assistants Compliance research agents Internal enterprise knowledge tools Any domain that requires: Data safety Explainability Modular control Audit-friendly workflows can benefit from this approach. Lamatic’s Role in Responsible AI Agent Design Lamatic is not just a workflow builder — it is an agent orchestration platform designed for real-world constraints. Key strengths: Clear separation of responsibilities Explicit data flow Model-agnostic design Privacy-aware architecture By encouraging developers to think in terms of agents, responsibilities, and guardrails, Lamatic helps teams move from experimental AI to production-ready, compliant systems. Conclusion AI agents should not just be powerful — they should be trustworthy. By combining: Structured triggers Intent isolation Transparent data retrieval Guardrail-driven response generation Lamatic enables the creation of AI agents that are safe, explainable, and suitable for high-risk domains. The Medical Information Assistant is just one example - but it clearly demonstrates how fundamental architectural decisions determine whether an AI system is responsible or risky. Further Exploration This blog focuses on concepts and architecture. A complementary codelab can demonstrate the step-by-step implementation of this workflow using Lamatic Studio. To explore more: Lamatic Documentation Agent templates and examples Lamatic SDK",
+    "text_sha256": "2fa05b7834b339aeca5ab83ff2759e5ae63f2776726222833ebf24cbdc0fb83e",
+    "word_count": 850
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Medical AI Is a good compliance case",
+      "id": "why-medical-ai-is-a-good-compliance"
+    },
+    {
+      "level": 2,
+      "text": "Core Lamatic Components That Enable Responsible AI",
+      "id": "core-lamatic-components-that-enable"
+    },
+    {
+      "level": 3,
+      "text": "1. Chat Widget as a Controlled Entry Point",
+      "id": "1-chat-widget-as-a-controlled-entry"
+    },
+    {
+      "level": 3,
+      "text": "2. Generate Text Node for Intent Isolation",
+      "id": "2-generate-text-node-for-intent-iso"
+    },
+    {
+      "level": 3,
+      "text": "3. API Node for Transparent Data Retrieval",
+      "id": "3-api-node-for-transparent-data-ret"
+    },
+    {
+      "level": 3,
+      "text": "4. Generate Text Node for Safe Response Synthesis",
+      "id": "4-generate-text-node-for-safe-respo"
+    },
+    {
+      "level": 3,
+      "text": "5. Chat Response Node for Controlled Output",
+      "id": "5-chat-response-node-for-controlled"
+    },
+    {
+      "level": 2,
+      "text": "Why This Architecture Matters Beyond Healthcare",
+      "id": "why-this-architecture-matters-beyon"
+    },
+    {
+      "level": 2,
+      "text": "Lamatic’s Role in Responsible AI Agent Design",
+      "id": "lamatics-role-in-responsible-ai-age"
+    },
+    {
+      "level": 2,
+      "text": "Conclusion",
+      "id": "conclusion"
+    },
+    {
+      "level": 2,
+      "text": "Further Exploration",
+      "id": "further-exploration"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/c3ccd3ae-8071-45a2-9bdc-2cb511128d24/IMG_20260202_200954.png",
+      "alt": "Tanushree Ahir",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "58b96c6c6cecccdc",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+      "alt": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "070721414f0b0907",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5005c01a-68cc-46c7-9d14-c18f79212089/blog2.jpg?t=1770039218",
+      "alt": "",
+      "caption": null,
+      "width": 1344,
+      "height": 768,
+      "loading": null,
+      "link": null,
+      "dhash": "33f0dcdcd4c4f4b3",
+      "natural_width": 1344,
+      "natural_height": 768
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/06b14097-85f1-4c26-a778-529ee4b04aaa/blog3.png?t=1770039293",
+      "alt": "",
+      "caption": null,
+      "width": 777,
+      "height": 702,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "460791a989c98921",
+      "natural_width": 777,
+      "natural_height": 702
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/84828b6f-9d8a-4340-83ed-b0fee0abe48f/blog4.png?t=1770039370",
+      "alt": "",
+      "caption": null,
+      "width": 1756,
+      "height": 880,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0f44404044666242",
+      "natural_width": 1756,
+      "natural_height": 880
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bfceb4a4-8a81-47b7-9b1b-8467ba2ca05f/blog5.png?t=1770039394",
+      "alt": "",
+      "caption": null,
+      "width": 381,
+      "height": 330,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "c4a18388e2818b11",
+      "natural_width": 381,
+      "natural_height": 330
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/98e2abe6-7d30-4a2f-9c25-ae85178222d4/blog6.png?t=1770039444",
+      "alt": "",
+      "caption": null,
+      "width": 1763,
+      "height": 884,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "6346464646626242",
+      "natural_width": 1763,
+      "natural_height": 884
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/38664a86-4d08-4223-a5b8-140c3b8a5709/blog7.png?t=1770039474",
+      "alt": "",
+      "caption": null,
+      "width": 1600,
+      "height": 869,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "3636b34e46c6c6c6",
+      "natural_width": 1600,
+      "natural_height": 869
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/804a5a23-7dc0-4340-9819-f4cb4ae62873/blog8.jpg?t=1770039502",
+      "alt": "",
+      "caption": null,
+      "width": 1344,
+      "height": 768,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "559537cd55745555",
+      "natural_width": 1344,
+      "natural_height": 768
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/98c12a64-b8cd-4811-8d7a-be2119af7ddf/blog9.png?t=1770039525",
+      "alt": "",
+      "caption": null,
+      "width": 932,
+      "height": 723,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "72b2b2b2b23232f1",
+      "natural_width": 932,
+      "natural_height": 723
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/tanushree-ahir",
+      "text": "Tanushree Ahir",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/community",
+      "text": "Community",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "http://lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs",
+      "text": "Lamatic Documentation",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/templates",
+      "text": "Agent templates and examples",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/api-integration/sdk",
+      "text": "Lamatic SDK",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 8,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 52,
+    "ordered_lists": 0,
+    "unordered_lists": 15,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 90,
+    "links": 5
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+        "href": null
+      }
+    ],
+    "title": "Building Privacy-Safe & Compliant AI Agents with Lamatic",
+    "subtitle": "Discover how Lamatic enables privacy-safe, compliant AI agents in sensitive domains like healthcare, with a modular approach to responsible AI development.",
+    "authors": [
+      {
+        "name": "Tanushree Ahir",
+        "href": "https://labs.lamatic.ai/authors/tanushree-ahir",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/c3ccd3ae-8071-45a2-9bdc-2cb511128d24/IMG_20260202_200954.png"
+      }
+    ],
+    "date_text": "Feb 4, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      },
+      {
+        "label": "Community",
+        "href": "/t/community"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6d01b3e0-970e-4f45-ada1-600a932e94b5/ChatGPT_Image_Feb_2__2026__11_32_12_PM.png?t=1770055903",
+      "alt": "Building Privacy-Safe & Compliant AI Agents with Lamatic"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/ai-product-development",
+          "slug": "ai-product-development",
+          "aria_label": "Complete Step-By-Step AI Product Development Cycle Guide",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Complete Step-By-Step AI Product Development Cycle Guide",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 19, 2025",
+          "read_time_text": "18 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c19867e7-d581-4144-acdb-3fe058a3dead/hunter-newton-fqe4hjblcpe-unsplash.jpg?t=1768532965",
+            "alt": "Complete Step-By-Step AI Product Development Cycle Guide"
+          }
+        },
+        {
+          "href": "/p/application-integration-framework",
+          "slug": "application-integration-framework",
+          "aria_label": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 31, 2025",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b7841df-a215-41fa-803e-987a44322412/mohammad-rahmani-gA396xahf-Q-unsplash--1-.jpg?t=1768532920",
+            "alt": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack"
+          }
+        },
+        {
+          "href": "/p/benefits-of-apis",
+          "slug": "benefits-of-apis",
+          "aria_label": "9 Strategic Benefits of APIs for Effortless GenAI Integration",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "9 Strategic Benefits of APIs for Effortless GenAI Integration",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 5, 2025",
+          "read_time_text": "16 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/781c732a-8f17-47e5-8ed6-bc9bbe5a24ed/icons8-team-yTwXpLO5HAA-unsplash.jpg?t=1768532929",
+            "alt": "9 Strategic Benefits of APIs for Effortless GenAI Integration"
+          }
+        }
+      ],
+      "slugs": [
+        "ai-product-development",
+        "application-integration-framework",
+        "benefits-of-apis"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=28725b1f-f3f0-4a16-b93f-056ae9c29942",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

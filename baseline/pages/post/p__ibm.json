@@ -1,0 +1,651 @@
+{
+  "path": "/p/ibm",
+  "url": "https://labs.lamatic.ai/p/ibm",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/ibm",
+  "twin": {
+    "path": "/p/ibm/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/ibm/",
+    "error": null
+  },
+  "raw_html_sha256": "91f9a812b667a2c089bfc9e079aed469107dfe65649dad96dea1bd324d5da866",
+  "head": {
+    "title": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/ibm",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/ibm",
+      "og:title": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/62acdd30-5a11-4577-876f-cc3b8e219bd4/1_VkJk3Y3Zemkys5gOd8GbJA.jpg?t=1768532914",
+      "og:image:alt": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/ibm",
+      "twitter:title": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/62acdd30-5a11-4577-876f-cc3b8e219bd4/1_VkJk3Y3Zemkys5gOd8GbJA.jpg?t=1768532914",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-03-06T11:29:06.000Z",
+      "article:modified_time": "2026-01-16T03:08:44Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/62acdd30-5a11-4577-876f-cc3b8e219bd4/1_VkJk3Y3Zemkys5gOd8GbJA.jpg?t=1768532914",
+        "dhash": "3af8ecb68c80c1e1",
+        "natural_width": 1200,
+        "natural_height": 692
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/62acdd30-5a11-4577-876f-cc3b8e219bd4/1_VkJk3Y3Zemkys5gOd8GbJA.jpg?t=1768532914",
+        "dhash": "3af8ecb68c80c1e1",
+        "natural_width": 1200,
+        "natural_height": 692
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "ibm",
+      "url": "https://labs.lamatic.ai/p/ibm",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/ibm"
+      },
+      "headline": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-03-06T11:29:06.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/62acdd30-5a11-4577-876f-cc3b8e219bd4/1_VkJk3Y3Zemkys5gOd8GbJA.jpg?t=1768532914"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:08:44Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/ibm",
+            "name": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Integrating IBM Watsonx with Lamatic.ai unlocks a powerful synergy, enabling businesses to harness advanced AI capabilities within a collaborative development environment. This integration facilitates the creation, deployment, and scaling of AI applications with enhanced efficiency and performance. Why IBM Watsonx IBM Watsonx is a comprehensive AI and data platform tailored for enterprises aiming to integrate AI into their workflows. It ensures scalability, security, and reliability, offering a suite of tools and technologies designed to develop, deploy, and manage AI applications effectively. Watsonx supports various AI models, including Mixtral, Allam, Granite, Mistral, LLaMA, Pixtral, Flan, and Jais, catering to diverse business needs. Steps to Integrate IBM Watsonx with Lamatic.ai Create an IBM Watsonx Account: Begin by visiting the IBM Watsonx website to register for an account. This platform offers a comprehensive suite of AI tools designed for enterprise scalability, security, and reliability. Set Up a New Project: Once logged in, navigate to the dashboard and select the Projects section. Click on New Project, provide the necessary details, and create the project. Ensure you note down the Project ID from the project settings, as it will be required later in the integration process. Generate an API Key: Access the IBM Cloud dashboard and proceed to the Access (IAM) section. Under Service IDs, create a new Service ID. Within the Service ID settings, generate an API key and store it securely. This key is crucial for authenticating and establishing a secure connection between IBM Watsonx and Lamatic.ai. Configure Lamatic.ai: Log in to your Lamatic.ai Studio. Navigate to the Models section and select IBM Watsonx as the provider. Enter the previously obtained API Key and Project ID in the designated fields. After inputting these credentials, save your changes to finalize the integration. This setup allows Lamatic.ai to utilize IBM Watsonx’s AI capabilities effectively. By following these steps, you can seamlessly integrate IBM Watsonx’s advanced AI functionalities into Lamatic.ai, thereby enhancing your AI development workflows and enabling more efficient and scalable solutions. How to use? Create a new Flow from Scratch Use API Request Node as Trigger Node Add Text LLM node and select the Generative Model as IBM watsonx Check out the details of the Doc to integration IBM watsonx here Benefits of Integration By integrating IBM Watsonx with Lamatic.ai, businesses can leverage Watsonx’s advanced AI models within Lamatic.ai’s collaborative development environment. This integration enhances the efficiency of developing, deploying, and scaling AI applications, ensuring robust performance and streamlined workflows. By combining the strengths of IBM Watsonx and Lamatic.ai, organizations can accelerate their AI initiatives, driving innovation and achieving operational excellence. With Lamatic.ai, you can effortlessly design, test, and deploy AI-powered flows, unlocking the potential of GenAI for innovative solutions. By following this guide, you now have the skills to build scalable AI applications with minimal effort. Find more info Lamatic.ai Docs and Website",
+    "text_sha256": "a3a70161fd61902857727f4ac7ff3f74ecf9410edc57e6adf9e5bd47489f7b82",
+    "word_count": 470
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why IBM Watsonx",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Steps to Integrate IBM Watsonx with Lamatic.ai",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How to use?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Benefits of Integration",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/35de3fc0-c404-462c-993b-6109d7594db3/1_VkJk3Y3Zemkys5gOd8GbJA.jpg?t=1768532921",
+      "alt": "",
+      "caption": null,
+      "width": 1620,
+      "height": 935,
+      "loading": null,
+      "link": null,
+      "dhash": "3ad8e4b68c88c1e1",
+      "natural_width": 1620,
+      "natural_height": 935
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a114b9d0-c7ff-4cb3-883b-40def8255d79/image-1.png?t=1768532922",
+      "alt": "",
+      "caption": null,
+      "width": 1620,
+      "height": 935,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b2075b51595959c1",
+      "natural_width": 1620,
+      "natural_height": 935
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e3aeff84-1cba-4519-b191-8d4ee9b7546e/image-2.png?t=1768532923",
+      "alt": "",
+      "caption": null,
+      "width": 1400,
+      "height": 919,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "86868e8e8e8e8e86",
+      "natural_width": 1400,
+      "natural_height": 919
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ab2bba31-96a0-4e76-be84-de9931f2821f/image-3.png?t=1768532924",
+      "alt": "",
+      "caption": null,
+      "width": 1400,
+      "height": 808,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "694d4c64415115e1",
+      "natural_width": 1400,
+      "natural_height": 808
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/products/watsonx-ai?ref=blog.lamatic.ai",
+      "text": "IBM Watsonx",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic.ai Studio",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models/providers/ibm-watsonx-ai?ref=blog.lamatic.ai",
+      "text": "here",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/watsonx?ref=blog.lamatic.ai",
+      "text": "IBM Watsonx",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs?ref=blog.lamatic.ai",
+      "text": "Lamatic.ai Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Website",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 7,
+    "ordered_lists": 2,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 4,
+    "paragraphs": 15,
+    "links": 7
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows",
+        "href": null
+      }
+    ],
+    "title": "Enhancing AI Solutions: Integrating IBM watsonx into Lamatic.ai Flows",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Mar 6, 2025",
+    "read_time_text": null,
+    "tags": [],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/global-search-is-here-plus-a-cleaner-sidebar",
+          "slug": "global-search-is-here-plus-a-cleaner-sidebar",
+          "aria_label": "Global search is here, plus a cleaner sidebar",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Global search is here, plus a cleaner sidebar",
+          "subtitle": "Finding your way around a growing project used to mean scanning a sidebar or clicking through sections one at a time. Now there's a faster way in, plus a cleaner home base once you're there.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Aug 6, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/379a6f3b-a2e2-4fa1-b2fa-eb9598fdecfd/changelog_sidebar.png?t=1786035708",
+            "alt": "Global search is here, plus a cleaner sidebar"
+          }
+        },
+        {
+          "href": "/p/ai-decision-is-here",
+          "slug": "ai-decision-is-here",
+          "aria_label": "AI Decision is here, plus confidence scores in the Classifier",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "AI Decision is here, plus confidence scores in the Classifier",
+          "subtitle": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Achal Bajpai",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/image.png"
+            }
+          ],
+          "date_text": "Nov 12, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+            "alt": "AI Decision is here, plus confidence scores in the Classifier"
+          }
+        },
+        {
+          "href": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+          "slug": "unstructured-document-extraction-just-got-an-agentic-upgrade",
+          "aria_label": "Unstructured Document Extraction just got an Agentic Upgrade",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Unstructured Document Extraction just got an Agentic Upgrade",
+          "subtitle": "Agentic Doc Extractor that hands you Markdown, structured JSON, and every image from a single flow step.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Dhruv Pamneja",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png"
+            }
+          ],
+          "date_text": "Aug 5, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a701445c-98ff-4af1-8d08-06a95b836bad/agentic_doc_ch.png?t=1785903350",
+            "alt": "Unstructured Document Extraction just got an Agentic Upgrade"
+          }
+        }
+      ],
+      "slugs": [
+        "global-search-is-here-plus-a-cleaner-sidebar",
+        "ai-decision-is-here",
+        "unstructured-document-extraction-just-got-an-agentic-upgrade"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=b99254b3-6eec-4934-bbb1-c97ea3110830",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

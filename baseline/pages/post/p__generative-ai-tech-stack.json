@@ -1,0 +1,1201 @@
+{
+  "path": "/p/generative-ai-tech-stack",
+  "url": "https://labs.lamatic.ai/p/generative-ai-tech-stack",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/generative-ai-tech-stack",
+  "twin": {
+    "path": "/p/generative-ai-tech-stack/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/generative-ai-tech-stack/",
+    "error": null
+  },
+  "raw_html_sha256": "df2ddbaa9d543ac2018b4fd1d3fb2c8ac99890244efe107c4c878d712f10b06e",
+  "head": {
+    "title": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/generative-ai-tech-stack",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/generative-ai-tech-stack",
+      "og:title": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/eab47c29-c881-48d3-9740-36a8b1d67878/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921",
+      "og:image:alt": "How to Build a Generative AI Tech Stack for Scalable Innovation"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/generative-ai-tech-stack",
+      "twitter:title": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/eab47c29-c881-48d3-9740-36a8b1d67878/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-01-30T00:15:00.000Z",
+      "article:modified_time": "2026-01-16T03:08:45Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/eab47c29-c881-48d3-9740-36a8b1d67878/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921",
+        "dhash": "96c7f3527b374e47",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/eab47c29-c881-48d3-9740-36a8b1d67878/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921",
+        "dhash": "96c7f3527b374e47",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "generative-ai-tech-stack",
+      "url": "https://labs.lamatic.ai/p/generative-ai-tech-stack",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/generative-ai-tech-stack"
+      },
+      "headline": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-01-30T00:15:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/eab47c29-c881-48d3-9740-36a8b1d67878/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:08:45Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/generative-ai-tech-stack",
+            "name": "How to Build a Generative AI Tech Stack for Scalable Innovation"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Generative AI is gaining traction in multi-agent systems, and for good reason. These intelligent agents, working in tandem within multi-agent AI environments, can mimic human behavior to perform tasks autonomously, making them a valuable tool for many operational and business needs. The complexity of technology is a big challenge for companies looking to implement generative AI systems. Building a robust, efficient, and scalable generative AI tech stack that meets business goals and seamlessly integrates with existing systems is crucial to overcoming this hurdle. This article will explore the generative AI tech stack—what it is, why it matters, and how to build one for your business. An efficient generative AI tech stack is key to accelerating innovation and enhancing the performance of multi-agent systems. Lamatic’s solution helps teams build and customize their generative AI tech stacks. Focusing on organization and modularity, our product enables faster development, better integration, and more robust performance. What is a Generative AI Tech Stack? Defining the Generative AI Tech Stack A generative AI tech stack collects tools, frameworks, and infrastructure required to: Develop Deploy Scale generative AI applications It typically includes: Machine learning models Data pipelines Cloud computing resources APIs Monitoring tools A well-structured tech stack ensures: Performance Scalability Responsible AI implementation The AI Layer: A Crucial Component of Modern Application Stacks The AI layer is an enabling component of the modern application tech stack. A technology or “tech” stack is a collection of tools that integrate across several layers of application or system infrastructure to facilitate the development and deployment of software applications. Simply put, a tech stack is a composition of tools that play nicely together. Breaking Down the Generative AI Tech Stack: Key Layers and Their Functions Tools and technologies within the tech stack are divided into layers covering application concerns such as managing user interface and experience and handling data storage and processing. Other layer-specific concerns are business processing logic, security, and communication methods between layers (e.g., REST, SOAP, GraphQL, WebSockets). Understanding the AI Layer: How Generative AI Integrates into Modern Tech Stacks Let’s break the tech stack down into its layers: Application layer This is the central part of software applications. It covers the: User interface (UI) User experience (UX) Front-end creation Application accessibility and more Back End Layer This is also known as the “server-side” and manages most of the application logic, including: Connecting to databases Setting up application programming interface (API) Application authentication Security Data Layer All information from user and system interaction with an application requires storage alongside any business data that assists in the application's function. The data layer includes tools that handle the storage, retrieval, backup, and management of data that moves across the tech stack. Operational Layer Applications must be deployed into a production environment, where considerations become crucial like: Maintenance Update schedule Automation Management Optimization The tools and technologies in this layer fall under the umbrella of development operations or DevOps. The AI Layer: Enhancing Traditional Tech Stacks with Machine Learning and Deep Learning The above is not an exhaustive list or description of the layers. We just need you to have a picture of the traditional tech stack and its composition. With advances in machine learning, deep learning, and AI, the AI layer has come into play and now has a permanent position within modern applications. The Emergence of the AI Layer The AI layer is a new key part of the tech stack. It introduces intelligence across the stack through: Descriptive (data visualization) Generative (image and text generation) capabilities in the application layer Predictive analysis (behavior and trends) in the data layer Process automation and optimization in the operational layer Even the backend layer, responsible for orchestrating user requests to appropriate resources, has benefited from including the AI layer through techniques such as semantic routing. Semantic Routing and the Evolving Role of the AI Layer in Modern Tech Stacks For completeness, semantic routing is the technique of distributing operations (network traffic, user requests) to receiving processes based on the meaning and intent of the task to be done and the receiving processor configurations and characteristics. This approach transforms the allocation of user requests from a programmatic concern to one outsourced to LLMs. The effectiveness and importance of the AI layer in modern applications also reduce the roles and responsibilities of the application and data layers, which can blur the boundaries between them. What is the Generative AI Stack? In a nutshell, generative AI is а mix of various methods and technologies carefully combined to make artificial intelligence systems capable of creating new content or data. These systems undergo training on existing datasets, empowering them to generate unique outputs by tapping into patterns and structures acquired during their learning phase. The generative AI tech stack is a detailed breakdown of the tools, technologies, and frameworks commonly employed in developing AI systems. This stack serves as the foundation, guiding the construction of generative AI, and plays a pivotal role in transforming theoretical concepts into tangible, innovative outputs. The Layers of the Generative AI Tech Stack The generative AI tech stack consists of application frameworks and a tooling ecosystem we can divide into four layers: Models Data Evaluation Deployment Let’s explore each of these tech stack parts. Application Frameworks for Generative AI Tech Stacks Application frameworks contribute to the generative AI tech stack by assimilating innovations and organizing them into a streamlined programming model. These frameworks simplify the development process, allowing developers to quickly refine and improve their software in response to emerging ideas, user feedback, or evolving requirements. Generative AI is a recently emerged technology, but there is already a wide array of proven frameworks: LangChain: LangChain is an open-source focal point for developers navigating the complexities of foundation models. It provides a collaborative space and resources for developers working on generative AI projects. Fixie: Fixie is an enterprise-grade platform for creating, deploying, and managing AI agents. It focuses on delivering robust solutions tailored to businesses’ needs and contributes to the seamless integration of generative AI technologies in various industries. Semantic Kernel: Developed by Microsoft, this framework enables developers to build applications that can interpret and process information with a deeper understanding of context. Vertex AI: Vertex AI is a Google Cloud product that provides a platform for quickly creating and deploying machine learning models. Griptape: Griptape is an open-source framework for building systems based on large language models (LLMs)—neural network models designed to understand and generate human-like language patterns on a large scale. This is part of natural language processing (NLP). It's convenient for building conversational apps or event-driven apps. Models The traditional method for developing AI models is to build them from the ground up. The past five years have witnessed the emergence of a revolutionary category known as foundation models (FMs). These FMs are the beating heart of generative AI technology, seamlessly performing human-like tasks such as: Crafting images Generating text Composing music Producing videos Developing generative AI solutions introduces a dynamic interplay with multiple FMs, each offering distinct output: Quality Cost Latency and more features Choosing the Right Generative AI Tech Stack: Proprietary Models, Open-Source Alternatives, and Custom Training Developers have three options for their generative AI tech stack: Leveraging proprietary models from vendors like Open AI or Cohere Exploring open-source alternatives such as Stable Diffusion 2, Llama, or Falcon Opting to embark on the journey of training their models Hosting services, fueled by innovations from companies like OctoML, now offer developers the flexibility to host models on servers and deploy them on edge devices and browsers. This significant leap enhances privacy and security, drastically reducing latency and operational costs. Regarding training, developers are empowered to shape their language models using various emerging platforms. Several of these platforms have given rise to open-source models, providing developers with readily accessible and customizable solutions out of the box. Data Models, particularly LLMs, must be “fed” vast amounts of data to train them. To harness the potential of data, developers employ the following approaches to connect and implement this invaluable resource. Data loaders: Data loaders facilitate the efficient loading and processing of datasets, ensuring that the model has seamless access to the necessary information and acts as the bridge between raw data and the generative AI model. Developers use data loaders to handle normalization, transformation, and batching tasks. These mechanisms optimize the model’s ability to learn from diverse datasets while maintaining consistency and efficiency. Vector databases: In the context of generative AI tech stack, vectors are crucial as they encapsulate the essential features of the data in a compressed form and play a pivotal role in storing and managing vector representations of data. Vector databases are needed to efficiently retrieve and manipulate vectorized data during the training and inference phases. This ensures the model can quickly access relevant information, enhancing its ability to generate coherent and contextually relevant outputs. Context windows: They encapsulate the contextual information surrounding a specific data point, providing a framework for the model to understand relationships and patterns and define the scope of data that the generative AI model considers during its operations. To select an optimal generative AI tech stack, developers define context windows to influence the model's understanding of sequential or relational data. This enables the model to generate outputs that exhibit a deeper understanding of the context in which they are applied. Evaluation The performance phase is critical for developers of large language models within generative AI technology. A delicate balance must be struck between model performance, inference cost, and latency. This requires: Setting clear metrics Creating meticulous test sets Engaging in manual and automated iterative testing Measuring performance in LLM is no easy feat. LLMs produce uncertain outputs based on probabilities and statistical patterns learned during training. This creates uncertainty as the model doesn't produce deterministic results for a given input. Specific language tasks, such as generating diverse creative content, don't have a correct answer. The model can produce different outputs for the same input, adding a layer of complexity to measuring its performance making the performance evaluation more complex. Developers have three techniques to handle the complexity of the evaluation layer: provided: Prompt engineering Experimentation Observability The Critical Role of Prompt Engineering, Experimentation, and Observability in Generative AI Prompt Engineering Tools Prompt engineering creates accurate questions or instructions to direct generative AI models toward particular results. It is the essential connection between human input and machine responses. In assessing generative AI, it's crucial to engineer prompts that: Shape model behavior Improve outputs Optimize prompts for desired outcomes Ensure effective communication between humans and AI Tools for experimentations Experimentation in the generative AI tech stack context involves ML engineers conducting methodical experiments to understand how adjustments impact model behavior and performance before releasing the project. They carefully: Track changes to prompts Hyperparameters Fine-tuning configurations Model architectures Bridging the Gap Between Offline Evaluation and Real-world AI Performance Evaluating models offline in controlled staging environments is crucial before implementing them in real-world scenarios. Engineers use benchmark datasets, human labelers, or even generative models (LLMs) to create diverse scenarios that help them evaluate and improve model responses. While offline methodologies provide some insights, they have limitations. For instance, they may not wholly capture real-life situations’ ever-changing and unpredictable nature, and relying on benchmark datasets during offline evaluations might restrict the model's exposure to a small range of examples. This is where tools like Statsig come in. They allow for evaluating model performance in production, ensuring that models behave as expected during live user interactions. Observability tools Once an application is deployed in a production environment, the journey is still far from over. That is where the observability process begins. Observability involves collecting, analyzing, and visualizing data related to the application's behavior, performance, and interactions after the model has been deployed. Developers gain essential insights into how their AI models function in real-world scenarios when applied to generative AI technology. Enhancing Real-Time AI Monitoring with Observability and Tools Like LangKit This ongoing process is crucial for several reasons. Observability in generative AI technology connects developers' knowledge of how their applications perform with infrastructure data. This helps them understand intricate distributed cloud infrastructure systems such as Kubernetes. Tracking the model’s behavior over time is essential for identifying any deviations or unexpected patterns that may emerge. This real-time feedback loop enables proactive measures to address issues before they escalate, ensuring a smooth and reliable user experience. Platforms like WhyLabs have introduced tools such as LangKit to facilitate this post-deployment monitoring and analysis. LangKit is designed to offer developers a comprehensive view of the quality of model outputs. It goes beyond basic metrics, providing insights that help developers understand the intricacies of model performance. LangKit serves as a safeguard against malicious usage patterns. Related Reading What is Agentic AI How to Integrate AI Into an App Application Integration Framework Mobile App Development Frameworks How to Build an AI app How to Build an AI Agent Crewai vs Autogen Types of AI Agents How to Select the Right Generative AI Tech Stack Start With Purpose: Why Do You Want Generative AI? Before you choose any tools or technologies to build your generative AI stack, start with a defined purpose. What business problems do you want to solve? What are the end goals? What will success look like? Even the most advanced technology stack will fail if you don’t have a defined goal. After all, generative AI isn’t about using technology for the sake of using it – it’s about addressing specific business issues, such as: Improving customer experiences Increasing supply chain resilience Reimagining content development Aligning Technology Stacks with Business Goals Knowing the “why” sets the foundation. Well-defined goals help you choose the right technology stack. This technology stack should facilitate essential metrics. For many, this may mean more sales, better customer interactions, or more efficient operations. Consider how each tool can help these particular KPIs when selecting. If speed to market is essential, pre-trained models may offer a faster path, whereas custom model development can produce insights tailored explicitly to complex problems. Nail Down Key Use Cases: What Will AI Do? Generative AI must integrate deeply with the company’s operational requirements to create value. Defining use cases helps identify the tools and architecture suited for tasks like automating content or forecasting customer behavior. Some applications can benefit from platforms like GPT-4 for sophisticated text generation or DALL-E for creative graphical content. Leveraging Real-Time Data Processing for AI in Retail and Banking TensorFlow and PyTorch are well suited for real-time predictive analytics and can impact retail and banking industries. Technologies such as Apache Kafka and Apache Flink are required for real-time data processing, allowing businesses to respond quickly to incoming data streams. Knowing the nuances of these use cases will help you choose the right generative AI tech stack and indicate which areas could benefit from off-the-shelf solutions and which from bespoke development. Think Data-First: What Data Will Fuel Generative AI? Data is the backbone of generative AI, but quality outweighs quantity. The adage “garbage in, garbage out” remains true—success hinges on ensuring high-quality data at every stage, from collection to processing. Optimizing Data Flow for Generative AI BigQuery and Snowflake excel at handling structured data, enabling seamless data processing throughout the stack. More specialized tools, such as Hugging Face’s Transformers for NLP work or OpenAI’s CLIP for multimodal understanding, become crucial when working with unstructured data, such as the clutter of: Emails Social media posts Consumer feedback It all comes down to ensuring your stack facilitates data flow rather than hinders it, giving your models the size and quality they need. This is precisely what we achieved for our client. We enhanced an email marketing client’s dataset with the following: AI-driven insights Boosting customer data with reviews and social media integrations Leading to more targeted emails Improved open rates Plan for Growth and Scalability: Can Your AI Stack Evolve as Needed? A generative AI tech stack must meet today’s demands and be scalable. As your product evolves, your generative AI will demand more data. It will grow in complexity and have to adapt to advancing technology. AWS and Google Cloud platforms can ensure your AI operations can proliferate, while tools like Apache Kafka and Databricks can offer the infrastructure to manage real-time data streams. But it’s essential to strike a balance. While cloud platforms can proliferate, hybrid models that combine cloud and on-premises resources give certain businesses a more secure and affordable option. Containers like Kubernetes and Docker provide development teams the flexibility they want without compromising reliability, making them ideal for organizations looking to scale. Budget with Forecast: What Will It Cost to Build and Maintain Your AI Stack? Although the cost of deployment and testing is high, investing in generative AI can yield promising results. Generative AI models, huge language models (LLMs), demand enormous processing power and memory. As these models become more complex, high-performance hardware such as GPUs and TPUs is required, significantly increasing operational costs. These costs can skyrocket when AI activities scale, especially when continuous retraining or deployment across multiple environments is required. For resource-constrained companies, balancing cost-effectiveness and model performance is even more crucial. Choosing Between Third-Party Services and Open-Source LLMs: Cost vs. Scalability in Generative AI A thorough assessment of computing needs and costs is necessary to avoid this. Companies should properly research their options. Third-party services like OpenAI offer faster installation and lower upfront costs, making them attractive for smaller applications or those just starting to use AI. But there is a catch: as AI usage increases, these services can become more expensive, especially when working with large or complex models. Open-source LLMs like LLaMA or Meta’s OPT might be more cost-effective in the long run. They allow customization and control over deployment, providing greater flexibility and reducing operational costs. Organizations should align generative AI efforts with future needs and scalability. Balance In-House Expertise with External Support: What Skills Do You Need? The complex field of generative AI requires specific expertise. Companies must carefully assess the internal skills necessary to develop, deploy, and manage a complex AI stack. If there is a gap, third-party assistance or strategic alliances can fill it. External partners can provide comprehensive support, including maintenance, deployment, and development. Companies can adapt to changing project requirements by scaling up or down their AI teams as needed. These partners can also provide training and skills development opportunities for internal teams to improve their AI skills. Bridging the Talent Gap: How Generative AI Enhanced Email Marketing for a SaaS Platform Here’s an example. A well-established SaaS platform in the US wanted to improve email open rates, reduce content creation time, and integrate AI into their email system. Lacking the in-house expertise, they partnered with us to bridge the talent gap. We collaborated with their team to deploy a generative AI solution using DALL-E and ChatGPT. DALL-E produced striking visuals, while ChatGPT generated engaging email copy. Their emails resonated with existing customers and caught the eye of potential ones, significantly boosting engagement. Commit to Security and Compliance: How Will You Protect Data? Generative AI needs strict security standards and compliance controls, mainly when working with sensitive data. For businesses in regulated industries, selecting a technology stack with built-in compliance controls is essential to avoid regulatory fines. It also helps maintain the trust of customers and stakeholders. Healthcare or financial sector companies should choose platforms with strong, industry-aligned compliance standards for their applications. Strong security features, such as end-to-end encryption and secure access control, should be part of any AI stack worth its salt. Implementing solutions like AWS Key Management Service (KMS) for data security or Okta for access control can prevent costly breaches that could jeopardize trust and reputation. Related Reading Llamaindex vs Langchain LLM Agents LangChain vs LangSmith Langsmith Alternatives LangChain vs RAG Crewai vs Langchain AutoGPT vs AutoGen GPT vs LLM AI Development Tools Rapid Application Development Tools Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI Tech Stack. Our solution provides: Managed GenAI Middleware Custom GenAI API (GraphQL) Low Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge deployment via Cloudflare workers Integrated Vector Database (Weaviate) Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack. Related Reading Best No Code App Builders LLM vs Generative AI Langchain Alternatives Autogen vs Langchain Langflow vs Flowise SLM vs LLM Langgraph vs Langchain Haystack vs Langchain Semantic Kernel vs Langchain UiPath Competitors Agentic Definition AI Developers Best AI Models Best AI Coding Assistant LangChain Agent Best AI Code Generator AI Developer Tools",
+    "text_sha256": "9da793b5f505d2b6cbbfdf0877063b56f8f725be170c93fd21596fed58eecb3c",
+    "word_count": 3470
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What is a Generative AI Tech Stack? Defining the Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The AI Layer: A Crucial Component of Modern Application Stacks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Breaking Down the Generative AI Tech Stack: Key Layers and Their Functions",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Understanding the AI Layer: How Generative AI Integrates into Modern Tech Stacks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Application layer",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Back End Layer",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Layer",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Operational Layer",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The AI Layer: Enhancing Traditional Tech Stacks with Machine Learning and Deep Learning",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Emergence of the AI Layer",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Routing and the Evolving Role of the AI Layer in Modern Tech Stacks",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What is the Generative AI Stack?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Layers of the Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Application Frameworks for Generative AI Tech Stacks",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Models",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Choosing the Right Generative AI Tech Stack: Proprietary Models, Open-Source Alternatives, and Custom Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Evaluation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Critical Role of Prompt Engineering, Experimentation, and Observability in Generative AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Prompt Engineering Tools",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Tools for experimentations",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Bridging the Gap Between Offline Evaluation and Real-world AI Performance",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Observability tools",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Enhancing Real-Time AI Monitoring with Observability and Tools Like LangKit",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How to Select the Right Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Start With Purpose: Why Do You Want Generative AI?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Aligning Technology Stacks with Business Goals",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Nail Down Key Use Cases: What Will AI Do?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Leveraging Real-Time Data Processing for AI in Retail and Banking",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Think Data-First: What Data Will Fuel Generative AI?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Optimizing Data Flow for Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Plan for Growth and Scalability: Can Your AI Stack Evolve as Needed?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Budget with Forecast: What Will It Cost to Build and Maintain Your AI Stack?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Choosing Between Third-Party Services and Open-Source LLMs: Cost vs. Scalability in Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Balance In-House Expertise with External Support: What Skills Do You Need?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Bridging the Talent Gap: How Generative AI Enhanced Email Marketing for a SaaS Platform",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Commit to Security and Compliance: How Will You Protect Data?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cd4af040-9745-46fc-81ad-ea61a370f50f/thisisengineering-64YrPKiguAE-unsplash.jpg?t=1768532921",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1281,
+      "loading": null,
+      "link": null,
+      "dhash": "97c7f3527b374e47",
+      "natural_width": 1920,
+      "natural_height": 1281
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0af83861-d806-48b3-b5ce-0ab8f2f6adb2/tudor-baciu-vc3iVL_znJ8-unsplash.jpg?t=1768532922",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "5a496b39b9f0698d",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b8ec33cd-86e9-44c0-8345-16e5207172ec/desola-lanre-ologun-kwzWjTnDPLk-unsplash.jpg?t=1768532924",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "bafad1fd2cacb5d4",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multi-agent-ai/",
+      "text": "multi-agent AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/ai-stack?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack collects",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/api?ref=blog.lamatic.ai",
+      "text": "application programming interface (API)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/computer-science/predictive-analytics?ref=blog.lamatic.ai#:~:text=Predictive%20analytics%20are%20algorithms%20that,the%20current%20and%20historical%20data.",
+      "text": "Predictive analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/mongodb/understanding-the-ai-stack-in-the-era-of-generative-ai-f1fcd66e1393?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techtarget.com/searchenterpriseai/definition/LangChain?ref=blog.lamatic.ai",
+      "text": "is an open-source focal point",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/globant/semantic-kernel-the-new-way-to-create-artificial-intelligence-applications-7959d5fc90ca?ref=blog.lamatic.ai",
+      "text": "framework enables developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://en.wikipedia.org/wiki/Foundation_model?ref=blog.lamatic.ai",
+      "text": "foundation models (FMs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@attriai/choosing-your-path-in-generative-ai-open-source-or-proprietary-40b6edb3ac57?ref=blog.lamatic.ai",
+      "text": "Exploring open-source alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/docs/en/pasc/1.1?topic=reports-data-loaders&ref=blog.lamatic.ai",
+      "text": "facilitate the efficient loading",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://en.wikipedia.org/wiki/Vector_database?ref=blog.lamatic.ai",
+      "text": "vectors are crucial",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-a-context-window?ref=blog.lamatic.ai",
+      "text": "contextual information surrounding",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/prompt-engineering?ref=blog.lamatic.ai",
+      "text": "Prompt engineering",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.researchgate.net/publication/373116503_Bridging_Offline-Online_Evaluation_with_a_Time-dependent_and_Popularity_Bias-free_Offline_Metric_for_Recommenders/fulltext/64daeca378e40b48bd4b15d1/Bridging-Offline-Online-Evaluation-with-a-Time-dependent-and-Popularity-Bias-free-Offline-Metric-for-Recommenders.pdf?ref=blog.lamatic.ai",
+      "text": "Evaluating models offline",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/kubernetes?ref=blog.lamatic.ai",
+      "text": "Kubernetes",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://venturebeat.com/ai/whylabs-launches-langkit-to-make-large-language-models-safe-and-responsible/?ref=blog.lamatic.ai",
+      "text": "LangKit",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-agentic-ai/",
+      "text": "What is Agentic AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/application-integration-framework/",
+      "text": "Application Integration Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/mobile-app-development-frameworks",
+      "text": "Mobile App Development Frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-app",
+      "text": "How to Build an AI app",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-agent/",
+      "text": "How to Build an AI Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-autogen/",
+      "text": "Crewai vs Autogen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/types-of-ai-agents/",
+      "text": "Types of AI Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://teaching.cornell.edu/generative-artificial-intelligence?ref=blog.lamatic.ai#:~:text=Generative%20AI%20can%20potentially%20be%20used%20by,learning%20abilities%2C%20linguistic%20backgrounds%20or%20accessibility%20needs.",
+      "text": "addressing specific business issues",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techtarget.com/searchenterpriseai/definition/Dall-E?ref=blog.lamatic.ai",
+      "text": "DALL-E",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/apache-kafka?ref=blog.lamatic.ai",
+      "text": "Apache Kafka",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://aws.amazon.com/what-is/apache-flink/?ref=blog.lamatic.ai",
+      "text": "Apache Flink",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/0/heres-how-you-can-navigate-challenges-integrating-irl3c?ref=blog.lamatic.ai",
+      "text": "“garbage in, garbage out”",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.coursera.org/articles/large-language-models?utm_source=gg&utm_medium=sem&utm_campaign=b2c_apac_career-academy_coursera_ftcof_professional-certificates_arte_aug-24_dr_geo-set-2-multi-audience_pmax_gads_lg-all&utm_content=b2c&campaignid=21573875733&adgroupid=&device=c&keyword=&matchtype=&network=x&devicemodel=&adpostion=&creativeid=&hide_mobile_promo&assetgroupid=6511386418&gad_source=1&gbraid=0AAAAADdKX6Y5su32u46k7B9Duh_i2euvX&gclid=Cj0KCQiA4-y8BhC3ARIsAHmjC_GxKIFhfIyr8zRN4XA_aZWnO9nqHLXg6wFo1bIMlSkp6o5vqCl0K2QaAvH-EALw_wcB",
+      "text": "language models (LLMs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techtarget.com/searchaws/definition/AWS-Key-Management-Service-AWS-KMS?ref=blog.lamatic.ai",
+      "text": "AWS Key Management Service (KMS)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llamaindex-vs-langchain/",
+      "text": "Llamaindex vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-agents/",
+      "text": "LLM Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-langsmith/",
+      "text": "LangChain vs LangSmith",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langsmith-alternatives/",
+      "text": "Langsmith Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-rag",
+      "text": "LangChain vs RAG",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-langchain",
+      "text": "Crewai vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogpt-vs-autogen/",
+      "text": "AutoGPT vs AutoGen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gpt-vs-llm/",
+      "text": "GPT vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-tools/",
+      "text": "AI Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rapid-application-development-tools/",
+      "text": "Rapid Application Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-no-code-app-builders/",
+      "text": "Best No Code App Builders",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-alternatives",
+      "text": "Langchain Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogen-vs-langchain/",
+      "text": "Autogen vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langflow-vs-flowise/",
+      "text": "Langflow vs Flowise",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/slm-vs-llm/",
+      "text": "SLM vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langgraph-vs-langchain/",
+      "text": "Langgraph vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/haystack-vs-langchain/",
+      "text": "Haystack vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/semantic-kernel-vs-langchain/",
+      "text": "Semantic Kernel vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/uipath-competitors/",
+      "text": "UiPath Competitors",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/agentic-definition/",
+      "text": "Agentic Definition",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-developers/",
+      "text": "AI Developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 3,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 120,
+    "ordered_lists": 3,
+    "unordered_lists": 25,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 41,
+    "paragraphs": 186,
+    "links": 56
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+        "href": null
+      }
+    ],
+    "title": "How to Build a Generative AI Tech Stack for Scalable Innovation",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Jan 29, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/best-ai-models",
+          "slug": "best-ai-models",
+          "aria_label": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "20+ Best AI Models for Seamless Integration and Scalable Impact",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 6, 2025",
+          "read_time_text": "27 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/317b0ed8-fd50-4146-9e90-c8ae6c9f2027/selcuk-s-dP4TP9oqgU0-unsplash.jpg?t=1768532961",
+            "alt": "20+ Best AI Models for Seamless Integration and Scalable Impact"
+          }
+        },
+        {
+          "href": "/p/ai-integration-strategies",
+          "slug": "ai-integration-strategies",
+          "aria_label": "Top 7 AI Integration Strategies for Smarter GenAI Products",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Top 7 AI Integration Strategies for Smarter GenAI Products",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 3, 2025",
+          "read_time_text": "14 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d7b3f478-ed26-44dd-990d-384ed8ad3c4c/christina-wocintechchat-com-RMweULmCYxM-unsplash-1.jpg?t=1768532931",
+            "alt": "Top 7 AI Integration Strategies for Smarter GenAI Products"
+          }
+        },
+        {
+          "href": "/p/application-integration-framework",
+          "slug": "application-integration-framework",
+          "aria_label": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 31, 2025",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b7841df-a215-41fa-803e-987a44322412/mohammad-rahmani-gA396xahf-Q-unsplash--1-.jpg?t=1768532920",
+            "alt": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack"
+          }
+        }
+      ],
+      "slugs": [
+        "best-ai-models",
+        "ai-integration-strategies",
+        "application-integration-framework"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=e4901212-d693-4731-8bb6-847ba194cbb7",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

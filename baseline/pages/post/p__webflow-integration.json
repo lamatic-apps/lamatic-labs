@@ -1,0 +1,742 @@
+{
+  "path": "/p/webflow-integration",
+  "url": "https://labs.lamatic.ai/p/webflow-integration",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/webflow-integration",
+  "twin": {
+    "path": "/p/webflow-integration/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/webflow-integration/",
+    "error": null
+  },
+  "raw_html_sha256": "8c47c7a65c439e2f3bc4692723806cf5029de3c0046636ad7d2b2017f4ae6df5",
+  "head": {
+    "title": "Introducing Webflow Integration",
+    "meta_description": "Discover Webflow integration, draft credentials, SharePoint upgrades, and developer experience improvements in Lamatic's latest release for AI-powered automation.",
+    "canonical": "https://labs.lamatic.ai/p/webflow-integration",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/webflow-integration",
+      "og:title": "5 New Features for Webflow Integration & Developer Workflows",
+      "og:description": "Discover Webflow integration, draft credentials, SharePoint upgrades, and developer experience improvements in Lamatic's latest release for AI-powered automation.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+      "og:image:alt": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/webflow-integration",
+      "twitter:title": "5 New Features for Webflow Integration & Developer Workflows",
+      "twitter:description": "This release introduces the new Webflow Integration. It also enhances developer workflows with features like Saving Model Credential as a draft and SharePoint Integration upgrades including improved logs, testing updates and draft credential support.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-03-06T20:00:00.000Z",
+      "article:modified_time": "2026-03-06T21:00:37Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+        "dhash": "098d5b1b1b592d86",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+        "dhash": "098d5b1b1b592d86",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "webflow-integration",
+      "url": "https://labs.lamatic.ai/p/webflow-integration",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/webflow-integration"
+      },
+      "headline": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "description": "Introducing Webflow Integration. Also enhancing developer workflows with features like Saving Model Credential as a draft and SharePoint Integration upgrades including improved logs, testing updates and draft credential support.",
+      "datePublished": "2026-03-06T20:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-03-06T21:00:37Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/webflow-integration",
+            "name": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Introducing Webflow Integration The new Webflow integration allows Lamatic workflows to automate content management and site operations directly within Webflow. You can now build workflows that respond to Webflow events or perform automated actions on your Webflow projects. Capabilities Trigger workflows from Webflow events Manage Webflow sites and collections Automate page and content operations Build content workflows powered by AI Checkout the Webflow Integration doc Webflow - Lamatic.ai Integrations Webflow integration in Lamatic automates content management and site operations with Webflow, enabling both trigger-based workflows and action-based operations for comprehensive Webflow integration. lamatic.ai/integrations/apps-data-sources/webflow Save Credentials as Draft Developers can now save credentials as a draft while configuring integrations. This allows you to set up credentials gradually without needing to complete the full configuration immediately. Key Benefits Save partially configured credentials Continue setup later without losing progress Faster and smoother integration setup experience Checkout the doc Save Credentials as Draft Save credentials as a draft while configuring integrations lamatic.ai/docs/models#setting-up-a-model-in-studio SharePoint Integration Improvement SharePoint Action Node has been significantly enhanced to support more advanced operations for interacting with SharePoint sites, collections, and pages. These improvements make it easier to build automated workflows that retrieve, process, and act on SharePoint content inside Lamatic flows. With these updates, developers can programmatically access SharePoint resources, extract structured content, and integrate it into AI-powered workflows such as document processing, knowledge retrieval, internal search systems, and automation pipelines. Check the documentation SharePoint - Lamatic.ai Integrations SharePoint integration in Lamatic automates document syncing and processing from Microsoft SharePoint sites. lamatic.ai/integrations/apps-data-sources/sharepoint Others Improvements Platform Enhancements Test cases now update correctly in the list when saved or duplicated Improved real-time update handling for test suites Enhanced onboarding flow to preserve organization and project selections across steps Logging & Analytics Log entries now include detailed input/output token breakdowns Logs persist usage metrics into a project-level analytics store Request statistics and usage metrics are now tracked with per-project database support",
+    "text_sha256": "a3b928c8a2a464e9449c3df4935377c2f1b6fa6f03fcfa229a215b6cf45c8686",
+    "word_count": 318
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Introducing Webflow Integration",
+      "id": "introducing-webflow-integration"
+    },
+    {
+      "level": 1,
+      "text": "Save Credentials as Draft",
+      "id": "save-credentials-as-draft"
+    },
+    {
+      "level": 1,
+      "text": "SharePoint Integration Improvement",
+      "id": "share-point-integration-improvement"
+    },
+    {
+      "level": 1,
+      "text": "Others Improvements",
+      "id": "others-improvements"
+    },
+    {
+      "level": 3,
+      "text": "Platform Enhancements",
+      "id": "platform-enhancements"
+    },
+    {
+      "level": 3,
+      "text": "Logging & Analytics",
+      "id": "logging-analytics"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+      "alt": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "098d5b1b1b592d86",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f81cd946-6b27-414f-bfff-e782777cdb8e/webflow.png?t=1772812744",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "041b1b131b1b0309",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Webflow&description=The%20Webflow%20integration%20in%20Lamatic%20automates%20content%20management%20and%20site%20operations%20with%20Webflow%2C%20enabling%20both%20trigger-based%20workflows%20and%20action-based%20operations%20for%20comprehensive%20Webflow%20integration.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/integrations/apps-data-sources/webflow",
+      "dhash": "56066869534b6100",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5ec4661c-440d-4a11-9ba7-2db1b6ec7df0/draft.png?t=1772820825",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "010b333333272710",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8b8b6f57-3e53-46da-b7b6-40434f9920aa/draft.png?t=1772820901",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/models#setting-up-a-model-in-studio",
+      "dhash": "010b333333272710",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/24653611-6620-43a3-80a4-6e0c902302fc/sharepoint.png?t=1772821330",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0307cd2d27c72707",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=SharePoint&description=The%20SharePoint%20integration%20in%20Lamatic%20automates%20document%20syncing%20and%20processing%20from%20Microsoft%20SharePoint%20sites.%20It%20supports%20various%20file%20types%20and%20provides%20secure%20integration%20with%20Lamatic%20Flow%20for%20automated%20document%20intelligence%20and%20RAG%20workflows.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/integrations/apps-data-sources/sharepoint",
+      "dhash": "56063073534b4100",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/webflow",
+      "text": "Webflow Integration doc",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/webflow",
+      "text": "Webflow - Lamatic.ai IntegrationsWebflow integration in Lamatic automates content management and site operations with Webflow, enabling both trigger-based workflows and action-based operations for comprehensive Webflow integration.lamatic.ai/integrations/apps-data-sources/webflow",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models#setting-up-a-model-in-studio",
+      "text": "doc",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models#setting-up-a-model-in-studio",
+      "text": "Save Credentials as DraftSave credentials as a draft while configuring integrationslamatic.ai/docs/models#setting-up-a-model-in-studio",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/sharepoint",
+      "text": "documentation",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/sharepoint",
+      "text": "SharePoint - Lamatic.ai IntegrationsSharePoint integration in Lamatic automates document syncing and processing from Microsoft SharePoint sites. lamatic.ai/integrations/apps-data-sources/sharepoint",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 13,
+    "ordered_lists": 1,
+    "unordered_lists": 3,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 6,
+    "paragraphs": 32,
+    "links": 6
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+        "href": null
+      }
+    ],
+    "title": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+    "subtitle": "Introducing Webflow Integration. Also enhancing developer workflows with features like Saving Model Credential as a draft and SharePoint Integration upgrades including improved logs, testing updates and draft credential support.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      }
+    ],
+    "date_text": "Mar 6, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+      "alt": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/new-node-selector",
+          "slug": "new-node-selector",
+          "aria_label": "40+ nodes now live in a selector built for speed",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "40+ nodes now live in a selector built for speed",
+          "subtitle": "The node library is at 40+ and growing, so we rebuilt the selector to keep up. Keyboard navigation, recently used nodes, cleaner tooltips. The Prompt Editor also gets better controls this release.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Mar 31, 2026",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9fa74365-e20a-43a3-8796-eb19b6012b14/thanmg2.png?t=1774943413",
+            "alt": "40+ nodes now live in a selector built for speed"
+          }
+        },
+        {
+          "href": "/p/support",
+          "slug": "support",
+          "aria_label": "Support that actually works for you.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Support that actually works for you.",
+          "subtitle": "Smarter triage, structured tickets, and a support bot that listens.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Nilesh Patil",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/2ef7c2d6-9d6c-4513-9dd9-f9d551bb5ac7/Nilesh_patil.jpg"
+            }
+          ],
+          "date_text": "Jul 16, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/238035c5-7b19-467a-a3be-a6939c96eedc/tickets_changelog.png?t=1784211580",
+            "alt": "Support that actually works for you."
+          }
+        },
+        {
+          "href": "/p/ai-developers",
+          "slug": "ai-developers",
+          "aria_label": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "30+ Useful Tools for AI Developers to Build Faster and Smarter",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 6, 2025",
+          "read_time_text": "29 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5f941153-5ebd-4470-8197-f31f9ea52588/flipsnack-Hp4RPL_Z6wE-unsplash.jpg?t=1768532965",
+            "alt": "30+ Useful Tools for AI Developers to Build Faster and Smarter"
+          }
+        }
+      ],
+      "slugs": [
+        "new-node-selector",
+        "support",
+        "ai-developers"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=654af55f-da17-4a31-9138-7020ce795865",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

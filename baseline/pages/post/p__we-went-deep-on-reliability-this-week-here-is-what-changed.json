@@ -1,0 +1,736 @@
+{
+  "path": "/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+  "url": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+  "twin": {
+    "path": "/p/we-went-deep-on-reliability-this-week-here-is-what-changed/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed/",
+    "error": null
+  },
+  "raw_html_sha256": "a012d78e18c7e342f3f0b7bef346df8796da551d19dc9a82f1caa524e7701157",
+  "head": {
+    "title": "We went deep on reliability this week. Here's what changed.",
+    "meta_description": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+    "canonical": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+      "og:title": "We went deep on reliability this week. Here's what changed.",
+      "og:description": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+      "og:image:alt": "We went deep on reliability this week. Here's what changed."
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+      "twitter:title": "We went deep on reliability this week. Here's what changed.",
+      "twitter:description": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-04-21T22:00:00.000Z",
+      "article:modified_time": "2026-04-21T23:00:32Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+        "dhash": "81054535365b7982",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+        "dhash": "81054535365b7982",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "we-went-deep-on-reliability-this-week-here-is-what-changed",
+      "url": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed"
+      },
+      "headline": "We went deep on reliability this week. Here's what changed.",
+      "description": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+      "datePublished": "2026-04-21T22:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Ian D'souza",
+          "url": "https://labs.lamatic.ai/authors/ian-d-souza",
+          "description": "Founding Engineer @Lamatic.ai",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/thumb_Screenshot_2026-03-31_at_4.19.16_PM.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Arun Addagatla",
+          "url": "https://labs.lamatic.ai/authors/arun-addagatla",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/thumb_Screenshot_2025-12-17_at_4.11.41_AM.png"
+          },
+          "sameAs": [
+            "https://x.com/https://www.linkedin.com/in/arun-addagatla/"
+          ],
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-04-21T23:00:32Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+            "name": "We went deep on reliability this week. Here's what changed."
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Improved Analytics accuracy: every request now counts. Token usage and cost metrics now include every request state, successful, failed, or incomplete. Calculations are consistent across logs, dashboards, and reports so your numbers tell the same story everywhere. All Requests Counted: Successful, failed, and incomplete requests all factor into your metrics now Unified Aggregation: Same calculation logic across logs, dashboards, and reports Reliable KPIs: Requests, tokens, and cost figures now align everywhere you look Try it in Studio → Deployments: structured, paginated, and predictable now. As deployment lists grew, navigation got harder. The deployment experience is now rebuilt around scale so you always know where you are and what shipped last. Newest First: Latest deployment always surfaces at the top Pagination: Clean navigation across large deployment lists Total Count: Full visibility into deployment volume at a glance Stable Loading: List no longer resets while fetching more entries Try it in Studio → Under the hood: faster queries, smoother daily workflows. A round of internal improvements to the data layer, filtering, and UI. Queries are faster, aggregation logic is simpler, and the small friction points in logs and filtering are cleaned up. Try it in Studio →",
+    "text_sha256": "5d102d64328074d636b549efde5cb1665d82c3ccaf5fbc812d039fd34ac3545a",
+    "word_count": 195
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Improved Analytics accuracy: every request now counts.",
+      "id": "improved-analytics-accuracy-every-r"
+    },
+    {
+      "level": 2,
+      "text": "Deployments: structured, paginated, and predictable now.",
+      "id": "deployments-structured-paginated-an"
+    },
+    {
+      "level": 2,
+      "text": "Under the hood: faster queries, smoother daily workflows.",
+      "id": "under-the-hood-faster-queries-smoot"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png",
+      "alt": "Ian D'souza",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b379793333979652",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "016760602dce35b1",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+      "alt": "We went deep on reliability this week. Here's what changed.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "81094d35375b7980",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8dc6422f-407a-4844-876f-e963d74348d3/reports.png?t=1776750359",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "8169512d2d2d5b2b",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/82a30da7-058f-40bb-a447-0643f64d3d82/deployment.png?t=1776750998",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "014943476d45454b",
+      "natural_width": 1920,
+      "natural_height": 1080
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/ian-d-souza",
+      "text": "Ian D'souza",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+      "text": "Arun Addagatla",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/",
+      "text": "Try it in Studio →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/",
+      "text": "Try it in Studio →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/",
+      "text": "Try it in Studio →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 2,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 7,
+    "ordered_lists": 0,
+    "unordered_lists": 2,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 13,
+    "links": 3
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "We went deep on reliability this week. Here's what changed.",
+        "href": null
+      }
+    ],
+    "title": "We went deep on reliability this week. Here's what changed.",
+    "subtitle": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      },
+      {
+        "name": "Ian D'souza",
+        "href": "https://labs.lamatic.ai/authors/ian-d-souza",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+      },
+      {
+        "name": "Arun Addagatla",
+        "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+      }
+    ],
+    "date_text": "Apr 21, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+      "alt": "We went deep on reliability this week. Here's what changed."
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+          "slug": "mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+          "aria_label": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+          "subtitle": "Excited to introduce MCP integration for secure external data access and tool connectivity, announcing cohere model support, launch the new unified Firecrawl Node for streamlined data crawling, and deliver faster, more stable deployments, built to support growing teams.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 1, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+            "alt": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments"
+          }
+        },
+        {
+          "href": "/p/schedule-agents-with-cron-trigger",
+          "slug": "schedule-agents-with-cron-trigger",
+          "aria_label": "Schedule Agents with CRON Trigger ",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Schedule Agents with CRON Trigger",
+          "subtitle": "Schedule millions of agents effortlessly with Lamatic's CRON node - automate background tasks, set flexible intervals, and ensure reliable workflow execution without complex configurations.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jan 30, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c5cca8a-a3fc-4d2f-88eb-3aa52c189441/ch31.png?t=1769801778",
+            "alt": "Schedule Agents with CRON Trigger "
+          }
+        },
+        {
+          "href": "/p/model-node-logic-with-feedback-api",
+          "slug": "model-node-logic-with-feedback-api",
+          "aria_label": "Introducing Model & Node Logic with Feedback API",
+          "tag": "Launch Week",
+          "tag_more": null,
+          "title": "Introducing Model & Node Logic with Feedback API",
+          "subtitle": "Powerful Control for Smarter, More Reliable AI Flows",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Nov 18, 2025",
+          "read_time_text": "7 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9b53af7e-de3a-4608-aa18-0143d32b4d20/Day_2-_post.png?t=1763480218",
+            "alt": "Introducing Model & Node Logic with Feedback API"
+          }
+        }
+      ],
+      "slugs": [
+        "mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+        "schedule-agents-with-cron-trigger",
+        "model-node-logic-with-feedback-api"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=803128da-e782-477a-b7ec-2c2021f2d7df",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

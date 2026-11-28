@@ -1,0 +1,757 @@
+{
+  "path": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+  "url": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+  "twin": {
+    "path": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program/",
+    "error": null
+  },
+  "raw_html_sha256": "32020d71ebef24300432708ecfcf7711db81ddef63f0058301b01c354ef8f10d",
+  "head": {
+    "title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+    "meta_description": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+    "canonical": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "og:title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "og:description": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+      "og:image:alt": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "twitter:title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "twitter:description": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-01-24T22:30:00.000Z",
+      "article:modified_time": "2025-04-14T21:49:25Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+        "dhash": "9a858d9793626363",
+        "natural_width": 1200,
+        "natural_height": 692
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+        "dhash": "9a858d9793626363",
+        "natural_width": 1200,
+        "natural_height": 692
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "url": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program"
+      },
+      "headline": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+      "description": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+      "datePublished": "2025-01-24T22:30:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-04-14T21:49:25Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+            "name": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "IBM watsonx models Introduced IBM watsonx as a Model Provider. Tailored for enterprises, Watsonx ensures scalability, security, and reliability for integrating AI into workflows. These model includes: Mixtral, Allam, Granite, Mistral, LLaMA, Pixtral, Flan, Jais Check out the documentation here Extract from File Node Update Enhanced the \"Extract from File\" node for improved performance. Automatically detects and supports various file formats. Provides a consistent output structure for all supported file types. Check out the docs here AWS S3 Node Update Improved functionality of the AWS S3 Node. Added document_url output, allowing seamless integration with the \"Extract from File\" node for data extraction. Explore the use cases of the AWS S3 Node: Click Here Bug Bounty Program At Lamatic, we value collaboration with the global security research community to strengthen our product security. Researchers are invited to identify vulnerabilities in our systems. Rewards are provided for valuable contributions. For more details, visit: Bug Bounty Program Learning Guides: Boost Your AI Development Our Learning Guides are continually updated to help developers harness the full potential of Lamatic.ai. Step-by-step instructions for implementing advanced AI features. 🎓 Start exploring: Lamatic.ai Learning Guides Other Improvement Enhanced Studio UI for better accessibility and performance. Updated documentation with improved details for all nodes. Feedback - Lamatic.ai Give Lamatic.ai feedback on how they could improve their product",
+    "text_sha256": "f81f0030567d7d13553b3bce8374083dc3f9d14d0f039eabba3ae395616dad03",
+    "word_count": 219
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "IBM watsonx models",
+      "id": "ibm-watsonx-models"
+    },
+    {
+      "level": 2,
+      "text": "Extract from File Node Update",
+      "id": "extract-from-file-node-update"
+    },
+    {
+      "level": 2,
+      "text": "AWS S3 Node Update",
+      "id": "aws-s-3-node-update"
+    },
+    {
+      "level": 2,
+      "text": "Bug Bounty Program",
+      "id": "bug-bounty-program"
+    },
+    {
+      "level": 2,
+      "text": "Learning Guides: Boost Your AI Development",
+      "id": "learning-guides-boost-your-ai-devel"
+    },
+    {
+      "level": 2,
+      "text": "Other Improvement",
+      "id": "other-improvement"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://fb-usercontent.fra1.cdn.digitaloceanspaces.com/01949a29-a828-726d-9432-88383a7be1db.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": null,
+      "natural_width": null,
+      "natural_height": null,
+      "hash_error": "HTTP 403"
+    },
+    {
+      "region": "main",
+      "src": "https://fb-usercontent.fra1.cdn.digitaloceanspaces.com/019498a3-ecbe-7917-bbfd-189f5f482b42.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": null,
+      "natural_width": null,
+      "natural_height": null,
+      "hash_error": "HTTP 403"
+    },
+    {
+      "region": "main",
+      "src": "https://fb-usercontent.fra1.cdn.digitaloceanspaces.com/019498a0-9f7f-7e88-9bb9-ae7db53b1c9a.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": null,
+      "natural_width": null,
+      "natural_height": null,
+      "hash_error": "HTTP 403"
+    },
+    {
+      "region": "main",
+      "src": "https://fb-usercontent.fra1.cdn.digitaloceanspaces.com/01949894-bd17-786a-97b0-faee142470b0.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": null,
+      "natural_width": null,
+      "natural_height": null,
+      "hash_error": "HTTP 403"
+    },
+    {
+      "region": "main",
+      "src": "https://fb-usercontent.fra1.cdn.digitaloceanspaces.com/0194989e-2ba0-7e86-ba16-5631a19ba389.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": null,
+      "natural_width": null,
+      "natural_height": null,
+      "hash_error": "HTTP 403"
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a27dac94-7475-438e-96dd-2894a907cd67/Screenshot_2024-08-27_at_11.01.17_PM.png?t=1724814105",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://product.lamatic.ai/",
+      "dhash": "8488a182d290a828",
+      "natural_width": 929,
+      "natural_height": 494
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models/ibm-watsonx-ai",
+      "text": "here",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/extact-from-file-node",
+      "text": "here",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-with-aws-s3",
+      "text": "Click Here",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/bug-bounty-program",
+      "text": "Bug Bounty Program",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides",
+      "text": "Learning Guides",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes",
+      "text": "all nodes",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://product.lamatic.ai/",
+      "text": "Feedback - Lamatic.ai Give Lamatic.ai feedback on how they could improve their product",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 12,
+    "ordered_lists": 4,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 6,
+    "paragraphs": 21,
+    "links": 9
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+        "href": null
+      }
+    ],
+    "title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+    "subtitle": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Jan 24, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+          "slug": "lamatic-cli-and-real-time-cost-in-logs",
+          "aria_label": "Lamatic CLI and real-time cost in logs",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Lamatic CLI and real-time cost in logs",
+          "subtitle": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 22, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+            "alt": "Lamatic CLI and real-time cost in logs"
+          }
+        },
+        {
+          "href": "/p/product-hunt-launch-ai-assistant",
+          "slug": "product-hunt-launch-ai-assistant",
+          "aria_label": "Product Hunt Launch & AI Assistant",
+          "tag": "Launch Week",
+          "tag_more": null,
+          "title": "Product Hunt Launch & AI Assistant",
+          "subtitle": "Releasing family of AI Assistant to help you vibe build your agent",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Nov 21, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+            "alt": "Product Hunt Launch & AI Assistant"
+          }
+        },
+        {
+          "href": "/p/google-drive-actions",
+          "slug": "google-drive-actions",
+          "aria_label": "Google Drive Actions, Lamatic Agentkits and Template",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Google Drive Actions, Lamatic Agentkits and Template",
+          "subtitle": "Manage Google Drive files and Folders thought Google Drive Action node, Build Smarter Flows with Lamatic Templates & AgentKit",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Feb 14, 2026",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c5cca8a-a3fc-4d2f-88eb-3aa52c189441/ch31.png?t=1769801778",
+            "alt": "Google Drive Actions, Lamatic Agentkits and Template"
+          }
+        }
+      ],
+      "slugs": [
+        "lamatic-cli-and-real-time-cost-in-logs",
+        "product-hunt-launch-ai-assistant",
+        "google-drive-actions"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=72c6ada2-7c91-425f-a717-8aab8139318c",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

@@ -1,0 +1,1018 @@
+{
+  "path": "/p/langchain-vs-langsmith",
+  "url": "https://labs.lamatic.ai/p/langchain-vs-langsmith",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/langchain-vs-langsmith",
+  "twin": {
+    "path": "/p/langchain-vs-langsmith/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/langchain-vs-langsmith/",
+    "error": null
+  },
+  "raw_html_sha256": "e4b389e248f8de4ccf236fd7558d8b5533b04dd9f5536bb0931bfb20c6f0d65c",
+  "head": {
+    "title": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/langchain-vs-langsmith",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/langchain-vs-langsmith",
+      "og:title": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919",
+      "og:image:alt": "Breaking Down Langchain vs Langsmith for Smarter AI App Building"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/langchain-vs-langsmith",
+      "twitter:title": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-02-08T09:58:00.000Z",
+      "article:modified_time": "2026-01-16T03:08:43Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919",
+        "dhash": "46963267522b2333",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919",
+        "dhash": "46963267522b2333",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "langchain-vs-langsmith",
+      "url": "https://labs.lamatic.ai/p/langchain-vs-langsmith",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/langchain-vs-langsmith"
+      },
+      "headline": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-02-08T09:58:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/bb9f0d5b-dc5f-4bd1-b3fb-fc8c884792e8/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532919"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:08:43Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/langchain-vs-langsmith",
+            "name": "Breaking Down Langchain vs Langsmith for Smarter AI App Building"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "AI development is often a complex and confusing process. With so many moving parts, it's easy for projects to stall or get off track entirely. In many cases, a lack of organization and structure is to blame. As teams try to build AI apps, multi agent AI, they often struggle to optimize performance and workflows, leading to inefficiencies, delays, and failures. LangChain vs LangSmith can help alleviate these challenges so that you can find the best solution to streamline your AI development process. This guide will help you identify the tool that best optimizes AI app development, improving efficiency, reliability, and performance. Lamatic’s generative AI tech stack offers a way to achieve these goals so that you can stay organized and get your AI app up and running without unnecessary hiccups. What Are Langchain and Langsmit, and Why Should I Care as a Developer? Laptop Laying - Langchain vs Langsmith LangChain is a versatile open-source framework that enables you to build applications utilizing large language models (LLM) like GPT-3. Think of it as a Swiss Army knife for AI developers. Providing a standard interface ensures smooth integration with the Python ecosystem and supports creating complex chains for various applications. Imagine you’re crafting a chatbot or a sophisticated AI analysis tool; Langchain is your foundation. LangSmith: The Tool for Production-Grade LLM Application Development LangSmith is crafted on top of LangChain. When Langchain was created, the goal was to reduce the barrier to entry for building prototypes. Despite some pushback on the viability of Langchain as a tool, it has primarily delivered on this goal. The next problem space to tackle after prototypes is helping get these applications into production and ensuring this happens in a reliable and maintainable way. The simple mental model is Langchain, prototyping LangSmith, production. But what output challenges that were not as relevant in prototyping need to be solved? Building something that works well for a simple, constrained example is deceptively easy. However, building LLM applications with the consistency most companies want is still challenging today. To tackle this, LangSmith provides new features around five core pillars: Debugging Testing Evaluating Monitoring Usage Metrics Much of the value added for LangSmith is doing everything from a simple and intuitive UI, significantly reducing the entry barrier for those without a software background. Languages Supported: Python, Java, TypeScript, JavaScript Key Benefits In-depth debugging capabilities Evaluation and monitoring tools Facilitates production-grade application development Cons Cost: LangSmith is a paid service, which can be a barrier for some developers or small projects. Steep Learning Curve: LangSmith has a more complex interface and requires a deeper understanding of LLM development and DevOps practices. Related Reading What is Agentic AI How to Integrate AI Into an App Generative AI Tech Stack Application Integration Framework Mobile App Development Frameworks How to Build an AI app How to Build an AI Agent Crewai vs Autogen Types of AI Agents Breaking Down Langchain vs. Langsmith for Smarter AI App Building Man Working - Langchain vs Langsmith LangChain vs. LangSmith: A Detailed Comparison Both tools are powerful, but they serve different purposes. Here's a breakdown of their core functionalities to help you understand which will help you the most. Feature LangChain LangSmith Primary Use Case Building and orchestrating complex LLM workflows. Debugging, monitoring, and evaluating LLM workflows. Strengths Multi-step pipelines, agent-based systems, modular design. Tracing, error handling, performance monitoring, and evaluation metrics. Integration Works seamlessly with external tools (OpenAI, Hugging Face, Pinecone). Focused on integrating within existing LangChain-powered pipelines. Target Audience Developers creating LLM-based applications from scratch. Data scientists refining and optimizing deployed workflows. Learning Curve Moderate: Requires understanding of how LLMs work. It's minimal if you’re familiar with LangChain or LLM pipelines. Use Case: Building vs. Debugging LLM Workflows LangChain is a framework that helps you streamline working with large language models. Think of it as a conductor that orchestrates the flow between different LLMs and NLP models, ensuring each step in your AI pipeline runs smoothly. LangChain excels at constructing multi-step workflows. It helps you connect multiple models so that one model's output becomes the input for the next. For example, suppose you have a model for understanding text, another for generating responses, and a third for reasoning over information. LangChain helps you structure these tasks so that each reasoning step builds on the previous one. This capability is handy when dealing with sophisticated NLP tasks beyond a simple question-and-answer format. But it doesn't stop there. LangChain also excels in managing multi-step workflows. Imagine you're building a conversational agent. LangChain handles the dialogue, context management, and even follow-up actions in one seamless flow. It supports complex AI pipelines by allowing you to define and customize how models interact, saving you from writing tedious, low-level code. It's the ultimate tool for developers who want to focus on solving problems, not debugging pipeline logic. LangSmith, on the other hand, takes things a step further by focusing on the management, debugging, and orchestration of AI and ML models. In machine learning, things can get messy, especially when dealing with multiple models, datasets, and pipelines. LangSmith steps in to give you the tools you need to debug and monitor your models at scale, ensuring everything is running as expected in your AI system. Features and Functionality: What Can They Do? Here's where the comparison between LangChain and LangSmith gets interesting. LangChain's main strength lies in chaining LLMs together. If you're building an AI system, you must connect several models to perform different tasks. Whether you're using one model to understand text, another to generate a response, and maybe even a third to reason over information, LangChain will help you structure these tasks so that they work together seamlessly. In contrast, LangSmith excels in advanced model monitoring and debugging. Imagine you're running an AI system with multiple LLMs, and suddenly, performance drops, or the models aren't returning accurate results. With LangSmith, you can easily debug where things went wrong. It offers detailed insights into your models' behavior so you can track and fix issues in real-time. LangSmith also provides model orchestration tools. This means you can manage large AI systems with many moving parts, whether deploying models, switching between them, or ensuring they work harmoniously. On top of that, LangSmith offers system-wide AI management, helping you oversee everything from data pipelines to model accuracy, all from one centralized platform. Use Cases: When Should Each Tool Be Used? Now, where does LangChain shine? Let's take conversational agents as a prime example. If you're building a chatbot that needs to understand context, manage dialogue, and provide intelligent responses, LangChain is perfect for handling all these components in a fluid, cohesive manner. Another excellent use case is automated reasoning. Suppose you're developing an AI system to process information and draw logical conclusions. LangChain helps you structure these tasks so that each reasoning step builds on the previous one. So, who should be using LangChain? This is your tool if you're an AI developer looking to simplify and streamline LLM-based workflows. Whether you're building conversational agents, text-based applications, or complex NLP systems, LangChain allows you to focus on the bigger picture. In short, if your work involves coordinating several models or NLP tasks, LangChain will make your life much easier. Now, let's switch gears to LangSmith. You might think of LangSmith as LangChain's counterpart, but it takes things further by focusing on managing, debugging, and orchestrating AI and ML models. If something goes wrong when running your AI system, LangSmith can help you understand what happened and how to fix it. In machine learning, things can get messy, especially when dealing with multiple models, datasets, and pipelines. LangSmith steps in to give you the tools you need to debug and monitor your models at scale, ensuring everything is running as expected in your AI system. One of the key scenarios where LangSmith truly shines is debugging complex AI models. If you're running an advanced NLP model in production and things aren't working as expected, LangSmith lets you zero in on the root cause. Another critical use case is in production-level pipeline monitoring. Suppose you have a system with multiple models interacting with real-time data. LangSmith ensures that each component runs efficiently and as intended, reducing the risk of system failures or inaccuracies. Target Users: Who Are They Designed For? LangChain is designed for developers who are creating LLM-based applications from scratch. Its intuitive setup lets users quickly deploy LLM workflows without getting bogged down in complex configurations. Meanwhile, LangSmith was built so that data scientists could refine and optimize deployed workflows. These users typically understand how AI models work and can leverage LangSmith's advanced features to monitor, debug, and improve performance metrics in production. Workflow Integration: How Do They Fit Into Your Existing AI Workflow? LangChain offers a streamlined way to chain together multiple AI models. If you've ever tried building a multi-step NLP system, you know how challenging it can be to ensure that one model's output becomes another model's input in a logical, error-free manner. LangChain simplifies this process, letting you chain these models with ease and providing a consistent framework for LLM-based workflows. In contrast, LangSmith integrates with workflows focused on debugging and model orchestration. Say you're managing a production-level AI system. LangSmith's strength lies in handling the unexpected. It doesn't just help you run models; it provides a layer of intelligence, ensuring that if something goes wrong (like an AI model returning inaccurate results), you can quickly identify and fix the issue without disrupting your workflow. Complexity and Customization: Which Tool Is More Customizable? Regarding customization, both tools offer something unique but in different ways. LangChain provides simpler API chaining, meaning you can easily link various models with minimal code. This makes it ideal if you're focused on getting a quick, effective LLM pipeline up and running without diving too deep into customization. Complexity comes in when designing more sophisticated workflows, as LangChain still offers customization options. Still, the real value lies in its straightforwardness, essential to intermediate model chaining. Meanwhile, LangSmith gives you deeper diagnostic and debugging capabilities. You can customize your monitoring and orchestration processes, diving deep into the nitty-gritty of model performance. This is where LangSmith's true power lies -- it allows you to drill down into every aspect of your model's behavior, offering advanced controls to debug complex pipelines in production environments. Scalability & Performance: Which Tool Is Faster? Now, let's talk about scalability and performance, two things you need to consider if you're working on large-scale AI projects. LangChain scales efficiently when you're dealing with workflows that involve multiple LLMs. For example, you might need to chain several models to perform different tasks in a chatbot or recommendation system. LangChain manages these workflows well, ensuring that the performance remains smooth even as the complexity of the pipeline increases. However, if you're managing a large-scale production environment, LangSmith takes scalability to another level. It's built to handle not just multiple models but entire systems of models interacting in real time. LangSmith excels at monitoring performance at scale, ensuring that even the most complex pipelines are running optimally. In fact, its orchestration capabilities allow for seamless model switching and dynamic load management, which can be critical when dealing with high-traffic environments where performance bottlenecks can be costly. In short, while LangChain excels at managing and scaling model workflows, LangSmith is designed for when you need deep visibility and control over large, complex AI systems in production. Both are highly valuable but serve different roles depending on your AI project's needs. Performance Comparison: Real-World Benchmarks You might wonder, \"Which of these tools performs better when the rubber meets the road?\" Let's dive into real-world metrics. LangChain tends to shine when you need to execute LLM pipelines quickly. If you aim to build a conversational agent or link multiple models for tasks like summarization, LangChain optimizes pipeline execution speed. You can chain models with minimal lag, ensuring that your AI systems respond in near real-time. This makes it ideal for applications where response speed is critical, like customer service bots or real-time NLP tasks. On the other hand, LangSmith is optimized for model orchestration and debugging, two tasks that, while necessary, can sometimes slow down your workflow. However, it makes up for this with its efficiency in monitoring large-scale systems. While it may take slightly longer to set up orchestration compared to LangChain's lightweight pipeline chaining, once running, LangSmith excels in providing fine-grained control over performance bottlenecks and errors. This is particularly useful in large deployments where maintaining uptime and model accuracy is critical. Resource Utilization: Which One Is More Efficient? Now, let's talk about resources because, in AI, efficiency can make or break your project. LangChain is typically lighter on hardware and computing resources. You don't need an overly complex setup to get it working, and in cloud environments, it's generally cost-effective since it focuses on managing workflows rather than deep system diagnostics. On the flip side, LangSmith can be more resource-intensive, especially in scenarios where you're monitoring and orchestrating multiple large models. But here's the kicker: despite its higher resource footprint, LangSmith's efficiency in managing system-wide AI tasks ensures that you use those resources wisely. In cloud-based or large enterprise environments, where you might be dealing with complex AI systems at scale, LangSmith provides a solid return on investment by preventing costly model failures and ensuring smooth operation across distributed systems. Ease of Use: Which Tool Is More User-Friendly? Now, let's get into how these tools feel to use. LangChain is incredibly user-friendly, especially if you're an AI developer already comfortable working with APIs and chaining models. The setup is straightforward, and if you're familiar with large language models (LLMs), you'll find that LangChain offers an intuitive way to link them. You won't be wrestling with overly complex configurations. It's great for developers who need to get a pipeline up and running quickly without getting bogged down in deep technical details. With LangSmith, the learning curve can be steeper, mainly because you're dealing with advanced model orchestration and debugging tools. Setting up the orchestration and monitoring systems requires a deeper understanding of how AI models behave in production, and there's often a need to customize your debugging workflows. But here's the thing: once you've mastered it, the level of control you gain over your AI models is unparalleled. It's not the fastest tool to get started with, but it's invaluable when troubleshooting complex issues in large AI systems. Developer Ecosystem and Community: Who Uses Them? A strong community can make a huge difference, right? LangChain benefits from a rapidly growing developer ecosystem. The community is active, the documentation is comprehensive, and there's a wealth of third-party libraries that extend its capabilities. If you ever hit a snag, chances are someone else has already encountered (and solved) that problem. Plus, tutorials and guides are plentiful, making it easier for you to get up to speed. LangSmith, while newer, is gaining traction among more specialized AI researchers and engineers. Its community is smaller but highly focused. This means you'll find experts who are deeply knowledgeable about AI orchestration and debugging. The documentation is thorough, but since LangSmith focuses on more complex workflows, some resources may require more digging to grasp the advanced functionalities fully. The trade-off? You're tapping into cutting-edge practices for managing AI at scale, which can be incredibly valuable as your complex projects grow. Integration Capabilities: Which One Fits Better with Existing Tools? You might wonder, \"How well do these tools integrate with the models and libraries I'm already using?\" Let's break it down. LangChain supports a broad spectrum of large language models (LLMs). It's designed to play nicely with several major libraries and tools in the NLP ecosystem. It is ideal for developers constantly experimenting with different LLMs or chaining them together in multi-step workflows. For example, suppose you're using models like GPT, BERT, or even custom LLMs. In that case, LangChain lets you string them together efficiently, creating pipelines that handle tasks from question-answering to text summarization. But here's the kicker: LangSmith goes a step further in advanced orchestration. Sure, it can integrate with popular models, but it also links with external tools like MLFlow, TensorFlow, and even Kubernetes for orchestrating models across distributed environments. This means you're not just chaining models; you're debugging them, monitoring their real-time performance, and managing their deployment across different platforms. If your workflow is more complex, say you need to monitor and retrain models in a production setting, LangSmith's advanced integrations might be more up your alley. Cross-Platform Support: Which Tool Runs Better Where? Discuss where these tools run because cross-platform compatibility is key when working across cloud and local environments. LangChain is incredibly flexible, working seamlessly with popular cloud providers like AWS, Google Cloud Platform (GCP), and Azure. Whether running locally or scaling on the cloud, you can easily integrate LangChain into your existing infrastructure. It's particularly suited for cloud-based deployments where fast execution and low complexity are critical. LangSmith, on the other hand, brings its strength in multi-platform orchestration. While it integrates just as well with AWS, GCP, and Azure, it also offers more resounding support for hybrid and on-premise environments. If you're running complex models that must be orchestrated across various compute nodes, whether in the cloud or on-prem, LangSmith's orchestration capabilities are much more robust. So, if you're managing AI systems that require high uptime, advanced debugging, and performance monitoring, LangSmith's integration across multiple platforms becomes a significant asset. Strengths and Weaknesses: Where Do They Shine? LangChain's strengths Let's start with LangChain's strengths. The tool is a natural fit for NLP tasks, particularly regarding LLM pipeline chaining. You can quickly string together models and create workflows that handle multi-step processes like chatbots, automated content generation, and more. The best part? Ease of use. LangChain is intuitive and doesn't require deep technical expertise, making it a favorite for developers who want to deploy and iterate on LLM-driven applications quickly. Another strength is its integration with existing NLP tools. Using tokenizers, text encoders, or pre-trained models, LangChain fits into your NLP workflow. It's designed to streamline the AI development process, allowing you to focus on building solutions rather than worrying about complex integrations. But no tool is perfect, right? While LangChain excels at chaining models, it does have some limitations, particularly when it comes to debugging and model orchestration. If you're working on more complex AI systems that require deep monitoring and fine-tuned control over model performance, LangChain may fall short. You might also find it challenging to scale LangChain's capabilities when dealing with large, complex AI workflows that require more advanced orchestration. LangSmith's strengths Now, let's dive into LangSmith's strengths. One of its major selling points is its advanced model debugging capabilities. If you're working in an environment where monitoring and troubleshooting models in real-time are crucial, LangSmith is designed to provide you with the necessary tools. This makes it an excellent choice for organizations scaling their AI systems and needing a tool that can handle everything from model deployment to continuous monitoring and updating. Of course, with all that power comes a trade-off. LangSmith's complexity is one of its key weaknesses. The learning curve is steeper than LangChain, mainly if you focus primarily on simple LLM pipelines. If your primary goal is to get something up and running quickly, LangSmith might feel overkill. It's designed for more sophisticated workflows, so you'll need more time learning its ins and outs. Additionally, resource consumption can be higher, especially if you're running large models across multiple nodes. While LangSmith provides deep monitoring and orchestration capabilities, it also requires more infrastructure to support those features, making it less appealing for smaller teams or more straightforward projects. Choosing Between LangChain and LangSmith: Which Tool Should You Pick? You might ask yourself, \"Which should I choose, LangChain or LangSmith?\" Well, that depends on what you need to accomplish. Let's dig into some decision factors that will guide you in choosing the right tool for your specific use case. Here's the deal: when you're deciding between LangChain and LangSmith, there are several key factors you'll want to consider. First, consider the complexity of your use case. Is your project straightforward or complex? If you're working with simpler NLP tasks, like chaining a few language models to handle tasks such as text generation or summarization, LangChain is an excellent choice. How big is your project? For small to medium-sized workflows, LangChain's lighter setup will be easier to scale. However, you're dealing with large-scale production environments that require deep monitoring, performance tuning, and orchestration across various models and platforms. In that case, LangSmith's more advanced architecture will handle your needs better. Also, consider ease of integration. How important is integration with existing tools? LangChain offers broad NLP tool integrations, making it ideal for projects where fast deployment is key. LangSmith, on the other hand, shines when you need to tie into multiple platforms and frameworks like MLFlow or orchestrate across various cloud environments. If you're working in a highly complex mixed ecosystem, LangSmith is more adaptable. Lastly, think about developer expertise. If you're someone- or working with a team- with less experience in AI pipeline debugging and orchestration, LangChain's low barrier to entry is appealing. But if you've got the expertise (or are willing to invest in learning), LangSmith gives you the fine-grained control and advanced monitoring tools to handle complex models with greater precision. When to Use LangChain You might wonder, \"When is LangChain the right tool for me?\" Here's a general rule of thumb: use LangChain when working on quick prototyping workflows involving LLMs. If you're building a chatbot, automating text summarization, or creating other NLP applications that don't need deep monitoring or debugging, LangChain will be your go-to tool. LangChain also excels when you're looking for speed and simplicity. Its setup is intuitive, and its integration with various NLP tools means you can get a project up and running quickly without being bogged down by complex configurations. For example, if you're tasked with creating a quick prototype that demonstrates the capabilities of GPT-4 for a client, LangChain will help you get the job done efficiently. You can chain models, run experiments, and present results with minimal hassle. When to Use LangSmith Conversely, there are scenarios where LangSmith is the obvious choice. If you're debugging complex AI models or managing large-scale workflows with multiple moving parts, LangSmith's advanced debugging and orchestration features will be indispensable. It's instrumental in production environments where you must ensure your models run smoothly and efficiently. LangSmith shines when detailed diagnostics are needed. Let's say you're managing a recommendation engine that integrates multiple machine learning models, and you need to track performance metrics across these models to ensure consistent results. LangSmith's ability to monitor and debug in real time becomes crucial in this case. Additionally, if you're working on cross-platform model deployments, say, running models on-prem and in the cloud simultaneously, LangSmith offers better orchestration and monitoring tools to handle the complexity. Related Reading Llamaindex vs Langchain LLM Agents Langsmith Alternatives LangChain vs RAG Crewai vs Langchain AutoGPT vs AutoGen GPT vs LLM AI Development Tools Rapid Application Development Tools Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI Tech Stack. Our solution provides: Managed GenAI Middleware, Custom GenAI API (GraphQL), Low Code Agent Builder, Automated GenAI Workflow (CI/CD), GenOps (DevOps for GenAI), Edge deployment via Cloudflare workers, and Integrated Vector Database (Weaviate). Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack. Related Reading Best No Code App Builders LLM vs Generative AI Langchain Alternatives Autogen vs Langchain Langflow vs Flowise SLM vs LLM Langgraph vs Langchain Haystack vs Langchain Semantic Kernel vs Langchain UiPath Competitors Agentic Definition AI Developers Best AI Models Best AI Coding Assistant LangChain Agent Best AI Code Generator AI Developer Tools",
+    "text_sha256": "b9f9d2799319a2bee2517bb89b8ff1cccac82e0186577422b494c92ee1158986",
+    "word_count": 4016
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What Are Langchain and Langsmit, and Why Should I Care as a Developer?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LangSmith: The Tool for Production-Grade LLM Application Development",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Languages Supported: Python, Java, TypeScript, JavaScript",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Key Benefits",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Cons",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Breaking Down Langchain vs. Langsmith for Smarter AI App Building",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LangChain vs. LangSmith: A Detailed Comparison",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Use Case: Building vs. Debugging LLM Workflows",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Features and Functionality: What Can They Do?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Use Cases: When Should Each Tool Be Used?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Target Users: Who Are They Designed For?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Workflow Integration: How Do They Fit Into Your Existing AI Workflow?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Complexity and Customization: Which Tool Is More Customizable?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Scalability & Performance: Which Tool Is Faster?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Performance Comparison: Real-World Benchmarks",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Resource Utilization: Which One Is More Efficient?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ease of Use: Which Tool Is More User-Friendly?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Developer Ecosystem and Community: Who Uses Them?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integration Capabilities: Which One Fits Better with Existing Tools?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Cross-Platform Support: Which Tool Runs Better Where?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Strengths and Weaknesses: Where Do They Shine?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain's strengths",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangSmith's strengths",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Choosing Between LangChain and LangSmith: Which Tool Should You Pick?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When to Use LangChain",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When to Use LangSmith",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/dbfc93b4-a9b2-4d4f-971d-01fb1aeaf5f7/annie-spratt-QckxruozjRg-unsplash.jpg?t=1768532921",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1281,
+      "loading": null,
+      "link": null,
+      "dhash": "468632675a292333",
+      "natural_width": 1920,
+      "natural_height": 1281
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3dfb4923-2fe0-4a00-af2e-ab0b4d3a8f6a/emile-perron-xrVDYZRGdw4-unsplash.jpg?t=1768532921",
+      "alt": "",
+      "caption": "Laptop Laying - Langchain vs Langsmith",
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03090f0f0f076d6d",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7b7ecd6c-7f5f-4150-bb37-716c995c45e2/nubelson-fernandes-gTs2w7bu3Qo-unsplash.jpg?t=1768532922",
+      "alt": "",
+      "caption": "Man Working - Langchain vs Langsmith",
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "c9cdc07061e36923",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multi-agent-ai/",
+      "text": "multi agent AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/computer-science/large-language-model?ref=blog.lamatic.ai",
+      "text": "large language models (LLM)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/social-sciences/mental-model?ref=blog.lamatic.ai#:~:text=Mental%20models%20are%20constructs%20used,specific%20domain%20of%20the%20world.",
+      "text": "mental model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-agentic-ai/",
+      "text": "What is Agentic AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-tech-stack/",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/application-integration-framework/",
+      "text": "Application Integration Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/mobile-app-development-frameworks",
+      "text": "Mobile App Development Frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-app",
+      "text": "How to Build an AI app",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-agent/",
+      "text": "How to Build an AI Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-autogen/",
+      "text": "Crewai vs Autogen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/types-of-ai-agents/",
+      "text": "Types of AI Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/topics/computer-science/large-language-model?ref=blog.lamatic.ai#:~:text=A%20",
+      "text": "large language models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.researchgate.net/publication/385010787_Chapter_1_AI_in_Management_An_Overview?ref=blog.lamatic.ai",
+      "text": "AI management",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.geeksforgeeks.org/google-cloud-platform-gcp/?ref=blog.lamatic.ai",
+      "text": "Google Cloud Platform (GCP)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llamaindex-vs-langchain/",
+      "text": "Llamaindex vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-agents/",
+      "text": "LLM Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langsmith-alternatives/",
+      "text": "Langsmith Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-rag",
+      "text": "LangChain vs RAG",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-langchain",
+      "text": "Crewai vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogpt-vs-autogen/",
+      "text": "AutoGPT vs AutoGen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gpt-vs-llm/",
+      "text": "GPT vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-tools/",
+      "text": "AI Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rapid-application-development-tools/",
+      "text": "Rapid Application Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "GenAI Workflow",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup?ref=blog.lamatic.ai",
+      "text": "GenAI apps for free",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-no-code-app-builders/",
+      "text": "Best No Code App Builders",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-alternatives",
+      "text": "Langchain Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogen-vs-langchain/",
+      "text": "Autogen vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langflow-vs-flowise/",
+      "text": "Langflow vs Flowise",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/slm-vs-llm/",
+      "text": "SLM vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langgraph-vs-langchain/",
+      "text": "Langgraph vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/haystack-vs-langchain/",
+      "text": "Haystack vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/semantic-kernel-vs-langchain/",
+      "text": "Semantic Kernel vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/uipath-competitors/",
+      "text": "UiPath Competitors",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/agentic-definition/",
+      "text": "Agentic Definition",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-developers/",
+      "text": "AI Developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 3,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 44,
+    "ordered_lists": 0,
+    "unordered_lists": 6,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 30,
+    "paragraphs": 114,
+    "links": 40
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+        "href": null
+      }
+    ],
+    "title": "Breaking Down Langchain vs Langsmith for Smarter AI App Building",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Feb 8, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/fine-tune-ai-models",
+          "slug": "fine-tune-ai-models",
+          "aria_label": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 16, 2024",
+          "read_time_text": "30 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945",
+            "alt": "How to Fine-Tune AI Models with Your Data for Maximum Performance"
+          }
+        },
+        {
+          "href": "/p/anthropic-api-vs-openai-api",
+          "slug": "anthropic-api-vs-openai-api",
+          "aria_label": "Complete Anthropic API vs OpenAI API Guide for High-Performance ML Systems",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Complete Anthropic API vs OpenAI API Guide for High-Performance ML Systems",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 12, 2025",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c036291a-bf3a-477b-8775-56f8b8c7e2eb/mapbox-HC52Y3zuznE-unsplash.jpg?t=1768532926",
+            "alt": "Complete Anthropic API vs OpenAI API Guide for High-Performance ML Systems"
+          }
+        },
+        {
+          "href": "/p/enterprise-generative-ai-tools",
+          "slug": "enterprise-generative-ai-tools",
+          "aria_label": "25 Best Enterprise Generative AI Tools To Boost Efficiency & Innovation",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "25 Best Enterprise Generative AI Tools To Boost Efficiency & Innovation",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Feb 5, 2025",
+          "read_time_text": "32 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/ea2d8775-31b6-42df-8dde-2ce3d7066bb7/google-deepmind-4srftaqsm8q-unsplash.jpg?t=1768532919",
+            "alt": "25 Best Enterprise Generative AI Tools To Boost Efficiency & Innovation"
+          }
+        }
+      ],
+      "slugs": [
+        "fine-tune-ai-models",
+        "anthropic-api-vs-openai-api",
+        "enterprise-generative-ai-tools"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=8bbf4138-3f3e-4e4b-a6cd-e35493adc31f",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

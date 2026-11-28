@@ -1,0 +1,17 @@
+{
+  "source": "beehiiv MCP (read-only): list_custom_fields, list_suppressions (per_page=1, counts only)",
+  "captured_at": "2026-11-27",
+  "custom_fields": [
+    { "id": "0e90f7a3-0593-466e-9caf-1ddd422e13cc", "name": "last_name", "display": "Last Name", "kind": "string", "created_at": "2024-11-04T16:23:45Z" },
+    { "id": "954ed410-c5ab-4033-8b44-b2b1b894be52", "name": "e_mail", "display": "E-Mail", "kind": "string", "created_at": "2024-07-03T15:24:29Z" },
+    { "id": "c2937797-f7c2-4105-92d7-a27abb57c1dc", "name": "first_name", "display": "First Name", "kind": "string", "created_at": "2024-07-03T15:22:11Z" },
+    { "id": "b6cfcaed-68d9-49a8-92e1-2d1ad91655b4", "name": "will_it_gen_topic", "display": "Will It Gen Topic", "kind": "string", "created_at": "2024-07-03T15:20:48Z" }
+  ],
+  "suppressions": {
+    "total": 155,
+    "by_reason_group": { "bad_address": 130, "not_deliverable": 25, "automated": 0 },
+    "row_reasons_seen": ["hard_bounce", "temporary_suppression"],
+    "hashes_captured": false,
+    "note": "Suppression addresses were not hashed in this baseline: doing so would route raw addresses through the capture agent. The human-downloaded beehiiv export (exports/) or a dedicated hashing script run by a human should supply the hashed suppression list for C13."
+  }
+}

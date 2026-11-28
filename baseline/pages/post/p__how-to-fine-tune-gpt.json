@@ -1,0 +1,1020 @@
+{
+  "path": "/p/how-to-fine-tune-gpt",
+  "url": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt",
+  "twin": {
+    "path": "/p/how-to-fine-tune-gpt/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt/",
+    "error": null
+  },
+  "raw_html_sha256": "c4f18bca3fcb2e3fa5fcdcc838fb14fd7eef587135c578c41aa3608d40410ff3",
+  "head": {
+    "title": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt",
+      "og:title": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/1b499988-1362-4311-9f22-f96dc1e128aa/jud-mackrill-Of_m3hMsoAA-unsplash--2-.jpg?t=1768532943",
+      "og:image:alt": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt",
+      "twitter:title": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/1b499988-1362-4311-9f22-f96dc1e128aa/jud-mackrill-Of_m3hMsoAA-unsplash--2-.jpg?t=1768532943",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-12-21T12:27:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:08Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/1b499988-1362-4311-9f22-f96dc1e128aa/jud-mackrill-Of_m3hMsoAA-unsplash--2-.jpg?t=1768532943",
+        "dhash": "ca98dada9888f133",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/1b499988-1362-4311-9f22-f96dc1e128aa/jud-mackrill-Of_m3hMsoAA-unsplash--2-.jpg?t=1768532943",
+        "dhash": "ca98dada9888f133",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "how-to-fine-tune-gpt",
+      "url": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt"
+      },
+      "headline": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-12-21T12:27:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/1b499988-1362-4311-9f22-f96dc1e128aa/jud-mackrill-Of_m3hMsoAA-unsplash--2-.jpg?t=1768532943"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:08Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/how-to-fine-tune-gpt",
+            "name": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Generative AI models such as GPT-4 can seem light-years ahead of anything we’ve ever dealt with. But like anything in tech, with the right approach, they can be fine-tuned to meet your specific needs. This blog will cover how to fine-tune GPT-4 for your objectives, enhancing its performance to meet your specific product needs. We’ll also show you how to integrate the model into your AI app development application for maximum accuracy and efficiency. One of the best ways to approach this process is with a generative AI tech stack like Lamatic's. Our solution will help you achieve your objectives and streamline the fine-tuning process to integrate GPT-4 seamlessly into your next project. Is It Possible to Fine Tune GPT-4? Fine-tuning GPT-4 is possible but requires a strong understanding of machine learning principles. OpenAI offers fine-tuning capabilities, but users need access to the necessary APIs or frameworks. Fine-tuning is typically done to adapt the model to specific tasks or industries. The process involves modifying the model's weights based on additional training data, and it's crucial to ensure proper ethical guidelines and safety measures when performing fine-tuning. GPT-4’s Multimodal Capabilities: A New Era for AI Applications OpenAI's most advanced model, Generative Pre-trained Transformer 4 (GPT-4), launched in March 2023, is a leap forward in artificial intelligence, introducing a new benchmark for AI capabilities. Available through ChatGPT Plus, OpenAI's API, and Microsoft Copilot, GPT-4 stands out for its multimodal abilities, notably through GPT-4V, which enables it to process images alongside text, paving the way for innovative applications in various fields. Overcoming Challenges in Large Language Models At the core of GPT-4's advancement is its transformer-based framework, extensively pre-trained on a vast array of data from the internet and licensed sources and fine-tuned with a blend of human feedback and AI-driven reinforcement learning. This unique approach aims to enhance the model's alignment with human ethical standards and policy compliance.While GPT-4 marks an improvement over its precursor, GPT-3, it inherits some of the latter's limitations, underscoring the intricate challenges in Large Language Models and Generative AI. Some of those challenges can be addressed through a process called Fine-tuning, which is what the topic of this tutorial is. What is Fine-tuning and How Does It Work? Fine-tuning represents a sophisticated process that refines pre-trained models (like GPT-4) for specific tasks or domains, leveraging the model's extensive foundational knowledge acquired during initial training on diverse datasets. This involves adjusting the model's parameters based on task-specific data, enhancing its performance, and enabling it to handle particular applications with greater precision and efficiency. Instruction Fine-Tuning vs. Parameter-Efficient Fine-Tuning (PEFT) One illustrative example of fine-tuning's impact is the enhancement of a model's responses to specialized queries. For instance, a pre-trained model might offer a basic explanation when asked why the sky is blue. This response can be enriched through fine-tuning to include detailed scientific context, making it more suitable for specialized applications such as educational platforms.Fine-tuning methods range from instruction, where models are trained using specific examples that demonstrate the desired responses, to parameter-efficient fine-tuning (PEFT), which updates only a subset of the model's parameters to conserve computational resources and prevent catastrophic forgetting. Retrieval Augmented Generation (RAG) vs. Fine-Tuning: Enhancing GPT-4's Output with External Knowledge In contrast, Retrieval Augmented Generation (RAG) represents a different approach. RAG combines retrieval-based and generative models to enhance the quality of generated content by incorporating information retrieved from external sources during the generation process.While fine-tuning focuses on optimizing pre-existing models for specific tasks, RAG integrates external knowledge to enrich the content generation process.The choice between fine-tuning and RAG depends on the application’s specific requirements, including the need for up-to-date information, computational resources available, and the desired level of task specialization. Fine-tuning offers a direct way to leverage pre-trained models' vast knowledge base for specific tasks. At the same time, RAG provides a dynamic approach to ensuring the relevance and accuracy of the information the model uses. When Is Fine-tuning Useful? Fine-tuning OpenAI's text generation models is a powerful method to tailor them to specific needs, but it demands significant time and resources. Before fine-tuning, maximizing the model’s performance through prompt engineering, prompt chaining (dividing complex tasks into more straightforward, sequential prompts), and utilizing functions is advisable. This approach is recommended for several reasons: The models may initially struggle with specific tasks, but crafting the proper prompts can significantly improve outcomes, making fine-tuning unnecessary in many cases. Adjusting prompts and employing strategies like prompt chaining or function calling offers immediate feedback, allowing for rapid iteration. In contrast, fine-tuning involves creating datasets and training models, which takes more time. Even if fine-tuning becomes essential, the preliminary work done with prompt engineering is not wasted. Incorporating well-designed prompts into the fine-tuning process or combining them with fine-tuning techniques often yields the best results. Common Use-Cases for Fine-Tuning GPT-4 Fine-tuning can be particularly beneficial in the following scenarios: Customizing Output Characteristics When the model must adhere to a specific style, tone, format, or other qualitative aspects, fine-tuning can help shape its responses accordingly. Enhancing Reliability Fine-tuning can improve the model’s dependability in applications where it’s crucial to produce the desired output type consistently. Addressing Complex Prompts If the model fails to follow complex instructions, fine-tuning can help it understand and execute such prompts more effectively. Managing Edge Cases Fine-tuning can enable the model to handle numerous edge cases in specific, predetermined ways, enhancing its versatility. Learning New Skills Or Tasks Fine-tuning can equip the model with the necessary capabilities when introducing it to a new skill or task that is difficult to encapsulate within a prompt. Related Reading Fine Tuning AI Models Artificial Intelligence in Web Applications How to Integrate AI Into an App AI API Integration How to Use AI in an App How to Integrate ChatGPT Into an App How to Integrate AI Into Smart Home Application How to Fine-Tune GPT in 6 Steps Due to the proprietary nature of OpenAI's models, you must utilize a fine-tuning API from OpenAI if you want to fine-tune any of the OpenAI models. This process involves uploading your data to OpenAI's servers to train the model. Currently, only the following models are supported for fine-tuning via API. Gpt-3.5-turbo-0125 Gpt-3.5-turbo-1106 Gpt-3.5-turbo-0613 Babbage-002 Davinci-002 GPT-4 fine-tuning is in experimental access, and eligible developers can request access via the fine-tuning UI. Regardless of the model used, the process of fine-tuning and the code in this tutorial does not change. 1. Preparing High-Quality Training Data to Fine-tune GPT Models This process starts with preparing high-quality training data. The ideal training data will help create a fine-tuned model that generates the desired outputs. The better the training data, the fewer iterations you’ll need to get the model to perform as you want it to. Fine-tuning a model makes it more specialized for your specific use case. The quality of a fine-tuned model is directly dependent on the data you create to fine-tune it. For the OpenAI API, the data must be stored in JSONL format. JSONL is a text format where each line is a separate JSON object, making it suitable for processing large datasets line by line. This format is handy for handling data that is easily divided into individual records without losing structure. Example: {\"prompt\": \"<prompt text>\", \"completion\": \"<ideal generated text>\"} {\"prompt\": \"<prompt text>\", \"completion\": \"<ideal generated text>\"} {\"prompt\": \"<prompt text>\", \"completion\": \"<ideal generated text>\"} For this tutorial, I have created sample data with only five examples. The data consists of questions on various topics in machine learning and answers in the style of Shakespeare. Sample data for this tutorial: {\"messages\": [{\"role\": \"system\", \"content\": \"You are teaching assistant for Machine Learning. You should help to user to answer on his question.\"}, {\"role\": \"user\", \"content\": \"What is machine learning?\"}, {\"role\": \"assistant\", \"content\": \"'Tis but the art of teaching machines to think, to learn from data most fine, and decisions to link.\"}]} {\"messages\": [{\"role\": \"system\", \"content\": \"You are teaching assistant for Machine Learning. You should help to user to answer on his question.\"}, {\"role\": \"user\", \"content\": \"How doth neural networks work?\"}, {\"role\": \"assistant\", \"content\": \"They're like the brains of yon digital beast, with layers many, and nodes that cease.\"}]} 2. Installing the OpenAI Library and Setting Up an API Token The first step of creating a fine-tuning job using OpenAI API is to upload the file. To use this API, you must install the openai library in python. !pip install openai Now login into your platform.openai.com account and generate an API token: You can then set the token as an environment variable using the os library. import os # Set the OPENAI_API_KEY environment variable os.environ['OPENAI_API_KEY'] = '...' 3. Upload the Training File Your training file must be in JSONL format. Once you’ve uploaded the file, processing might take a while. The maximum size for file uploads is 1 GB. To upload a file on the OpenAI server: from openai import OpenAI client = OpenAI() client.files.create( file=open(\"train.jsonl\", \"rb\"), purpose=\"fine-tune\" Output: FileObject(id='file-rIua39sJX1O64gzxTYfpvJx7', bytes=11165, created_at=1709499930, filename='train.jsonl', object='file', purpose='fine-tune', status='processed', status_details=None) 4. Create a Fine-Tuned Model After ensuring the file has been successfully uploaded, the next step is to create a fine-tuning job. training_file is the file ID that was returned when the training file was uploaded to the OpenAI API. To start a fine-tuning job: from openai import OpenAI client = OpenAI() client.fine_tuning.jobs.create( training_file=\"file-rIua39sJX1O64gzxTYfpvJx7\", model=\"gpt-3.5-turbo\" #change to gpt-4-0613 if you have access ) Check out the API documentation on fine-tuning to configure extra fine-tuning settings, such as the validation_file or hyperparameters. Fine-tuning jobs vary in time to complete, ranging from minutes to hours, depending on the model and dataset size. For instance, with just 50 examples in our train JSONL dataset and using the GPT-3.5-turbo model, the job finished in just 7 minutes. Once the job finishes, an email confirmation will also be sent. In addition to setting up a fine-tuning job, you can view a list of current jobs, check the status of a specific job, or cancel a job. from openai import OpenAI client = OpenAI() # List 10 fine-tuning jobs client.fine_tuning.jobs.list(limit=10) # Retrieve the state of a fine-tune client.fine_tuning.jobs.retrieve(\"...\") # Cancel a job client.fine_tuning.jobs.cancel(\"...\") # List up to 10 events from a fine-tuning job client.fine_tuning.jobs.list_events(fine_tuning_job_id=\"...\", limit=10) # Delete a fine-tuned model (must be an owner of the org the model was created in) client.models.delete(\"ft:gpt-3.5-turbo:xxx:xxx\")\\ 5. Analyze Fine-Tuned Model OpenAI offers key training metrics such as training loss, token accuracy for training, test loss, and test token accuracy. These metrics help ensure training progresses as expected, with loss decreasing and token accuracy improving. You can view these useful metrics in an event object during an active fine-tuning job. { \"object\": \"fine_tuning.job.event\", \"id\": \"ftjob-Na7BnF5y91wwGJ4EgxtzVyDD\", \"created_at\": 1693582679, \"level\": \"info,” \"message\": \"Step 100/100: training loss=0.00\", \"data\": { \"step\": 100, \"train_loss\": 1.805623287509661e-5, \"train_mean_token_accuracy\": 1.0 } } 6. Using the Fine-Tuned Model Upon completing a job, the details will include the fine_tuned_model field, displaying the model’s name. You can make an API call to this model and get a response from the model we just tuned. From openai import OpenAI client = OpenAI() completion = client.chat.completions.create( model=\"ft:gpt-3.5-turbo-0613:personal::8k01tfYd\", messages=[ {\"role\": \"system,” \"content\": \"You are a teaching assistant for Machine Learning. You should help to user to answer his question.\"}, {\"role\": \"user\", \"content\": \"What is a loss function?\"} ] ) print(completion.choices[0].message) Output: ChatCompletionMessage(content=\"To measure how far we falter, it guides our way, our hope's defaulter.\", role='assistant', function_call=None, tool_calls=None) Related Reading List of Generative AI Tools Create Your Own AI Application Generative AI Applications How to Build AI Software ChatGPT Integration Services Custom ChatGPT Integration Services AI Integration Services Best Generative AI API AI Integration Strategies AI Integration Tools Best AI APIs Benefits of APIs Best Practices for Fine-Tuning GPT Models Task Formulation and Dataset Preparation: Building a Solid Foundation Fine-tuning GPT-4.0 for specific tasks unlocks its full potential. The journey begins with a clear understanding of the downstream task and the formulation of task-specific objectives. Define the input-output mapping required for the task: Text classification Sentiment analysis Language translation Curate a high-quality dataset that aligns with the task objectives, ensuring diversity, relevance, and representativeness. Preprocess the dataset to tokenize, normalize, and encode the text, preparing it for ingestion by GPT-4.0. Architectural Modifications and Task-Specific Heads: Customizing for Success Fine-tuning GPT-4.0 involves modifying its architecture and incorporating task-specific heads tailored to the downstream task. Adapt the model architecture by adding task-specific layers, attention mechanisms, or output heads depending on the task requirements. For instance, append a classification head on top of GPT-4.0 for text classification tasks to predict class labels. Similarly, a sentiment scoring head can be integrated to predict sentiment polarity for sentiment analysis. Optimization Techniques and Hyperparameter Tuning: Finding the Right Settings Optimize the fine-tuning process by leveraging advanced optimization techniques and hyperparameter tuning. Select an appropriate optimization algorithm such as Adam or SGD and fine-tune the learning rate, batch size, and weight decay parameters to optimize convergence speed and performance. Experiment with different hyperparameter configurations using grid or random search techniques to identify the optimal settings for your specific task and dataset. Transfer Learning and Progressive Unfreezing: Leveraging Knowledge from Pre-Training Leverage transfer learning principles to expedite fine-tuning and improve generalization performance. Initialize GPT-4.0 with pre-trained weights and progressively unfreeze layers during training to transfer knowledge from generic language modeling to task-specific learning. Start by freezing the lower layers and gradually unfreeze higher layers as training progresses, allowing the model to adapt to task-specific nuances while retaining the learned representations from pre-training. Regularization and Data Augmentation: Enhancing Performance and Robustness Mitigate overfitting and improve robustness by applying regularization techniques and data augmentation strategies during fine-tuning. Incorporate dropout layers, layer normalization, and weight decay regularization to prevent overfitting and enhance generalization performance. Augment the training data with random noise injection, text paraphrasing, and adversarial training to increase dataset diversity and improve model robustness against unseen variations. Conclusion: Putting It All Together Mastering fine-tuning for GPT-4.0 requires strategic planning, architectural modifications, optimization techniques, and regularization strategies. By following the guidance outlined in this guide, practitioners can effectively fine-tune GPT-4.0 for specific downstream tasks, unlocking its transformative potential in diverse applications. As we explore the frontiers of AI-driven language processing, fine-tuning remains a pivotal technique for tailoring models to meet the evolving needs of real-world tasks and domains. Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic is a managed Generative AI tech stack that enables teams to swiftly and efficiently develop GenAI apps using automated workflows and production-grade deployment without accruing tech debt. Our solution automates GenAI implementation and seamlessly integrates with existing products, helping teams rapidly integrate GenAI capabilities into their offerings. Start building GenAI apps for free today. Related Reading Filestack Alternatives Amazon Lex Alternatives DeepBrain AI Alternatives Clarifai Alternatives Wit.ai Alternatives DeepAI Alternatives Anthropic API vs OpenAI API Anthropic API vs Claude",
+    "text_sha256": "8d434a4652866435d8c9c5e1b4a2fe1f8b0fb803fe4bd583716b7a9771eec0ec",
+    "word_count": 2459
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Is It Possible to Fine Tune GPT-4?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "GPT-4’s Multimodal Capabilities: A New Era for AI Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Overcoming Challenges in Large Language Models",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What is Fine-tuning and How Does It Work?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Instruction Fine-Tuning vs. Parameter-Efficient Fine-Tuning (PEFT)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Retrieval Augmented Generation (RAG) vs. Fine-Tuning: Enhancing GPT-4's Output with External Knowledge",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When Is Fine-tuning Useful?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Common Use-Cases for Fine-Tuning GPT-4",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Customizing Output Characteristics",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Enhancing Reliability",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Addressing Complex Prompts",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Managing Edge Cases",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Learning New Skills Or Tasks",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How to Fine-Tune GPT in 6 Steps",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "1. Preparing High-Quality Training Data to Fine-tune GPT Models",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "2. Installing the OpenAI Library and Setting Up an API Token",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "3. Upload the Training File",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "4. Create a Fine-Tuned Model",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "5. Analyze Fine-Tuned Model",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "6. Using the Fine-Tuned Model",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Best Practices for Fine-Tuning GPT Models",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Task Formulation and Dataset Preparation: Building a Solid Foundation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Architectural Modifications and Task-Specific Heads: Customizing for Success",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Optimization Techniques and Hyperparameter Tuning: Finding the Right Settings",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Transfer Learning and Progressive Unfreezing: Leveraging Knowledge from Pre-Training",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Regularization and Data Augmentation: Enhancing Performance and Robustness",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Conclusion: Putting It All Together",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/288f4ac5-78c2-4046-9cb8-9f559f9feaac/jud-mackrill-Of_m3hMsoAA-unsplash--2-.jpg?t=1768532943",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "ca98da9a98dcf133",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0a019319-93ea-4cf2-b503-c8ab108b68c6/jacob-mindak-ugkxpq87qOk-unsplash.jpg?t=1768532945",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "261670979b9b8b8f",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/34926bca-cee8-44af-af6a-2852d4f7706f/shantanu-kumar-_CquNNr1744-unsplash.jpg?t=1768532946",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "808880083833332d",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/83f2d941-d20d-4a2e-9c9f-40b58c0ce3d7/glenn-carstens-peters-npxXWgQ33ZQ-unsplash--3-.jpg?t=1768532947",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1278,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "4d6d76666f533d7f",
+      "natural_width": 1920,
+      "natural_height": 1278
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-app-development/",
+      "text": "AI app development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/posts/svpino_fine-tuning-is-now-available-for-gpt-4o-and-activity-7231727617559728128-tqd0/?ref=blog.lamatic.ai",
+      "text": "Fine-tuning GPT-4",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/gpt-4s-multimodal-capabilities-tanishq-abraham/?ref=blog.lamatic.ai",
+      "text": "is a leap forward",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@harshnpathak/parameter-efficient-fine-tuning-peft-and-how-its-different-from-fine-tuning-3f6b95c73bac?ref=blog.lamatic.ai",
+      "text": "parameter-efficient fine-tuning (PEFT)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/retrieval-augmented-generation-vs-fine-tuning-comparative-guide-8nxgc/?ref=blog.lamatic.ai",
+      "text": "between fine-tuning and RAG",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://hamel.dev/blog/posts/fine_tuning_valuable.html?ref=blog.lamatic.ai",
+      "text": "Before fine-tuning",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/fine-tune-ai-models/",
+      "text": "Fine Tuning AI Models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/artificial-intelligence-in-web-applications/",
+      "text": "Artificial Intelligence in Web Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-api-integration/",
+      "text": "AI API Integration",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-ai-in-an-app/",
+      "text": "How to Use AI in an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-chatgpt-into-an-app/",
+      "text": "How to Integrate ChatGPT Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-smart-home-application/",
+      "text": "How to Integrate AI Into Smart Home Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/list-of-generative-ai-tools/",
+      "text": "List of Generative AI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/create-your-own-ai-application/",
+      "text": "Create Your Own AI Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-applications/",
+      "text": "Generative AI Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-ai-software/",
+      "text": "How to Build AI Software",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/chatgpt-integration-services/",
+      "text": "ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/custom-chatgpt-integration-services/",
+      "text": "Custom ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-services/",
+      "text": "AI Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-generative-ai-api/",
+      "text": "Best Generative AI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-strategies/",
+      "text": "AI Integration Strategies",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-tools/",
+      "text": "AI Integration Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-ai-apis/",
+      "text": "Best AI APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/benefits-of-apis/",
+      "text": "Benefits of APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/building-solid-foundation-data-dr-emmanuel-ogungbemi-xj01e/?ref=blog.lamatic.ai",
+      "text": "Curate a high-quality dataset",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://en.wikipedia.org/wiki/Hyperparameter_optimization?ref=blog.lamatic.ai",
+      "text": "hyperparameter tuning",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.researchgate.net/publication/286794765_Dropout_A_Simple_Way_to_Prevent_Neural_Networks_from_Overfitting?ref=blog.lamatic.ai",
+      "text": "Mitigate overfitting and improve robustness",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/filestack-alternatives/",
+      "text": "Filestack Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/amazon-lex-alternatives/",
+      "text": "Amazon Lex Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepBrain AI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/clarifai-alternatives/",
+      "text": "Clarifai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/wit-ai-alternatives/",
+      "text": "Wit.ai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepAI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-openai-api",
+      "text": "Anthropic API vs OpenAI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-claude/",
+      "text": "Anthropic API vs Claude",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 38,
+    "ordered_lists": 0,
+    "unordered_lists": 6,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 31,
+    "paragraphs": 93,
+    "links": 38
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+        "href": null
+      }
+    ],
+    "title": "How to Fine Tune GPT 4 for Maximum Accuracy and Results in 6 Steps",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Dec 21, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/langflow-vs-flowise",
+          "slug": "langflow-vs-flowise",
+          "aria_label": "The Best Langflow vs Flowise Comparison to Guide Your AI Tool Decision",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "The Best Langflow vs Flowise Comparison to Guide Your AI Tool Decision",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 11, 2025",
+          "read_time_text": "15 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/861fcdd6-5be9-4808-ae4a-4f55af5ae672/daniel-enders-theiss-9meZsq21IwE-unsplash--1-.jpg?t=1768532901",
+            "alt": "The Best Langflow vs Flowise Comparison to Guide Your AI Tool Decision"
+          }
+        },
+        {
+          "href": "/p/ai-frameworks",
+          "slug": "ai-frameworks",
+          "aria_label": "Top 25 AI Frameworks to Power Efficient Next-Gen Applications",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Top 25 AI Frameworks to Power Efficient Next-Gen Applications",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 4, 2025",
+          "read_time_text": "23 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/20f3ffb8-4aa3-415c-af46-e5daabb51848/claudio-schwarz-bRejy-aKxv8-unsplash.jpg?t=1768532914",
+            "alt": "Top 25 AI Frameworks to Power Efficient Next-Gen Applications"
+          }
+        },
+        {
+          "href": "/p/amazon-lex-alternatives",
+          "slug": "amazon-lex-alternatives",
+          "aria_label": "Top 18 Amazon Lex Alternatives to Enhance Conversational AI",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Top 18 Amazon Lex Alternatives to Enhance Conversational AI",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 7, 2025",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e27363e6-bdeb-4a1a-b03b-9bf0ed3ab00f/jakob-owens-QhYwsqiuj9g-unsplash.jpg?t=1768532928",
+            "alt": "Top 18 Amazon Lex Alternatives to Enhance Conversational AI"
+          }
+        }
+      ],
+      "slugs": [
+        "langflow-vs-flowise",
+        "ai-frameworks",
+        "amazon-lex-alternatives"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=de478161-3dab-433e-9b53-f1b68219da88",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

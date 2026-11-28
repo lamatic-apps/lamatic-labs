@@ -1,0 +1,734 @@
+{
+  "path": "/p/devops-genai",
+  "url": "https://labs.lamatic.ai/p/devops-genai",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/devops-genai",
+  "twin": {
+    "path": "/p/devops-genai/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/devops-genai/",
+    "error": null
+  },
+  "raw_html_sha256": "0dbc0f96bb8d55b8f180efa1a21ff4266c8364f33eb5fc812b794ef6e6081980",
+  "head": {
+    "title": "DevOps for GenAI",
+    "meta_description": "Stay in the Fast Lane 🛣️ Tips for Product Teams",
+    "canonical": "https://labs.lamatic.ai/p/devops-genai",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/devops-genai",
+      "og:title": "DevOps for GenAI",
+      "og:description": "Stay in the Fast Lane 🛣️ Tips for Product Teams",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "og:image:alt": "DevOps for GenAI"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/devops-genai",
+      "twitter:title": "DevOps for GenAI",
+      "twitter:description": "Stay in the Fast Lane 🛣️ Tips for Product Teams",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2024-06-12T12:00:00.000Z",
+      "article:modified_time": "2025-04-15T11:31:16Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "dhash": "20c0808044f069e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "dhash": "20c0808044f069e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "devops-genai",
+      "url": "https://labs.lamatic.ai/p/devops-genai",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/devops-genai"
+      },
+      "headline": "DevOps for GenAI",
+      "description": "Stay in the Fast Lane 🛣️ Tips for Product Teams",
+      "datePublished": "2024-06-12T12:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-04-15T11:31:16Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/devops-genai",
+            "name": "DevOps for GenAI"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "DevOps for GenAI In this edition Stay in the Fast Lane The Crucial Differences Missing Framework Improvement to DevOps → GenOps ? Join the Conversation Stay in the Fast Lane As product teams race to integrate GenAI functionality into their products, a new framework is emerging to streamline and speed the ongoing optimization these systems demand. ❝ 🔮 40% of enterprise apps will offer GenAI functionality by year end. Gartner This surge reflects its enormous potential to transform products and company P&Ls. But GenAI products differ from traditional applications in several crucial ways. These differences require a change to the traditional DevOps product management framework if teams are to evolve these products with speed and efficiency. The Crucial Differences 🏎️Fast Moving Ecosystem - The GenAI ecosystem is evolving at breakneck speed. New models, tools, and methodologies emerge daily. For product teams, keeping pace is a monumental task - and the penalty for not doing so is rapid obsolescence. 🪆An Application Within An Application - While the traditional DevOps framework works well for the application “wrapper”, it doesn’t account for the fact that the machinery powering GenAI features operates and evolves independently. 🙊Non-Deterministic Output - Generative systems can produce content that’s “wrong” - sometimes factually and at other times relative to what would’ve been a “better” result. This creates the need for real-time feedback that can be used to manage the user experience and drive continuous quality improvement. 🧐New Collaboration Required - GenAI subsystems and the skills required to build and maintain them usually requires an expanded product team. New or expanded roles include LLM Engineering, Data Science, Domain Expert / Prompt Engineer, and User Feedback / Support. Missing Framework Given the urgency to launch these new capabilities, product teams are finding ways to do it. But launching is not even half the battle. Traditional application development, guided by DevOps principles, focuses on automating workflows, continuous integration and delivery, and fostering collaboration between development and operations teams. However, the realities of GenAI development present new challenges that the traditional DevOps process alone does not address well. The DevOps framework works well for traditional products, but falls short for GenAI products Improvement to DevOps → GenOps ? In response to these challenges, a new framework is emerging which some call GenOps. This framework provides product teams with a structured approach for deploying, operating, and continuously optimizing GenAI systems. It’s mandate is to allow product teams to iterate at the speed demanded by the market with the efficiency required by financial metrics. GenOps enhances the traditional DevOps framework in several ways: AI-Specific Workflows: GenOps introduces workflows tailored to the needs of AI, including model training pipelines, data versioning, and automated retraining processes. Advanced Monitoring Tools: It leverages specialized tools for monitoring AI model performance and detecting drifts or biases in real-time. Ethical Compliance Mechanisms: GenOps integrates frameworks for ensuring ethical AI practices, helping teams maintain compliance with regulations and societal expectations. Collaboration and Skill Integration: It fosters collaboration between data scientists, AI engineers, and traditional developers, ensuring a cohesive approach to product development. Join the Conversation As GenOps continues to evolve, it benefits from the collective insights and experiences of the tech community. We invite you to share your feedback and contribute to refining the GenOps framework. Join our slack to be part of this conversation, or simply respond to this email with your thoughts. Request for slack community Be a part of Lamatic product journey! Engage in discussions and contribute your ideas to shape Lamatic. lamatic.typeform.com/slack In conclusion, while the integration of GenAI capabilities presents significant challenges, frameworks like GenOps offer a promising path forward. By addressing the unique demands of GenAI development, GenOps empowers product teams to innovate rapidly and responsibly, paving the way for a future where AI is seamlessly embedded in our digital lives. Lamatic.ai | GenAI API in minutes Build GenAI faster, together at scale. | Managed GenAI development and deployment platform designed to make cross functional product teams collaborate easily, iterate faster and operate better. lamatic.ai",
+    "text_sha256": "1756a53c177fbde5ca4f09ced8fafb84bc793e1310a0a238a54d8abebe0c4b45",
+    "word_count": 669
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "DevOps for GenAI",
+      "id": "dev-ops-for-gen-ai"
+    },
+    {
+      "level": 2,
+      "text": "In this edition",
+      "id": null
+    },
+    {
+      "level": 1,
+      "text": "Stay in the Fast Lane",
+      "id": "stay-in-the-fast-lane"
+    },
+    {
+      "level": 1,
+      "text": "The Crucial Differences",
+      "id": "the-crucial-differences"
+    },
+    {
+      "level": 1,
+      "text": "Missing Framework",
+      "id": "missing-framework"
+    },
+    {
+      "level": 1,
+      "text": "Improvement to DevOps → GenOps ?",
+      "id": "improvement-to-dev-ops-gen-ops"
+    },
+    {
+      "level": 1,
+      "text": "Join the Conversation",
+      "id": "join-the-conversation"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "DevOps for GenAI",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "20c8828264f169e9",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/334b8e0b-dfd8-4650-8466-c8d6d78bf1ec/giphy.gif?t=1716774203",
+      "alt": "",
+      "caption": null,
+      "width": 480,
+      "height": 368,
+      "loading": null,
+      "link": null,
+      "dhash": "3a8a0a1b1d393918",
+      "natural_width": 480,
+      "natural_height": 368
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e13b3eb0-4abc-47aa-b272-1675c8a409ee/DevOps_crossed_out_2.png?t=1716812782",
+      "alt": "",
+      "caption": "The DevOps framework works well for traditional products, but falls short for GenAI products",
+      "width": 737,
+      "height": 480,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "d4ccaa31332bccc4",
+      "natural_width": 737,
+      "natural_height": 480
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/32869308-245c-4e3d-a868-0f7fd3565304/GenOps.png?t=1716818294",
+      "alt": "",
+      "caption": null,
+      "width": 691,
+      "height": 550,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "cca232a2ccdcaacc",
+      "natural_width": 691,
+      "natural_height": 550
+    },
+    {
+      "region": "main",
+      "src": "https://images.typeform.com/images/bF5PG9YMUr57/image/default",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.typeform.com/slack",
+      "dhash": "0a000010ca602004",
+      "natural_width": 800,
+      "natural_height": 500
+    },
+    {
+      "region": "main",
+      "src": "https://assets-global.website-files.com/65ef2805bd1160e6402b86cd/664dee7490305e7dbb2fcde3_Collaborate%20flow%201%401x-25fps.gif",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/",
+      "dhash": "2866762553626262",
+      "natural_width": 560,
+      "natural_height": 420
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/how-to",
+      "text": "How-to",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#stay-in-the-fast-lane",
+      "text": "Stay in the Fast Lane",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#the-crucial-differences",
+      "text": "The Crucial Differences",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#missing-framework",
+      "text": "Missing Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#improvement-to-dev-ops-gen-ops",
+      "text": "Improvement to DevOps → GenOps ?",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#join-the-conversation",
+      "text": "Join the Conversation",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.typeform.com/slack",
+      "text": "Request for slack community Be a part of Lamatic product journey! Engage in discussions and contribute your ideas to shape Lamatic.lamatic.typeform.com/slack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/",
+      "text": "Lamatic.ai | GenAI API in minutesBuild GenAI faster, together at scale. | Managed GenAI development and deployment platform designed to make cross functional product teams collaborate easily, iterate faster and operate better.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 13,
+    "ordered_lists": 2,
+    "unordered_lists": 6,
+    "blockquotes": 0,
+    "pull_quotes": 1,
+    "quotes_total": 1,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 7,
+    "paragraphs": 30,
+    "links": 7
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "DevOps for GenAI",
+        "href": null
+      }
+    ],
+    "title": "DevOps for GenAI",
+    "subtitle": "Stay in the Fast Lane 🛣️ Tips for Product Teams",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Jun 12, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "How-to",
+        "href": "/t/how-to"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "DevOps for GenAI"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/ai-agent-evaluation-framework-2026",
+          "slug": "ai-agent-evaluation-framework-2026",
+          "aria_label": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+          "subtitle": "AI agent evaluation framework: scenario fixtures, trace ledger, deterministic tool stubs, tool-call assertions, red-teaming, and cost/latency tracking.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jun 22, 2026",
+          "read_time_text": "8 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a614be64-79b5-49ad-8882-0d96526d3432/eval_blog.webp?t=1782117003",
+            "alt": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing"
+          }
+        },
+        {
+          "href": "/p/improving-large-language-model-llm-responses",
+          "slug": "improving-large-language-model-llm-responses",
+          "aria_label": "Improving Large Language Model (LLM) Responses",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "Improving Large Language Model (LLM) Responses",
+          "subtitle": "Improving LLMs involves RAG for external knowledge, Prompt Engineering (e.g., chain-of-thought), and Fine-Tuning to enhance task-specific accuracy and reasoning.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 15, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+            "alt": "Improving Large Language Model (LLM) Responses"
+          }
+        },
+        {
+          "href": "/p/how-to-choose-the-right-ai-agent-stack",
+          "slug": "how-to-choose-the-right-ai-agent-stack",
+          "aria_label": "How to Choose the Right AI Agent Stack?",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "How to Choose the Right AI Agent Stack?",
+          "subtitle": "A decision framework to build and ship AI Agents quickly",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "May 14, 2025",
+          "read_time_text": "7 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+            "alt": "How to Choose the Right AI Agent Stack?"
+          }
+        }
+      ],
+      "slugs": [
+        "ai-agent-evaluation-framework-2026",
+        "improving-large-language-model-llm-responses",
+        "how-to-choose-the-right-ai-agent-stack"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=ebf8bc7f-4515-4ae6-8b47-b2eba8ceaa79",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

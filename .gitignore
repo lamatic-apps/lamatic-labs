@@ -13,3 +13,13 @@ data.db-*
 !.env.example
 .dev.vars
 .dev.vars.*
+
+# Migration harness (see docs/migration/PLAN.md)
+exports/
+reports/
+baseline/**/*.html
+baseline/**/*.png
+baseline/**/*.jpg
+baseline/**/*.webp
+baseline/screenshots/
+baseline/raw/

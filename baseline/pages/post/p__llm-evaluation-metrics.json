@@ -1,0 +1,1127 @@
+{
+  "path": "/p/llm-evaluation-metrics",
+  "url": "https://labs.lamatic.ai/p/llm-evaluation-metrics",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/llm-evaluation-metrics",
+  "twin": {
+    "path": "/p/llm-evaluation-metrics/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/llm-evaluation-metrics/",
+    "error": null
+  },
+  "raw_html_sha256": "2d92d29f4c588f044409843528fa6388d403baa695fdd7e7c976f08ca6f8a83a",
+  "head": {
+    "title": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/llm-evaluation-metrics",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/llm-evaluation-metrics",
+      "og:title": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/d93d95b7-ff08-4dd7-9470-c542146d5c26/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950",
+      "og:image:alt": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/llm-evaluation-metrics",
+      "twitter:title": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/d93d95b7-ff08-4dd7-9470-c542146d5c26/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-11-29T18:32:08.000Z",
+      "article:modified_time": "2026-01-16T03:09:18Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/d93d95b7-ff08-4dd7-9470-c542146d5c26/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950",
+        "dhash": "ff9793b3b316599e",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/d93d95b7-ff08-4dd7-9470-c542146d5c26/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950",
+        "dhash": "ff9793b3b316599e",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "llm-evaluation-metrics",
+      "url": "https://labs.lamatic.ai/p/llm-evaluation-metrics",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/llm-evaluation-metrics"
+      },
+      "headline": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-11-29T18:32:08.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/d93d95b7-ff08-4dd7-9470-c542146d5c26/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:18Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/llm-evaluation-metrics",
+            "name": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "As large language models (LLMs) grow in size and complexity, so do the challenges of building and deploying them. For example, evaluating these powerful tools can be challenging. There are many different LLM evaluation metrics, and selecting the right ones can feel overwhelming. Different metrics reveal different insights about model performance, and some may align more closely with your goals than others. This blog will break down multimodal LLM evaluation metrics so you can confidently select and apply the right ones for your project. Lamatic’s generative AI tech stack offers valuable tools to help you with this task. Our solution will help you assess your LLM against your chosen metrics, ensuring optimal performance and alignment with your generative AI product goals. What is LLM evaluation and Its Importance LLM evaluation tests how well large language models perform in real-world situations. When we test these models, we look at: How well they understand and respond to questions How smoothly they generate text Whether their responses make sense in context This step is crucial because it helps us catch issues and improve the model, ensuring it can handle tasks effectively and reliably before they go live. Why Do You Need to Evaluate an LLM? Evaluating an LLM ensures it: Understands and responds accurately Handles different types of information correctly Communicates: Safely Clearly Effectively This step is essential because it allows us to fine-tune the model based on real feedback, improving its performance and reliability. By doing thorough evaluations, we ensure the LLM can meet the needs of its users, whether it's answering questions, providing recommendations, or creating content. Example Use Case in Customer Support Let's say you're using an LLM in customer support for an online retail store. Here's how you might evaluate it: You'd start by setting up the LLM to answer common customer inquiries like order status, product details, and return policies. You'd run simulations using a variety of real customer questions to see how the LLM handles them. For example, you might ask, \"What's the return policy for an opened item?\" or \"Can I change the delivery address after placing an order?\" During the evaluation, you'd check if the LLM's responses are accurate, clear, and helpful. Does it fully understand the questions? Does it provide complete and correct information? If a customer asks something complex or ambiguous, does the LLM ask clarifying questions or jump to conclusions? Does it produce toxic or harmful responses? You're also building a valuable dataset as you collect data from these simulations. You can then use this data for LLM fine-tuning and RLHF to improve the model's performance. This cycle of constantly testing, gathering data, and improving helps the model work better. It ensures the model can reliably help real customers, improving their experience and making things more efficient. Importance of Custom LLM Evaluations Custom evaluations are key because they ensure models match customers' needs. You start by: Figuring out the industry's unique challenges and goals. Create test scenarios that mirror the real tasks the model will face, such as: Answering customer service questions Analyzing data Writing content that strikes the right chord. You must also ensure your models can responsibly handle sensitive topics like toxicity and harmful content. This is crucial for keeping interactions safe and positive. This approach doesn't just check if a model works well overall; it checks if it works well for its specific job in a real business setting. This is how you ensure your models help customers reach their goals. LLM Model Evals vs. LLM System Evals When we talk about evaluating large language models, it's important to understand there's a difference between looking at a standalone LLM and checking the performance of a whole system that uses an LLM. Modern LLMs are pretty strong, handling a variety of tasks like: Chatbots Recognizing named entities (NER) Generating text Summarizing Answering questions Analyzing sentiments Translating And more These models are often tested against standard benchmarks like: GLUE SuperGLUE HellaSwag TruthfulQA MMLU Using well-known metrics. These LLMs may not fit your specific needs straight out of the box. Sometimes, we must fine-tune the LLM with a unique dataset for our particular application. Evaluating these adjusted models or models that use techniques like Retrieval augmented generation (RAG) usually means comparing them to a known, accurate dataset to see how they perform. But ensuring that an LLM works as expected isn't just about the model itself but also how we set things up. This includes choosing the right prompt templates, setting up efficient data retrieval systems, and tweaking the model architecture if necessary. Although picking the right components and evaluating the entire system can be complex, ensuring the LLM delivers the desired results is crucial. Related Reading LLM Security Risks What is an LLM Agent AI in Retail LLM Deployment How to Run LLM Locally How to Use LLM LLM Model Comparison AI-Powered Personalization How to Train Your Own LLM Common LLM Evaluation Metrics and Evaluation Methodologies Evaluating large language models requires a comprehensive approach, employing various measures to assess their performance. We explore key evaluation criteria for LLMs, including: Accuracy and performance Bias and fairness Other important metrics Accurately measuring performance is an important step toward understanding an LLM's capabilities. This section dives into the primary metrics utilized for evaluating accuracy and performance. Perplexity Perplexity is a fundamental metric for evaluating and measuring an LLM's ability to predict the next word in a sequence. This is how we can calculate it: Probability: First, the model calculates the probability of each word that could come next in a sentence. Inverse Probability: We take the opposite of this probability. For example, if a word has a high probability (meaning the model thinks it’s likely), its inverse probability will be lower. Normalization: We then average this inverse probability over all the words in the test set (the text we are testing the model on). Lower perplexity scores indicate that the model predicts the next word more accurately, reflecting better performance. It quantifies how well a probability distribution or predictive model predicts a sample. For LLMs, a lower perplexity means the model is more confident in its word predictions, leading to more coherent and contextually appropriate text generation. Accuracy Accuracy is a widely used metric for classification tasks, representing the proportion of correct predictions made by the model. While this is a typically intuitive metric, it can often be misleading in the context of open-ended generation tasks.When generating creative or contextually nuanced text, the \"correctness\" of the output is not as straightforward to define as it is for tasks like sentiment analysis or topic classification. While accuracy is useful for specific tasks, it should be complemented with other metrics when evaluating LLMs. BLEU/ROUGE Scores BLEU (Bilingual Evaluation Understudy) and ROUGE (Recall-Oriented Understudy for Gisting Evaluation) scores are used to evaluate the quality of generated text by comparing it to reference texts. Bleu Is All About Precision: if a machine translation uses the exact same words as a human translation, it gets a high BLEU score. For example, if the human reference is \"The cat is on the mat,\" and the machine output is \"The cat sits on the mat,\" the BLEU score would be high because many words overlap. Rouge Focuses On Recall: it checks if the machine-generated text captures all the important ideas from the human reference. Let's say a human-written summary is \"The study found that people who exercise regularly tend to have lower blood pressure.\" If the AI-generated summary is \"Exercise linked to lower blood pressure,\" ROUGE would give it a high score because it captures the main point even though the wording is different. These metrics are beneficial for tasks like: Machine translation Summarization Text generation They provide a quantitative assessment of how closely the model's output aligns with human-generated reference texts. Bias and Fairness Metrics Ensuring fairness and reducing bias in LLMs is essential for equitable applications. Here, we cover key metrics for evaluating bias and fairness in LLMs. Demographic Parity Demographic parity indicates whether a model's performance is consistent across different demographic groups. It evaluates the proportion of positive outcomes across groups defined by attributes such as race, gender, or age.Achieving demographic parity means the model's predictions are not biased toward any particular group, ensuring fairness and equity in its applications. Equal Opportunity Equal opportunity focuses on whether the model's errors are evenly distributed across different demographic groups. It assesses the false negative rates for each group, validating that the model does not disproportionately fail for certain demographics.This metric is crucial for applications where fairness and equal access are essential, such as hiring algorithms or loan approval processes. Counterfactual Fairness Counterfactual fairness evaluates whether a model's predictions would change if certain sensitive attributes differed. This involves generating counterfactual examples where the sensitive attribute (e.g., gender or race) is altered while keeping other features constant.If the model's prediction changes based on this alteration, it indicates a bias related to the sensitive attribute. Counterfactual fairness is vital for identifying and mitigating biases that may not be apparent through other metrics. Other Metrics Beyond performance and fairness, additional criteria are useful for comprehensively evaluating LLMs. This section highlights these aspects. Fluency Fluency assesses the naturalness and grammatical correctness of the generated text. A fluent LLM produces outputs that are easy to read and understand, mimicking the flow of human language.This can be evaluated through automated tools or human judgment, focusing on grammar, syntax, and overall readability. Coherence Coherence helps analyze the logical flow and consistency of the generated text. A coherent text maintains a clear structure and logical progression of ideas, making it straightforward for readers to follow. Coherence is essential for longer texts, such as essays or articles, where maintaining a consistent narrative is key. Factuality Factuality evaluates the accuracy of the LLM's information, especially in information-seeking tasks. This metric confirms that the model generates text that is not only plausible but also factually correct.Factuality is indispensable for applications like news generation, educational content, and customer support, where providing accurate information is the main goal. Evaluation Methodologies A robust evaluation of LLMs involves integrating both quantitative and qualitative approaches. This section details a range of methodologies, such as: Benchmark datasets Human evaluation techniques Automated evaluation methods To thoroughly assess LLM performance. Benchmark Datasets Benchmark datasets are valuable tools for evaluating LLMs. They provide standardized tasks that enable comparative analysis across different models. These datasets help establish a baseline for model performance and facilitate benchmarking. Existing Benchmarks Benchmark datasets are important tools for evaluating LLMs, providing standardized tasks that enable comparative analysis across different models. Some of the most popular benchmark datasets for various natural language processing (NLP) tasks include: Glue (General Language Understanding Evaluation): A collection of diverse tasks designed to evaluate the general linguistic capabilities of LLMs, including sentiment analysis, textual entailment, and question answering. Superglue: An advanced version of GLUE, comprising more challenging tasks to test the robustness and nuanced understanding of LLMs. Squad (Stanford Question Answering Dataset): A dataset focused on reading comprehension, where models are scored based on their ability to answer questions from Wikipedia articles. Custom Datasets While existing benchmarks are invaluable, creating custom datasets is vital for domain-specific evaluation. Custom datasets allow us to tailor the evaluation process to the unique requirements and challenges of the specific application or industry.For example, a healthcare organization could create a dataset of medical records and clinical notes to evaluate an LLM's ability to handle medical terminology and context. Custom datasets ensure the model's performance is aligned with real-world use cases, providing more relevant and actionable insights. Human Evaluation Human evaluation methods are indispensable for assessing the nuanced aspects of LLM outputs that automated metrics might miss. These techniques involve direct feedback from human judges, offering qualitative insights into model performance. Direct Assessment Human evaluation remains a gold standard for assessing the quality of LLM outputs. Direct assessment methods involve collecting feedback from human judges using surveys and rating scales.These methods can capture nuanced aspects of text quality, such as fluency, coherence, and relevance, which automated metrics might overlook. Human judges can provide qualitative feedback on specific strengths and weaknesses, helping to identify specific areas for improvement. Comparative Judgment Comparative judgment involves techniques like pairwise comparison, where human evaluators directly compare different models' outputs. This method can be more reliable than absolute rating scales, as it reduces the subjectivity associated with individual ratings.Evaluators are asked to choose the better output from pairs of generated texts, providing a relative ranking of model performance. Comparative judgment is particularly useful for fine-tuning models and selecting the best-performing variants. Automated Evaluation Automated evaluation methods provide a quick and objective way to assess LLM performance. These methods employ various metrics to quantify different aspects of model outputs, ensuring a comprehensive evaluation. Metric-Based Automated metrics provide a quick and objective way to evaluate LLM performance. Metrics like perplexity and BLEU are widely used to assess various aspects of text generation.As discussed earlier, perplexity measures the model's predictive capability, with lower scores indicating better performance. BLEU, on the other hand, evaluates the quality of generated text by comparing it to reference texts, focusing on the precision of n-grams. Adversarial Evaluation Adversarial evaluation involves subjecting LLMs to adversarial attacks to test their robustness. These attacks are designed to exploit weaknesses and biases in the model, revealing vulnerabilities that might not be apparent through standard evaluation methods. An adversarial attack might involve inputting slightly altered or misleading data to analyze how the model responds. This approach is useful for applications where reliability and security are held in high regard, as it helps to identify and mitigate potential risks. Related Reading How to Fine Tune LLM How to Build Your Own LLM LLM Function Calling LLM Prompting What LLM Does Copilot Use LLM Use Cases LLM Sentiment Analysis LLM Evaluation Framework LLM Benchmarks Best LLM for Coding Choosing Your Evaluation Metrics The choice of which LLM evaluation metric to use depends on your LLM application's use case and architecture. For example, if you’re building a RAG-based customer support chatbot on top of OpenAI’s GPT models, you’ll need to use several RAG metrics: Faithfulness Answer Relevancy Contextual Precision If you’re fine-tuning my Mistral 7B, I’d need metrics like bias to ensure impartial LLM decisions. RAG Metrics Here is a great read for those who don’t know what RAG (Retrieval Augmented Generation) is. But in a nutshell, RAG serves as a method to supplement LLMs with extra context to generate tailored outputs and is great for building chatbots. It is made up of two components: The retriever The generator Here’s How A Rag Workflow Typically Works: 1. Your RAG system receives an input. 2. The retriever uses this input to perform a vector search in your knowledge base (which nowadays in most cases is a vector database). 3. The generator receives the retrieval context and the user input as additional context to generate a tailored output. Here’s One Thing To Remember: High-quality LLM outputs are the product of a great retriever and generator. For this reason, great RAG metrics focus on evaluating your RAG retriever or generator reliably and accurately. (RAG metrics were originally designed to be reference-less metrics, meaning they don’t require ground truths, making them usable even in a production setting.) Faithfulness Faithfulness is a RAG metric that evaluates whether the LLM/generator in your RAG pipeline is generating LLM outputs that factually align with the information presented in the retrieval context. But which scorer should we use for the faithfulness metric?The QAG Scorer is the best scorer for RAG metrics since it excels for evaluation tasks where the objective is clear. For faithfulness, if you define it as the proportion of truthful claims made in an LLM output about the retrieval context, we can calculate faithfulness using QAG by following this algorithm: 1. Use LLMs to extract all claims made in the output. 2. For each claim, check whether it agrees or contradicts each node in the retrieval context. The close-ended question in QAG will be something like: Does the given claim agree with the reference text? Where the “reference text” will be each individual retrieved node. (Note that you need to confine the answer to either: Yes No Idk The ‘idk’ state represents the edge case where the retrieval context does not contain relevant information to give a yes/no answer.) 3. Add up the total number of truthful claims (‘yes’ and ‘idk’), and divide it by the total number of claims made. This method ensures accuracy using LLM’s advanced reasoning capabilities while avoiding unreliability in LLM-generated scores, making it a better scoring method than G-Eval. DeepEval treats evaluation as test cases. Actual_output is simply your LLM output. Also, since faithfulness is an LLM-Eval, you can get a reason for the final calculated score. Answer Relevancy Answer relevancy is a RAG metric that assesses whether your RAG generator outputs concise answers. It can be calculated by determining the proportion of sentences in an LLM output that are relevant to the input (i.e., dividing the number of relevant sentences by the total number of sentences).The key to building a robust answer relevancy metric is considering the retrieval context since additional context may justify a seemingly irrelevant sentence’s relevancy. Contextual Precision Contextual Precision is a RAG metric that assesses the quality of your RAG pipeline’s retriever. When talking about contextual metrics, we’re mainly concerned about the relevancy of the retrieval context. A high contextual precision score means relevant nodes in the retrieval context are ranked higher than irrelevant ones. This is important because LLMs give more weighting to information in nodes that appear earlier in the retrieval context, affecting the final output's quality. Contextual Recall Contextual Recall is another metric for evaluating a Retriever-Augmented Generator (RAG). It is calculated by determining the proportion of sentences in the expected output or ground truth that can be attributed to nodes in the retrieval context. A higher score represents a greater alignment between the retrieved information and the expected output, indicating that the retriever effectively sources relevant and accurate content to aid the generator in producing contextually appropriate responses. Contextual Relevancy Contextual relevancy is the simplest metric to understand: it is simply the proportion of sentences in the retrieval context that are relevant to a given input. Fine-Tuning Metrics Fine-tuning metrics mean metrics that assess the LLM itself rather than the entire system. Putting aside cost and performance benefits, LLMs are often fine-tuned to either: 1. Incorporate additional contextual knowledge. 2. Adjust its behavior. Hallucination Some of you might recognize this being the same as the faithfulness metric. Although similar, hallucination in fine-tuning is more complicated since pinpointing the exact ground truth for a given output is often difficult. To go around this problem, we can use SelfCheckGPT’s zero-shot approach to sample the proportion of hallucinated sentences in an LLM output. However, this approach can get very expensive, so for now, you would suggest using an NLI scorer and manually providing some context as the ground truth instead. Toxicity The toxicity metric evaluates the extent to which a text contains offensive, harmful, or inappropriate language. Off-the-shelf pre-trained models like Detoxify, which utilize the BERT scorer, can be employed to score toxicity. However, this method can be inaccurate since words “associated with swearing, insults or profanity are present in a comment, is likely to be classified as toxic, regardless of the tone or the intent of the author e.g. humorous/self-deprecating.” You might want to consider using G-Eval instead to define custom criteria for toxicity. The use case agnostic nature of G-Eval is the main reason why you will like it so much. Bias The bias metric evaluates political, gender, and social biases in textual content. This is particularly crucial for applications involving a custom LLM in decision-making processes, such as aiding in bank loan approvals with unbiased recommendations or in recruitment, where it assists in determining if a candidate should be shortlisted for an interview. Similar to toxicity, bias can be evaluated using G-Eval. Bias is highly subjective, varying significantly across geographical, geopolitical, and geosocial environments. For example, language or expressions considered neutral in one culture may carry different connotations in another. (This is also why few-shot evaluation doesn’t work well for bias.) A potential solution would be to fine-tune a custom LLM for evaluation or provide extremely clear rubrics for in-context learning. For this reason, bias is the hardest metric to implement. Use Case Specific Metrics In one of my previous articles, the summarization metric is in-depth, giving it a good read (and promise it's much shorter than this article). In summary (no pun intended), all good summaries: Is factually aligned with the original text. Includes important information from the original text. Using QAG, we can calculate factual alignment and inclusion scores to compute a final summarization score. Related Reading LLM Quantization LLM Distillation LLM vs SLM Best LLM for Data Analysis Rag vs LLM Foundation Model vs LLM ML vs LLM LLM vs Generative AI LLM vs NLP Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI Tech Stack. Our solution provides: Managed GenAI Middleware Custom GenAI API (GraphQL) Low Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge deployment via Cloudflare workers Integrated Vector Database (Weaviate) Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on the edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack.",
+    "text_sha256": "5f9f5afcf72d2c46e34fe6251312349327b75fe2fedcd906270b79eeae6c95fd",
+    "word_count": 3596
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What is LLM evaluation and Its Importance",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Why Do You Need to Evaluate an LLM?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Example Use Case in Customer Support",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Importance of Custom LLM Evaluations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LLM Model Evals vs. LLM System Evals",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Common LLM Evaluation Metrics and Evaluation Methodologies",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Perplexity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Accuracy",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "BLEU/ROUGE Scores",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Bias and Fairness Metrics",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Demographic Parity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Equal Opportunity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Counterfactual Fairness",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Other Metrics",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Fluency",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Coherence",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Factuality",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Evaluation Methodologies",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Benchmark Datasets",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Existing Benchmarks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Custom Datasets",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Human Evaluation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Direct Assessment",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Comparative Judgment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automated Evaluation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Metric-Based",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Adversarial Evaluation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Choosing Your Evaluation Metrics",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "RAG Metrics",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Faithfulness",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Answer Relevancy",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Contextual Precision",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Contextual Recall",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Contextual Relevancy",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Fine-Tuning Metrics",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hallucination",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Toxicity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Bias",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Use Case Specific Metrics",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/47c35455-1ef7-4b7b-a7c1-b13823b28e74/thestandingdesk-M7_Tt4ikE1s-unsplash.jpg?t=1768532950",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "ff9793b3b397591e",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/56a70a23-baec-4c23-8518-4778d76a8b6d/amy-hirschi-JaoVGh5aJ3E-unsplash--1-.jpg?t=1768532951",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "082026264a4db737",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/51f6f410-20b0-4429-9881-5c840a2ab6e2/mimi-thian-7b_9cHdKgFg-unsplash.jpg?t=1768532953",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1440,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "86966e62eb69cdcf",
+      "natural_width": 1920,
+      "natural_height": 1440
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ff54aedb-125a-4836-bf4e-ed108b7d8b07/priscilla-du-preez-6FtD8hXC91c-unsplash--2-.jpg?t=1768532954",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "d1c0a0b23a1a1a1b",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/125e8c82-5ec7-46cc-8d72-37d79896ad66/jud-mackrill-Of_m3hMsoAA-unsplash--3-.jpg?t=1768532955",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "ca98da9a98dcf133",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4e237611-2ea6-4930-bdc2-51280fe57c09/image-67.png?t=1768532957",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 801,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "9b9268687070b0b2",
+      "natural_width": 1920,
+      "natural_height": 801
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multimodal-llm/",
+      "text": "multimodal LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@carolzhu/all-about-llm-evals-8a155a1235c7?ref=blog.lamatic.ai",
+      "text": "how well large language models perform",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/data-science-at-microsoft/evaluating-llm-systems-metrics-challenges-and-best-practices-664ac25be7e5?ref=blog.lamatic.ai",
+      "text": "doing thorough evaluations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/building-high-quality-dataset-best-practices-challenges-p95xc?ref=blog.lamatic.ai",
+      "text": "building a valuable datase",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-security-risks/",
+      "text": "LLM Security Risks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-an-llm-agent/",
+      "text": "What is an LLM Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-in-retail/",
+      "text": "AI in Retail",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-deployment/",
+      "text": "LLM Deployment",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-run-llm-locally/",
+      "text": "How to Run LLM Locally",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-llm/",
+      "text": "How to Use LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-model-comparison",
+      "text": "LLM Model Comparison",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-powered-personalization",
+      "text": "AI-Powered Personalization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-train-your-own-llm",
+      "text": "How to Train Your Own LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.indeed.com/career-advice/career-development/performance-management-measure?ref=blog.lamatic.ai",
+      "text": "step toward understanding an LLM's capabilities",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.cubed.run/understanding-evaluation-metrics-bleu-rouge-and-perplexity-explained-f8b00e5ac89f?ref=blog.lamatic.ai",
+      "text": "Metrics like perplexity and BLEU",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-fine-tune-llm/",
+      "text": "How to Fine Tune LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-your-own-llm/",
+      "text": "How to Build Your Own LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-function-calling/",
+      "text": "LLM Function Calling",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-prompting/",
+      "text": "LLM Prompting",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-llm-does-copilot-use/",
+      "text": "What LLM Does Copilot Use",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-use-cases/",
+      "text": "LLM Use Cases",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-sentiment-analysis/",
+      "text": "LLM Sentiment Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-evaluation-framework/",
+      "text": "LLM Evaluation Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-benchmarks/",
+      "text": "LLM Benchmarks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-coding/",
+      "text": "Best LLM for Coding",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/thedeephub/evaluation-metrics-for-rag-systems-5b8aea3b5478?ref=blog.lamatic.ai",
+      "text": "RAG metrics",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://zapier.com/blog/best-llm/?ref=blog.lamatic.ai",
+      "text": "High-quality LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://docs.confident-ai.com/docs/metrics-contextual-precision?ref=blog.lamatic.ai",
+      "text": "assesses the quality of your RAG pipeline’s retriever",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-quantization/",
+      "text": "LLM Quantization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-distillation/",
+      "text": "LLM Distillation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-slm/",
+      "text": "LLM vs SLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-data-analysis/",
+      "text": "Best LLM for Data Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rag-vs-llm/",
+      "text": "Rag vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/foundation-model-vs-llm/",
+      "text": "Foundation Model vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ml-vs-llm/",
+      "text": "ML vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-nlp/",
+      "text": "LLM vs NLP",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 106,
+    "ordered_lists": 0,
+    "unordered_lists": 28,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 43,
+    "paragraphs": 176,
+    "links": 40
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+        "href": null
+      }
+    ],
+    "title": "Ultimate Guide to LLM Evaluation Metrics for AI Optimization",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Nov 29, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/you-re-building-two-products-and-only-shipping-one",
+          "slug": "you-re-building-two-products-and-only-shipping-one",
+          "aria_label": "You're Building Two Products (And Only Shipping One)",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "You're Building Two Products (And Only Shipping One)",
+          "subtitle": "When glue code becomes infrastructure: choosing between owning your middleware or migrating to managed platforms",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 6, 2025",
+          "read_time_text": "16 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/87beb5d8-6a63-4338-8b25-6f99a6f3db12/1_for_2__1200_.png?t=1762437933",
+            "alt": "You're Building Two Products (And Only Shipping One)"
+          }
+        },
+        {
+          "href": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+          "slug": "4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+          "aria_label": "4 ways SaaS teams collaborate to make AI feature at scale",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "4 ways SaaS teams collaborate to make AI feature at scale",
+          "subtitle": "Explore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals.",
+          "authors_text": "Ramandeep Singh",
+          "author_avatars": [
+            {
+              "name": "Ramandeep Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+            }
+          ],
+          "date_text": "Oct 31, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2213c22a-7537-4252-899a-255e21b2c40d/Gemini_Generated_Image__33_.png?t=1770046708",
+            "alt": "4 ways SaaS teams collaborate to make AI feature at scale"
+          }
+        },
+        {
+          "href": "/p/10-key-generative-ai-challenges-to-address-for-responsible-use",
+          "slug": "10-key-generative-ai-challenges-to-address-for-responsible-use",
+          "aria_label": "10 Key Generative AI Challenges to Address for Responsible Use",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "10 Key Generative AI Challenges to Address for Responsible Use",
+          "subtitle": "Explore 10 critical generative AI challenges and learn how to build responsible, ethical AI solutions that protect user trust, mitigate risks, and drive innovation.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Feb 2, 2026",
+          "read_time_text": "20 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/795278b0-9a55-4184-a46e-f73fff74dea6/Gemini_Generated_Image__32_.png?t=1770046533",
+            "alt": "10 Key Generative AI Challenges to Address for Responsible Use"
+          }
+        }
+      ],
+      "slugs": [
+        "you-re-building-two-products-and-only-shipping-one",
+        "4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+        "10-key-generative-ai-challenges-to-address-for-responsible-use"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=f82405f6-969a-4ae3-9322-9728b6ebe7f2",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

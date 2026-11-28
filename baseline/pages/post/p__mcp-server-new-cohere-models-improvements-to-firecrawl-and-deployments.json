@@ -1,0 +1,757 @@
+{
+  "path": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+  "url": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+  "twin": {
+    "path": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments/",
+    "error": null
+  },
+  "raw_html_sha256": "055473f57dc873edab234a7d18dd3ba322d563fc3d0aa62322f82fab8a18ee20",
+  "head": {
+    "title": "MCP & Cohere Launch: New Integrations & Model Support 🚀",
+    "meta_description": "Lamatic Studio expands with MCP Server integration, Cohere model support, Firecrawl Node upgrade, and enhanced deployments for seamless AI workflow development. 🚀",
+    "canonical": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "og:title": "MCP & Cohere Launch: New Integrations & Model Support 🚀",
+      "og:description": "Lamatic Studio expands with MCP Server integration, Cohere model support, Firecrawl Node upgrade, and enhanced deployments for seamless AI workflow development. 🚀",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+      "og:image:alt": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "twitter:title": "MCP & Cohere Launch: New Integrations & Model Support 🚀",
+      "twitter:description": "Lamatic Studio expands with MCP Server integration, Cohere model support, Firecrawl Node upgrade, and enhanced deployments for seamless AI workflow development. 🚀",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-08-01T18:44:43.654Z",
+      "article:modified_time": "2025-08-01T22:47:32Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+        "dhash": "20a0cdcd95b58d60",
+        "natural_width": 1200,
+        "natural_height": 691
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+        "dhash": "20a0cdcd95b58d60",
+        "natural_width": 1200,
+        "natural_height": 691
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "url": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments"
+      },
+      "headline": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+      "description": "Excited to introduce MCP integration for secure external data access and tool connectivity, announcing cohere model support, launch the new unified Firecrawl Node for streamlined data crawling, and deliver faster, more stable deployments, built to support growing teams.",
+      "datePublished": "2025-08-01T18:44:43.654Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-08-01T22:47:32Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+            "name": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "MCP Integration You can now connect to external systems and APIs in a secure, modular way with MCP Server integration in Lamatic Studio. Available as part of your flow builder (e.g., in the Text Generate node, MCP Node), this integration unlocks: Trigger flows from new messages in a channel Sync and extract messages with metadata Run sentiment or entity analysis Enable semantic search on conversation history Checkout the docs Model Context Protocol (MCP) - Lamatic.ai Model Context Protocol (MCP) is a standardised protocol that enables AI models to securely access external data sources and tools through a structured interface. lamatic.ai/docs/mcp-tools/mcp Cohere Models Now Available We’ve added support for the Cohere Model, designed for long-context understanding and deep reasoning Handle long documents and complex inputs Perform multi-step Q&A and structured reasoning Great for technical, analytical, or research-heavy content Get more accurate and complete results inside your flows Check out the more information Cohere - Lamatic.ai Integrations Cohere's models are a suite of large language models (LLMs) designed for enterprise use, offering capabilities like text generation, semantic search, and retrieval-augmented generation (RAG). lamatic.ai/integrations/models/cohere Firecrawl Integration Improvement Previously, you had to choose between a Crawler Node or Scraper Node. Now, with the new unified Firecrawl Node, you can configure either behavior directly inside a single node — giving you greater control and a streamlined experience. Use it as a crawler, scraper, or both Cleaner UI for setting crawling depth, filters, and output format Easier debugging and output preview Checkout the docs Firecrawl - Lamatic.ai Integrations Firecrawl is a robust tool designed to transform websites into LLM-ready data by leveraging its Crawler and Scraper functionalities. lamatic.ai/integrations/apps-data-sources/firecrawl Enhance Your Deployment flows We're rolling out a new version of Lamatic Studio focused on faster performance, improved scalability, and better deployment stability. To take advantage of this, update your existing projects to the latest version. More stable runtime across flows Optimized handling of large file and model responses Smoother version upgrade experience for existing customers Other Improvements Improved PostgreSQL Integration: Refined the setup experience with clearer field descriptions and input validation, making it easier to connect your PostgreSQL database without confusion or errors. General Integration Enhancements: Enhanced Google Drive, Google Sheets, OneDrive, S3, SharePoint, and internal utilities with better error messages, improved logging, and clearer configuration flows for easier troubleshooting and more stable setups. Lamatic for Startups Find Fit Faster (free credits, priority support and hands-on expertise) lamatic.ai/startups",
+    "text_sha256": "19c1bd1769ec4495297908a9f2cc251e5a8f929d33079740b332a4f093c29225",
+    "word_count": 401
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "MCP Integration",
+      "id": "mcp-integration"
+    },
+    {
+      "level": 1,
+      "text": "Cohere Models Now Available",
+      "id": "cohere-models-now-available"
+    },
+    {
+      "level": 1,
+      "text": "Firecrawl Integration Improvement",
+      "id": "firecrawl-integration-improvement"
+    },
+    {
+      "level": 1,
+      "text": "Enhance Your Deployment flows",
+      "id": "enhance-your-deployment-flows"
+    },
+    {
+      "level": 1,
+      "text": "Other Improvements",
+      "id": "other-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bff6760f-9190-4324-8d44-eaecc0ab4adf/MCP.png?t=1754038373",
+      "alt": "",
+      "caption": null,
+      "width": 1771,
+      "height": 808,
+      "loading": null,
+      "link": null,
+      "dhash": "d6d961694d8d9466",
+      "natural_width": 1771,
+      "natural_height": 808
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Model%20Context%20Protocol%20(MCP)&description=Model%20Context%20Protocol%20(MCP)%20is%20a%20standardized%20protocol%20that%20enables%20AI%20models%20to%20securely%20access%20external%20data%20sources%20and%20tools%20through%20a%20structured%20interface.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/mcp-tools/mcp",
+      "dhash": "5616c955536b5140",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/aab3853f-f9c4-4696-a4e7-51742ae81b93/cohere.png?t=1754061124",
+      "alt": "",
+      "caption": null,
+      "width": 1418,
+      "height": 825,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "4f66668ecf263330",
+      "natural_width": 1418,
+      "natural_height": 825
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Cohere&description=Cohere%20is%20an%20artificial%20intelligence%20company%20that%20specializes%20in%20natural%20language%20processing%20(NLP)%20and%20large%20language%20models%20(LLMs)%2C%20providing%20developers%20and%20businesses%20with%20tools%20to%20build%20AI-powered%20applications%20through%20their%20API%20platform.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/integrations/models/cohere",
+      "dhash": "560640604b434900",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/aeb3e954-673a-4081-bc29-506d5602b2b3/firecrawl.png?t=1754038510",
+      "alt": "",
+      "caption": null,
+      "width": 1771,
+      "height": 1103,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "676363c353533032",
+      "natural_width": 1771,
+      "natural_height": 1103
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Firecrawl&description=Firecrawl%20is%20a%20robust%20tool%20designed%20to%20transform%20websites%20into%20LLM-ready%20data%20by%20leveraging%20its%20**Crawler**%20and%20**Scraper**%20functionalities.%20Whether%20you%20need%20to%20map%20website%20structures%20or%20extract%20specific%20data%2C%20Firecrawl%20provides%20a%20seamless%20and%20customizable%20solution.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "dhash": "560670734b534100",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3f0ce139-a50d-440c-9260-02836e81f6f0/depl_speed.png?t=1754038589",
+      "alt": "",
+      "caption": null,
+      "width": 1365,
+      "height": 552,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "22877979787091a9",
+      "natural_width": 1365,
+      "natural_height": 552
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/418624be-92c4-4c8f-bc4c-0db2adb04a9c/start.png?t=1752845807",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/startups",
+      "dhash": "783270e8d4d4d42b",
+      "natural_width": 1071,
+      "natural_height": 626
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/mcp-tools/mcp",
+      "text": "Checkout the docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/mcp-tools/mcp",
+      "text": "Model Context Protocol (MCP) - Lamatic.aiModel Context Protocol (MCP) is a standardised protocol that enables AI models to securely access external data sources and tools through a structured interface.lamatic.ai/docs/mcp-tools/mcp",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/models/cohere",
+      "text": "Check out the more information",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/models/cohere",
+      "text": "Cohere - Lamatic.ai IntegrationsCohere's models are a suite of large language models (LLMs) designed for enterprise use, offering capabilities like text generation, semantic search, and retrieval-augmented generation (RAG).lamatic.ai/integrations/models/cohere",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "text": "Checkout the docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "text": "Firecrawl - Lamatic.ai IntegrationsFirecrawl is a robust tool designed to transform websites into LLM-ready data by leveraging its Crawler and Scraper functionalities. lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/startups",
+      "text": "Lamatic for StartupsFind Fit Faster (free credits, priority support and hands-on expertise)lamatic.ai/startups",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 8,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 16,
+    "ordered_lists": 2,
+    "unordered_lists": 3,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 5,
+    "paragraphs": 36,
+    "links": 7
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+        "href": null
+      }
+    ],
+    "title": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+    "subtitle": "Excited to introduce MCP integration for secure external data access and tool connectivity, announcing cohere model support, launch the new unified Firecrawl Node for streamlined data crawling, and deliver faster, more stable deployments, built to support growing teams.",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Aug 1, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/your-lamatic-flows-are-now-callable-from-any-ai-agent",
+          "slug": "your-lamatic-flows-are-now-callable-from-any-ai-agent",
+          "aria_label": "Your Lamatic flows are now callable from any AI agent",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Your Lamatic flows are now callable from any AI agent",
+          "subtitle": "Two new MCPs in this release. Graph MCP turns your deployed flows into tools your AI agent can call directly. Dev MCP gives Claude, Cursor, and Copilot full control over your Lamatic org projects, flows, credentials, and deployments, all from natural language. And deployment details now show flow tags so you always know what's live.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 3, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/24620b85-bbd1-4c76-864d-773d4aa751bb/main_banner.png?t=1780495480",
+            "alt": "Your Lamatic flows are now callable from any AI agent"
+          }
+        },
+        {
+          "href": "/p/loop-node-security-enhancement",
+          "slug": "loop-node-security-enhancement",
+          "aria_label": "Loop Node, Security Enhancement",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Loop Node, Security Enhancement",
+          "subtitle": "Execute more complex flows reliably",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Feb 7, 2025",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/df83df58-c58d-4470-b270-44f46b2a5375/Loop_node_ann.png?t=1738954532",
+            "alt": "Loop Node, Security Enhancement"
+          }
+        },
+        {
+          "href": "/p/memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+          "slug": "memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+          "aria_label": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+          "subtitle": "Introducing Memory Store and Memory Nodes for persistent contextual storage, enhancing LLM interactions. Improvements include a new onboarding experience, API request node upgrades, and enhanced security measures.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Feb 17, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3fdef7c4-001f-4001-994b-6db8380317ca/changelog.png?t=1739800686",
+            "alt": "Introducing Memory, New Onboarding Experience, Improved API Request Node"
+          }
+        }
+      ],
+      "slugs": [
+        "your-lamatic-flows-are-now-callable-from-any-ai-agent",
+        "loop-node-security-enhancement",
+        "memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=9f5ac59e-05d7-4f2d-adac-52d504baf1a1",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

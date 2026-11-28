@@ -1,0 +1,834 @@
+{
+  "path": "/p/lessons-lego",
+  "url": "https://labs.lamatic.ai/p/lessons-lego",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/lessons-lego",
+  "twin": {
+    "path": "/p/lessons-lego/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/lessons-lego/",
+    "error": null
+  },
+  "raw_html_sha256": "eec1ad113bb74188674356c5d28cb8d394841737d54e5b2fff2e2ca5c8a932b2",
+  "head": {
+    "title": "🧱Lessons from Lego",
+    "meta_description": "4 ways to speed up your GenAI roadmap 🛣️",
+    "canonical": "https://labs.lamatic.ai/p/lessons-lego",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/lessons-lego",
+      "og:title": "🧱Lessons from Lego",
+      "og:description": "4 ways to speed up your GenAI roadmap 🛣️",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "og:image:alt": "🧱Lessons from Lego"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/lessons-lego",
+      "twitter:title": "🧱Lessons from Lego",
+      "twitter:description": "4 ways to speed up your GenAI roadmap 🛣️",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-12-23T18:56:26.083Z",
+      "article:modified_time": "2025-12-23T18:56:26.083Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "dhash": "20c0808044f069e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "dhash": "20c0808044f069e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "lessons-lego",
+      "url": "https://labs.lamatic.ai/p/lessons-lego",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/lessons-lego"
+      },
+      "headline": "🧱Lessons from Lego",
+      "description": "4 ways to speed up your GenAI roadmap 🛣️",
+      "datePublished": "2025-12-23T18:56:26.083Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-12-23T18:56:26.083Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/lessons-lego",
+            "name": "🧱Lessons from Lego"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "In this edition The Need for Speed Modularity drives deployment velocity Isn’t this old news? LLMs are obviously modular AI workflows should be modular Managed integrations offer flexibility & functiona … Abstraction Layer Will It Gen? Other Feedback: The Need for Speed 😆Your GenAI application is laughable! At least it will be if you don’t evolve it faster. Last month we described how the traditional DevOps framework has to be adjusted to work well for LLM-connected applications (see DevOps for GenAI). Today we explore the role application design has on deployment velocity. Modularity drives deployment velocity Modular design is not new. Its many benefits are well established by Amazon and others that pivoted to service oriented architectures in the early 2000s. While modular design isn’t new, GenAI is. And it takes the need for modularity to a whole new level. Isn’t this old news? Modular design is easy once the pieces exist and you know how they fit together. Just as Legos allow us to create complex structures by snapping together simple, interchangeable parts, a modular approach to GenAI allows us to build sophisticated systems from simple components. Just as creating the first set of Legos was challenging, so is the process of carving up the pieces of a GenAI system into a set of re-usable and interchangeable modules. LLMs are obviously modular It’s easy to see why foundation models should be treated as interchangeable modules. Not only does the steady drumbeat of new model releases force product teams to constantly re-evaluate the relative quality, speed and cost of different models, the need for failover options also demands that LLMs be “hot-swappable” in production GenAI systems. ❝ Lamatic.ai offers hot-swappable integrations to over 40 models from leading vendors as well as the ability to host and integrate private models. AI workflows should be modular GenAI builders quickly realize there are many ways to generate a given output. And new research is constantly suggesting alternative paths to evaluate. Effective evaluation requires that these workflows be easily modified and tested against one another. Modularity makes iterating and testing alternative workflows easier and faster. Managed integrations offer flexibility & functionality This one is less obvious, but integrations to best-of-breed subsystems offer a valuable form of modularity - especially given the speed of innovation across the GenAI ecosystem. These managed integrations make it possible to quickly add new capabilities to your GenAI tech stack. This best-of-breed approach also mitigates the risk of being stuck with inferior tools. ❝ Lamatic.ai’s drag-and-drop integrations to leading data sources, AI tools and front-end applications makes it easy to add new capabilities. Abstraction Layer History shows us that new technologies often give rise to middleware that itself creates modularity. For instance, the advent of the internet gave rise to Content Delivery Networks (CDNs). While CDNs provide sophisticated state-of-the-art capabilities, they also offer simplifying modularity to the companies that use them. In this same vein, Lamatic.ai delivers powerful capabilities while simultaneously reducing complexity and the amount of custom code companies must build and maintain. ❝ Helpful Analogy: CDNs like Cloudflare & Akamai add value to HTTP requests in ways that are similar to how Lamatic adds value to LLM requests (acceleration, quality, scalability, security, etc.). Will It Gen? As builders, we know it takes both imagination and know-how to create value. To spark this imagination & share this community’s collective know-how, we’re introducing a newsletter section called “Will It Gen?”. This section will drill down on interesting applications of GenAI - detailing the goal(s), exploring alternative approaches and examining the actual results. We’d love to feature GenAI applications you’ve either built or are thinking about building. To suggest an application you’d like us to explore in an upcoming edition of “Will It Gen?”, click here. Other Feedback: We produce this newsletter for you! Please share your thoughts on what you’d like to see more (or less) of. Just join our Slack community (click below) or respond to this email with your feedback. Join this Slack community Engage, share and learn. Let’s help each other all while shaping the GenAI Tech Stack of the future. lamatic.typeform.com/slack Lamatic.ai | GenAI API in minutes Build GenAI faster, together at scale. | Managed GenAI development and deployment platform designed to help product teams collaborate easily, iterate faster and operate better. lamatic.ai",
+    "text_sha256": "fe3398de0018f8fe9df2923eac84eb2f7ac447dceeccd102461e42a52d19db28",
+    "word_count": 717
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "In this edition",
+      "id": null
+    },
+    {
+      "level": 1,
+      "text": "The Need for Speed",
+      "id": "the-need-for-speed"
+    },
+    {
+      "level": 4,
+      "text": "Modularity drives deployment velocity",
+      "id": "modularity-drives-deployment-veloci"
+    },
+    {
+      "level": 4,
+      "text": "Isn’t this old news?",
+      "id": "isnt-this-old-news"
+    },
+    {
+      "level": 4,
+      "text": "LLMs are obviously modular",
+      "id": "ll-ms-are-obviously-modular"
+    },
+    {
+      "level": 4,
+      "text": "AI workflows should be modular",
+      "id": "ai-workflows-should-be-modular"
+    },
+    {
+      "level": 4,
+      "text": "Managed integrations offer flexibility & functionality",
+      "id": "managed-integrations-offer-flexibil"
+    },
+    {
+      "level": 4,
+      "text": "Abstraction Layer",
+      "id": "abstraction-layer"
+    },
+    {
+      "level": 1,
+      "text": "Will It Gen?",
+      "id": "will-it-gen"
+    },
+    {
+      "level": 2,
+      "text": "Other Feedback:",
+      "id": "other-feedback"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "🧱Lessons from Lego",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "20c8828264f169e9",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/95e5cfb0-a09e-48bf-ad7d-393fd9447282/Legos.png?t=1719888672",
+      "alt": "",
+      "caption": "Just as creating the first set of Legos was challenging, so is the process of carving up the pieces of a GenAI system into a set of re-usable and interchangeable modules.",
+      "width": 452,
+      "height": 195,
+      "loading": null,
+      "link": null,
+      "dhash": "522068d898b0f070",
+      "natural_width": 452,
+      "natural_height": 195
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1ab48f4c-fb2e-400d-981a-50d47637dd93/Modular_Workflows.gif?t=1719880429",
+      "alt": "",
+      "caption": null,
+      "width": 560,
+      "height": 420,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2866762553626262",
+      "natural_width": 560,
+      "natural_height": 420
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5a068268-1475-40f8-a4cd-aeeb81f639fa/Lamatic_plug_in.png?t=1719889005",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 748,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b96b7bbb9393f168",
+      "natural_width": 1292,
+      "natural_height": 748
+    },
+    {
+      "region": "main",
+      "src": "https://images.typeform.com/images/bF5PG9YMUr57/image/default",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.typeform.com/slack",
+      "dhash": "0a000010ca602004",
+      "natural_width": 800,
+      "natural_height": 500
+    },
+    {
+      "region": "main",
+      "src": "https://assets-global.website-files.com/65ef2805bd1160e6402b86cd/664dee7490305e7dbb2fcde3_Collaborate%20flow%201%401x-25fps.gif",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/",
+      "dhash": "2866762553626262",
+      "natural_width": 560,
+      "natural_height": 420
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "#the-need-for-speed",
+      "text": "The Need for Speed",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#modularity-drives-deployment-veloci",
+      "text": "Modularity drives deployment velocity",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#isnt-this-old-news",
+      "text": "Isn’t this old news?",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#ll-ms-are-obviously-modular",
+      "text": "LLMs are obviously modular",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#ai-workflows-should-be-modular",
+      "text": "AI workflows should be modular",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#managed-integrations-offer-flexibil",
+      "text": "Managed integrations offer flexibility & functiona …",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#abstraction-layer",
+      "text": "Abstraction Layer",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#will-it-gen",
+      "text": "Will It Gen?",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#other-feedback",
+      "text": "Other Feedback:",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/p/devops-genai",
+      "text": "DevOps for GenAI",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/forms/ad47252e-3505-4aaa-9ab2-ff92fc0f4553",
+      "text": "click here",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.typeform.com/slack",
+      "text": "Join this Slack community Engage, share and learn. Let’s help each other all while shaping the GenAI Tech Stack of the future.lamatic.typeform.com/slack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/",
+      "text": "Lamatic.ai | GenAI API in minutesBuild GenAI faster, together at scale. | Managed GenAI development and deployment platform designed to help product teams collaborate easily, iterate faster and operate better.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 9,
+    "ordered_lists": 0,
+    "unordered_lists": 10,
+    "blockquotes": 0,
+    "pull_quotes": 3,
+    "quotes_total": 3,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 10,
+    "paragraphs": 31,
+    "links": 16
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "🧱Lessons from Lego",
+        "href": null
+      }
+    ],
+    "title": "🧱Lessons from Lego",
+    "subtitle": "4 ways to speed up your GenAI roadmap 🛣️",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Dec 23, 2025",
+    "read_time_text": null,
+    "tags": [],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "🧱Lessons from Lego"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/alerts",
+          "slug": "alerts",
+          "aria_label": "Errors don't wait for you to check the logs. Now you don't have to either.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+          "subtitle": "We built error alerts so you're never the last to know something broke.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Jun 25, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+            "alt": "Errors don't wait for you to check the logs. Now you don't have to either."
+          }
+        },
+        {
+          "href": "/p/your-agents-can-now-search-your-files",
+          "slug": "your-agents-can-now-search-your-files",
+          "aria_label": "Your agents can now search your files",
+          "tag": null,
+          "tag_more": null,
+          "title": "Your agents can now search your files",
+          "subtitle": "Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once.",
+          "authors_text": "Lamatic Labs, +2",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            },
+            {
+              "name": "Ramandeep Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+            }
+          ],
+          "date_text": "Nov 2, 2026",
+          "read_time_text": "6 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e9adb178-4b14-417c-a7e4-2e426f47a51e/feedback-api-hero.png?t=1792778874",
+            "alt": "Your agents can now search your files"
+          }
+        },
+        {
+          "href": "/p/lamatic-ai-renews-soc-2-type-2",
+          "slug": "lamatic-ai-renews-soc-2-type-2",
+          "aria_label": "Lamatic.ai Renews SOC 2 Type 2 ",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic.ai Renews SOC 2 Type 2",
+          "subtitle": "Now Covering Security, Confidentiality, and Availability | Improved Performance, Better Security",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 14, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/99da374e-4867-4e28-bc3d-71944bbe2490/image__4_.png?t=1786722225",
+            "alt": "Lamatic.ai Renews SOC 2 Type 2 "
+          }
+        }
+      ],
+      "slugs": [
+        "alerts",
+        "your-agents-can-now-search-your-files",
+        "lamatic-ai-renews-soc-2-type-2"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=b86e0c0a-3afd-42d4-a1ed-48b35e5b3c52",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

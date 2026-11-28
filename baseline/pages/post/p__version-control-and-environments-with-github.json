@@ -1,0 +1,806 @@
+{
+  "path": "/p/version-control-and-environments-with-github",
+  "url": "https://labs.lamatic.ai/p/version-control-and-environments-with-github",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/version-control-and-environments-with-github",
+  "twin": {
+    "path": "/p/version-control-and-environments-with-github/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/version-control-and-environments-with-github/",
+    "error": null
+  },
+  "raw_html_sha256": "27fbc7d90484545f49179e10eb5863642b8f5b350d23d1dcefe66f2f9adaf1c5",
+  "head": {
+    "title": "Version Control and Environments with Github VCS",
+    "meta_description": "We’re excited to unveil full project-level Version Control, and Environment Management for staging, testing, and production.",
+    "canonical": "https://labs.lamatic.ai/p/version-control-and-environments-with-github",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/version-control-and-environments-with-github",
+      "og:title": "Version Control and Environments with Github VCS",
+      "og:description": "We’re excited to unveil full project-level Version Control, and Environment Management for staging, testing, and production.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/49c6fecb-3fd0-4989-be83-e3fa7f646446/vsccover.png?t=1763569554",
+      "og:image:alt": "Version Control and Environments with Github VCS"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/version-control-and-environments-with-github",
+      "twitter:title": "Version Control and Environments with Github VCS",
+      "twitter:description": "We’re excited to unveil full project-level Version Control, and Environment Management for staging, testing, and production.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/49c6fecb-3fd0-4989-be83-e3fa7f646446/vsccover.png?t=1763569554",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-11-19T17:01:08.813Z",
+      "article:modified_time": "2025-11-19T21:05:03Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/49c6fecb-3fd0-4989-be83-e3fa7f646446/vsccover.png?t=1763569554",
+        "dhash": "d08e0f3b6d6b6b69",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/49c6fecb-3fd0-4989-be83-e3fa7f646446/vsccover.png?t=1763569554",
+        "dhash": "d08e0f3b6d6b6b69",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "version-control-and-environments-with-github",
+      "url": "https://labs.lamatic.ai/p/version-control-and-environments-with-github",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/version-control-and-environments-with-github"
+      },
+      "headline": "Version Control and Environments with Github VCS",
+      "description": "We’re excited to unveil full project-level Version Control, and Environment Management for staging, testing, and production.",
+      "datePublished": "2025-11-19T17:01:08.813Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/49c6fecb-3fd0-4989-be83-e3fa7f646446/vsccover.png?t=1763569554"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-11-19T21:05:03Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/version-control-and-environments-with-github",
+            "name": "Version Control and Environments with Github VCS"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Launch Highlights Version Control (Project-Level VCS) How to Enable Version Control Manage Your Project with Environments 🔔 Launch Timeline 🎉 Events Today, we’re introducing two major upgrades that bring stability, safety, and structure to how you build and deploy with Lamatic. These updates solve core problems around tracking changes, testing safely, and managing production workflows with confidence. Version Control (Project-Level VCS) We’re thrilled to introduce project-level version control, providing complete visibility and security across all your workflows. This allows you to track every change compare versions before restoring and duplicate past states for experimentation. No more guessing what changed or losing stable configurations, Version Control makes your workflow consistent, auditable, and team-friendly. With Lamatic AI full Version Control System at the project level, enabling you to: Track every change across all flows Revert to previous states instantly Organize iterations cleanly Debug and experiment safely This unlocks a more stable, repeatable, and scalable workflow for teams. How to Enable Version Control To implement: Go to Project Settings and Integrations. Connect to GitHub and select the repository and branch. Create a new branch from the base branch in the lamatic project. Switch to the new branch and pull or merge it into the production branch. Docs → https://lamatic.ai/docs/version-control Manage Your Project with Environments We’re excited to introduce Environments, a powerful new way to manage how your flows evolve from development to production. Each environment is an isolated workspace powered by branching (dev → staging → production). Development → Staging → Production — now built directly into Lamatic. Environments allow you to: Create isolated workspaces Develop and test safely without touching production Use branching and merging to manage flow evolution Run multiple versions of flows simultaneously Each environment maps to a VCS branch, giving you full control over how and when changes move across stages. Docs → https://lamatic.ai/docs/environment 🔔 Launch Timeline Launch Week #3 - 🛎️ Get Notified Welcome to Lamatic Launch Week 3 — our biggest launch yet, celebrating creativity, innovation, and the community that makes Lamatic come alive. lamatic.ai/launch-week 🎉 Events We are doing virtual and in person events throughout the week. We would love for you to join us. Product Hunt Launch 📍Online → November 21 Lamatic.ai ProductHunt Launch Lamatic 3 is here—your fastest way to turn domain expertise into production-grade AI agents. Whether you’re building internal copilots, customer-facing AI Products, Lamatic 3 has got your back. Join us on the launch → Give us a review for Lamatic credits and some exclusive goodies. luma.com/lamatic-ph",
+    "text_sha256": "b9876be1c7b9849389a0ca741b1957118862547bf22b38bf0fe6ae73407e0e1d",
+    "word_count": 415
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Launch Highlights",
+      "id": null
+    },
+    {
+      "level": 1,
+      "text": "Version Control (Project-Level VCS)",
+      "id": "version-control-project-level-vcs"
+    },
+    {
+      "level": 3,
+      "text": "How to Enable Version Control",
+      "id": "how-to-enable-version-control"
+    },
+    {
+      "level": 1,
+      "text": "Manage Your Project with Environments",
+      "id": "manage-your-project-with-environmen"
+    },
+    {
+      "level": 1,
+      "text": "🔔 Launch Timeline",
+      "id": "launch-timeline"
+    },
+    {
+      "level": 1,
+      "text": "🎉 Events",
+      "id": "events"
+    },
+    {
+      "level": 2,
+      "text": "Product Hunt Launch",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/49c6fecb-3fd0-4989-be83-e3fa7f646446/vsccover.png?t=1763569554",
+      "alt": "Version Control and Environments with Github VCS",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "d08e073b6d6f6b69",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/de5084fa-d6f8-4a6d-a901-fb006a8fd883/Lamatic_Launch_Week_3_Announcement__1_.png?t=1763483776",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 480,
+      "loading": null,
+      "link": "https://lamatic.ai/launch-week",
+      "dhash": "00c8cc4c464c0908",
+      "natural_width": 1920,
+      "natural_height": 480
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5795d413-bbdb-4f78-821a-477282e9b9ac/vcss.png?t=1763559413",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "f0cf0f2f251d1706",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ffcf5ef2-46b0-448f-bf65-b9587478deac/vcs-imp.png?t=1763570707",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "cc4d133767131d07",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/210d2bc5-0248-489f-bc0b-2e8c2d1b855e/envv.png?t=1763559422",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "d04e0f1f1f170e06",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b5e15a47-6b86-435d-80c7-a3419f301d60/d33.png?t=1763559443",
+      "alt": "",
+      "caption": null,
+      "width": 1080,
+      "height": 1150,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "6d6d617d59797d5f",
+      "natural_width": 1080,
+      "natural_height": 1150
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1bbd09ef-33e8-4ae2-84a9-665d00f95410/Lamatic_Launch_Week_3_Announcement__1_.png?t=1763256086",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/launch-week",
+      "dhash": "00c8cc4c464c0908",
+      "natural_width": 1920,
+      "natural_height": 480
+    },
+    {
+      "region": "main",
+      "src": "https://og.luma.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=419/api/event-one?calendar_avatar=https%3A%2F%2Fimages.lumacdn.com%2Fcalendars%2F7r%2Fb58c66d6-d5b0-46f1-ab00-af0b80bb7ddc.png&calendar_name=Lamatic.ai&color0=%23131213&color1=%23fdfcfd&color2=%23e54034&host_avatar=https%3A%2F%2Fimages.lumacdn.com%2Favatars%2Fo5%2F0924ad17-edc0-495e-8afb-a82266f1dffb&host_name=Aman%20Sharma&img=https%3A%2F%2Fimages.lumacdn.com%2Fevent-covers%2Fh5%2F10c1a4b6-1a85-481c-b023-5efe9ea38dfe.png&name=Lamatic.ai%20ProductHunt%20Launch",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://luma.com/lamatic-ph",
+      "dhash": "3b137b7b7b5d5b5f",
+      "natural_width": 800,
+      "natural_height": 419
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/launch-week",
+      "text": "Launch Week",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/launch-week",
+      "text": null,
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "#version-control-project-level-vcs",
+      "text": "Version Control (Project-Level VCS)",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#how-to-enable-version-control",
+      "text": "How to Enable Version Control",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#manage-your-project-with-environmen",
+      "text": "Manage Your Project with Environments",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#launch-timeline",
+      "text": "🔔 Launch Timeline",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#events",
+      "text": "🎉 Events",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/version-control",
+      "text": "https://lamatic.ai/docs/version-control",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/environment",
+      "text": "https://lamatic.ai/docs/environment",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/launch-week",
+      "text": "Launch Week #3 - 🛎️ Get NotifiedWelcome to Lamatic Launch Week 3 — our biggest launch yet, celebrating creativity, innovation, and the community that makes Lamatic come alive.lamatic.ai/launch-week",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://luma.com/lamatic-ph",
+      "text": "Lamatic.ai ProductHunt Launch Lamatic 3 is here—your fastest way to turn domain expertise into production-grade AI agents. Whether you’re building internal copilots, customer-facing AI Products, Lamatic 3 has got your back.Join us on the launch → Give us a review for Lamatic credits and some exclusive goodies.luma.com/lamatic-ph",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 7,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 17,
+    "ordered_lists": 1,
+    "unordered_lists": 8,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 7,
+    "paragraphs": 38,
+    "links": 10
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Version Control and Environments with Github VCS",
+        "href": null
+      }
+    ],
+    "title": "Version Control and Environments with Github VCS",
+    "subtitle": "We’re excited to unveil full project-level Version Control, and Environment Management for staging, testing, and production.",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Nov 19, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Launch Week",
+        "href": "/t/launch-week"
+      },
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/49c6fecb-3fd0-4989-be83-e3fa7f646446/vsccover.png?t=1763569554",
+      "alt": "Version Control and Environments with Github VCS"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/soc-2-gdpr-compliance",
+          "slug": "soc-2-gdpr-compliance",
+          "aria_label": "Lamatic is SOC 2 & GDPR Compliance",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic is SOC 2 & GDPR Compliance",
+          "subtitle": "Our Continuing Commitment to Excellence in Security and Trust",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 12, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4ee18ef7-a716-4c9b-b111-806c4aa99ae1/secure_release.png?t=1754952161",
+            "alt": "Lamatic is SOC 2 & GDPR Compliance"
+          }
+        },
+        {
+          "href": "/p/webflow-integration",
+          "slug": "webflow-integration",
+          "aria_label": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements",
+          "subtitle": "Introducing Webflow Integration. Also enhancing developer workflows with features like Saving Model Credential as a draft and SharePoint Integration upgrades including improved logs, testing updates and draft credential support.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Mar 6, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/ff6f2b6f-94ec-41a1-835a-4ac6fbc0dd67/thumchhh2.png?t=1772821678",
+            "alt": "Webflow Integration, Draft Credentials, SharePoint Upgrades & DevX Improvements"
+          }
+        },
+        {
+          "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+          "slug": "lamatic-cli-and-real-time-cost-in-logs",
+          "aria_label": "Lamatic CLI and real-time cost in logs",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Lamatic CLI and real-time cost in logs",
+          "subtitle": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 22, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+            "alt": "Lamatic CLI and real-time cost in logs"
+          }
+        }
+      ],
+      "slugs": [
+        "soc-2-gdpr-compliance",
+        "webflow-integration",
+        "lamatic-cli-and-real-time-cost-in-logs"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=801296ea-594f-4bd8-88ce-b8d0ecaebeb6",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

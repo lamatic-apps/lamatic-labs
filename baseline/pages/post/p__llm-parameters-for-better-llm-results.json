@@ -1,0 +1,713 @@
+{
+  "path": "/p/llm-parameters-for-better-llm-results",
+  "url": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results",
+  "twin": {
+    "path": "/p/llm-parameters-for-better-llm-results/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results/",
+    "error": null
+  },
+  "raw_html_sha256": "1c9d42a02ad74a1e65a2c220b88df4133168ec04fa8535e5f5f7527fc7460440",
+  "head": {
+    "title": "LLM Parameters Explained: Unlocking Better AI Responses",
+    "meta_description": "Master LLM parameters like a pro: Learn how to fine-tune AI tools and get more accurate, creative, and reliable results without being a developer.",
+    "canonical": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Naitik Kapadia",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results",
+      "og:title": "LLM Parameters Explained: Unlocking Better AI Responses",
+      "og:description": "Master LLM parameters like a pro: Learn how to fine-tune AI tools and get more accurate, creative, and reliable results without being a developer.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+      "og:image:alt": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results",
+      "twitter:title": "LLM Parameters Explained: Unlocking Better AI Responses",
+      "twitter:description": "Master LLM parameters like a pro: Learn how to fine-tune AI tools and get more accurate, creative, and reliable results without being a developer.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Naitik Kapadia",
+      "article:published_time": "2026-01-13T20:52:30.041Z",
+      "article:modified_time": "2026-01-13T21:55:02Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+        "dhash": "072745536767030f",
+        "natural_width": 1024,
+        "natural_height": 669
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+        "dhash": "072745536767030f",
+        "natural_width": 1024,
+        "natural_height": 669
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "llm-parameters-for-better-llm-results",
+      "url": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results"
+      },
+      "headline": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+      "description": "How to get more useful answers from ChatGPT or AI tools by tweaking a few key settings.",
+      "datePublished": "2026-01-13T20:52:30.041Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Naitik Kapadia",
+        "url": "https://labs.lamatic.ai/authors/naitik-kapadia",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/thumb_Screenshot_2026-01-13_at_3.42.19_PM.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-13T21:55:02Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/llm-parameters-for-better-llm-results",
+            "name": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Have you ever used ChatGPT, an AI agent, or a tool with agents and thought: ❝ “Hmm… this isn’t quite what I expected.” You’re not alone. And honestly, it’s probably not your fault. The output you get from AI depends not just on your prompt, but also on a handful of under-the-hood settings known as parameters. The good news? You don’t have to be a developer to understand or use them. This post is your friendly, non-coder guide to LLM parameters: what they mean, and how you can use them (even in no-code tools!) to get more useful, reliable, or creative results. 🧠 What Are “Parameters” in LLM? Think of parameters as sliders or dials that control how the AI behaves. They don’t change the AI model itself; they just change how it responds to you. Imagine you’re a movie director: You decide if the actor should be serious or funny (that’s a parameter). Whether they give a 1-line answer or a monologue (another parameter). Whether they improvise or stick to the script (yep, also a parameter). A few simple tweaks can dramatically shift how helpful, creative, or clear the output is. 🎛️ The 5 AI Parameters That Actually Matter Let’s break down the most important ones, without jargon, just real-world impact: 1. Temperature → Controls Creativity vs. Safety Lower (0.1–0.4): Predictable, safe, to-the-point. Higher (0.7–1): Creative, surprising, exploratory. Use this when: You want reliable, factual outputs? Set it low. You want ideas, names, or concepts? Set it higher. Example: ❝ “Give me 5 startup names for a mood-tracking app.” Try it with 0.2 vs. 0.9, totally different vibes. 2. Top-p (a.k.a. Nucleus Sampling) → How Wide the AI Can Roam This one often gets confused or sloppily explained. Here’s the deal: Top-p tells the model how broad a pool of responses it should consider. Top-p = 1.0: Go wild, consider all possible answers. Top-p = 0.5: Narrow it down, only consider the top 50% most likely responses. Tip: Top-p and temperature both affect randomness. Usually, tweak one or the other, not both at the same time. If changing temperature isn’t helping, then adjust top-p. 3. Max Tokens → How Long the Response Can Be Think of this as a word (or really, chunk) count limit. Short answer? Set max tokens to 50–100. Long-form article? 1000+. Getting incomplete/half-baked answers? Increase this value. (Some tools hide this, but if the reply ends abruptly, this could be why.) 4. System Prompt → Set the AI’s Personality & Role Not a slider, but just as powerful. The system prompt tells the AI who it is and how to act. Example system prompts: “You are a sarcastic Gen Z friend helping someone write a tweet.” “You are a helpful coach for busy founders, focused on productivity.” You’ll see this in tools like Replit Agents, MindPal, or when building GPTs in ChatGPT itself. 💡 If your outputs feel bland or generic, change the system prompt. Be specific! Give the AI a role to play. 5. Presence & Frequency Penalty → Prevent Repetition Ever have the AI keep repeating itself, like: ❝ “You can do this. You can do this. You can do this.” Here’s how to fix it: Presence penalty: Encourages new ideas (mentions new concepts). Frequency penalty: Discourages repeating the same words/phrases. You might not see these in basic tools, but if the platform gives you “Advanced Options,” these are worth tweaking. 🛠 Where Can You Use These (No Coding Required)? You don’t need to write code or use the OpenAI API to play with parameters. Try them in: Lamatic Studio /OpenAI Playground: Easy web UI with sliders for each parameter. Lamatic Model Configuration Many AI tools: Look for “Advanced” or “Custom” options. OpenAI Prompt Playground ✨ Real-World Use Cases: When Should You Tweak What? Naming a product? Increase temperature for original, surprising ideas. Writing tweets or brand content? Add a bold, funny, or on-brand system prompt. Extracting structured data (emails, tags, etc)? Lower the temperature, use a smaller max tokens for clean, reliable data. AI keeps rambling or repeating? Set a max token limit and increase the frequency penalty. 💬 Don’t Learn to Code—Learn to Steer Once you understand these 5–6 settings, you stop feeling like: ❝ “Ugh, ChatGPT is random and unreliable.” and start saying: “Okay cool, I know how to tune this!” AI isn’t magic. It’s predictable when you know how to steer it. 🧪 TL;DR Parameter Cheat Sheet Parameter What it Controls Quick Tip Temperature How creative/unpredictable output is Lower for facts, higher for ideas Top-p Range of outputs sampled Lower for focus, 1.0 for full variety Max Tokens Response length Short for summaries, long for articles System Prompt AI’s tone and “character” “Be a Gen Z productivity coach”, etc Presence Penalty Explores new ideas Higher for more novelty Frequency Penalty Reduces repeated words/phrases Use if it keeps repeating itself 🧠 Final Thought: Prompting Isn’t Just Typing Prompting isn’t just what you type, it’s how you configure the experience. You don’t need an engineering degree. You just need curiosity, and a willingness to tweak a few settings. Next time a response feels off: don’t just rewrite the prompt, check the parameters, too. You’re closer to great AI output than you think. Build your first workflow. See how much faster you can iterate when the infrastructure is solid.​ Then expand to the workflows that move the needle on revenue, cost, and customer experience. lamatic.ai",
+    "text_sha256": "e718ad94163633efe458ccaa548803ac4ed9d411828fc910a69d56cb47236302",
+    "word_count": 903
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "🧠 What Are “Parameters” in LLM?",
+      "id": "what-are-parameters-in-llm"
+    },
+    {
+      "level": 2,
+      "text": "🎛️ The 5 AI Parameters That Actually Matter",
+      "id": "the-5-ai-parameters-that-actually-m"
+    },
+    {
+      "level": 3,
+      "text": "1. Temperature → Controls Creativity vs. Safety",
+      "id": "1-temperature-controls-creativity-v"
+    },
+    {
+      "level": 3,
+      "text": "2. Top-p (a.k.a. Nucleus Sampling) → How Wide the AI Can Roam",
+      "id": "2-topp-aka-nucleus-sampling-how-wid"
+    },
+    {
+      "level": 3,
+      "text": "3. Max Tokens → How Long the Response Can Be",
+      "id": "3-max-tokens-how-long-the-response-"
+    },
+    {
+      "level": 3,
+      "text": "4. System Prompt → Set the AI’s Personality & Role",
+      "id": "4-system-prompt-set-the-a-is-person"
+    },
+    {
+      "level": 3,
+      "text": "5. Presence & Frequency Penalty → Prevent Repetition",
+      "id": "5-presence-frequency-penalty-preven"
+    },
+    {
+      "level": 2,
+      "text": "🛠 Where Can You Use These (No Coding Required)?",
+      "id": "where-can-you-use-these-no-coding-r"
+    },
+    {
+      "level": 2,
+      "text": "✨ Real-World Use Cases: When Should You Tweak What?",
+      "id": "real-world-use-cases-when-should-yo"
+    },
+    {
+      "level": 2,
+      "text": "💬 Don’t Learn to Code—Learn to Steer",
+      "id": "dont-learn-to-code-learn-to-steer"
+    },
+    {
+      "level": 2,
+      "text": "🧪 TL;DR Parameter Cheat Sheet",
+      "id": "tldr-parameter-cheat-sheet"
+    },
+    {
+      "level": 2,
+      "text": "🧠 Final Thought: Prompting Isn’t Just Typing",
+      "id": "final-thought-prompting-isnt-just-t"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+      "alt": "Naitik Kapadia",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "e1eb8dc8d8a1ab9b",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+      "alt": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "062745536767030f",
+      "natural_width": 1024,
+      "natural_height": 669
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e7f0566e-b7bb-4a89-821a-eed07c0e9939/image.png?t=1768337022",
+      "alt": "",
+      "caption": "Lamatic Model Configuration",
+      "width": 1920,
+      "height": 1278,
+      "loading": null,
+      "link": null,
+      "dhash": "0e060f178e0e0645",
+      "natural_width": 1920,
+      "natural_height": 1278
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4d24caff-c47d-4bfe-9dab-2401e83e9910/image.png?t=1768337029",
+      "alt": "",
+      "caption": "OpenAI Prompt Playground",
+      "width": 1920,
+      "height": 1079,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b02f0d0d0d0d3121",
+      "natural_width": 1920,
+      "natural_height": 1079
+    },
+    {
+      "region": "main",
+      "src": "https://cdn.prod.website-files.com/68f8ccad7279343c42017bd3/6919f5be7535c4f23585f88a_Frame%202147259045.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://studio.lamatic.ai/signup?UTM_SOURCE=newsletter",
+      "dhash": "3030696107395939",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/naitik-kapadia",
+      "text": "Naitik Kapadia",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup?UTM_SOURCE=newsletter",
+      "text": "Build your first workflow.See how much faster you can iterate when the infrastructure is solid.​Then expand to the workflows that move the needle on revenue, cost, and customer experience.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Parameter",
+        "What it Controls",
+        "Quick Tip"
+      ],
+      [
+        "Temperature",
+        "How creative/unpredictable output is",
+        "Lower for facts, higher for ideas"
+      ],
+      [
+        "Top-p",
+        "Range of outputs sampled",
+        "Lower for focus, 1.0 for full variety"
+      ],
+      [
+        "Max Tokens",
+        "Response length",
+        "Short for summaries, long for articles"
+      ],
+      [
+        "System Prompt",
+        "AI’s tone and “character”",
+        "“Be a Gen Z productivity coach”, etc"
+      ],
+      [
+        "Presence Penalty",
+        "Explores new ideas",
+        "Higher for more novelty"
+      ],
+      [
+        "Frequency Penalty",
+        "Reduces repeated words/phrases",
+        "Use if it keeps repeating itself"
+      ]
+    ]
+  ],
+  "embeds": [],
+  "counts": {
+    "images": 3,
+    "tables": 1,
+    "table_cells": 21,
+    "list_items": 22,
+    "ordered_lists": 0,
+    "unordered_lists": 13,
+    "blockquotes": 0,
+    "pull_quotes": 4,
+    "quotes_total": 4,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 12,
+    "paragraphs": 93,
+    "links": 1
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+        "href": null
+      }
+    ],
+    "title": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+    "subtitle": "How to get more useful answers from ChatGPT or AI tools by tweaking a few key settings.",
+    "authors": [
+      {
+        "name": "Naitik Kapadia",
+        "href": "https://labs.lamatic.ai/authors/naitik-kapadia",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png"
+      }
+    ],
+    "date_text": "Jan 13, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+      "alt": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/llm-benchmarks",
+          "slug": "llm-benchmarks",
+          "aria_label": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "25 Best LLM Benchmarks to Test AI Models for Reliable Results",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 2, 2024",
+          "read_time_text": "25 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/94f13850-3107-409d-ad26-f06ce9ec81b3/blackcreek-corporate-7K2i9iaBp80-unsplash.jpg?t=1768532947",
+            "alt": "25 Best LLM Benchmarks to Test AI Models for Reliable Results"
+          }
+        },
+        {
+          "href": "/p/llm-agents",
+          "slug": "llm-agents",
+          "aria_label": "What Are LLM Agents and How They Power Smarter Workflows",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "What Are LLM Agents and How They Power Smarter Workflows",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Feb 7, 2025",
+          "read_time_text": "18 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5eddcd69-6950-4a23-a3c4-c3754020cea5/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg?t=1768532919",
+            "alt": "What Are LLM Agents and How They Power Smarter Workflows"
+          }
+        },
+        {
+          "href": "/p/uipath-competitors",
+          "slug": "uipath-competitors",
+          "aria_label": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "30+ UiPath Competitors for More Flexible & Scalable Automation",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 3, 2025",
+          "read_time_text": "25 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b77379f8-98b1-4a12-84d6-f176fc95fbfa/fatemeh-rezvani-Xn3D8DIzH7Q-unsplash.jpg?t=1768532962",
+            "alt": "30+ UiPath Competitors for More Flexible & Scalable Automation"
+          }
+        }
+      ],
+      "slugs": [
+        "llm-benchmarks",
+        "llm-agents",
+        "uipath-competitors"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=b1f1a26f-d3e3-4924-bb9c-587cdf78b679",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

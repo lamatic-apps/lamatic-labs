@@ -1,0 +1,1208 @@
+{
+  "path": "/p/lamatic-ai-the-operating-system-for-ai-agents",
+  "url": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents",
+  "twin": {
+    "path": "/p/lamatic-ai-the-operating-system-for-ai-agents/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents/",
+    "error": null
+  },
+  "raw_html_sha256": "a9ee0f5eaef67854c468dc8182cb2ae45cd9e2c2012c2b2ff48cb08006b379fc",
+  "head": {
+    "title": "Lamatic.AI: The Operating System for AI Agents",
+    "meta_description": "Running an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it.",
+    "canonical": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents",
+      "og:title": "Lamatic.AI: The Operating System for AI Agents",
+      "og:description": "Running an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+      "og:image:alt": "Lamatic.AI: The Operating System for AI Agents"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents",
+      "twitter:title": "Lamatic.AI: The Operating System for AI Agents",
+      "twitter:description": "Running an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-08-17T22:00:00.000Z",
+      "article:modified_time": "2026-08-17T22:00:24Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+        "dhash": "a377676323373341",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+        "dhash": "a377676323373341",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "lamatic-ai-the-operating-system-for-ai-agents",
+      "url": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents"
+      },
+      "headline": "Lamatic.AI: The Operating System for AI Agents",
+      "description": "Running an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it.",
+      "datePublished": "2026-08-17T22:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Arun Addagatla",
+          "url": "https://labs.lamatic.ai/authors/arun-addagatla",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/thumb_Screenshot_2025-12-17_at_4.11.41_AM.png"
+          },
+          "sameAs": [
+            "https://x.com/https://www.linkedin.com/in/arun-addagatla/"
+          ],
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-08-17T22:00:24Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/lamatic-ai-the-operating-system-for-ai-agents",
+            "name": "Lamatic.AI: The Operating System for AI Agents"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "An AI agent in production needs the same things any program needs from an operating system: something to schedule its work, keep it apart from its neighbors, give it lasting memory, control how it uses tools, and watch it for failure. Lamatic is built to be that operating system for AI agents. In this article, we will walk through the seven layers an Agents OS has to provide, the four places where the operating system comparison breaks down, and how Lamatic handles each one so you don’t have to build it all yourself. An AI agent needs the same jobs from an OS that any program does - Lamatic is built to provide them. The Demo Works. Production Doesn’t. ❝ Building an agent is easy. Keeping one alive in production is hard. The pattern is always the same. A team decides a execution steps (read documents, think, call tools, hand off to a human ) wires it up, and the demo works. Then it goes live, and the gap between “works once” and “works on the millionth run” opens up like a hole in the ground. A prompt-chaining framework is fine for one request, one user, one happy path: prompt → tool → read the result → tool → return. But production is a systems problem, not a prompting problem: Work that runs longer than an HTTP request will wait Customers whose data must never mix A tool that hangs for ninety seconds and kills the whole run A workflow that fails quietly and gives a confident, wrong answer with no record of what happened None of these are AI problems. They’re scheduling, keeping tenants apart, saving state, and monitoring - the exact jobs an operating system exists to do. That’s what Lamatic is: a production agent doesn’t need a bigger library; it needs a runtime that schedules work, manages memory, controls resources, keeps runs apart, and tracks failures. A framework covers the happy path. Production needs a runtime around it. That’s the bet behind Lamatic: don’t make every team rebuild the same setup work. WordPress took over the setup work for publishing, Shopify took over the setup work for online stores, and Lamatic is the infrastructure layer for AI in production: build, deploy, and watch. So the point is: ❝ You will cross the line from demo to production. The only question is whether you build the runtime yourself or stand on one that already exists. Where Frameworks Stop A framework only knows how to handle one request at a time. You call it, it does its job, and it’s done. It has no answer for work that needs to pause overnight and pick up later, run many jobs at once, or keep going after you ship a new version. That’s the cliff every serious team eventually reaches, and it shows up as five gaps, the same five gaps an operating system is built to fill: A framework handles one request. Production needs these five gaps filled - that's what the runtime is for. Gap What breaks Lamatic’s Answer Scheduling Work has to outlive the call that started it Flows, Jobs Keeping runs apart Customers share memory; one runaway agent starves the rest Projects, Containers Lasting state “Memory” dies when the request ends Memory Store Quality checks A 15%-worse prompt still returns 200 OK; nobody notices Flow Testing Cost control Endless retries burn the budget while dashboards stay green Models, Reports These aren’t bugs in the framework. They’re gaps that sit one layer below where any chaining library works. Teams fix them one at a time with “the queue thing,” “the tenant stuff,” “our test harness,” and end up maintaining a half-built OS they never meant to own. ❝ Lamatic builds those gaps into the product, so the runtime is something you stand on instead of build. The Seven Layers (and Where They Live in Lamatic) An operating system schedules processes, controls hardware, manages memory, and saves state. An AI operating system does the same jobs: except the “CPU” is a language model. That’s how Lamatic is organized: seven layers, each one a core part of the platform. # OS LLM OS In Lamatic 1 Shell Prompts Prompt IDE, Generate Text / JSON 2 Syscalls Tools MCP Node, Tools, Apps 3 RAM Context window RAG Node, Chunking, Caching 4 Filesystem Memory Memory Store, Vector Store 5 Process Agent Agents, Containers 6 Scheduler Orchestrator Flows, Supervisor Agent, Jobs 7 Kernel dispatch Inference router Models, Model Config Three mappings worth remembering: Tools are syscalls: The model asks; the runtime decides. Treat every tool call as a request you can’t trust — check it, limit what it can reach, cap how often it runs, and log it. The context window is RAM: A stuffed context window slows an agent down, the same way an overloaded computer slows down. Pulling in the right data, splitting it into pieces, and dropping what you no longer need is real memory management, not buzzwords. Orchestration is scheduling: A chain runs in one fixed order; a scheduler is a set of rules for what to do when things stall, run in parallel, time out, or get stuck waiting on each other. Frameworks stop here. An operating system doesn’t. ❝ The table is a way to see the problem, not a strict rule. It tells you what an AI OS has to provide. The next section is where providing it gets really hard. Where the Comparison Breaks (and Production Gets Difficult) The operating system comparison is useful, but only up to a point. Lean on it for structure, and drop it the moment it stops being true. Here are the four places where building an operating system for agents is harder than building the original: 1. Unpredictable output: Same prompt, different answer. You have to manage agents by their averages, not by fixed promises. 2. Cost is a real resource: Every step has a price big enough to change how you build. The scheduler has to decide what’s even worth running. 3. You can’t test thinking the normal way: There’s often no single right answer to check against. So quality testing isn’t a nice-to-have — everything rests on it. 4. Failure that looks like success: The run finishes, throws no error, and is quietly 20% wrong. Crash monitoring misses the worst bugs. Four places the OS comparison stops helping and where production gets hard. That last one is why silent killers run uncontrolled. Logs, Reports, and Alerts are built around runs and quality, not just errors: in production and why Lamatic’s Killer Symptom Fix direction Context rot Correct early, confused once the conversation gets long Feed it less, break data into smaller pieces, drop what’s stale Slow tools piling up Eight 800ms calls add up to a hang Run them in parallel, set timeouts, cache Wrong data retrieved Confident answers over the wrong text Hybrid search, measure how often it’s right Agents stuck waiting Agents wait on each other forever Hard limits, loop detection, kill switches Runaway cost Dashboards look healthy, the bill quietly climbs Send simple steps to cheaper models, cap the spend per run ❝ You won’t catch these by watching for red. An AI operating system has to measure quality, speed, and cost on every run. Buy the Bottom. Build the Middle. Survive the Top. You don’t get to skip any layer. The only choice is whether you handle it on purpose or by accident, and an operating system makes the on-purpose path the easy one. Layer Verdict Lamatic’s Role Inference router Buy Models routing across providers out of the box Memory store Buy → Build Stores + you set the rules for how it’s read and written Tools, prompts, agents, orchestrator Build Nodes, Flows, Agents: building blocks for your product logic Quality Survive Testing, feedback, API the tools, yes, but what “good” means stays yours Buy the bottom, build the middle, survive the top. Lamatic gives you the bottom and the building blocks for the middle. Teams get this backward all the time: building a model router by hand while treating orchestration and testing as afterthoughts. Lamatic’s bet: ❝ Handle the standard bottom layers for you, give you real building blocks for the middle, and stay upfront that the top - knowing what “good” means for your agents - can’t be handed off. A Way to Cut Through the Noise The agent world is loud: new frameworks, protocols, and startups every week. The seven layers turn that noise into a simple grid. For any product, ask two questions: which layer does it actually own, and what is it leaving for you to build? A tool protocol → the syscall layer. Not an orchestrator. A clean chaining framework → shell and syscalls. Stops at the cliff. A vector database → filesystem storage. Doesn’t teach you how to read from it well. A model gateway → kernel dispatch. Nothing above it. Most tools own one or a few layers and leave the others to you. ❝ Lamatic is built to be the whole operating system - it covers all seven as one connected runtime, and on purpose leaves your definition of quality at the top. That’s not a gap in the product; that’s the product being honest about the one layer no operating system can handle for you. Stand on the Operating System. Build the Product. Frameworks get you to a working demo. Production asks for an operating system: seven layers, four hard breaks, five silent killers, and someone has to provide it. Lamatic is built to be that layer, so a small team can ship up to 10× faster without hiring the platform team an AI runtime would normally need. You don’t have to build it yourself. Name your seven layers, decide what you’ll buy, build, or survive, and stand on a runtime that already handles the rest. That’s the difference between fighting the setup work and building your product on top of it. If this maps onto something you’re building, start with the Quickstart or Architecture overview. Watch: Lamatic Walkthrough | Serverless No Code Agentic Middleware",
+    "text_sha256": "c131ff0e51bfa7ccb7d7786bd7eec15f5430f890c7e0a00fafa692830984bd80",
+    "word_count": 1682
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "The Demo Works. Production Doesn’t.",
+      "id": "the-demo-works-production-doesnt"
+    },
+    {
+      "level": 2,
+      "text": "Where Frameworks Stop",
+      "id": "where-frameworks-stop"
+    },
+    {
+      "level": 2,
+      "text": "The Seven Layers (and Where They Live in Lamatic)",
+      "id": "the-seven-layers-and-where-they-liv"
+    },
+    {
+      "level": 2,
+      "text": "Where the Comparison Breaks (and Production Gets Difficult)",
+      "id": "where-the-comparison-breaks-and-pro"
+    },
+    {
+      "level": 2,
+      "text": "Buy the Bottom. Build the Middle. Survive the Top.",
+      "id": "buy-the-bottom-build-the-middle-sur"
+    },
+    {
+      "level": 2,
+      "text": "A Way to Cut Through the Noise",
+      "id": "a-way-to-cut-through-the-noise"
+    },
+    {
+      "level": 2,
+      "text": "Stand on the Operating System. Build the Product.",
+      "id": "stand-on-the-operating-system-build"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "016760602dce35b1",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+      "alt": "Lamatic.AI: The Operating System for AI Agents",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "e377676723373341",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/984269c4-be6b-4f05-bd32-71323ff62489/image.png?t=1786474992",
+      "alt": "",
+      "caption": "An AI agent needs the same jobs from an OS that any program does - Lamatic is built to provide them.",
+      "width": 1536,
+      "height": 1024,
+      "loading": null,
+      "link": null,
+      "dhash": "650f8f2b2b860655",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/07b877a4-8bbf-42d7-82bc-58d91091993d/Dark_Mode_Infographic.png?t=1786525964",
+      "alt": "",
+      "caption": "A framework covers the happy path. Production needs a runtime around it.",
+      "width": 1536,
+      "height": 1024,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2327656525652523",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c6c32e92-abe0-4e34-98f5-564ee43552cd/Infographic_Design_Request.png?t=1786526113",
+      "alt": "",
+      "caption": "A framework handles one request. Production needs these five gaps filled - that's what the runtime is for.",
+      "width": 1536,
+      "height": 1024,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1b0db39f8eb11b0f",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5f66b7cd-4c87-4064-9068-ee98d8518621/OS_Comparison_Infographic_Aug_12_2026.png?t=1786526178",
+      "alt": "",
+      "caption": "Four places the OS comparison stops helping and where production gets hard.",
+      "width": 1536,
+      "height": 1024,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1f3373551173554b",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bb563eca-feab-4e60-819c-86a8b325e5ad/Dark_Mode_Infographic_Aug_12_2026.png?t=1786526251",
+      "alt": "",
+      "caption": "Buy the bottom, build the middle, survive the top. Lamatic gives you the bottom and the building blocks for the middle.",
+      "width": 1536,
+      "height": 1024,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "274d490626090952",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://i.ytimg.com/vi/qIW3zQdCzHA/hqdefault.jpg",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1002868c2cad808c",
+      "natural_width": 480,
+      "natural_height": 360
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+      "text": "Arun Addagatla",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/about-us",
+      "text": "Lamatic is the infrastructure layer for AI in production",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/flows",
+      "text": "Flows",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/jobs",
+      "text": "Jobs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/studio/studio-project",
+      "text": "Projects",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/containers",
+      "text": "Containers",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context/memory-store",
+      "text": "Memory Store",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/tests/flow-testing",
+      "text": "Flow Testing",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models",
+      "text": "Models",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/reports",
+      "text": "Reports",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/ide/prompt-ide",
+      "text": "Prompt IDE",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/ai/generate-text-node",
+      "text": "Generate Text",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/ai/generate-json-node",
+      "text": "JSON",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/ai/mcp-node",
+      "text": "MCP Node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/mcp-tools/tools",
+      "text": "Tools",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources",
+      "text": "Apps",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/ai/rag-node",
+      "text": "RAG Node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/data/chunking-node",
+      "text": "Chunking",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/deployments/cache",
+      "text": "Caching",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context/memory-store",
+      "text": "Memory Store",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context/vectordb",
+      "text": "Vector Store",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/agents",
+      "text": "Agents",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/containers",
+      "text": "Containers",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/flows",
+      "text": "Flows",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/agents/supervisor-agent",
+      "text": "Supervisor Agent",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/jobs",
+      "text": "Jobs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models",
+      "text": "Models",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models/model-config",
+      "text": "Model Config",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/logs",
+      "text": ". Logs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/reports",
+      "text": "Reports",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/alerts",
+      "text": "Alerts",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models",
+      "text": "Models",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context/vectordb",
+      "text": "Stores",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes",
+      "text": "Nodes",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/flows",
+      "text": "Flows",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/agents",
+      "text": "Agents",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/tests/flow-testing",
+      "text": "Testing",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/feedback-api",
+      "text": "feedback, API",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/about-us",
+      "text": "so a small team can ship up to 10× faster",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/get-started",
+      "text": "Quickstart",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/architecture",
+      "text": "Architecture overview",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Gap",
+        "What breaks",
+        "Lamatic’s Answer"
+      ],
+      [
+        "Scheduling",
+        "Work has to outlive the call that started it",
+        "Flows, Jobs"
+      ],
+      [
+        "Keeping runs apart",
+        "Customers share memory; one runaway agent starves the rest",
+        "Projects, Containers"
+      ],
+      [
+        "Lasting state",
+        "“Memory” dies when the request ends",
+        "Memory Store"
+      ],
+      [
+        "Quality checks",
+        "A 15%-worse prompt still returns 200 OK; nobody notices",
+        "Flow Testing"
+      ],
+      [
+        "Cost control",
+        "Endless retries burn the budget while dashboards stay green",
+        "Models, Reports"
+      ]
+    ],
+    [
+      [
+        "#",
+        "OS",
+        "LLM OS",
+        "In Lamatic"
+      ],
+      [
+        "1",
+        "Shell",
+        "Prompts",
+        "Prompt IDE, Generate Text / JSON"
+      ],
+      [
+        "2",
+        "Syscalls",
+        "Tools",
+        "MCP Node, Tools, Apps"
+      ],
+      [
+        "3",
+        "RAM",
+        "Context window",
+        "RAG Node, Chunking, Caching"
+      ],
+      [
+        "4",
+        "Filesystem",
+        "Memory",
+        "Memory Store, Vector Store"
+      ],
+      [
+        "5",
+        "Process",
+        "Agent",
+        "Agents, Containers"
+      ],
+      [
+        "6",
+        "Scheduler",
+        "Orchestrator",
+        "Flows, Supervisor Agent, Jobs"
+      ],
+      [
+        "7",
+        "Kernel dispatch",
+        "Inference router",
+        "Models, Model Config"
+      ]
+    ],
+    [
+      [
+        "Killer",
+        "Symptom",
+        "Fix direction"
+      ],
+      [
+        "Context rot",
+        "Correct early, confused once the conversation gets long",
+        "Feed it less, break data into smaller pieces, drop what’s stale"
+      ],
+      [
+        "Slow tools piling up",
+        "Eight 800ms calls add up to a hang",
+        "Run them in parallel, set timeouts, cache"
+      ],
+      [
+        "Wrong data retrieved",
+        "Confident answers over the wrong text",
+        "Hybrid search, measure how often it’s right"
+      ],
+      [
+        "Agents stuck waiting",
+        "Agents wait on each other forever",
+        "Hard limits, loop detection, kill switches"
+      ],
+      [
+        "Runaway cost",
+        "Dashboards look healthy, the bill quietly climbs",
+        "Send simple steps to cheaper models, cap the spend per run"
+      ]
+    ],
+    [
+      [
+        "Layer",
+        "Verdict",
+        "Lamatic’s Role"
+      ],
+      [
+        "Inference router",
+        "Buy",
+        "Models routing across providers out of the box"
+      ],
+      [
+        "Memory store",
+        "Buy → Build",
+        "Stores + you set the rules for how it’s read and written"
+      ],
+      [
+        "Tools, prompts, agents, orchestrator",
+        "Build",
+        "Nodes, Flows, Agents: building blocks for your product logic"
+      ],
+      [
+        "Quality",
+        "Survive",
+        "Testing, feedback, API the tools, yes, but what “good” means stays yours"
+      ]
+    ]
+  ],
+  "embeds": [
+    {
+      "type": "youtube",
+      "id": "qIW3zQdCzHA",
+      "src": "https://www.youtube.com/watch?v=qIW3zQdCzHA"
+    }
+  ],
+  "counts": {
+    "images": 6,
+    "tables": 4,
+    "table_cells": 83,
+    "list_items": 11,
+    "ordered_lists": 1,
+    "unordered_lists": 2,
+    "blockquotes": 0,
+    "pull_quotes": 7,
+    "quotes_total": 7,
+    "embeds": 1,
+    "code_blocks": 0,
+    "headings": 7,
+    "paragraphs": 136,
+    "links": 41
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Lamatic.AI: The Operating System for AI Agents",
+        "href": null
+      }
+    ],
+    "title": "Lamatic.AI: The Operating System for AI Agents",
+    "subtitle": "Running an agent in production isn't an app problem - it's a runtime problem. Here's how Lamatic became the operating system that solves it.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      },
+      {
+        "name": "Arun Addagatla",
+        "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+      }
+    ],
+    "date_text": "Aug 17, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0008eaff-f0cd-4277-84f0-413ed5121035/Dark_Mode_Infographic_Aug_12_2026__1_.png?t=1786526324",
+      "alt": "Lamatic.AI: The Operating System for AI Agents"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/what-llm-does-copilot-use",
+          "slug": "what-llm-does-copilot-use",
+          "aria_label": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 28, 2024",
+          "read_time_text": "13 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3d1f4098-7504-45cb-a12a-a478d1ff8990/boitumelo-fP9VEkZ-L0s-unsplash--1-.jpg?t=1768532951",
+            "alt": "What LLM Does Copilot Use? How AI Transforms Your Workflow"
+          }
+        },
+        {
+          "href": "/p/generative-ai-infrastructure",
+          "slug": "generative-ai-infrastructure",
+          "aria_label": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "May 4, 2025",
+          "read_time_text": "23 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+            "alt": "How To Build a Reliable and Scalable Generative AI Infrastructure"
+          }
+        },
+        {
+          "href": "/p/generative-ai-development-services",
+          "slug": "generative-ai-development-services",
+          "aria_label": "20 Generative AI Development Services for a Robust Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "20 Generative AI Development Services for a Robust Tech Stack",
+          "subtitle": "",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "May 1, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1b3eba16-9022-4267-b0eb-088ee8cc2212/christina-wocintechchat-com-pzad5xcyfjo-unsplash.jpg?t=1768002169",
+            "alt": "20 Generative AI Development Services for a Robust Tech Stack"
+          }
+        }
+      ],
+      "slugs": [
+        "what-llm-does-copilot-use",
+        "generative-ai-infrastructure",
+        "generative-ai-development-services"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=bff283e4-5976-4684-8f39-34eb7ca14f55",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

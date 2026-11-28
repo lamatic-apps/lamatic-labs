@@ -33,9 +33,10 @@ export default defineConfig({
 	fonts: [
 		{
 			provider: fontProviders.google(),
-			name: "Inter",
+			// lamatic.ai's face; Inter Tight keeps Inter's metrics with tighter spacing.
+			name: "Inter Tight",
 			cssVariable: "--font-body",
-			weights: [400, 500, 600, 700],
+			weights: [400, 500, 600],
 			fallbacks: ["sans-serif"],
 		},
 		{

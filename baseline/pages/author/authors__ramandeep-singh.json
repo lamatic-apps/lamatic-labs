@@ -1,0 +1,537 @@
+{
+  "path": "/authors/ramandeep-singh",
+  "url": "https://labs.lamatic.ai/authors/ramandeep-singh",
+  "kind": "author",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/authors/ramandeep-singh",
+  "twin": {
+    "path": "/authors/ramandeep-singh/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/authors/ramandeep-singh/",
+    "error": null
+  },
+  "raw_html_sha256": "590db20556b038fbece1950f656b2e78eafbb3e22095b1b302dc7ea197025b0d",
+  "head": {
+    "title": "Ramandeep Singh | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/authors/ramandeep-singh",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/authors/ramandeep-singh",
+      "og:title": "Ramandeep Singh | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/authors/ramandeep-singh",
+      "twitter:title": "Ramandeep Singh | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://labs.lamatic.ai/authors/ramandeep-singh",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Ramandeep Singh",
+        "url": "https://labs.lamatic.ai/authors/ramandeep-singh",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/static_assets/gradient_avatar_1.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/static_assets/gradient_avatar_1.png"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/ramandeep-singh-741b41225/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      }
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Ramandeep Singh Nov 2, 2026 • 6 min read Your agents can now search your files Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once. Lamatic Labs, +2 How-to +1 Oct 31, 2025 • 5 min read 4 ways SaaS teams collaborate to make AI feature at scale Explore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals. Ramandeep Singh",
+    "text_sha256": "3690df6b708b248efbcdb7cf3721bfaa81f1797f42fed21e8e450ed8fa9d7a57",
+    "word_count": 77
+  },
+  "headings": [
+    {
+      "level": 5,
+      "text": "Ramandeep Singh",
+      "id": "a1c37dcf-1f2c-4481-bd71-4e292ceed2f9"
+    },
+    {
+      "level": 3,
+      "text": "Your agents can now search your files",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/static_assets/gradient_avatar_1.png",
+      "alt": "Ramandeep Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "f8fcbcfcf8f8fcf8",
+      "natural_width": 256,
+      "natural_height": 256
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e9adb178-4b14-417c-a7e4-2e426f47a51e/feedback-api-hero.png?t=1792778874",
+      "alt": "Your agents can now search your files",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/your-agents-can-now-search-your-files",
+      "dhash": "5333216b69537321",
+      "natural_width": 3200,
+      "natural_height": 1600
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/your-agents-can-now-search-your-files",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png",
+      "alt": "Ian D'souza",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/your-agents-can-now-search-your-files",
+      "dhash": "b179793331979612",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png",
+      "alt": "Ramandeep Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/your-agents-can-now-search-your-files",
+      "dhash": "f8fcbcfcf8f8fcf8",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2213c22a-7537-4252-899a-255e21b2c40d/Gemini_Generated_Image__33_.png?t=1770046708",
+      "alt": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "dhash": "0e8337737735030f",
+      "natural_width": 1018,
+      "natural_height": 629
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png",
+      "alt": "Ramandeep Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "dhash": "f8fcbcfcf8f8fcf8",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/in/ramandeep-singh-741b41225/",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/p/your-agents-can-now-search-your-files",
+      "text": "Nov 2, 2026•6 min readYour agents can now search your filesKnowledge Stack is live, and the Feedback API can now rate a multi-step answer once.Lamatic Labs, +2",
+      "aria_label": "Your agents can now search your files",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "text": "How-to+1Oct 31, 2025•5 min read4 ways SaaS teams collaborate to make AI feature at scaleExplore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals.Ramandeep Singh",
+      "aria_label": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 7,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 10,
+    "links": 3
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/your-agents-can-now-search-your-files",
+      "slug": "your-agents-can-now-search-your-files",
+      "aria_label": "Your agents can now search your files",
+      "tag": null,
+      "tag_more": null,
+      "title": "Your agents can now search your files",
+      "subtitle": "Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once.",
+      "authors_text": "Lamatic Labs, +2",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Ian D'souza",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+        },
+        {
+          "name": "Ramandeep Singh",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+        }
+      ],
+      "date_text": "Nov 2, 2026",
+      "read_time_text": "6 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e9adb178-4b14-417c-a7e4-2e426f47a51e/feedback-api-hero.png?t=1792778874",
+        "alt": "Your agents can now search your files"
+      }
+    },
+    {
+      "href": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "slug": "4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+      "aria_label": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "tag": "How-to",
+      "tag_more": null,
+      "title": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "subtitle": "Explore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals.",
+      "authors_text": "Ramandeep Singh",
+      "author_avatars": [
+        {
+          "name": "Ramandeep Singh",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+        }
+      ],
+      "date_text": "Oct 31, 2025",
+      "read_time_text": "5 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2213c22a-7537-4252-899a-255e21b2c40d/Gemini_Generated_Image__33_.png?t=1770046708",
+        "alt": "4 ways SaaS teams collaborate to make AI feature at scale"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 5,
+      "text": "Ramandeep Singh",
+      "id": "a1c37dcf-1f2c-4481-bd71-4e292ceed2f9"
+    },
+    {
+      "level": 3,
+      "text": "Your agents can now search your files",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "4 ways SaaS teams collaborate to make AI feature at scale",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

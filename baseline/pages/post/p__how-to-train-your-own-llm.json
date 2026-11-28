@@ -1,0 +1,1110 @@
+{
+  "path": "/p/how-to-train-your-own-llm",
+  "url": "https://labs.lamatic.ai/p/how-to-train-your-own-llm",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/how-to-train-your-own-llm",
+  "twin": {
+    "path": "/p/how-to-train-your-own-llm/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/how-to-train-your-own-llm/",
+    "error": null
+  },
+  "raw_html_sha256": "e204a265e8bccc96eb410a5dec11b3f6f1138395469ff6bddc43909a4b1d5db7",
+  "head": {
+    "title": "How to Train Your Own LLM & 4 Key Considerations for Success",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/how-to-train-your-own-llm",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/how-to-train-your-own-llm",
+      "og:title": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b12671b2-8de2-48ca-9924-6e95873f8a61/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953",
+      "og:image:alt": "How to Train Your Own LLM & 4 Key Considerations for Success"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/how-to-train-your-own-llm",
+      "twitter:title": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b12671b2-8de2-48ca-9924-6e95873f8a61/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-11-23T09:49:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:17Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b12671b2-8de2-48ca-9924-6e95873f8a61/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953",
+        "dhash": "9b9b93b3e361c221",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b12671b2-8de2-48ca-9924-6e95873f8a61/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953",
+        "dhash": "9b9b93b3e361c221",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "how-to-train-your-own-llm",
+      "url": "https://labs.lamatic.ai/p/how-to-train-your-own-llm",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/how-to-train-your-own-llm"
+      },
+      "headline": "How to Train Your Own LLM & 4 Key Considerations for Success",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-11-23T09:49:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b12671b2-8de2-48ca-9924-6e95873f8a61/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:17Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/how-to-train-your-own-llm",
+            "name": "How to Train Your Own LLM & 4 Key Considerations for Success"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Large language models are becoming popular for enhancing business operations and customer experiences. For instance, say your company has an application that processes customer inquiries. You could integrate a large language model (LLM) to streamline and enhance this process. Instead of the tedious traditional method of looking up information, which can lead to inaccurate and unsatisfactory results, the multimodal LLM can generate human-like responses based on its training and your business's data. This can significantly improve both functionality and user experience. In this article, we’ll explore how to train your LLM so you can enhance your application to meet your specific goals. We’ll discuss the steps involved in training a model so you can integrate a customized LLM into your application, improving functionality and user experience while avoiding common challenges and optimizing performance. To take some of the complexity out of this process, Lamatic’s generative AI tech stack offers a valuable solution to help you achieve your goals. Our approach can help you successfully train and integrate a customized large language model (LLM) into your application, enhancing functionality and user experience while avoiding common challenges and optimizing performance. Why Should You Train Your Large Language Models(LLMs)? Customization: Tailoring LLMs to Your Needs Pretrained LLMs are versatile but designed to cater to various applications. Training your own LLM empowers you to tailor the model to your needs. Whether you’re in healthcare, finance, legal, or any other industry, a customized LLM can be fine-tuned to: Understand domain-specific terminologies Context Nuances This level of personalization can drastically enhance the accuracy and relevance of the model’s outputs.Imagine you’re a medical institution looking to develop an AI-powered diagnosis system. By training a custom LLM on medical literature, you can create a model that understands: Complex medical jargon Interprets patient symptoms Generates accurate diagnostic insights This level of customization enhances the model’s accuracy and relevance in the medical domain. Control: Becoming an AI Architect When you train your LLM, you take the reins of AI architecture and development. Relying solely on third-party providers for LLMs can leave you at the mercy of their updates, limitations, and data privacy concerns. Training your LLM gives you full control over model updates, improvements, and data privacy, ensuring your AI strategy aligns with your organization’s goals and values.Let's take a use case of finance. Financial organization requires a nuanced understanding of market trends, regulations, and economic indicators. You gain control over the model’s learning process by training your LLM. You can fine-tune it to: Predict market movements Analyze regulatory changes Generate insightful reports This empowers you to adapt the model to dynamic financial landscapes while ensuring data security. Cost Efficiency: Optimizing Resources Large Language Models (LLMs) can be computationally expensive, mainly when used extensively. Training your LLM allows you to optimize its size and complexity to match your requirements. You save on computational resources and costs by crafting leaner models that deliver targeted results. This is particularly valuable for startups and organizations looking to maximize efficiency without compromising AI capabilities. A Cost-Effective Solution Startup Virtual Assistant Startups often operate with limited resources. By training a custom LLM for a virtual assistant, you can optimize its size and complexity. The assistant can be tailored to handle tasks relevant to your business, reducing computational overhead. This approach allows you to provide personalized user experiences without stretching your budget. Domain Expertise: Addressing Specific Challenges Every industry comes with unique challenges and opportunities. Training your own LLM equips you to address these challenges head-on. For instance, in medical research, an LLM trained in medical literature can provide insights that generalized LLMs might miss. A custom LLM can offer specialized code generation tailored to your preferred programming languages and practices in software development. Let’s take an example of a law firm. Automating Legal Document Creation with AI Legal Document Generation Law firms deal with intricate legal documents that require precise language and understanding of legal terminology. You can create a model specializing in generating legal documents by training your LLM. This custom-trained LLM ensures accurate and contextually appropriate content, enhancing efficiency in document preparation. Ethical AI: Mitigating Bias and Privacy Concerns Developing your LLM allows you to ensure ethical AI practices from the ground up. You can curate datasets that are unbiased and representative of your application domain. Additionally, you can implement privacy measures to protect sensitive information, assuring users that their data is handled responsibly. Example Use case. An LLM for a hiring platform involves addressing bias concerns. You can ensure fairness in candidate evaluations by curating a diverse dataset and training your model. The LLM can: Anonymize personal data Analyze skills Provide insights without perpetuating bias This fosters ethical hiring practices. Innovation and Differentiation: Setting New Standards Training your own LLM sets you apart as an innovator and a visionary. As AI technology becomes increasingly accessible, having a proprietary LLM showcases your commitment to pushing the boundaries of innovation. Custom LLMs can lead to novel applications, improved user experiences, and groundbreaking solutions that set new industry standards. AI-Powered Content Creation: A Creative Edge Let’s take an example of a media company that aims to differentiate itself with unique content. By training a custom LLM for content creation, you empower it to generate articles, stories, and scripts tailored to your brand’s voice and style. This innovation sets you apart by delivering content that aligns precisely with your creative vision. Related Reading LLM Security Risks LLM Model Comparison AI-Powered Personalization What is an LLM Agent AI in Retail LLM Deployment How to Run LLM Locally How to Use LLM Step-by-Step Guide on How to Train Your Own LLM 1. Define Your Objective — Clarifying Your AI’s Purpose Before starting to train a large language model, it’s crucial to determine the model’s purpose. Think of this as setting the destination on your GPS before starting a road trip. Are you aiming to create a conversational chatbot, a content generator, or a specialized AI for a particular industry? Being crystal clear about your objective will steer your subsequent decisions and shape your LLM’s development path. Consider the specific use cases you want your LLM to excel in. Are you targeting customer support, content creation, or data analysis? Each objective will require: Distinct data sources Model architectures Evaluation criteria Consider the unique challenges and requirements of your chosen domain. For instance, if you’re developing an AI for healthcare, you’ll need to navigate privacy regulations and adhere to strict ethical standards. In summary, the first step is all about vision and purpose. It’s about understanding what you want your LLM to achieve, who its end users will be, and the problems it will solve. With a well-defined objective, you’re ready to embark on the journey of training your LLM. 2. Gathering and Preparing Your Data Data is the heart and soul of any LLM. It’s the raw material that your AI will use to learn and generate human-like text. To gather the right data, you need to be strategic and meticulous. First, identify your company’s internal data sources, such as: Emails Planning/projection documents Project/product/technical documentation Policy/HR documentation Reference documentation Budget tracking Diversity is key. Ensure your dataset represents the following: Various topics Writing styles Contexts This diversity will help your LLM become more adaptable and capable of handling various tasks. Then, create a pipeline to curate all the data in a data store or warehouse. This process would include transforming, cleaning, and standardizing all data. Documents and emails could be labeled under their relevant project name, or they can be categorized based on project phase, such as: Planning Design Implementation Others Data Cleaning, Preparation, and Tokenization Outdated documents and emails would be discarded. You can also use data versioning tools to manage your datasets effectively. Note that when collecting data, be mindful of copyright and licensing issues. Ensure you have the necessary permissions to use the texts in your dataset. After multiple iterations of data cleaning and preparation, it is ready for tokenization. 3. Tokenization During tokenization, the preprocessed dataset is converted into a vocabulary of tokens. The tokens can be: Characters Words Parts of words Punctuations Phrases Regular expressions Special characters Once the tokens are obtained, you can remove stop words and apply two linguistic techniques: stemming (remove common prefixes or suffixes from tokens) and lemmatization (find the base word). Breaking Down Text into Meaningful Units They can simplify the tokens and build a more accurate token dictionary. Python-based natural language processing libraries like NLTK and spaCy provide multiple variations of tokenization methods that can tokenize almost any type of raw textual data. OpenAI provides a tokenizer called Tiktoken that works well with GPT models. Choose a method based on your requirements, or write your custom tokenization method. 4. Building Your Model Architecture The model architecture is the brain of your LLM application. We can use the transformer model as the foundation of our architecture. Since we are building our language model, we need to decide what kind of transformer model we want. For instance, we use an encoder-only transformer (such as the BERT family), a decoder-only transformer (such as the GPT family), or an encoder-decoder transformer as the base model. Each configuration is good for specific use cases. We need to decide which configuration to use and how many layers of encoder/decoder blocks would be required to process our training data. This process requires multiple iterations of experimentation before reaching an optimal model architecture. The Bridge Between Text and Numbers The model architecture also requires an embedding layer to convert the tokens into their numerical representation. This is a critical step because our LLM will perform mathematical calculations on these embedding values to learn language patterns and nuances. Hence, the embedding layer needs to capture and represent important text features accurately. There are many embedding models available. You can choose the one that represents your task. An excellent place to look for the best-performing embedding models is the Hugging Face MTEB leaderboard. As of today, Nvidia’s NV-Embed-v1 is leading the leaderboard. We can use it for our internal company LLM use case or compare the results of different embedding models and choose the best one. Once converted, the embedded tokens can be passed onto our LLM model for training. Guiding the LLM You have to define a prompt template (such as using LangChain). It is a set of instructions for your LLM to generate a response according to the guidelines set in the template. Here, you can tell the model what kind of input prompts it should expect from the user and what the model’s response to such user prompts should be. As a result, the model’s outcomes can be improved. 5. Using an External Vector Database A vector database stores vector embeddings – high-dimensional numerical representations of tokens. Remember that these vector embeddings differ from the embedding layer we discussed above. The embedding layer is typically used during LLM training, while a vector database is used during LLM inference (making predictions). The Powerhouse Behind RAG Prominent vector databases like pgvector, Pinecone, MongoDB Atlas, and Qdrant are essential for retrieval-augmented generation (RAG) in LLMs. They enable researchers to quantify linguistic relationships and capture detailed contextual information in textual datasets. Acting as external data sources, these databases contain domain-specific factual data, allowing LLMs to access accurate information quickly. As a result, the user gets a fact-checked and more contextually accurate response from the LLM (most of the time), minimizing the model’s hallucination and bias (discussed below). RAG Architecture Overview of RAG Architecture. We can create an RAG pipeline containing the entire knowledge base for our internal company LLM. Our custom LLM can query the RAG store to fetch highly accurate answers in response to a user input prompt. 6. Implementing Guardrails Once the model is trained, we must consider its limitations, particularly bias and hallucination. Suppose our LLM generates an inaccurate response to a user query, i.e., abuse, racial slur, or stereotypical phrase. In that case, we need to stop it in its tracks, i.e., before the response is displayed to the user. Hence, you need a watchdog mechanism to monitor your LLM’s reactions before they can damage your company’s reputation. Protecting Your LLM Aporia Guardrails offers a complete set of tools that can mitigate brand-damaging RAG hallucinations and prompt injection attacks. It allows you to set custom AI policies and guidelines for user interactions with your LLM. You can set a list of restricted topics to avoid answering irrelevant questions, or you can present data leakage. For instance, your company’s documents can contain details about employees’ salary packages or client contracts. Despite your best efforts during data preprocessing, Guardrails would stop the LLM from displaying it to the user if the model learns some of this information during training. 7. Evaluating and Fine-Tuning Your Model Once the model is trained, it must be evaluated to ensure high-quality performance. You need to determine which evaluation metrics align with your use case. For instance, we are building a question-answering LLM for our internal company documents. Evaluation metrics like ROUGE and MRR are suitable for such tasks. Nevertheless, you should try multiple evaluation schemes to see which ones represent your task more effectively. Test your trained model thoroughly and evaluate it based on your evaluation scheme. If the desired results are not achieved, you can either retrain the model, which is an uphill task, or fine-tune it using a high-quality domain-specific dataset. For our company’s internal LLM, we have a good chance of getting optimal performance during model training because we curate the training dataset ourselves, which minimizes the need for a fine-tuning phase. 8. Fine-Tuning (Optional) Pre-trained language models are trained on a large and diverse corpus of web-scale data, capable of performing a wide range of language tasks. During pre-training, the model learns to recognize generalized language rules, grammar, word usage, and contextual information to predict the next word or sequence of words in a sentence or text passage (this is known as language modeling). Generally, pre-training is performed using unsupervised learning, which reduces the reliance on expensive annotated data required by supervised learning approaches. As mentioned in the beginning, Generative Pre-training (GPT) by Open AI was one of the first major pre-trained language models that used the transformer architecture to achieve state-of-the-art results on numerous language modeling tasks at the time. The Power of Pre-trained Models Besides pre-training, an essential step in their pipeline was fine-tuning their pre-trained model on a smaller task-specific supervised dataset. This step improves the quality of outcomes for different downstream tasks. We'll discuss fine-tuning later, but first, let’s discuss the various benefits of pre-trained language models. Unlocking the Potential of Pre-trained Models Advantages of Using Pre-trained Models Pre-trained models have transformed the AI ecosystem. They are one of the main reasons for the rapid adoption of AI across domains and industries. In addition, they enable practitioners across fields to utilize the same core models and develop better tools and applications that improve business productivity and efficiency. Pre-trained models offer numerous advantages, such as Faster training. Typically, pre-trained models don’t require extensive fine-tuning cycles, reducing the downstream model's overall training time. Reduced Data Requirements: Pre-training datasets contain trillions of tokens. Conversely, fine-tuning datasets only contain information related to the downstream task, significantly reducing the data volume. Better Performance on Downstream Tasks: Since pre-trained models are already trained on internet-scale data, they can adapt efficiently to most downstream tasks, resulting in state-of-the-art model outcomes. Knowledge Distillation: Besides fine-tuning, pre-trained models can be used for knowledge distillation – an AI technique used to train smaller models that mimic the performance of larger models, resulting in reduced computational requirements and memory footprint. Transfer Learning: The information learned by a pre-trained model is precious. It can be transferred to other AI models that solve different but related tasks. This process is called transfer learning. Faster Deployment: Pre-training takes days, at times, months. For instance, GPT-4 took around five to six months of training time on some of the most advanced Nvidia GPUs. Hence, using a pre-trained model and fine-tuning it for your task can reduce the requirement of computational resources and cut the training time significantly, resulting in quicker time to market for your AI application. How to Fine-Tune Pre-trained Models Continuing our example of question-answering LLM for internal company documents, let’s briefly discuss how we can create a fine-tuned LLM using a pre-trained model. First, we need to curate documents and prepare a fine-tuning dataset. Then, we’ll tokenize this data so that our selected pre-trained model can understand it. After that comes a critical choice: selecting a suitable pre-trained model. Every practitioner must consider multiple factors before choosing a pre-trained model for fine-tuning. This includes determining the similarity between the pre-trained model and the problem you are trying to solve. You must understand the model’s architecture and complexity to interpret its behavior and performance on your fine-tuning dataset. It may be good to consider if the pre-trained model provides customization options, such as adding layers or features. Choosing the Right Pre-trained Model for Your LLM We have numerous proprietary and open-source pre-trained model options for fine-tuning our company LLM. We can choose an open-source model like Llama-3 or similar open models if we want more flexibility. But if you want better performance, we can utilize the GPT-3.5 model (since GPT-4 fine-tuning is currently in the experimental phase) using OpenAI API. Once the decision is final, fine-tune the model on your curated dataset. Try different hyperparameter configurations to achieve good results. Then, analyze your fine-tuned model performance using evaluation metrics. Once satisfied, your model is ready for deployment. 9. Testing and Deployment This step involves testing your AI creation with real-world data and deploying it to meet user needs. Test your AI with data that it will encounter in its actual usage. Ensure that it meets your: Accuracy Response time Resource consumption requirements Testing is essential for identifying any issues or quirks that need to be addressed. Deployment involves making your AI accessible to users. Depending on your project, this could mean integrating it into a website, app, or system. You might deploy on cloud services or use containerization platforms to manage your AI’s availability. Consider user access and security. Implement user authentication and access controls if needed, especially when handling sensitive data or providing restricted access to your AI. 10. Continuous Improvement Your AI journey doesn’t end with deployment; it’s an ongoing process of improvement and refinement. Like any other machine learning model, LLMs must be evaluated after training to determine whether training was successful and how the model compares to benchmarks, alternative algorithms, or previous versions. The evaluation of LLMs employs both intrinsic and extrinsic tactics. Intrinsic Methods Intrinsic analysis tracks performance based on objective, quantitative metrics that measure the linguistic precision of the model or how successful it is at predicting the next word. These metrics include: Language Fluency: Evaluates the naturalness of language produced by the LLM, checking for grammatical correctness and syntactic variety to ensure sentences generated by the model sound as if a human wrote them. Coherence: Measures the model's ability to maintain topic consistency across sentences and paragraphs, ensuring that successive sentences support and are logically connected. Perplexity: A statistical measure of how well the model predicts a sample. A lower perplexity score indicates the model is better at predicting the next word in a sequence, showing a tighter fit to the observed data. BLEU Score (Bilingual Evaluation Understudy): Assesses the correspondence between a machine's output and that of a human, focusing on the precision of translated text or generated responses by counting matching subsequences of words. Extrinsic Methods: With recent advancements in LLMs, extrinsic methods are now favored to assess their performance. This involves examining how well the models perform in real-world tasks like problem-solving, reasoning, mathematics, and computer science and competitive exams like: GRE LSAT The US Uniform Bar Exam Here are a few irrelevant methods commonly used for LLM assessment: Questionnaires: Check how the LLM performs on questions intended for humans and compare its score to human performance. Common-Sense Inferences: Testing the LLM’s ability to make common-sense, easy inferences for humans. Multitasking: Testing a model’s multitasking accuracy across different domains like mathematics, law, and history. Factuality: Testing a model’s ability to answer factual questions accurately (and the degree of hallucinations in responses). Related Reading How to Fine Tune LLM How to Build Your Own LLM LLM Function Calling LLM Prompting What LLM Does Copilot Use LLM Evaluation Metrics LLM Use Cases LLM Sentiment Analysis LLM Evaluation Framework LLM Benchmarks Best LLM for Coding 4 Key Considerations for Training LLMs 1. Infrastructure Matters: Understanding Computational Requirements to Train Your LLM Training LLMs require enormous computational resources. LLMs are trained on huge text corpora, typically at least 1000 GB in size. The models employed for training on such datasets have billions of parameters. Training a model of this size on a single GPU is not feasible, as it would take years to complete. For example, training GPT-3, a previous-generation model with 175 billion parameters, would take 288 years to train on one NVIDIA V100 GPU. Typically, LLMs are trained on thousands of GPUs in parallel. For example, Google trained its PaLM model with 540 billion parameters by distributing training over 6,144 TPU v4 chips. 2. Cost: Understanding the Financial Implications to Train Your LLM The infrastructure required to train LLMs can be extremely costly, and many organizations need help affording it. Even OpenAI, creator of the GPT series of models and the popular ChatGPT, did not train its models on its infrastructure but instead relied on Microsoft’s Azure cloud platform. In 2019, Microsoft invested $1 billion in OpenAI, and it is estimated that much of the money was spent on training their LLMs on Azure cloud resources. 3. Model Distribution Strategies: Planning for an Efficient Training Process Beyond the scale and cost, there are also complex considerations in running LLM training on computing resources. LLMs are first trained on a single GPU to understand their resource requirements. Model parallelism is an essential strategy. This involves distributing models across numerous GPUs, with optimal partitioning designed to enhance memory and I/O bandwidth. Tensor model parallelism is needed with very large models. This approach distributes individual layers of the model across multiple GPUs. It requires precise coding, configuration, and careful implementation for accurate and efficient execution. LLM training is iterative. Various parallel computing strategies are often used, and researchers experiment with different configurations, adjusting training runs to the model's specific needs and available hardware. 4. Impact of Model Architecture Choices: How Architecture Affects Training Complexity The chosen LLM architecture has a direct impact on training complexity. Here are a few guidelines for adapting the architecture to the available resources: The model's depth and width (regarding the number of parameters) should be selected to balance available computational resources and complexity. It is preferable to use architectures with residual connections. This makes it easier to optimize resource utilization. Determine the need for a Transformer architecture with self-attention because this imposes specific training requirements. Identify the model's functional needs, such as generative modeling, bidirectional/masked language modeling, multi-task learning, and multi-modal analysis. Perform training runs with familiar models like GPT, BERT, and XLNet to understand their applicability to your use case. Determine your tokenization technique: word-based, subword-based, or character-based. This can impact vocabulary size and input length, directly impacting computation requirements. Related Reading LLM Quantization LLM Distillation LLM vs SLM Best LLM for Data Analysis Rag vs LLM Foundation Model vs LLM ML vs LLM LLM vs Generative AI LLM vs NLP Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI tech stack. This speed-focused solution allows teams to build and deploy production-grade Generative AI applications and solutions at record speeds. With Lamatic, you get managed GenAI middleware, a custom GenAI API, low-code agent builders, automated workflow CI/CD, GenOps, edge deployment via Cloudflare Workers, and more. The platform even integrates Weaviate, a robust open-source vector database, to simplify data management. If you want to build GenAI applications rapidly, try Lamatic for free today.",
+    "text_sha256": "7900247a6236f82ce4e0eff627e79648204c1233d4350a5847d595734798f84b",
+    "word_count": 4018
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Should You Train Your Large Language Models(LLMs)?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Customization: Tailoring LLMs to Your Needs",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Control: Becoming an AI Architect",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Cost Efficiency: Optimizing Resources",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "A Cost-Effective Solution",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Domain Expertise: Addressing Specific Challenges",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Automating Legal Document Creation with AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ethical AI: Mitigating Bias and Privacy Concerns",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Innovation and Differentiation: Setting New Standards",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "AI-Powered Content Creation: A Creative Edge",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Step-by-Step Guide on How to Train Your Own LLM",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "1. Define Your Objective — Clarifying Your AI’s Purpose",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "2. Gathering and Preparing Your Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Cleaning, Preparation, and Tokenization",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "3. Tokenization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Breaking Down Text into Meaningful Units",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "4. Building Your Model Architecture",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Bridge Between Text and Numbers",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Guiding the LLM",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "5. Using an External Vector Database",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Powerhouse Behind RAG",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "6. Implementing Guardrails",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Protecting Your LLM",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "7. Evaluating and Fine-Tuning Your Model",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "8. Fine-Tuning (Optional)",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Power of Pre-trained Models",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Unlocking the Potential of Pre-trained Models",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "How to Fine-Tune Pre-trained Models",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Choosing the Right Pre-trained Model for Your LLM",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "9. Testing and Deployment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "10. Continuous Improvement",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "4 Key Considerations for Training LLMs",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "1. Infrastructure Matters: Understanding Computational Requirements to Train Your LLM",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "2. Cost: Understanding the Financial Implications to Train Your LLM",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "3. Model Distribution Strategies: Planning for an Efficient Training Process",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "4. Impact of Model Architecture Choices: How Architecture Affects Training Complexity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c506fd9f-b8d8-4e81-940d-3217bb743fd1/austin-distel-jpHw8ndwJ_Q-unsplash--5-.jpg?t=1768532953",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "9b9b93b3e361c221",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cb280d34-698d-44ec-bae2-92f078c81538/jeshoots-com-LtNvQHdKkmw-unsplash--2-.jpg?t=1768532955",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "999903266cece060",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/700e115a-e2c3-4cf2-8665-b613e034d6f4/desola-lanre-ologun-7d4LREDSPyQ-unsplash.jpg?t=1768532956",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "874a5a59c8ccecec",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c4ead102-7571-46c5-87d8-ec4a3d2ce4c9/brooke-cagle-_6cz9KUvnxM-unsplash--1-.jpg?t=1768532956",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0410b404dcdcd1d0",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multimodal-llm/",
+      "text": "multimodal LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10547030/?ref=blog.lamatic.ai",
+      "text": "Complex medical jargon",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/muthoni-wanyoike/ai-and-data-privacy-building-trust-with-your-customers-0dd6a3973df1?ref=blog.lamatic.ai",
+      "text": "Anonymize personal data",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-security-risks/",
+      "text": "LLM Security Risks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-model-comparison",
+      "text": "LLM Model Comparison",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-powered-personalization",
+      "text": "AI-Powered Personalization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-an-llm-agent/",
+      "text": "What is an LLM Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-in-retail/",
+      "text": "AI in Retail",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-deployment/",
+      "text": "LLM Deployment",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-run-llm-locally/",
+      "text": "How to Run LLM Locally",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-llm/",
+      "text": "How to Use LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.maxiomtech.com/large-language-model-architecture/?ref=blog.lamatic.ai#:~:text=The%20core%20components%20of%20Large,inputs%20and%20generate%20responses%20accordingly.",
+      "text": "Model architectures",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/thedeephub/all-you-need-to-know-about-tokenization-in-llms-7a801302cf54?ref=blog.lamatic.ai",
+      "text": "tokenization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@brandonmgomes06/nlp-to-llm-from-basic-principles-nltk-f037591ff0a4?ref=blog.lamatic.ai",
+      "text": "NLTK",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.datacamp.com/tutorial/tiktoken-library-python?ref=blog.lamatic.ai",
+      "text": "Tiktoken",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@EjiroOnose/vector-database-what-is-it-and-why-you-should-know-it-ae7e7dca82a4?ref=blog.lamatic.ai",
+      "text": "vector database",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://aws.amazon.com/what-is/retrieval-augmented-generation/?ref=blog.lamatic.ai",
+      "text": "retrieval-augmented generation (RAG)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://gr-docs.aporia.com/get-started/why-guardrails?ref=blog.lamatic.ai",
+      "text": "Aporia Guardrails",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/decodingml/turning-raw-data-into-fine-tuning-datasets-dc83657d1280?ref=blog.lamatic.ai",
+      "text": "fine-tuning datasets",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-fine-tune-llm/",
+      "text": "How to Fine Tune LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-your-own-llm/",
+      "text": "How to Build Your Own LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-function-calling/",
+      "text": "LLM Function Calling",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-prompting/",
+      "text": "LLM Prompting",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-llm-does-copilot-use/",
+      "text": "What LLM Does Copilot Use",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-evaluation-metrics/",
+      "text": "LLM Evaluation Metrics",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-use-cases/",
+      "text": "LLM Use Cases",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-sentiment-analysis/",
+      "text": "LLM Sentiment Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-evaluation-framework/",
+      "text": "LLM Evaluation Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-benchmarks/",
+      "text": "LLM Benchmarks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-coding/",
+      "text": "Best LLM for Coding",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-quantization/",
+      "text": "LLM Quantization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-distillation/",
+      "text": "LLM Distillation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-slm/",
+      "text": "LLM vs SLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-llm-for-data-analysis/",
+      "text": "Best LLM for Data Analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rag-vs-llm/",
+      "text": "Rag vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/foundation-model-vs-llm/",
+      "text": "Foundation Model vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ml-vs-llm/",
+      "text": "ML vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-nlp/",
+      "text": "LLM vs NLP",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 87,
+    "ordered_lists": 0,
+    "unordered_lists": 18,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 40,
+    "paragraphs": 157,
+    "links": 43
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How to Train Your Own LLM & 4 Key Considerations for Success",
+        "href": null
+      }
+    ],
+    "title": "How to Train Your Own LLM & 4 Key Considerations for Success",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Nov 23, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/flowise-ai",
+          "slug": "flowise-ai",
+          "aria_label": "26 Best Flowise AI Alternatives to Build Scalable LLM Workflows",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "26 Best Flowise AI Alternatives to Build Scalable LLM Workflows",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 27, 2025",
+          "read_time_text": "29 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/db9dc68d-32a3-4cb4-bb8b-3108d52947d7/vitaly-gariev-3DN7VYRgyNk-unsplash.jpg?t=1768532963",
+            "alt": "26 Best Flowise AI Alternatives to Build Scalable LLM Workflows"
+          }
+        },
+        {
+          "href": "/p/how-to-build-your-own-llm",
+          "slug": "how-to-build-your-own-llm",
+          "aria_label": "How to Build Your Own LLM From Scratch and Scale It Right",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How to Build Your Own LLM From Scratch and Scale It Right",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 25, 2024",
+          "read_time_text": "33 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ea60485-23b0-4807-9760-d149b162d7b0/lara-far-PKTSHQMm-5c-unsplash.jpg?t=1768532952",
+            "alt": "How to Build Your Own LLM From Scratch and Scale It Right"
+          }
+        },
+        {
+          "href": "/p/crewai-vs-langchain",
+          "slug": "crewai-vs-langchain",
+          "aria_label": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions",
+          "subtitle": "",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Feb 28, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/299457f8-ab64-443b-bcef-682a16b6381b/kaitlyn-baker-vZJdYl5JVXY-unsplash.jpg?t=1766516365",
+            "alt": "In-Depth Crewai vs Langchain Analysis for Smarter AI Decisions"
+          }
+        }
+      ],
+      "slugs": [
+        "flowise-ai",
+        "how-to-build-your-own-llm",
+        "crewai-vs-langchain"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=ed03fc75-410f-4978-873b-411d54a7fc78",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

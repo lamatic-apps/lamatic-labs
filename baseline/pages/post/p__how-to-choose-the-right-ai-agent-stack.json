@@ -1,0 +1,951 @@
+{
+  "path": "/p/how-to-choose-the-right-ai-agent-stack",
+  "url": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack",
+  "twin": {
+    "path": "/p/how-to-choose-the-right-ai-agent-stack/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack/",
+    "error": null
+  },
+  "raw_html_sha256": "ba14b2c5f388c7f5f78662fc2c58cb7fed0f8d2c2b791f5c30917f3c73b78683",
+  "head": {
+    "title": "How to Choose the Right AI Agent Stack?",
+    "meta_description": "A decision framework to build and ship AI Agents quickly",
+    "canonical": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack",
+      "og:title": "How to Choose the Right AI Agent Stack?",
+      "og:description": "A decision framework to build and ship AI Agents quickly",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+      "og:image:alt": "How to Choose the Right AI Agent Stack?"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack",
+      "twitter:title": "How to Choose the Right AI Agent Stack?",
+      "twitter:description": "A decision framework to build and ship AI Agents quickly",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-05-14T19:00:00.000Z",
+      "article:modified_time": "2026-01-14T15:18:46Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+        "dhash": "8b757b7b73657387",
+        "natural_width": 1024,
+        "natural_height": 692
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+        "dhash": "8b757b7b73657387",
+        "natural_width": 1024,
+        "natural_height": 692
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "how-to-choose-the-right-ai-agent-stack",
+      "url": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack"
+      },
+      "headline": "How to Choose the Right AI Agent Stack?",
+      "description": "A decision framework to build and ship AI Agents quickly",
+      "datePublished": "2025-05-14T19:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-14T15:18:46Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/how-to-choose-the-right-ai-agent-stack",
+            "name": "How to Choose the Right AI Agent Stack?"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "❝ How to build your AI Agents? This is one of the most commonly asked questions by anyone exploring or building AI agents. The challenge isn't finding answers (there are too many), but determining which option to select. The simplest answer is to pick what you already know. Period. If you're still reading, it means either you don't understand the differences between available options or your requirements aren't met by your current tools. Every tool targets different problems, and this guide will help you choose the right one through a series of practical questions. Jump to The Decision Tree Q1: How many users are you serving? 1-10 Users 10+ Users Q2: Are you serving more than 1000 requests per mo … Yes No Q3.1: Is your use case supported by the AI provide … Yes → AI Provider ✓ No → No Code Tools ✓ Q3.2: How complex is your solution? Simple Use Case + Capable Team → In-House Developm … Advanced → Fully Managed AI Stack ✓ Conclusion The Decision Tree I've broken down the challenge of choosing the right stack into 4 fundamental questions. While your specific case might have additional nuances, this framework covers the majority of top-level considerations. Q1: How many users are you serving? This refers to the number of end users that will be using your solution, whether internal team members or external customers. 1-10 Users A typical internal AI use case where the end solution could be just you automating manual work or enabling your team with AI agents. Examples: Personal productivity assistants for team members Internal document analysis tools Small team workflow automation 10+ Users You're building a solution to sell to customers. This could follow a B2C model providing AI functionality to average users, or a B2B/B2BC (multi-tenant) model where your solution will be used by your customers' end users. Examples: Customer-facing AI chatbots SaaS products with embedded AI features Enterprise automation solutions Q2: Are you serving more than 1000 requests per month? This question addresses the volume of your AI usage and indirectly indicates your intention with your AI solution. Yes If you're handling significant volume, you need a stack that scales well. You don't want to build something you can't manage that ends up costing thousands of dollars in AI usage bills. Examples: High-traffic customer support automation Content generation platforms AI-powered analytics tools with large user bases No Despite having many users, your use case doesn't generate that many requests. This can typically be handled by off-the-shelf tools or platforms provided by AI providers. Examples: Occasional document analysis Periodic report generation Infrequent specialized AI insights Q3.1: Is your use case supported by the AI provider itself? For lower volume usage with fewer users, consider existing off-the-shelf tools to reduce complexity and provide solutions quickly at low cost. Yes → AI Provider ✓ If your use case is simple and doesn't require much integration with existing tools, consider using off-the-shelf AI providers. This can be validated by testing various prompts and confirming the AI tools can provide adequate responses. Popular AI Providers: OpenAI ChatGPT - Versatile language model with broad capabilities Anthropic Claude - Known for longer context windows and nuanced responses Google Gemini - Strong at reasoning and multimodal processing Perplexity - Specialized in information retrieval with cited sources MSTY (Opensource) - Community-driven alternative with customization options Pros Cons ✅ Easy to setup and get started ❌ Low customization ✅ Low maintenance ❌ Expensive to scale ✅ Incremental improvements ❌ Low collaboration ✅ Predictable costs ❌ Low observability ✅ Easy to test ❌ Limited IP protection No → No Code Tools ✓ If your use case requires integration with particular tools or custom flows, consider no-code automation tools. These typically work in the background while connecting with your work apps. Some customers may build their own custom frontend while maintaining an operational view of these tools. Popular No-Code Tools: N8N - Open-source workflow automation with visual builder Zapier AI - Wide integration ecosystem with AI capabilities Make (formerly Integromat) - Flexible automation platform Airtable - Database-centric automation with AI features Pros Cons ✅ Easy to setup and get started ❌ Limited by tool capabilities ✅ Minimal development needed ❌ Vendor dependency ✅ Quick path from zero to production ❌ Can become expensive ✅ Visually understandable flows ❌ Difficult to scale ✅ Built-in collaboration ❌ Limited customization for complex logic Q3.2: How complex is your solution? If you've reached this question, you couldn't build with existing tools or have requirements/volume that make custom development necessary. Your approach now depends on long-term goals and available resources. Simple Use Case + Capable Team → In-House Development / Frameworks ✓ If your use case is simple enough to build and maintain in-house without accumulating technical debt, consider using open-source frameworks or building completely in-house. This depends on having technical background or resources to build and maintain such applications. Technical debt refers to the future work that arises when choosing an easy but limited solution now instead of a better approach that would take longer. Popular Frameworks: LangChain/LangGraph - Comprehensive tools for building LLM applications with complex reasoning chains AutoGen - Microsoft's framework for building agent-based apps with multi-agent conversations CrewAI - Specializes in collaborative AI agents working together Llama Index - Focused on connecting LLMs with external data sources Pros Cons ✅ Open source ❌ Lack of customer support ✅ Free to use ❌ Prone to breaking changes ✅ Highly customizable ❌ Steep learning curve ✅ Active community ❌ DevOps overhead ✅ Full control ❌ Lack of built-in collaboration ❌ Requires additional setup Advanced → Fully Managed AI Stack ✓ If your use case is complex due to advanced agent requirements and needs to scale, consider a fully managed solution. This applies to B2B SaaS with AI functionality or high-traffic applications requiring sophisticated tools for: Compliance - Meeting regulatory requirements SLA - Ensuring service level agreements Multi-Tenant - Supporting multiple customer organizations RBAC - Role-based access control Monitoring - Performance and usage tracking Data ETL - Data extraction, transformation, and loading Managed Solutions: Lamatic.ai - A fully managed platform that integrates with various LLM providers, apps, and data sources, providing an intuitive collaborative platform to build agentic workflows and deploy them on serverless edge. Pros Cons ✅ High performance ❌ May need additional training ✅ Extensive integrations ❌ Smaller community ✅ Built-in collaboration ❌ Not open source ✅ Customer support ❌ Potentially overkill for small startups ✅ Free tier available ❌ On going pay as you go subscription cost ✅ Enterprise-scale ready Conclusion The ultimate stack choice varies case by case. You might want to build prototypes with several options before making your decision. It's possible to switch frameworks later, so you don't need extensive long-term planning. Choose a tool that supports your immediate roadmap while handling capacity requirements that might arise down the line. Remember that the AI agent ecosystem continues to evolve rapidly, so staying informed about new frameworks and tools is essential for making the best decisions for your specific use cases. Get your free 1:1 Demo + 100$ free credits lamatic.ai/request-demo",
+    "text_sha256": "c0007a7f4ec6a3eeac2379a72907cc67458183e24fd137407bac20e6e4f67e87",
+    "word_count": 1182
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Jump to",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "The Decision Tree",
+      "id": "the-decision-tree"
+    },
+    {
+      "level": 2,
+      "text": "Q1: How many users are you serving?",
+      "id": "q-1-how-many-users-are-you-serving"
+    },
+    {
+      "level": 3,
+      "text": "1-10 Users",
+      "id": "110-users"
+    },
+    {
+      "level": 3,
+      "text": "10+ Users",
+      "id": "10-users"
+    },
+    {
+      "level": 2,
+      "text": "Q2: Are you serving more than 1000 requests per month?",
+      "id": "q-2-are-you-serving-more-than-1000-"
+    },
+    {
+      "level": 3,
+      "text": "Yes",
+      "id": "yes"
+    },
+    {
+      "level": 3,
+      "text": "No",
+      "id": "no"
+    },
+    {
+      "level": 2,
+      "text": "Q3.1: Is your use case supported by the AI provider itself?",
+      "id": "q-31-is-your-use-case-supported-by-"
+    },
+    {
+      "level": 3,
+      "text": "Yes → AI Provider ✓",
+      "id": "yes-ai-provider"
+    },
+    {
+      "level": 3,
+      "text": "No → No Code Tools ✓",
+      "id": "no-no-code-tools"
+    },
+    {
+      "level": 2,
+      "text": "Q3.2: How complex is your solution?",
+      "id": "q-32-how-complex-is-your-solution"
+    },
+    {
+      "level": 3,
+      "text": "Simple Use Case + Capable Team → In-House Development / Frameworks ✓",
+      "id": "simple-use-case-capable-team-in-hou"
+    },
+    {
+      "level": 3,
+      "text": "Advanced → Fully Managed AI Stack ✓",
+      "id": "advanced-fully-managed-ai-stack"
+    },
+    {
+      "level": 2,
+      "text": "Conclusion",
+      "id": "conclusion"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+      "alt": "How to Choose the Right AI Agent Stack?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "8b757b7b73657387",
+      "natural_width": 1024,
+      "natural_height": 692
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/445df171-c884-4009-b13a-f36f060c33e8/image.png?t=1747216492",
+      "alt": "",
+      "caption": null,
+      "width": 800,
+      "height": 1077,
+      "loading": null,
+      "link": null,
+      "dhash": "46c6c082c4c6cecc",
+      "natural_width": 800,
+      "natural_height": 1077
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7e0a5e04-7ed7-47d9-87d4-2fb55bcd8c43/agent_stack.png?t=1747216531",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 863,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "909030d4ccaaaa6a",
+      "natural_width": 1292,
+      "natural_height": 863
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f5a01f0c-6ac4-4f7e-bae1-eb98ab597b17/image.png?t=1747221523",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 760,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "aea46d61504d2c88",
+      "natural_width": 1292,
+      "natural_height": 760
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/399614cd-10a9-435a-9917-8cb8522dee60/Screenshot_2025-05-14_at_4.54.01_PM.png?t=1747221858",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/request-demo",
+      "dhash": "1011839292636080",
+      "natural_width": 1292,
+      "natural_height": 421
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/how-to",
+      "text": "How-to",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#the-decision-tree",
+      "text": "The Decision Tree",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#q-1-how-many-users-are-you-serving",
+      "text": "Q1: How many users are you serving?",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#110-users",
+      "text": "1-10 Users",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#10-users",
+      "text": "10+ Users",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#q-2-are-you-serving-more-than-1000-",
+      "text": "Q2: Are you serving more than 1000 requests per mo …",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#yes",
+      "text": "Yes",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#no",
+      "text": "No",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#q-31-is-your-use-case-supported-by-",
+      "text": "Q3.1: Is your use case supported by the AI provide …",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#yes-ai-provider",
+      "text": "Yes → AI Provider ✓",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#no-no-code-tools",
+      "text": "No → No Code Tools ✓",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#q-32-how-complex-is-your-solution",
+      "text": "Q3.2: How complex is your solution?",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#simple-use-case-capable-team-in-hou",
+      "text": "Simple Use Case + Capable Team → In-House Developm …",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#advanced-fully-managed-ai-stack",
+      "text": "Advanced → Fully Managed AI Stack ✓",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "#conclusion",
+      "text": "Conclusion",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get your free 1:1 Demo+ 100$ free credits lamatic.ai/request-demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Pros",
+        "Cons"
+      ],
+      [
+        "✅ Easy to setup and get started",
+        "❌ Low customization"
+      ],
+      [
+        "✅ Low maintenance",
+        "❌ Expensive to scale"
+      ],
+      [
+        "✅ Incremental improvements",
+        "❌ Low collaboration"
+      ],
+      [
+        "✅ Predictable costs",
+        "❌ Low observability"
+      ],
+      [
+        "✅ Easy to test",
+        "❌ Limited IP protection"
+      ]
+    ],
+    [
+      [
+        "Pros",
+        "Cons"
+      ],
+      [
+        "✅ Easy to setup and get started",
+        "❌ Limited by tool capabilities"
+      ],
+      [
+        "✅ Minimal development needed",
+        "❌ Vendor dependency"
+      ],
+      [
+        "✅ Quick path from zero to production",
+        "❌ Can become expensive"
+      ],
+      [
+        "✅ Visually understandable flows",
+        "❌ Difficult to scale"
+      ],
+      [
+        "✅ Built-in collaboration",
+        "❌ Limited customization for complex logic"
+      ]
+    ],
+    [
+      [
+        "Pros",
+        "Cons"
+      ],
+      [
+        "✅ Open source",
+        "❌ Lack of customer support"
+      ],
+      [
+        "✅ Free to use",
+        "❌ Prone to breaking changes"
+      ],
+      [
+        "✅ Highly customizable",
+        "❌ Steep learning curve"
+      ],
+      [
+        "✅ Active community",
+        "❌ DevOps overhead"
+      ],
+      [
+        "✅ Full control",
+        "❌ Lack of built-in collaboration"
+      ],
+      [
+        "",
+        "❌ Requires additional setup"
+      ]
+    ],
+    [
+      [
+        "Pros",
+        "Cons"
+      ],
+      [
+        "✅ High performance",
+        "❌ May need additional training"
+      ],
+      [
+        "✅ Extensive integrations",
+        "❌ Smaller community"
+      ],
+      [
+        "✅ Built-in collaboration",
+        "❌ Not open source"
+      ],
+      [
+        "✅ Customer support",
+        "❌ Potentially overkill for small startups"
+      ],
+      [
+        "✅ Free tier available",
+        "❌ On going pay as you go subscription cost"
+      ],
+      [
+        "✅ Enterprise-scale ready",
+        ""
+      ]
+    ]
+  ],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 4,
+    "table_cells": 52,
+    "list_items": 45,
+    "ordered_lists": 4,
+    "unordered_lists": 19,
+    "blockquotes": 0,
+    "pull_quotes": 1,
+    "quotes_total": 1,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 15,
+    "paragraphs": 128,
+    "links": 16
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How to Choose the Right AI Agent Stack?",
+        "href": null
+      }
+    ],
+    "title": "How to Choose the Right AI Agent Stack?",
+    "subtitle": "A decision framework to build and ship AI Agents quickly",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "May 14, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "How-to",
+        "href": "/t/how-to"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/61c52621-bb67-4f2f-8c50-378f05fbf0e0/Gemini_Generated_Image__21_.png?t=1768403925",
+      "alt": "How to Choose the Right AI Agent Stack?"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/how-to-build-effective-ai-agents",
+          "slug": "how-to-build-effective-ai-agents",
+          "aria_label": "How to Build Effective AI Agents: 5 Workflow Patterns That Actually Work",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "How to Build Effective AI Agents: 5 Workflow Patterns That Actually Work",
+          "subtitle": "What Anthropic, OpenAI, and production AI systems teach us about building reliable AI agents — and how you can implement them without code",
+          "authors_text": "Prabhmehar Bedi",
+          "author_avatars": [
+            {
+              "name": "Prabhmehar Bedi",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5f950cf0-5872-42bc-9af1-b1763486ce4b/Screenshot_2026-01-19_at_4.09.44_PM.png"
+            }
+          ],
+          "date_text": "Jan 20, 2026",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/fc6f470c-b160-4692-be0f-294220dec996/Google_Gemini_Generated_Image__2_.png?t=1768856961",
+            "alt": "How to Build Effective AI Agents: 5 Workflow Patterns That Actually Work"
+          }
+        },
+        {
+          "href": "/p/devops-genai",
+          "slug": "devops-genai",
+          "aria_label": "DevOps for GenAI",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "DevOps for GenAI",
+          "subtitle": "Stay in the Fast Lane 🛣️ Tips for Product Teams",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jun 12, 2024",
+          "read_time_text": "4 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+            "alt": "DevOps for GenAI"
+          }
+        },
+        {
+          "href": "/p/improving-large-language-model-llm-responses",
+          "slug": "improving-large-language-model-llm-responses",
+          "aria_label": "Improving Large Language Model (LLM) Responses",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "Improving Large Language Model (LLM) Responses",
+          "subtitle": "Improving LLMs involves RAG for external knowledge, Prompt Engineering (e.g., chain-of-thought), and Fine-Tuning to enhance task-specific accuracy and reasoning.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 15, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+            "alt": "Improving Large Language Model (LLM) Responses"
+          }
+        }
+      ],
+      "slugs": [
+        "how-to-build-effective-ai-agents",
+        "devops-genai",
+        "improving-large-language-model-llm-responses"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=cb6eed96-442a-4a3f-a85d-029162e4bd91",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

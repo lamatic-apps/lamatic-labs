@@ -1,0 +1,935 @@
+{
+  "path": "/archive?page=8",
+  "url": "https://labs.lamatic.ai/archive?page=8",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=8",
+  "twin": {
+    "path": "/archive/?page=8",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=8",
+    "error": null
+  },
+  "raw_html_sha256": "c698b0762639ca8db208e86331f2f209a8308e20b363f2fb488fececc151b7f9",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=8",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=8",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=8",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Product Updates Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More Aman Sharma Oct 14, 2025 • 4 min read Announcements ✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻 Aman Sharma Oct 3, 2025 • 3 min read How Do Engineering Teams Choose AI Infrastructure? Sep 25, 2025 • 9 min read Announcements Lamatic @ AgentsNexus India 2025 Aman Sharma Sep 12, 2025 • 3 min read Product Updates New Reports, Enhance multimedia file extractions, xAI Models Aman Sharma Aug 24, 2025 • 3 min read Product Updates Gmail Integration, DeepInfra Models, Lamatic Ambassador Program Aman Sharma Aug 15, 2025 • 4 min read Announcements +1 Lamatic is SOC 2 & GDPR Compliance Aman Sharma Aug 12, 2025 • 5 min read Product Updates MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments Aman Sharma Aug 1, 2025 • 3 min read Announcements +1 Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups Aman Sharma Jul 22, 2025 • 4 min read Load more",
+    "text_sha256": "848492e63870d33a4123f5045969663952ed20e74ba2bca70a8ce7efd2c91649",
+    "word_count": 184
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How Do Engineering Teams Choose AI Infrastructure?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic @ AgentsNexus India 2025",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Reports, Enhance multimedia file extractions, xAI Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic is SOC 2 & GDPR Compliance",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c2b36d35-69d2-4774-aaef-33bb9956b0e7/CHANGELOG.png?t=1760357135",
+      "alt": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/notion-airtable-twilio-smtp-integrations",
+      "dhash": "7070db49dad92918",
+      "natural_width": 1771,
+      "natural_height": 1021
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/notion-airtable-twilio-smtp-integrations",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cf3ed009-887e-4ca2-b45b-0a5c0fc79ff1/oct.png?t=1759488347",
+      "alt": "✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/eventful-september-at-rest-next-up-hacktoctoberfest",
+      "dhash": "70b090b2a2a2f38c",
+      "natural_width": 1705,
+      "natural_height": 927
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/eventful-september-at-rest-next-up-hacktoctoberfest",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/621b1974-f17f-4d24-b3df-12a6012feedb/Screenshot_2025-09-25_at_9.57.55_PM.png?t=1758817822",
+      "alt": "How Do Engineering Teams Choose AI Infrastructure?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/how-do-engineering-teams-choose-ai-infrastructure",
+      "dhash": "1fcee2334997970f",
+      "natural_width": 1433,
+      "natural_height": 748
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5a38f5d9-ff06-4493-9976-6e3a5674f5c4/Screenshot_2025-09-12_at_12.57.04_PM.png?t=1757696236",
+      "alt": "Lamatic @ AgentsNexus India 2025",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/lamatic-agentsnexus-india-2025",
+      "dhash": "68b08eac7470f870",
+      "natural_width": 1920,
+      "natural_height": 1005
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/lamatic-agentsnexus-india-2025",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/26690665-a3c5-4c91-9b75-531a0caf9e64/ASD.png?t=1755962515",
+      "alt": "New Reports, Enhance multimedia file extractions,  xAI Models",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/new-reports-enhance-multimedia-file-extractions-xai-models",
+      "dhash": "b1b0c7d9b9987c81",
+      "natural_width": 1771,
+      "natural_height": 1021
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/new-reports-enhance-multimedia-file-extractions-xai-models",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1a01f0d2-32a3-4441-b6fb-80f76fbe2d4c/Aug_16_asd2.png?t=1755273992",
+      "alt": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/gmail-integration-deepinfra-models-lamatic-ambassador-program",
+      "dhash": "b0a259c98990d920",
+      "natural_width": 1771,
+      "natural_height": 1021
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/gmail-integration-deepinfra-models-lamatic-ambassador-program",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4ee18ef7-a716-4c9b-b111-806c4aa99ae1/secure_release.png?t=1754952161",
+      "alt": "Lamatic is SOC 2 & GDPR Compliance",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/soc-2-gdpr-compliance",
+      "dhash": "0f58b8cdc1388880",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/soc-2-gdpr-compliance",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+      "alt": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "dhash": "30a0cdcc95b58d60",
+      "natural_width": 1771,
+      "natural_height": 1021
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bb5f38d3-ebd4-4e83-9d69-f9d4430e6858/Changelog_July_18.png?t=1752846138",
+      "alt": "Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/teams-integration-new-integration-docs-bedrock-models",
+      "dhash": "30a28bc9991d5884",
+      "natural_width": 1771,
+      "natural_height": 1021
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/teams-integration-new-integration-docs-bedrock-models",
+      "dhash": "b2f0b4a0cccce4e0",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/notion-airtable-twilio-smtp-integrations",
+      "text": "Product UpdatesAgents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and MoreAman SharmaOct 14, 2025•4 min read",
+      "aria_label": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/eventful-september-at-rest-next-up-hacktoctoberfest",
+      "text": "Announcements✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻Aman SharmaOct 3, 2025•3 min read",
+      "aria_label": "✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/how-do-engineering-teams-choose-ai-infrastructure",
+      "text": "How Do Engineering Teams Choose AI Infrastructure?Sep 25, 2025•9 min read",
+      "aria_label": "How Do Engineering Teams Choose AI Infrastructure?",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/lamatic-agentsnexus-india-2025",
+      "text": "AnnouncementsLamatic @ AgentsNexus India 2025Aman SharmaSep 12, 2025•3 min read",
+      "aria_label": "Lamatic @ AgentsNexus India 2025",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/new-reports-enhance-multimedia-file-extractions-xai-models",
+      "text": "Product UpdatesNew Reports, Enhance multimedia file extractions, xAI ModelsAman SharmaAug 24, 2025•3 min read",
+      "aria_label": "New Reports, Enhance multimedia file extractions,  xAI Models",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/gmail-integration-deepinfra-models-lamatic-ambassador-program",
+      "text": "Product UpdatesGmail Integration, DeepInfra Models, Lamatic Ambassador ProgramAman SharmaAug 15, 2025•4 min read",
+      "aria_label": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/soc-2-gdpr-compliance",
+      "text": "Announcements+1Lamatic is SOC 2 & GDPR ComplianceAman SharmaAug 12, 2025•5 min read",
+      "aria_label": "Lamatic is SOC 2 & GDPR Compliance",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "text": "Product UpdatesMCP Server, New Cohere Models, Improvements to Firecrawl and DeploymentsAman SharmaAug 1, 2025•3 min read",
+      "aria_label": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/teams-integration-new-integration-docs-bedrock-models",
+      "text": "Announcements+1Teams Integration, New Integration Docs, Bedrock Models & Lamatic for StartupsAman SharmaJul 22, 2025•4 min read",
+      "aria_label": "Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=9",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 17,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 37,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/notion-airtable-twilio-smtp-integrations",
+      "slug": "notion-airtable-twilio-smtp-integrations",
+      "aria_label": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Oct 14, 2025",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c2b36d35-69d2-4774-aaef-33bb9956b0e7/CHANGELOG.png?t=1760357135",
+        "alt": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More"
+      }
+    },
+    {
+      "href": "/p/eventful-september-at-rest-next-up-hacktoctoberfest",
+      "slug": "eventful-september-at-rest-next-up-hacktoctoberfest",
+      "aria_label": "✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻",
+      "tag": "Announcements",
+      "tag_more": null,
+      "title": "✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Oct 3, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/cf3ed009-887e-4ca2-b45b-0a5c0fc79ff1/oct.png?t=1759488347",
+        "alt": "✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻"
+      }
+    },
+    {
+      "href": "/p/how-do-engineering-teams-choose-ai-infrastructure",
+      "slug": "how-do-engineering-teams-choose-ai-infrastructure",
+      "aria_label": "How Do Engineering Teams Choose AI Infrastructure?",
+      "tag": null,
+      "tag_more": null,
+      "title": "How Do Engineering Teams Choose AI Infrastructure?",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Sep 25, 2025",
+      "read_time_text": "9 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/621b1974-f17f-4d24-b3df-12a6012feedb/Screenshot_2025-09-25_at_9.57.55_PM.png?t=1758817822",
+        "alt": "How Do Engineering Teams Choose AI Infrastructure?"
+      }
+    },
+    {
+      "href": "/p/lamatic-agentsnexus-india-2025",
+      "slug": "lamatic-agentsnexus-india-2025",
+      "aria_label": "Lamatic @ AgentsNexus India 2025",
+      "tag": "Announcements",
+      "tag_more": null,
+      "title": "Lamatic @ AgentsNexus India 2025",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Sep 12, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5a38f5d9-ff06-4493-9976-6e3a5674f5c4/Screenshot_2025-09-12_at_12.57.04_PM.png?t=1757696236",
+        "alt": "Lamatic @ AgentsNexus India 2025"
+      }
+    },
+    {
+      "href": "/p/new-reports-enhance-multimedia-file-extractions-xai-models",
+      "slug": "new-reports-enhance-multimedia-file-extractions-xai-models",
+      "aria_label": "New Reports, Enhance multimedia file extractions,  xAI Models",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "New Reports, Enhance multimedia file extractions, xAI Models",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Aug 24, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/26690665-a3c5-4c91-9b75-531a0caf9e64/ASD.png?t=1755962515",
+        "alt": "New Reports, Enhance multimedia file extractions,  xAI Models"
+      }
+    },
+    {
+      "href": "/p/gmail-integration-deepinfra-models-lamatic-ambassador-program",
+      "slug": "gmail-integration-deepinfra-models-lamatic-ambassador-program",
+      "aria_label": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Aug 15, 2025",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/1a01f0d2-32a3-4441-b6fb-80f76fbe2d4c/Aug_16_asd2.png?t=1755273992",
+        "alt": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program"
+      }
+    },
+    {
+      "href": "/p/soc-2-gdpr-compliance",
+      "slug": "soc-2-gdpr-compliance",
+      "aria_label": "Lamatic is SOC 2 & GDPR Compliance",
+      "tag": "Announcements",
+      "tag_more": null,
+      "title": "Lamatic is SOC 2 & GDPR Compliance",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Aug 12, 2025",
+      "read_time_text": "5 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4ee18ef7-a716-4c9b-b111-806c4aa99ae1/secure_release.png?t=1754952161",
+        "alt": "Lamatic is SOC 2 & GDPR Compliance"
+      }
+    },
+    {
+      "href": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "slug": "mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+      "aria_label": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Aug 1, 2025",
+      "read_time_text": "3 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+        "alt": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments"
+      }
+    },
+    {
+      "href": "/p/teams-integration-new-integration-docs-bedrock-models",
+      "slug": "teams-integration-new-integration-docs-bedrock-models",
+      "aria_label": "Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups",
+      "tag": "Announcements",
+      "tag_more": null,
+      "title": "Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups",
+      "subtitle": null,
+      "authors_text": "Aman Sharma",
+      "author_avatars": [
+        {
+          "name": "Aman Sharma",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+        }
+      ],
+      "date_text": "Jul 22, 2025",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/bb5f38d3-ebd4-4e83-9d69-f9d4430e6858/Changelog_July_18.png?t=1752846138",
+        "alt": "Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "✨ Eventful September at Rest, Next up HacktOctoberFest 👨🏻‍💻",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "How Do Engineering Teams Choose AI Infrastructure?",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic @ AgentsNexus India 2025",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "New Reports, Enhance multimedia file extractions, xAI Models",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Gmail Integration, DeepInfra Models, Lamatic Ambassador Program",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic is SOC 2 & GDPR Compliance",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Teams Integration, New Integration Docs, Bedrock Models & Lamatic for Startups",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

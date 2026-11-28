@@ -1,0 +1,1020 @@
+{
+  "path": "/archive?page=2",
+  "url": "https://labs.lamatic.ai/archive?page=2",
+  "kind": "archive",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/archive?page=2",
+  "twin": {
+    "path": "/archive/?page=2",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/archive/?page=2",
+    "error": null
+  },
+  "raw_html_sha256": "62e2adef0a5acdf0b4d1f0af7c5696b3d256378e40a1d8b4352b6e8ea4db54a3",
+  "head": {
+    "title": "Archive | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/archive?page=2",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/archive?page=2",
+      "og:title": "Archive | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/archive?page=2",
+      "twitter:title": "Archive | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Archive Dive into a collection of past posts and rediscover timeless content. Product Updates Unstructured Document Extraction just got an Agentic Upgrade Lamatic Labs, +1 Aug 5, 2026 • 1 min read Product Updates More Agent Controls with S3 Integration Lamatic Labs, +1 Jul 24, 2026 • 1 min read Product Updates Support that actually works for you. Lamatic Labs, +1 Jul 16, 2026 • 1 min read Product Updates Errors don't wait for you to check the logs. Now you don't have to either. Lamatic Labs, +1 Jun 25, 2026 • 1 min read Product Updates Lamatic CLI and real-time cost in logs Lamatic Labs Jun 22, 2026 • 1 min read How-to AI Agent Evaluation Framework (2026): Reproducible Agent Testing Jun 22, 2026 • 8 min read Product Updates Your Lamatic flows are now callable from any AI agent Lamatic Labs Jun 3, 2026 • 1 min read Product Updates CRUD operations now in your flows Lamatic Labs, +1 May 26, 2026 • 1 min read Docs MCP, Cleaner logs and better debugger Lamatic Labs May 20, 2026 • 1 min read Load more",
+    "text_sha256": "8862421fac612d648124c3cdd6b6f7507c0a07b0495028233956950d6a6db241",
+    "word_count": 186
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "More Agent Controls with S3 Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Support that actually works for you.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic CLI and real-time cost in logs",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Your Lamatic flows are now callable from any AI agent",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "CRUD operations now in your flows",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Docs MCP, Cleaner logs and better debugger",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a701445c-98ff-4af1-8d08-06a95b836bad/agentic_doc_ch.png?t=1785903350",
+      "alt": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "dhash": "0070694d4d6979fc",
+      "natural_width": 1897,
+      "natural_height": 908
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png",
+      "alt": "Dhruv Pamneja",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "dhash": "faf4f6b6dbce8627",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6e495828-a702-421f-87dc-d9d13608c474/changelog_s3_node.png?t=1784880281",
+      "alt": "More Agent Controls with S3 Integration",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/more-agent-controls-with-s3-integration",
+      "dhash": "8071694d4d6971fa",
+      "natural_width": 7680,
+      "natural_height": 3780
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/more-agent-controls-with-s3-integration",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png",
+      "alt": "Dhruv Pamneja",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/more-agent-controls-with-s3-integration",
+      "dhash": "faf4f6b6dbce8627",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/238035c5-7b19-467a-a3be-a6939c96eedc/tickets_changelog.png?t=1784211580",
+      "alt": "Support that actually works for you.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/support",
+      "dhash": "2060684d4d6961e8",
+      "natural_width": 1897,
+      "natural_height": 737
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/support",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/2ef7c2d6-9d6c-4513-9dd9-f9d551bb5ac7/Nilesh_patil.jpg",
+      "alt": "Nilesh Patil",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/support",
+      "dhash": "c1789e33a7626448",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+      "alt": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/alerts",
+      "dhash": "002069696968f0fc",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/alerts",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png",
+      "alt": "Ian D'souza",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/alerts",
+      "dhash": "b179793331979612",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+      "alt": "Lamatic CLI and real-time cost in logs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/lamatic-cli-and-real-time-cost-in-logs",
+      "dhash": "81514d5d594d4d20",
+      "natural_width": 1400,
+      "natural_height": 700
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/lamatic-cli-and-real-time-cost-in-logs",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a614be64-79b5-49ad-8882-0d96526d3432/eval_blog.webp?t=1782117003",
+      "alt": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/ai-agent-evaluation-framework-2026",
+      "dhash": "e1d9955964486864",
+      "natural_width": 1672,
+      "natural_height": 941
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/24620b85-bbd1-4c76-864d-773d4aa751bb/main_banner.png?t=1780495480",
+      "alt": "Your Lamatic flows are now callable from any AI agent",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/your-lamatic-flows-are-now-callable-from-any-ai-agent",
+      "dhash": "01013149494d4060",
+      "natural_width": 1400,
+      "natural_height": 700
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/your-lamatic-flows-are-now-callable-from-any-ai-agent",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/8a824266-7795-44e4-867b-1761082ced87/banner6.png?t=1779802433",
+      "alt": "CRUD operations now in your flows",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/crud-operations-now-in-your-flows",
+      "dhash": "71494f6767676735",
+      "natural_width": 1400,
+      "natural_height": 700
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/crud-operations-now-in-your-flows",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png",
+      "alt": "Ian D'souza",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/crud-operations-now-in-your-flows",
+      "dhash": "b179793331979612",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/25c50db4-1150-4c3a-bd97-310dceb47eba/Faster_logs__better_debugger__and_Docs_MCP.png?t=1779198864",
+      "alt": "Docs MCP, Cleaner logs and better debugger",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/docs-mcp-cleaner-logs-and-better-debugger",
+      "dhash": "1115135351614141",
+      "natural_width": 1400,
+      "natural_height": 700
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/docs-mcp-cleaner-logs-and-better-debugger",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "text": "Product UpdatesUnstructured Document Extraction just got an Agentic UpgradeLamatic Labs, +1Aug 5, 2026•1 min read",
+      "aria_label": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/more-agent-controls-with-s3-integration",
+      "text": "Product UpdatesMore Agent Controls with S3 IntegrationLamatic Labs, +1Jul 24, 2026•1 min read",
+      "aria_label": "More Agent Controls with S3 Integration",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/support",
+      "text": "Product UpdatesSupport that actually works for you.Lamatic Labs, +1Jul 16, 2026•1 min read",
+      "aria_label": "Support that actually works for you.",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/alerts",
+      "text": "Product UpdatesErrors don't wait for you to check the logs. Now you don't have to either.Lamatic Labs, +1Jun 25, 2026•1 min read",
+      "aria_label": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+      "text": "Product UpdatesLamatic CLI and real-time cost in logsLamatic LabsJun 22, 2026•1 min read",
+      "aria_label": "Lamatic CLI and real-time cost in logs",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/ai-agent-evaluation-framework-2026",
+      "text": "How-toAI Agent Evaluation Framework (2026): Reproducible Agent TestingJun 22, 2026•8 min read",
+      "aria_label": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/your-lamatic-flows-are-now-callable-from-any-ai-agent",
+      "text": "Product UpdatesYour Lamatic flows are now callable from any AI agentLamatic LabsJun 3, 2026•1 min read",
+      "aria_label": "Your Lamatic flows are now callable from any AI agent",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/crud-operations-now-in-your-flows",
+      "text": "Product UpdatesCRUD operations now in your flowsLamatic Labs, +1May 26, 2026•1 min read",
+      "aria_label": "CRUD operations now in your flows",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/docs-mcp-cleaner-logs-and-better-debugger",
+      "text": "Docs MCP, Cleaner logs and better debuggerLamatic LabsMay 20, 2026•1 min read",
+      "aria_label": "Docs MCP, Cleaner logs and better debugger",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive?page=3",
+      "text": "Load more",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 22,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 11,
+    "paragraphs": 35,
+    "links": 10
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "slug": "unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "aria_label": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Dhruv Pamneja",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png"
+        }
+      ],
+      "date_text": "Aug 5, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a701445c-98ff-4af1-8d08-06a95b836bad/agentic_doc_ch.png?t=1785903350",
+        "alt": "Unstructured Document Extraction just got an Agentic Upgrade"
+      }
+    },
+    {
+      "href": "/p/more-agent-controls-with-s3-integration",
+      "slug": "more-agent-controls-with-s3-integration",
+      "aria_label": "More Agent Controls with S3 Integration",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "More Agent Controls with S3 Integration",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Dhruv Pamneja",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png"
+        }
+      ],
+      "date_text": "Jul 24, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6e495828-a702-421f-87dc-d9d13608c474/changelog_s3_node.png?t=1784880281",
+        "alt": "More Agent Controls with S3 Integration"
+      }
+    },
+    {
+      "href": "/p/support",
+      "slug": "support",
+      "aria_label": "Support that actually works for you.",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Support that actually works for you.",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Nilesh Patil",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/2ef7c2d6-9d6c-4513-9dd9-f9d551bb5ac7/Nilesh_patil.jpg"
+        }
+      ],
+      "date_text": "Jul 16, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/238035c5-7b19-467a-a3be-a6939c96eedc/tickets_changelog.png?t=1784211580",
+        "alt": "Support that actually works for you."
+      }
+    },
+    {
+      "href": "/p/alerts",
+      "slug": "alerts",
+      "aria_label": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Ian D'souza",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+        }
+      ],
+      "date_text": "Jun 25, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+        "alt": "Errors don't wait for you to check the logs. Now you don't have to either."
+      }
+    },
+    {
+      "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+      "slug": "lamatic-cli-and-real-time-cost-in-logs",
+      "aria_label": "Lamatic CLI and real-time cost in logs",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Lamatic CLI and real-time cost in logs",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "Jun 22, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+        "alt": "Lamatic CLI and real-time cost in logs"
+      }
+    },
+    {
+      "href": "/p/ai-agent-evaluation-framework-2026",
+      "slug": "ai-agent-evaluation-framework-2026",
+      "aria_label": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+      "tag": "How-to",
+      "tag_more": null,
+      "title": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+      "subtitle": null,
+      "authors_text": null,
+      "author_avatars": [],
+      "date_text": "Jun 22, 2026",
+      "read_time_text": "8 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a614be64-79b5-49ad-8882-0d96526d3432/eval_blog.webp?t=1782117003",
+        "alt": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing"
+      }
+    },
+    {
+      "href": "/p/your-lamatic-flows-are-now-callable-from-any-ai-agent",
+      "slug": "your-lamatic-flows-are-now-callable-from-any-ai-agent",
+      "aria_label": "Your Lamatic flows are now callable from any AI agent",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Your Lamatic flows are now callable from any AI agent",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "Jun 3, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/24620b85-bbd1-4c76-864d-773d4aa751bb/main_banner.png?t=1780495480",
+        "alt": "Your Lamatic flows are now callable from any AI agent"
+      }
+    },
+    {
+      "href": "/p/crud-operations-now-in-your-flows",
+      "slug": "crud-operations-now-in-your-flows",
+      "aria_label": "CRUD operations now in your flows",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "CRUD operations now in your flows",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Ian D'souza",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+        }
+      ],
+      "date_text": "May 26, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/8a824266-7795-44e4-867b-1761082ced87/banner6.png?t=1779802433",
+        "alt": "CRUD operations now in your flows"
+      }
+    },
+    {
+      "href": "/p/docs-mcp-cleaner-logs-and-better-debugger",
+      "slug": "docs-mcp-cleaner-logs-and-better-debugger",
+      "aria_label": "Docs MCP, Cleaner logs and better debugger",
+      "tag": null,
+      "tag_more": null,
+      "title": "Docs MCP, Cleaner logs and better debugger",
+      "subtitle": null,
+      "authors_text": "Lamatic Labs",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        }
+      ],
+      "date_text": "May 20, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/25c50db4-1150-4c3a-bd97-310dceb47eba/Faster_logs__better_debugger__and_Docs_MCP.png?t=1779198864",
+        "alt": "Docs MCP, Cleaner logs and better debugger"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 1,
+      "text": "Archive",
+      "id": "20cc76a3-4e05-4c9a-887f-92e4d79402ac"
+    },
+    {
+      "level": 6,
+      "text": "Dive into a collection of past posts and rediscover timeless content.",
+      "id": "29ed458b-b542-4e13-a40a-d1c514400808"
+    },
+    {
+      "level": 3,
+      "text": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "More Agent Controls with S3 Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Support that actually works for you.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Errors don't wait for you to check the logs. Now you don't have to either.",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Lamatic CLI and real-time cost in logs",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "AI Agent Evaluation Framework (2026): Reproducible Agent Testing",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Your Lamatic flows are now callable from any AI agent",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "CRUD operations now in your flows",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Docs MCP, Cleaner logs and better debugger",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

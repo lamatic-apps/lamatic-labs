@@ -1,0 +1,706 @@
+{
+  "path": "/p/cloudflare-partnership",
+  "url": "https://labs.lamatic.ai/p/cloudflare-partnership",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/cloudflare-partnership",
+  "twin": {
+    "path": "/p/cloudflare-partnership/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/cloudflare-partnership/",
+    "error": null
+  },
+  "raw_html_sha256": "b18252877fdecead2b83b23edb17d98580fc03c292e9fd876ad6b97f9c5f3cab",
+  "head": {
+    "title": "Lamatic Joins Cloudflare Workers Launchpad 🚀",
+    "meta_description": "Lamatic joins Cloudflare Workers Launchpad, unveiling new Agentic Guide and UI enhancements to revolutionize AI agent development and deployment. 🚀",
+    "canonical": "https://labs.lamatic.ai/p/cloudflare-partnership",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/cloudflare-partnership",
+      "og:title": "Lamatic Joins Cloudflare Workers Launchpad 🚀",
+      "og:description": "Lamatic joins Cloudflare Workers Launchpad, unveiling new Agentic Guide and UI enhancements to revolutionize AI agent development and deployment. 🚀",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568",
+      "og:image:alt": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/cloudflare-partnership",
+      "twitter:title": "Lamatic Joins Cloudflare Workers Launchpad 🚀",
+      "twitter:description": "Lamatic joins Cloudflare Workers Launchpad, unveiling new Agentic Guide and UI enhancements to revolutionize AI agent development and deployment. 🚀",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-04-11T19:31:43.897Z",
+      "article:modified_time": "2025-04-11T23:35:02Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568",
+        "dhash": "a1a45cced5c9495d",
+        "natural_width": 1200,
+        "natural_height": 731
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568",
+        "dhash": "a1a45cced5c9495d",
+        "natural_width": 1200,
+        "natural_height": 731
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "cloudflare-partnership",
+      "url": "https://labs.lamatic.ai/p/cloudflare-partnership",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/cloudflare-partnership"
+      },
+      "headline": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements",
+      "description": "New guide on building a Supervisor Agent for automated blog creation! 🚀 We're also joining Cloudflare Workers Launchpad Cohort #5 and featured in Build with Workers. Plus, UI updates and smarter config logic for a smoother experience.",
+      "datePublished": "2025-04-11T19:31:43.897Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-04-11T23:35:02Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/cloudflare-partnership",
+            "name": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "🚀 Lamatic joins Cloudflare Workers Launchpad For the past few months, we’ve been quietly building alongside the incredible team at Cloudflare to push the boundaries of what’s possible with AI agents at the edge. From faster execution times to globally distributed workflows, Cloudflare Workers has been core to our vision of making AI agents more accessible, performant, and reliable — no matter where your users are. ⚡ Today, we're proud to share that Lamatic has officially joined Cohort #5 of the Cloudflare Workers Launchpad program! This is more than just an accelerator — it's a validation of our mission to help product teams build, deploy, and scale AI agents effortlessly. What this means for us (and you): 🌍 Edge-native agent orchestration We're doubling down on serverless infrastructure to make your agents run faster and closer to your users. 🧠 Built-in LLM support with security in mind We’re making it dead simple to plug in OpenAI, Mistral, or Claude — while keeping your data safe and your infra lean. 🛠️ Better tools for builders Our integration with Workers allows seamless deployment of AI workflows with zero cold starts and real-time debugging. Launchpad Announcement Cloudflare Blog blog.cloudflare.com/ai-agents-and-innovation-with-launchpad-cohort5 Featured in Build with Cloudflare Workers We’re also thrilled to share that we are featured in Cloudflare’s “Build with Workers” showcase! Lamatic ・ Built with Workers Cloudflare Workers©AI Agent collaborative builderworkers.cloudflare.com/built-with/projects/lamatic New Guide: Supervisor Agent for Automated Blog Creation Learn how to build a powerful Supervisor Agent that orchestrates a complete content creation workflow by managing sub-agents for research, writing, and editing. This system enables automatic blog generation on any topic in your desired tone. Agentic Blog Writer - Lamatic.ai Docs Learn how to build a supervisor agent that manages a content creation workflow with separate research, writing, and editing tasks to generate automated blog content. lamatic.ai/guides/tutorials/agentic-blog-writer Other Improvements Enhanced the Model Template UI: Dropdown menus now show helpful messages when no configurations or prompts are available. Refined image size and quality settings to ensure consistent behavior with the updated config structure—no changes to the public API.",
+    "text_sha256": "3c4aad853c5668ccc584d7432268378d2557bce519a786de391710555ff59c2e",
+    "word_count": 342
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "🚀 Lamatic joins Cloudflare Workers Launchpad",
+      "id": "lamatic-joins-cloudflare-workers-la"
+    },
+    {
+      "level": 3,
+      "text": "What this means for us (and you):",
+      "id": "what-this-means-for-us-and-you"
+    },
+    {
+      "level": 2,
+      "text": "Featured in Build with Cloudflare Workers",
+      "id": null
+    },
+    {
+      "level": 1,
+      "text": "New Guide: Supervisor Agent for Automated Blog Creation",
+      "id": "new-guide-supervisor-agent-for-auto"
+    },
+    {
+      "level": 2,
+      "text": "Other Improvements",
+      "id": "other-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568",
+      "alt": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "a0acdcc6d5c9c95c",
+      "natural_width": 1292,
+      "natural_height": 788
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6b43e898-90d5-4078-ae3f-45295d41402a/Screenshot_2025-04-11_at_1.38.03_PM.png?t=1744396933",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 774,
+      "loading": null,
+      "link": null,
+      "dhash": "e478949c9898f8f0",
+      "natural_width": 1292,
+      "natural_height": 774
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9ec1be3b-1256-4a41-8705-73ac15d15661/Screenshot_2025-04-11_at_3.23.09_PM.png?t=1744399400",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://blog.cloudflare.com/ai-agents-and-innovation-with-launchpad-cohort5/",
+      "dhash": "86c0f0d0d0b2b230",
+      "natural_width": 1292,
+      "natural_height": 972
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ba27981a-ee3c-4eab-a06f-a85f4ab6d5df/Screenshot_2025-04-11_at_1.45.57_PM.png?t=1744399436",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://workers.cloudflare.com/built-with/projects/lamatic",
+      "dhash": "01cdcdd9e1c1c9d9",
+      "natural_width": 1292,
+      "natural_height": 780
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9052b0ff-1327-4494-9ab6-01ecff7c82bf/Screenshot_2025-04-11_at_11.56.49_PM.png?t=1744397873",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 704,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "4bc2c22248424262",
+      "natural_width": 1292,
+      "natural_height": 704
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Agentic%20Blog%20Writer&description=Learn%20how%20to%20build%20a%20supervisor%20agent%20that%20manages%20a%20content%20creation%20workflow%20with%20separate%20research%2C%20writing%2C%20and%20editing%20tasks%20to%20generate%20automated%20blog%20content.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/agentic-blog-writer",
+      "dhash": "5656284c4d532100",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.cloudflare.com/ai-agents-and-innovation-with-launchpad-cohort5/",
+      "text": "Launchpad AnnouncementCloudflare Blogblog.cloudflare.com/ai-agents-and-innovation-with-launchpad-cohort5",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://workers.cloudflare.com/built-with/projects/lamatic",
+      "text": "Lamatic ・ Built with WorkersCloudflare Workers©AI Agent collaborative builderworkers.cloudflare.com/built-with/projects/lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/agentic-blog-writer",
+      "text": "Agentic Blog Writer - Lamatic.ai DocsLearn how to build a supervisor agent that manages a content creation workflow with separate research, writing, and editing tasks to generate automated blog content.lamatic.ai/guides/tutorials/agentic-blog-writer",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 5,
+    "ordered_lists": 1,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 5,
+    "paragraphs": 21,
+    "links": 3
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements",
+        "href": null
+      }
+    ],
+    "title": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements",
+    "subtitle": "New guide on building a Supervisor Agent for automated blog creation! 🚀 We're also joining Cloudflare Workers Launchpad Cohort #5 and featured in Build with Workers. Plus, UI updates and smarter config logic for a smoother experience.",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Apr 11, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0389aca8-37e2-451c-9c4f-fa0af40f6a61/changelog.jpg?t=1744397568",
+      "alt": "Cloudflare Partnership, New Agentic Guide, and UI Enhancements"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/multiple-mcp-servers-break-node",
+          "slug": "multiple-mcp-servers-break-node",
+          "aria_label": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+          "subtitle": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Himanshu Kaushik",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/41b449ff-12eb-4262-837a-cf9ffc390d78/image.png"
+            }
+          ],
+          "date_text": "Nov 13, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+            "alt": "Connect AI nodes to multiple MCP servers, plus a new Break node"
+          }
+        },
+        {
+          "href": "/p/search-widget-structure-generator-scheduled-jobs-much-release",
+          "slug": "search-widget-structure-generator-scheduled-jobs-much-release",
+          "aria_label": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+          "subtitle": "This massive release might burn 🔥 your PC. JK ;-)",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 28, 2024",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6fc86a84-7a64-4bc6-bbba-94f6ecfd0396/Newsletter_1200x630__3_.png?t=1724815171",
+            "alt": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release."
+          }
+        },
+        {
+          "href": "/p/schedule-agents-with-cron-trigger",
+          "slug": "schedule-agents-with-cron-trigger",
+          "aria_label": "Schedule Agents with CRON Trigger ",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Schedule Agents with CRON Trigger",
+          "subtitle": "Schedule millions of agents effortlessly with Lamatic's CRON node - automate background tasks, set flexible intervals, and ensure reliable workflow execution without complex configurations.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jan 30, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c5cca8a-a3fc-4d2f-88eb-3aa52c189441/ch31.png?t=1769801778",
+            "alt": "Schedule Agents with CRON Trigger "
+          }
+        }
+      ],
+      "slugs": [
+        "multiple-mcp-servers-break-node",
+        "search-widget-structure-generator-scheduled-jobs-much-release",
+        "schedule-agents-with-cron-trigger"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=53f05bc4-2853-4f53-a37d-bf93dd3187cb",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

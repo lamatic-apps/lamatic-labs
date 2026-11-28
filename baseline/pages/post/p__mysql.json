@@ -1,0 +1,643 @@
+{
+  "path": "/p/mysql",
+  "url": "https://labs.lamatic.ai/p/mysql",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/mysql",
+  "twin": {
+    "path": "/p/mysql/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/mysql/",
+    "error": null
+  },
+  "raw_html_sha256": "15a8e13b0cd53bfef081af1bc35a76a29fb581d0094236c69d8d7e4a40959d86",
+  "head": {
+    "title": "MySQL Integration for AI Workflows: Direct Database Connections",
+    "meta_description": "Connect your MySQL database directly to Lamatic. Sync data into RAG flows, copilots, and pipelines with scheduled updates, custom queries, and secure connections—no extra infrastructure needed.",
+    "canonical": "https://labs.lamatic.ai/p/mysql",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/mysql",
+      "og:title": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "og:description": "Connect your MySQL database directly to Lamatic. Sync data into RAG flows, copilots, and pipelines with scheduled updates, custom queries, and secure connections—no extra infrastructure needed.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+      "og:image:alt": "MySQL Integration for AI Workflows: Direct Database Connections"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/mysql",
+      "twitter:title": "New MySQL is now live. Patrick asked, 5 others co-signed, and we built it.",
+      "twitter:description": "Connect your MySQL database directly to Lamatic. Sync data into RAG flows, copilots, and pipelines with scheduled updates, custom queries, and secure connections—no extra infrastructure needed.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-03-18T21:00:00.000Z",
+      "article:modified_time": "2026-03-18T22:00:32Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+        "dhash": "01847e7b59795f3c",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+        "dhash": "01847e7b59795f3c",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "mysql",
+      "url": "https://labs.lamatic.ai/p/mysql",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/mysql"
+      },
+      "headline": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "description": "Your MySQL database can now talk directly to Lamatic. Use it as a flow trigger, a query layer, or both. Operational data straight into your RAG flows, copilots, and pipelines. No extra infrastructure. Just connect and build.",
+      "datePublished": "2026-03-18T21:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-03-18T22:00:32Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/mysql",
+            "name": "MySQL Integration for AI Workflows: Direct Database Connections"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "On public demand: Now Integrate and Sync MySQL databases directly into Lamatic Scheduled Sync: Automatically pull MySQL tables into your flows on a set schedule. Incremental Updates: Fetches only new or changed rows using a cursor, not the whole table every run. SQL in Flows: Run custom queries as a step inside any workflow. Full or Incremental Mode: Pick the sync strategy that fits your data volume. SSL + SSH Tunneling: Secure connections, works out of the box. MySQL docs→ MySQL - Lamatic.ai Integrations MySQL node in Lamatic connects to MySQL databases for replicating and querying data. It supports Action mode for running queries and Batch Trigger mode for syncing table data with configurable incremental or full-refresh sync, SSL, and SSH tunneling. lamatic.ai/integrations/apps-data-sources/mysql Improved Three things that were quietly annoying people. Including possibly you. Retry System: Fixed retries replaying against stale data. They now use actual log data, so failures reproduce accurately instead of guessing. Logs: Fixed a blind spot, in-progress and timed out flow requests now show up. Studio UI: Fixed a round of small interface inconsistencies across the board. Try it in Studio →",
+    "text_sha256": "08018564d3cb6ebe1895b70b9e6584dd28d1827309ffb4a1feffa3ce192b4f8b",
+    "word_count": 186
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "On public demand: Now Integrate and Sync MySQL databases directly into Lamatic",
+      "id": "on-public-demand-now-integrate-and-"
+    },
+    {
+      "level": 2,
+      "text": "Improved Three things that were quietly annoying people. Including possibly you.",
+      "id": "improved-three-things-that-were-qui"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+      "alt": "MySQL Integration for AI Workflows: Direct Database Connections",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "01847e7b59797f3c",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b73536b6-084f-46be-a52b-30972daf5a9f/mysql.png?t=1773728654",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "09231f371f1f3748",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=MySQL&description=The%20MySQL%20node%20in%20Lamatic%20connects%20to%20MySQL%20databases%20for%20replicating%20and%20querying%20data.%20It%20supports%20Action%20mode%20for%20running%20queries%20and%20Batch%20Trigger%20mode%20for%20syncing%20table%20data%20with%20configurable%20incremental%20or%20full-refresh%20sync%2C%20SSL%2C%20and%20SSH%20tunneling.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/integrations/apps-data-sources/mysql",
+      "dhash": "5606606353776100",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/mysql",
+      "text": "MySQL docs→",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/mysql",
+      "text": "MySQL - Lamatic.ai IntegrationsMySQL node in Lamatic connects to MySQL databases for replicating and querying data. It supports Action mode for running queries and Batch Trigger mode for syncing table data with configurable incremental or full-refresh sync, SSL, and SSH tunneling.lamatic.ai/integrations/apps-data-sources/mysql",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://studio.lamatic.ai/",
+      "text": "Try it in Studio →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 2,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 8,
+    "ordered_lists": 1,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 2,
+    "paragraphs": 13,
+    "links": 3
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "MySQL Integration for AI Workflows: Direct Database Connections",
+        "href": null
+      }
+    ],
+    "title": "MySQL Integration for AI Workflows: Direct Database Connections",
+    "subtitle": "Your MySQL database can now talk directly to Lamatic. Use it as a flow trigger, a query layer, or both. Operational data straight into your RAG flows, copilots, and pipelines. No extra infrastructure. Just connect and build.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      }
+    ],
+    "date_text": "Mar 18, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+      "alt": "MySQL Integration for AI Workflows: Direct Database Connections"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+          "slug": "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+          "aria_label": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+          "subtitle": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jan 24, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+            "alt": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program"
+          }
+        },
+        {
+          "href": "/p/memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+          "slug": "memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+          "aria_label": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+          "subtitle": "Introducing Memory Store and Memory Nodes for persistent contextual storage, enhancing LLM interactions. Improvements include a new onboarding experience, API request node upgrades, and enhanced security measures.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Feb 17, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3fdef7c4-001f-4001-994b-6db8380317ca/changelog.png?t=1739800686",
+            "alt": "Introducing Memory, New Onboarding Experience, Improved API Request Node"
+          }
+        },
+        {
+          "href": "/p/batch-node-and-prompt-ide-refresh",
+          "slug": "batch-node-and-prompt-ide-refresh",
+          "aria_label": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+          "subtitle": "Two big ones this release. Batch Node brings parallel execution to your flows, making them faster. The Prompt IDE is rebuilt from the ground up. Plus a round of smaller improvements across logs, docs, and the editor.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Mar 24, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+            "alt": "Your flows just got a lot faster. And building prompts got a lot simpler."
+          }
+        }
+      ],
+      "slugs": [
+        "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+        "memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+        "batch-node-and-prompt-ide-refresh"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=8222a85e-da3c-47fc-acc5-dc64458786e1",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

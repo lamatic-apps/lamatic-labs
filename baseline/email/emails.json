@@ -1,0 +1,1122 @@
+{
+  "captured_at": "2026-11-27T22:21:05.691Z",
+  "selection": "10 most recent confirmed posts with platform email or both, by publish_date",
+  "source": "GET /v2/publications/{id}/posts/{post_id}?expand=free_email_content (content.free.email)",
+  "emails": [
+    {
+      "id": "post_2b2e77fc-9bf5-4f56-a8ba-dd38fc9854c6",
+      "slug": "model-catalog-update-nov-25-2026",
+      "title": "Model catalog update: new models added, older models deprecated",
+      "subject_line": "Model catalog update: new models added, older models deprecated",
+      "preview_text": "We’ve added a new Gemini model and deprecated 16 older models across Cloudflare and xAI.",
+      "platform": "email",
+      "publish_date_iso": "2026-11-25T11:51:31.000Z",
+      "html_file": "email/raw/model-catalog-update-nov-25-2026.html",
+      "html_bytes": 25857,
+      "html_sha256": "d93a0a73d8f842a591ec60d82797769b53c83f5c2894c99d7aeb11c6f6c7c9da",
+      "text": "We’ve added a new Gemini model and deprecated 16 older models across Cloudflare and xAI. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Model catalog update: new models added, older models deprecated We’ve added a new Gemini model and deprecated 16 older models across Cloudflare and xAI. We’re updating the models available on Lamatic to reflect recent provider changes and improvements. Some models are being deprecated and will be removed, while newer models are being added. If you’re using any of the deprecated models below, we recommend updating your agents or workflows to the newer alternatives. While we do have fallbacks in place to prevent immediate disruptions, updating your configuration ensures optimal performance and compatibility. Manage Models DeprecatedCloudflare @cf/deepseek-ai/deepseek-r1-distill-qwen-32b @cf/meta/llama-3.2-1b-instruct @cf/zai-org/glm-5.2 @cf/google/gemma-2b-it-lora @cf/deepseek-ai/deepseek-v4-pro-0813 @cf/meta/llama-3.2-3b-instruct @cf/meta/llama-3.1-8b-instruct-fp8 @cf/meta-llama/llama-2-7b-chat-hf-lora @cf/google/gemma-7b-it-lora @cf/qwen/qwen3-30b-a3b-fp8 @cf/google/embeddinggemma-300m @cf/moonshotai/kimi-k2.6 @cf/nvidia/nemotron-3-120b-a12b @cf/moonshotai/kimi-k2.7-code @cf/qwen/qwq-32b xAI grok-build-0.1 AddedGemini gemini-4-neon You are receiving this because you have deployed a project on Lamatic. Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "9edb90316a2388e25ec3b80a9e862f1033ad0d1b9d675df7ddb7ba47159e0754",
+      "links": [
+        {
+          "href": "https://studio.lamatic.ai/_/project/_/models?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=2e4576d3d9973f92a9774be59857a018e3839630",
+          "text": "Manage Models"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=d10fdb13f35c47bd6a452c5c56e4cf842a1ea349",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=964cd06ef2449544cbfc8a62d298ffb7dfce4aef",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=e1f3f429d6d302f952ed13271c0213b830f2e79e",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=840ab2533b74a31d29d3b8be1e950ee9f30e3db6",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=2b2e77fc-9bf5-4f56-a8ba-dd38fc9854c6&last_resource_guid=Post%3A2b2e77fc-9bf5-4f56-a8ba-dd38fc9854c6&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=4c481c0a325b4d3a28bd07b56190edf5678b3a90",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=7570838e3a720da3d0260e47605207809486de4e",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=04c301b3bf3caf2b31981c458a1918270315bc7c",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=2b2e77fc-9bf5-4f56-a8ba-dd38fc9854c6&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=e29deb3d6e0ce062508ed980a9490ee691ebabf1",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images.vialoops.com/cmrxx3uv502l60jzjjq394thf/cmrxx3uxi02l70jzjujh2jemr.png",
+          "alt": "",
+          "width": "630"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/model-catalog-update-nov-25-2026.png",
+        "width": 600,
+        "sha256": "2438bbf53d6016408990e89c0a6f2afe2cbfce8789f9c5a3e8a5af1c4c912de1"
+      }
+    },
+    {
+      "id": "post_8c277e4b-7c8d-4043-8dc4-67535927f9a3",
+      "slug": "model-catalog-update-nov-18-2026",
+      "title": "Model catalog update: new models added, older models deprecated",
+      "subject_line": "Model catalog update: new models added, older models deprecated",
+      "preview_text": "We’ve added new models across Gemini, OpenAI, and Cloudflare, and deprecated an older SambaNova model.",
+      "platform": "email",
+      "publish_date_iso": "2026-11-18T11:39:08.000Z",
+      "html_file": "email/raw/model-catalog-update-nov-18-2026.html",
+      "html_bytes": 25141,
+      "html_sha256": "df307659b50f64085cf62296395102cc012eb156ae205a7017311fd8507f7eae",
+      "text": "We’ve added new models across Gemini, OpenAI, and Cloudflare, and deprecated an older SambaNova model. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Model catalog update: new models added, older models deprecated We’ve added new models across Gemini, OpenAI, and Cloudflare, and deprecated an older SambaNova model. We’re updating the models available on Lamatic to reflect recent provider changes and improvements. Some models are being deprecated and will be removed, while newer models are being added. If you’re using any of the deprecated models below, we recommend updating your agents or workflows to the newer alternatives. While we do have fallbacks in place to prevent immediate disruptions, updating your configuration ensures optimal performance and compatibility. Manage Models DeprecatedSambaNova sambanova/Meta-Llama-3.3-70B-Instruct AddedGemini gemini-4-hydrogen OpenAI gpt-6.2-astra gpt-6.2-sol Cloudflare @cf/thinkingmachines/inkling-2-small You are receiving this because you have deployed a project on Lamatic. Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "b6c8ddf9b6e471edfd880372ce670634be55ac12ab644d9a77e84a4ce8ed5d22",
+      "links": [
+        {
+          "href": "https://studio.lamatic.ai/_/project/_/models?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=2e4576d3d9973f92a9774be59857a018e3839630",
+          "text": "Manage Models"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=d10fdb13f35c47bd6a452c5c56e4cf842a1ea349",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=964cd06ef2449544cbfc8a62d298ffb7dfce4aef",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=e1f3f429d6d302f952ed13271c0213b830f2e79e",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=840ab2533b74a31d29d3b8be1e950ee9f30e3db6",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=8c277e4b-7c8d-4043-8dc4-67535927f9a3&last_resource_guid=Post%3A8c277e4b-7c8d-4043-8dc4-67535927f9a3&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=afc8ab2428cec0367e41a0d3dff26f06500abf46",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=7570838e3a720da3d0260e47605207809486de4e",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=04c301b3bf3caf2b31981c458a1918270315bc7c",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=8c277e4b-7c8d-4043-8dc4-67535927f9a3&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=59975dbcab8036359aceb1586fdb7ac58680ceac",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images.vialoops.com/cmrxx3uv502l60jzjjq394thf/cmrxx3uxi02l70jzjujh2jemr.png",
+          "alt": "",
+          "width": "630"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/model-catalog-update-nov-18-2026.png",
+        "width": 600,
+        "sha256": "fc1585fc9f74b274744eb3c1f1b8cd604b57bf763bcc8a439dc932051d7b59aa"
+      }
+    },
+    {
+      "id": "post_584bd2cf-931b-437f-af25-b64ed41a34e3",
+      "slug": "multiple-mcp-servers-break-node",
+      "title": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+      "subject_line": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+      "preview_text": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+      "platform": "both",
+      "publish_date_iso": "2026-11-13T13:59:58.000Z",
+      "html_file": "email/raw/multiple-mcp-servers-break-node.html",
+      "html_bytes": 43840,
+      "html_sha256": "fb1b351b6fa8852310799e842eabf406e00332d23f39bbca3480d189f52a52ae",
+      "text": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Connect AI nodes to multiple MCP servers, plus a new Break node Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs. Lamatic Labs & Himanshu Kaushik | 13 NovRead online Estimated Reading Time: 1 minute A support agent needs to read the ticket in Linear, look up the customer in your CRM, and post an update in Slack. Each of those tools sits behind a different MCP server. Now one AI node can connect to all of them. And when a Loop or Batch already has what it needs, the new Break node ends it there. You skip the runs you don't need. NEW · MULTIPLE MCP SERVERS · BREAK NODEWhat shippedMultiple MCP servers per AI node. Connect one AI node to several MCP servers. The model gets every tool from all of them in the same run, each prefixed with its server's name. Break node. Exit a Loop or Batch early. Break works only inside Loop and Batch nodes. One agent, every tool it needs Before, each AI node connected to one MCP server. An agent that needed tools from two systems meant splitting the work across nodes. Now you add every server the job needs and keep the agent in one place. Open an AI node in your flow. Add each MCP server you want the agent to use. Run the flow. The model picks the right tool from any connected server. Stop a Loop the moment you're done A Loop runs every item, even after it has the answer. Put a Condition inside the Loop and send the \"done\" path to Break. The Loop ends there and your flow moves on. Without Break With Break Find 20 qualified leads in a list of 500 Checks all 500 Stops at the 20th qualified lead Model calls One per item, every time Only until the goal is met Built by Himanshu Kaushik. Try it in Studio →Share on:Facebook|Threads|X|LinkedIn Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "05857a7fd79ddb6d279a7810e7855993f30638d7f7558c0c6f193c7deb6ecbbd",
+      "links": [
+        {
+          "href": "https://lamatic.ai?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=e1a281b914676830632063ec0847a67df1a69bf6",
+          "text": null
+        },
+        {
+          "href": "https://labs.lamatic.ai/authors/lamatic-labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=194076b820edda00ecae68c592056003c66740c3",
+          "text": "Lamatic Labs"
+        },
+        {
+          "href": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=b6e35cff0011e9ae780f7b3d64e388dec090f694",
+          "text": "Read online"
+        },
+        {
+          "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=ecabbc4138e55b06198f33d3dcf0354fdc825ec9",
+          "text": "Try it in Studio →"
+        },
+        {
+          "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fmultiple-mcp-servers-break-node&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=8a360d085e0c5dff10955816973d859d667ab655",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.threads.net/intent/post?text=Give+one+agent+tools+from+several+MCP+servers%2C+and+end+a+Loop+or+Batch+as+soon+as+it+has+what+it+needs.+https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fmultiple-mcp-servers-break-node&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=9ff8ba48c23f3eb301aabb7c1cb3faf32cf7cf2a",
+          "text": "Threads"
+        },
+        {
+          "href": "https://twitter.com/intent/tweet?text=Give+one+agent+tools+from+several+MCP+servers%2C+and+end+a+Loop+or+Batch+as+soon+as+it+has+what+it+needs.&url=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fmultiple-mcp-servers-break-node&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=f1232b2dea96c1803f3c89efdafd30e5bb5bebf2",
+          "text": "X"
+        },
+        {
+          "href": "https://www.linkedin.com/sharing/share-offsite?url=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fmultiple-mcp-servers-break-node&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=bc87aaa19cf6656b7f4f8369f30fd328d9bef6d3",
+          "text": "LinkedIn"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=47e4f82c91232e6be14e152479b22ea07b28f9fa",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=6a7a5dea05241f32d0354c99d71c1baaf40de9b3",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=d023d3bd952214db6f4f21f0ed7f42cd629ef0ce",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=1d3720038d72c505746b07fce84dbb50c9f343bb",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=584bd2cf-931b-437f-af25-b64ed41a34e3&last_resource_guid=Post%3A584bd2cf-931b-437f-af25-b64ed41a34e3&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=c7e56dd46cf053c6f4d208a76897d0c98891bb12",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=d761b935a7006212c96d7fdc9baf9fc40428d390",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=connect-ai-nodes-to-multiple-mcp-servers-plus-a-new-break-node&_bhlid=1d36dc55956c1e17216cde2037fd21d17a149713",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=584bd2cf-931b-437f-af25-b64ed41a34e3&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=b30ffbeb479d83026c3f12376b22d805e4ca903e",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/71a90640-ff53-49c9-a124-91891dd83400/Lamatic.ai_logo__transparent_.png?t=1733175292",
+          "alt": "",
+          "width": "147"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png",
+          "alt": "",
+          "width": "24"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/guest_author/profile_picture/41b449ff-12eb-4262-837a-cf9ffc390d78/thumb_image.png",
+          "alt": "",
+          "width": "24"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/multiple-mcp-servers-break-node.png",
+        "width": 600,
+        "sha256": "8d8f1e27ed444bf5b04764a6d55e2ea1a810078d9cdda38d4b5419f86b037d4f"
+      }
+    },
+    {
+      "id": "post_3a86b061-995c-422a-81eb-efb0e1fce235",
+      "slug": "ai-decision-is-here",
+      "title": "AI Decision is here, plus confidence scores in the Classifier",
+      "subject_line": "AI Decision is here, plus confidence scores in the Classifier",
+      "preview_text": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+      "platform": "both",
+      "publish_date_iso": "2026-11-12T06:05:53.000Z",
+      "html_file": "email/raw/ai-decision-is-here.html",
+      "html_bytes": 55935,
+      "html_sha256": "178a1ffcc762aa4435d74bd4ddba8e9a2a114e1562211cb38f95631004a092b8",
+      "text": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ AI Decision is here, plus confidence scores in the Classifier Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person. Lamatic Labs & Achal Bajpai | 12 NovRead online Estimated Reading Time: 1 minute A support ticket arrives in your flow. Is it a bug, which team owns it, and how urgent is it? AI Decision answers all three in one call, with a probability for each. When the Classifier isn't confident enough, it sends the ticket to review. Decision models return a typed answer and a probability instead of text. Your flow acts on confident answers and sends the rest to a person. NEW · AI DECISIONWhat shippedAI Decision node. Ask yes/no, choice, and score questions about any text or JSON. One call answers all of them and gives a probability for each answer. Classifier with decision models. Describe your categories and pick a decision model. The Classifier returns the category and its confidence. You don't write a prompt. New models. Decision models such as Jev from TypeSafe AI and Decisions from OpenAI are now available in Studio. A decision model tells you how sure it is Chat model Decision model Output Text to parse Typed answer Certainty Unknown A probability Set it up in Studio Add AI Decision or a Classifier from the AI section. Pick a decision model from OpenAI or TypeSafe. Write your questions or categories. For a Classifier, set a minimum confidence and connect the Uncertain path. How two support tickets move through a flow Ticket What the AI decides What happens next \"Checkout is down. Every sale is blocked.\" AI Decision. It's a bug, at 89%. The Payments team owns it. Urgency is high. Your flow opens a high-priority bug for the Payments team. \"I was charged twice and now I can't sign in.\" Classifier. The model leans to Payments over Account, 61% to 39%. Its confidence is below your 80% minimum. Uncertain path. A person reviews the ticket, so it doesn't reach the wrong team. What teams can automate Team What the flow decides What the business gets Support Bug, owning team, and urgency Agents sort only the unclear tickets. The rest arrive prioritized. Sales Lead fit, segment, and buying intent Strong leads go to a rep right away. The rest go to nurture. Trust & safety Policy violation and severity The flow blocks clear violations. A moderator reviews borderline posts. Finance & ops Approve, reject, or ask for details Routine claims close on their own. A person handles the exceptions. AI agents Which sub-flow handles the message Messages reach the right agent. Unclear ones get a follow-up. Try AI Decision in Studio →Share on:Facebook|Threads|X|LinkedIn Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "b8a8abf68ea63b450870c7756b74ee1ca6bea190698f1f45f59e97e19344df34",
+      "links": [
+        {
+          "href": "https://lamatic.ai?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=c1838045e32666fd80c7048f786cea8d5204ad70",
+          "text": null
+        },
+        {
+          "href": "https://labs.lamatic.ai/authors/lamatic-labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=5eecf4c3206160949d784f8249656672b23fc4c5",
+          "text": "Lamatic Labs"
+        },
+        {
+          "href": "https://labs.lamatic.ai/p/ai-decision-is-here?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=e7e8645abf7fb34cadbca28521a2557f337e9f5d",
+          "text": "Read online"
+        },
+        {
+          "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=68d3af41ae822fdc3b93bd06d75f5635ee2ecd91",
+          "text": "Try AI Decision in Studio →"
+        },
+        {
+          "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fai-decision-is-here&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=0dabf160d37116456767a037a6ff2738e106756b",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.threads.net/intent/post?text=Decision+models+return+a+typed+answer+and+a+probability%2C+so+your+flow+acts+on+confident+answers+and+sends+the+rest+to+a+person.+https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fai-decision-is-here&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=2d9d8ab2ca14c74f8dd9e6cd71a5f537bc2049b1",
+          "text": "Threads"
+        },
+        {
+          "href": "https://twitter.com/intent/tweet?text=Decision+models+return+a+typed+answer+and+a+probability%2C+so+your+flow+acts+on+confident+answers+and+sends+the+rest+to+a+person.&url=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fai-decision-is-here&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=fa422b8ca0887383affc44bbe9590e7e3fae85ae",
+          "text": "X"
+        },
+        {
+          "href": "https://www.linkedin.com/sharing/share-offsite?url=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fai-decision-is-here&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=19dac4829069dc78eaff7ebed1520ced29e6a54f",
+          "text": "LinkedIn"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=ff81f0a8f1df9f2f12b00824cec30851e7100241",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=322535c3a324f914a1c593dd500922bf7984e87b",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=0eb4c2133819dcf2a95b33cab614e17c501d7b77",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=fcec3ee29ad9dd54be674603215bb2d0cb5a6f18",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=3a86b061-995c-422a-81eb-efb0e1fce235&last_resource_guid=Post%3A3a86b061-995c-422a-81eb-efb0e1fce235&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=4f61541dd4b79ee89a4b760ebf397ab4b55b7b3b",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=a1771dab4775122f856aad4e4160856b280c3b99",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=ai-decision-is-here-plus-confidence-scores-in-the-classifier&_bhlid=14f786cdfc1af43f28d8b4bd45cdc929ebb2dc88",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=3a86b061-995c-422a-81eb-efb0e1fce235&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=602930db5490026f1684f24ab2cb862d3d1f3a84",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/71a90640-ff53-49c9-a124-91891dd83400/Lamatic.ai_logo__transparent_.png?t=1733175292",
+          "alt": "",
+          "width": "147"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png",
+          "alt": "",
+          "width": "24"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/thumb_image.png",
+          "alt": "",
+          "width": "24"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/426fb378-eff7-4b0e-b63e-43398826cb96/ai-decision-node.png?t=1794410349",
+          "alt": "AI Decision node in Lamatic Studio",
+          "width": "550"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/68ffcf80-fe64-4366-b111-c57a033bf3c3/node-picker.png?t=1794410426",
+          "alt": "Node picker in Lamatic Studio",
+          "width": "550"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/c7f03bc5-aa8f-48cb-84d8-73fa0e747691/classifier-setup.png?t=1794410487",
+          "alt": "Classifier setup in Lamatic Studio",
+          "width": "550"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/763ae1fa-3292-4fe4-aa00-791fda12558e/classifier-branches.png?t=1794410553",
+          "alt": "Classifier branches, including the Uncertain path",
+          "width": "550"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/ai-decision-is-here.png",
+        "width": 600,
+        "sha256": "50f906d5ea992c7601b09f00ebe8655b74d43d8c66309de78590fb55436157ff"
+      }
+    },
+    {
+      "id": "post_7801f50d-8310-437d-8852-7b85868f5e3a",
+      "slug": "model-catalog-update-nov-11-2026",
+      "title": "Model catalog update: new models added, older models deprecated",
+      "subject_line": "Model catalog update: new models added, older models deprecated",
+      "preview_text": "We’ve added new models across Gemini, OpenAI, Mistral, and Anthropic, and deprecated three older models across OpenAI and SambaNova.",
+      "platform": "email",
+      "publish_date_iso": "2026-11-11T15:01:23.000Z",
+      "html_file": "email/raw/model-catalog-update-nov-11-2026.html",
+      "html_bytes": 26345,
+      "html_sha256": "1509f2506d0d683b10ab2a0495ca1d796aaa566fbf9a9343f211ac91022dae1d",
+      "text": "We’ve added new models across Gemini, OpenAI, Mistral, and Anthropic, and deprecated three older models across OpenAI and SambaNova. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Model catalog update: new models added, older models deprecated We’ve added new models across Gemini, OpenAI, Mistral, and Anthropic, and deprecated three older models across OpenAI and SambaNova. We’re updating the models available on Lamatic to reflect recent provider changes and improvements. Some models are being deprecated and will be removed, while newer models are being added. If you’re using any of the deprecated models below, we recommend updating your agents or workflows to the newer alternatives. While we do have fallbacks in place to prevent immediate disruptions, updating your configuration ensures optimal performance and compatibility. Manage Models DeprecatedOpenAI gpt-4o-mini-search-preview gpt-4o-search-preview SambaNova sambanova/DeepSeek-V3.1 AddedGemini gemini-4-carbon OpenAI gpt-image-2.6-flare gpt-image-2.6-sunburst Mistral mistral-large-4-0 mistral-large-4 Anthropic claude-fable-5-2 You are receiving this because you have deployed a project on Lamatic. Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "3546705537ea9f7f0b8b403e9c48928b608337d88c5a27071394c3a40f9ab7b9",
+      "links": [
+        {
+          "href": "https://studio.lamatic.ai/_/project/_/models?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=2e4576d3d9973f92a9774be59857a018e3839630",
+          "text": "Manage Models"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=d10fdb13f35c47bd6a452c5c56e4cf842a1ea349",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=964cd06ef2449544cbfc8a62d298ffb7dfce4aef",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=e1f3f429d6d302f952ed13271c0213b830f2e79e",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=840ab2533b74a31d29d3b8be1e950ee9f30e3db6",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=7801f50d-8310-437d-8852-7b85868f5e3a&last_resource_guid=Post%3A7801f50d-8310-437d-8852-7b85868f5e3a&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=634f6f786114aaf4d373f5fc9572d808bbd2c7f7",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=7570838e3a720da3d0260e47605207809486de4e",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=04c301b3bf3caf2b31981c458a1918270315bc7c",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=7801f50d-8310-437d-8852-7b85868f5e3a&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=1e48b379a436f9ec028192fa31352fc35a632523",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images.vialoops.com/cmrxx3uv502l60jzjjq394thf/cmrxx3uxi02l70jzjujh2jemr.png",
+          "alt": "",
+          "width": "630"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/model-catalog-update-nov-11-2026.png",
+        "width": 600,
+        "sha256": "27db8be1fee02c5e4fdebc5555c488564a9a5263181cfc7da8cce477c9fe3587"
+      }
+    },
+    {
+      "id": "post_6fa01f7b-59b4-4261-826d-18389686a15f",
+      "slug": "shubh-deepavali-from-lamatic",
+      "title": "🪔 Shubh Deepavali from Lamatic! 🪔",
+      "subject_line": "🪔 Shubh Deepavali, {{first_name|builder}}! A little Diwali portal, just for you",
+      "preview_text": "Light 5 diyas, pick your mithai, and tap anywhere for fireworks 🎆",
+      "platform": "email",
+      "publish_date_iso": "2026-11-08T12:00:00.000Z",
+      "html_file": "email/raw/shubh-deepavali-from-lamatic.html",
+      "html_bytes": 43703,
+      "html_sha256": "cba1514e05a7d2997fa260a1f81267749a4ffea4303444fa6608dce351b5f09b",
+      "text": "Light 5 diyas, pick your mithai, and tap anywhere for fireworks 🎆 ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 🪔 Shubh Deepavali from Lamatic! 🪔 Light 5 diyas, pick your mithai, and burst some (pixel) crackers in our retro Diwali portal Estimated Reading Time: 1 minute 🌼🍃🌼🍃🌼🍃🌼🍃🌼🍃🌼 शुभ दीपावलीHAPPY DIWALI, LAMATIC BUILDERS! NEW! Updated for Diwali 2026 ✨ 🌸🪔✨🪔🌸 🔥 The Diwali Portal is OPEN 🔥Light 5 diyas 🪔 - pick your mithai 🍬 - burst crackers 💥 - and tap anywhere for real fireworks 🎆 🪔 CLICK HERE TO ENTER 🪔 > light all 5 diyas to unlock a secret_ 🍬 A sneak peek from the mithai box 🍬 🌀 Jalebi: May your logic loop as beautifully as a jalebi - and always terminate with a happy return value.Three more sweets (and wishes) are waiting inside the portal! 📜 A note from the Lamatic crewHey builder,From all of us at Lamatic, Happy Diwali!Every agent you've deployed, every flow you've wired up, every idea you've taken from a whiteboard sketch to production - you've been adding light to the world of AI, and we've loved building alongside you.Diwali celebrates light over darkness and knowledge over ignorance. That's the spirit behind Lamatic: making the fast-moving world of agentic AI bright, approachable, and ready for anyone with an idea worth building.So take a moment this festival season. Light a diya, share some mithai, and celebrate with the people you love. There's so much ahead for all of us to create together.Wishing you and your loved ones a Diwali overflowing with joy, health, and prosperity.Shubh Deepavali! 🪔 Aman & the Lamatic team ✍️ Sign our Guestbook!Hit reply and send a diya back to the Lamatic crew 🪔 You are visitor number 00108 (108 - an auspicious number, naturally)[ << Prev | 🪔 Lamatic Builders Festival of Lights Webring 🪔 | Next >> ] 🚧 This page is permanently under construction, just like every great product 🚧Best viewed in Netscape Navigator 4.0 at 800x600© 2026 Lamatic.ai - Made with ❤️, ghee, and a lot of GPUs Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "e7a9babc2e8a454f54c54c2388521219ed36366b14dce791d69fdc3a027f1483",
+      "links": [
+        {
+          "href": "https://lamatic.ai?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=005b4f7ef82c29d725354d855c1fbc09368a22b4",
+          "text": null
+        },
+        {
+          "href": "https://amanintech.github.io/diwali/happy-diwali.html?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=4ae636497c7aff7dd6a9b8f30c0c24a08af2bebb",
+          "text": "🪔 CLICK HERE TO ENTER 🪔"
+        },
+        {
+          "href": "https://amanintech.github.io/diwali/happy-diwali.html?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=a1c98cc683fa7fcff4c0bc9c64c9b7556951fce6",
+          "text": "<< Prev"
+        },
+        {
+          "href": "https://amanintech.github.io/diwali/happy-diwali.html?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=c847c8ba1a58805926276b6ad3df8aca5807ced6",
+          "text": "Next >>"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=7f5864610acc4e15d1714221e02d2a98ff7b34e8",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=ab858c9836f579d1ecf20adf2dabd28d49a2d8b5",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=332737887e60b88a31f46c073de849ea5b43fa14",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=a7c5aecce742b8371aefdac60145ec34127db8a9",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=6fa01f7b-59b4-4261-826d-18389686a15f&last_resource_guid=Post%3A6fa01f7b-59b4-4261-826d-18389686a15f&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=0269d7837d934b7433e9dcb5fb55c5122ac07a7c",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=17c2cc24dfaabddbbd111aa8b8313961a16478cd",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=shubh-deepavali-from-lamatic&_bhlid=71822dc1f778a66d5149c768dcbdad2b41ef1aa8",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=6fa01f7b-59b4-4261-826d-18389686a15f&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=50268387d1316df2fa07a9207d1cf82310d91892",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/71a90640-ff53-49c9-a124-91891dd83400/Lamatic.ai_logo__transparent_.png?t=1733175292",
+          "alt": "",
+          "width": "147"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/shubh-deepavali-from-lamatic.png",
+        "width": 600,
+        "sha256": "784ed40b8075a2235ce7437054e24d48e98b168e1ddc16f1e77de45876360e6b"
+      }
+    },
+    {
+      "id": "post_518de77b-631b-414a-a9dc-80e4da034a9b",
+      "slug": "model-catalog-update-new-models-added-older-models-deprecated-89cb",
+      "title": "Model catalog update: new models added, older models deprecated",
+      "subject_line": "Model catalog update: new models added, older models deprecated",
+      "preview_text": "We’ve added a new OpenAI model and deprecated two older models across xAI and SambaNova.",
+      "platform": "email",
+      "publish_date_iso": "2026-11-04T12:53:43.000Z",
+      "html_file": "email/raw/model-catalog-update-new-models-added-older-models-deprecated-89cb.html",
+      "html_bytes": 24512,
+      "html_sha256": "2df54efeb029e8ca135a2e039e6b5e21697b280e2c960355101be43d5171ca4d",
+      "text": "We’ve added a new OpenAI model and deprecated two older models across xAI and SambaNova. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Model catalog update: new models added, older models deprecated We’ve added a new OpenAI model and deprecated two older models across xAI and SambaNova. We’re updating the models available on Lamatic to reflect recent provider changes and improvements. Some models are being deprecated and will be removed, while newer models are being added. If you’re using any of the deprecated models below, we recommend updating your agents or workflows to the newer alternatives. While we do have fallbacks in place to prevent immediate disruptions, updating your configuration ensures optimal performance and compatibility. Manage Models DeprecatedxAI grok-imagine-image-quality SambaNova sambanova/DeepSeek-V3.1 AddedOpenAI gpt-6.1-terra You are receiving this because you have deployed a project on Lamatic. Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "f2e1413c566d6d3f5288e07a17c00bc1bbcbaaa1c81639e727b0602c37d81511",
+      "links": [
+        {
+          "href": "https://studio.lamatic.ai/_/project/_/models?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=2e4576d3d9973f92a9774be59857a018e3839630",
+          "text": "Manage Models"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=d10fdb13f35c47bd6a452c5c56e4cf842a1ea349",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=964cd06ef2449544cbfc8a62d298ffb7dfce4aef",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=e1f3f429d6d302f952ed13271c0213b830f2e79e",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=840ab2533b74a31d29d3b8be1e950ee9f30e3db6",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=518de77b-631b-414a-a9dc-80e4da034a9b&last_resource_guid=Post%3A518de77b-631b-414a-a9dc-80e4da034a9b&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=5e098e4b03a8898b5003a98e79af6ee9b7a65219",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=7570838e3a720da3d0260e47605207809486de4e",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=04c301b3bf3caf2b31981c458a1918270315bc7c",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=518de77b-631b-414a-a9dc-80e4da034a9b&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=8cee72d47aeb0edd4849755cc1f43a72fb9bb46c",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images.vialoops.com/cmrxx3uv502l60jzjjq394thf/cmrxx3uxi02l70jzjujh2jemr.png",
+          "alt": "",
+          "width": "630"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/model-catalog-update-new-models-added-older-models-deprecated-89cb.png",
+        "width": 600,
+        "sha256": "1898d0c17235510bc42f0498de729af2e744d8a02df02a3bd76ec5765a9adf3d"
+      }
+    },
+    {
+      "id": "post_bbebb180-6c5f-410e-8480-3ae702873127",
+      "slug": "your-agents-can-now-search-your-files",
+      "title": "Your agents can now search your files",
+      "subject_line": "Merge, split, and edit PDFs without leaving your flow",
+      "preview_text": "Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once.",
+      "platform": "both",
+      "publish_date_iso": "2026-11-02T13:50:05.000Z",
+      "html_file": "email/raw/your-agents-can-now-search-your-files.html",
+      "html_bytes": 61880,
+      "html_sha256": "77ecedd2ffadd686ae6c684f4740d64e8f8c71f5ca16246a0c1b5bfdcc1db847",
+      "text": "Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Your agents can now search your files Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once. Lamatic Labs, Ian D'souza & Ramandeep Singh | November 02, 2026Read online Your agents can now search your company's files, and every answer they give can be rated once, however many calls it took to produce. Knowledge Stack turns uploads, Amazon S3, Google Drive, OneDrive and SharePoint into one knowledge base your agents can search. The Feedback API now takes one rating for up to 25 requests, lets you weight it, and rejects bad input before it's stored. Using the Feedback API? Redeploy your project to turn the changes on, and check what gets rejected before you do.NEW · KNOWLEDGE STACKGive your agents your company's files, and keep them in syncUploads, S3, Google Drive, OneDrive and SharePoint, indexed into one knowledge base that your flows, Studio and the Developer API can search. Your support agent can only answer from what it can look up. The refund policy is in Google Drive, the product specs are in SharePoint, and the exports land in S3. All of them change every week. Knowledge Stack turns those files into a searchable knowledge base for your agents. Add documents from uploads, Amazon S3, Google Drive, OneDrive or SharePoint, and Lamatic indexes them into a vector collection. Your flows, Studio and the Developer API can all search it, and sources can resync on a schedule, so the stack keeps up with the files it comes from. Example: a support agent that answers from your help center In Studio, open Context Stores, create a stack called support-docs and add your Help Center folder in Google Drive as a source, set to resync every day. Index it once with an embedding model. From then on, new and changed articles are indexed automatically, and your agent can search the stack before it answers: API=\"https://developer-api.edge.lamatic.tech/v1/projects/$PROJECT_ID/knowledge\" curl -X POST \"$API/stacks/$STACK_ID/search\" \\ -H \"Authorization: Bearer $LAMATIC_TOKEN\" \\ -H 'Content-Type: application/json' \\ -d '{\"query\": \"How long do refunds take?\", \"searchType\": \"hybrid\", \"limit\": 5}' How it worksAdd sources. Upload PDF, DOCX, XLSX, CSV, JSON, HTML, Markdown or plain text files, or connect Amazon S3, Google Drive, OneDrive or SharePoint. Sources can filter by folder and file pattern. Index. Pick an embedding model, and Lamatic extracts, chunks and embeds each document on your project's pod. You can track every document from pending to indexed. The Activity tab shows each sync and index job with per-file outcomes, failures first. Search. Use hybrid search (the default), vector or keyword, from your flows, Studio or the Developer API. Stay in sync. Connector sources can resync every hour, 6 hours, day or week. New and changed files are indexed with the stack's existing model, and deleted files are removed from the index. The detailsYour files stay in your project. Every file is stored in your project's own bucket, which is created with its first file and deleted with the project. API uploads go straight to storage through presigned URLs and never pass through the API. The same file isn't stored twice in one stack. One embedding model per stack. A stack stays on the model it was first indexed with, and search uses the same model, so the vectors always match. To change models, re-index, which rebuilds the collection. Per-document results. Each document is indexed as its own run. It ends up indexed with a chunk count, or failed with the node that failed and its error message. Scheduled sync. A schedule runs as the person who set it. If that person can no longer edit the project, the run is recorded as an error rather than run under someone else's access. Three failed runs in a row pause the schedule, and saving the schedule again resumes it. Changed files settle first. A changed file is indexed once it has stopped changing. A scheduled sync waits one interval before indexing a new version, and a manual sync always takes the latest version. Developer API. 19 new endpoints under /v1/projects/{project_id}/knowledge cover stacks, documents, uploads, indexing, jobs, sources and search. Indexing, re-indexing and sync return 202 {\"jobId\"} right away. Poll GET /jobs/{job_id} for progress, with failed files listed first. Token scopes. knowledge:read (minimum role: viewer) lists stacks, documents, jobs and sources, and runs searches. knowledge:write (minimum role: editor) creates, renames and deletes stacks, adds and removes documents, and handles uploads, re-index, sync and cancelling jobs. knowledge:run (minimum role: developer) starts an index. Limits. 25 MB per file and 50 files per upload call. Presigned upload URLs are valid for 15 minutes. Text documents sent through the API can be text/plain, text/markdown, text/csv, text/html or application/json, within the API's 1 MB request limit. Each index round takes up to 50 documents, and larger stacks continue automatically. Stack names can be up to 64 characters and descriptions up to 300. The shortest sync schedule is 1 hour. Before you startMint a new personal access token. Existing tokens don't carry the knowledge:* scopes. Deploy the project. Indexing runs on your project's pod, so the project must be deployed and must have at least one API key from before its latest deploy. Add an embedding model credential. Your project needs one that can create embeddings, for example OpenAI or Cohere, before it can index. Try Knowledge Stack in Studio → IMPROVED · FEEDBACK APIRate the whole answer, not just one callOne feedback submission can now cover up to 25 requests and carry a weight, and it's checked before it's stored. Your support flow answers a ticket in two calls: one classifies it, and one drafts the reply. The customer gives the answer 5 stars, and until now you had to pick one request for the rating, or send it twice and count it twice. Your LLM judge's shaky verdicts also counted as much as a confident reviewer's. And a rating of 4.5 was stored without a warning, only to show up weeks later as an odd number in Reports. The Feedback API now fixes all three. One submission can cover several requests and carry a weight from 0 to 1, and bad input is rejected up front with every problem listed. “Redeploy to turn this on. Existing projects pick up these changes the next time they're deployed. Redeploy any flow in your project to get them, and check what gets rejected (at the end of this section) before you do.” Example: rate a two-call answer once Your app already gets a requestId back from each flow run. When the customer taps the stars, send one submission for both calls: // Two flow runs answered one ticket. The customer tapped 5 stars. const res = await fetch(LAMATIC_ENDPOINT, { // your project's GraphQL endpoint method: \"POST\", headers: { \"Authorization\": `Bearer ${process.env.LAMATIC_API_KEY}`, \"x-project-id\": PROJECT_ID, \"Content-Type\": \"application/json\", }, body: JSON.stringify({ query: `mutation SubmitFeedback($requestId: String, $requestIds: [String!], $rating: Int, $weight: Float, $comment: String, $metadata: JSON) { submitFeedback(requestId: $requestId, requestIds: $requestIds, rating: $rating, weight: $weight, comment: $comment, metadata: $metadata) { success message data error } }`, variables: { requestIds: [classify.requestId, draft.requestId], rating: 5, }, }), }); const { submitFeedback } = (await res.json()).data; // submitFeedback.data.feedbackId: one ID, shared by both requests // submitFeedback.data.results: [{ requestId, success }, ...] Scoring with an LLM judge instead? Send the same mutation with the judge's confidence as the weight, so an unsure verdict counts for less: variables: { requestId: draft.requestId, rating: verdict.score, weight: verdict.confidence } // rating must be a whole number; weight is between 0 and 1How it works Run a flow through the API and keep the requestId from the response. Call submitFeedback with either requestId, or requestIds for up to 25 requests. Include at least one of rating, weight, comment or metadata. Read feedbackId from the response, plus the per-request results if you sent requestIds. Ratings show up in Reports and Logs. Your project's submitFeedback reference lists the full payload, with cURL, Node.js and Python snippets you can copy. More ways to use it Approve up to 25 outputs from a review queue in a single call. Count submissions, not rows. Group by feedbackId so one rating spread across three requests doesn't look like three ratings. Catch a broken feedback integration the day it ships, not weeks later in Reports. The detailsWhat's newweight (optional, 0–1). How much a piece of feedback should count, such as a confidence or importance score. Example: \"weight\": 0.8. requestIds (optional, up to 25). Send one piece of feedback for several requests at once, instead of requestId. The feedback is attached to each request, so it shows up on every one. Duplicate IDs are ignored. feedbackId in the response. Every submission now returns one. When feedback goes to several requests, they all share the same feedbackId, so you can tell they came from one submission. Per-request results. A multi-request submission returns a result for each request ID. If some fail, the response says so, for example \"Feedback submitted for 1 of 2 requests\". Feedback for the requests that succeeded is still stored. What's stricter Bad input is now rejected with every field error listed at once, instead of being stored silently. Nothing from a rejected submission is stored. rating: a whole number. 1–5 is recommended, and 0–255 is accepted. comment: up to 5,000 characters. metadata: a JSON object (not an array or a string), up to 16 KB, nested up to 5 levels deep, with up to 100 keys. Send exactly one of requestId or requestIds. Sending both, or neither, returns an error. Every submission needs at least one of rating, weight, comment or metadata. Reports and Logs are based on ratings. Feedback without a rating is stored, but may not show up there. Heads-up: what gets rejected after you redeploy Some input that works today will be rejected once your project is redeployed: Decimal or negative ratings (4.5, -1) Metadata that isn't a JSON object, such as a string or an array Comments or metadata over the limits above Empty feedback with no rating, weight, comment or metadata If your app sends any of these, fix it before you redeploy, or those submissions will start returning errors. Feedback API docs → · Try it in Studio →Share on:Facebook|Threads|X|LinkedIn Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "af46bca69d9f61e9d20d690d17c1956a18c283b50ba2f8ec7f2d74d4ff808785",
+      "links": [
+        {
+          "href": "https://labs.lamatic.ai/authors/lamatic-labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=8c3aef0125466e5363cd53888800a04256a60afe",
+          "text": "Lamatic Labs"
+        },
+        {
+          "href": "https://labs.lamatic.ai/p/your-agents-can-now-search-your-files?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=9574a7287d7babf25170ca1a7b645f54605e5660",
+          "text": "Read online"
+        },
+        {
+          "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=dec31b54befae2c6de01b5d83b1eccb478f0a3d2",
+          "text": "Try Knowledge Stack in Studio →"
+        },
+        {
+          "href": "https://lamatic.ai/docs/feedback-api?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=ff9b61ae86ce629b937175cbb888a74f60cf587e",
+          "text": "Feedback API docs →"
+        },
+        {
+          "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=c41b571f24585294e99bd87ddf961d1cbe9e49fa",
+          "text": "Try it in Studio →"
+        },
+        {
+          "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fyour-agents-can-now-search-your-files&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=a8cda8f5647e008ba2f91d72e157a1e09030a014",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.threads.net/intent/post?text=Knowledge+Stack+is+live%2C+and+the+Feedback+API+can+now+rate+a+multi-step+answer+once.+https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fyour-agents-can-now-search-your-files&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=5eb4853c79ce81146e1282e82678d82e57869e67",
+          "text": "Threads"
+        },
+        {
+          "href": "https://twitter.com/intent/tweet?text=Knowledge+Stack+is+live%2C+and+the+Feedback+API+can+now+rate+a+multi-step+answer+once.&url=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fyour-agents-can-now-search-your-files&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=9911b74b3fe28ae72a9cd3adb106857ae935d762",
+          "text": "X"
+        },
+        {
+          "href": "https://www.linkedin.com/sharing/share-offsite?url=https%3A%2F%2Flabs.lamatic.ai%2Fp%2Fyour-agents-can-now-search-your-files&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=7572b76d3a20438a71d2126be97c63f26d254932",
+          "text": "LinkedIn"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=fcbedc5a1ee233d4446fcbb65fd4dd2adfc03fc6",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=7a3a36c7e280ae9c870c368fb46b9f9c2918893a",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=1c2b9714245debd678d4529ad623bef4471e4e4e",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=4e4ef7539fcfcc0fcd323a40da9809e579c5d5ef",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=bbebb180-6c5f-410e-8480-3ae702873127&last_resource_guid=Post%3Abbebb180-6c5f-410e-8480-3ae702873127&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=adb8e3fc9fe74ae9ca2303b6fcb95b2094269f8f",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=28a55775a3a8847844a3777e4533237e24bbd2a9",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=your-agents-can-now-search-your-files&_bhlid=c8e70626b692c44ec7932f12de18b04f94f31531",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=bbebb180-6c5f-410e-8480-3ae702873127&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=2ff69f46886badc2320b2ff58173ec9436dc0750",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1109d17f-c1db-4d86-9600-8dd5ab978193/headerbeehiiv.png?t=1782397952",
+          "alt": "",
+          "width": "614"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png",
+          "alt": "",
+          "width": "24"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/thumb_Screenshot_2026-03-31_at_4.19.16_PM.png",
+          "alt": "",
+          "width": "24"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/gradient_avatar_1.png",
+          "alt": "",
+          "width": "24"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/1b2f12f8-f760-4187-9d8b-4bd66fa6134b/knowledge-stack-hero.gif?t=1793625944",
+          "alt": "Animated diagram of Knowledge Stack: documents flow from uploads, S3, Google Drive, OneDrive and SharePoint into a project bucket, through extract, chunk and embed steps, into a vector index you can search with hybrid, vector or keyword search.",
+          "width": "614"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/e067fd94-a86c-4239-a68f-1f429fb789bb/knowledge-stack-example.gif?t=1793626143",
+          "alt": "Animated example: a customer asks a support chat how long refunds take, the agent searches the support-docs knowledge stack, and answers from the help center.",
+          "width": "614"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/987eaaee-a7fe-42ee-8d1a-faa31a5941a0/feedback-api-hero.gif?t=1793626362",
+          "alt": "Animated overview of the Feedback API: a weight slider set to 0.8, one rating sent to several requests, a shared feedbackId, per-request results, a star rating, and validation rejecting a rating of 4.5.",
+          "width": "614"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/32c68d68-6016-40e3-bffb-98c29eb8e4e6/feedback-api-example.gif?t=1793626607",
+          "alt": "Animated example: a customer gives a support answer five stars, and one submitFeedback call with two request IDs comes back submitted for both, with a shared feedbackId.",
+          "width": "614"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/5367f2b4-822c-4b6d-93a0-a00808d55e59/feedback-api-studio-reference.gif?t=1793626693",
+          "alt": "Screenshot of the Submit Feedback API reference. As the animation plays, it highlights requestIds, weight, and the comment and metadata limits.",
+          "width": "614"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/1eb51325-8dd9-48a8-85ba-27e69621c163/SVG.png?t=1782370402",
+          "alt": "",
+          "width": "147"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/ca481a17-7f30-4a0d-90db-d29eed54669f/cmhv522ks02eyyw0ilyxic4cm_1.png?t=1782370468",
+          "alt": "",
+          "width": "118"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_dark.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_dark.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/your-agents-can-now-search-your-files.png",
+        "width": 600,
+        "sha256": "7400c64dce09bc130e20d4f4b65912b048480f8a5d9971aafb4b4899b22ebf01"
+      }
+    },
+    {
+      "id": "post_0a0c5360-8d89-4238-bbb4-5e712e0b06d3",
+      "slug": "model-catalog-update-new-models-added-older-models-deprecated-4adf",
+      "title": "Model catalog update: new models added, older models deprecated",
+      "subject_line": "Model catalog update: new models added, older models deprecated",
+      "preview_text": "We’ve added two new Cohere models and deprecated 27 older models across OpenAI, Cohere, DeepInfra, and Together AI.",
+      "platform": "email",
+      "publish_date_iso": "2026-10-28T11:48:38.000Z",
+      "html_file": "email/raw/model-catalog-update-new-models-added-older-models-deprecated-4adf.html",
+      "html_bytes": 27670,
+      "html_sha256": "ee3eb45520f00b4b1a6575611d449373c98463eed1ba3197c2358193069e6dce",
+      "text": "We’ve added two new Cohere models and deprecated 27 older models across OpenAI, Cohere, DeepInfra, and Together AI. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Model catalog update: new models added, older models deprecated We’ve added two new Cohere models and deprecated 27 older models across OpenAI, Cohere, DeepInfra, and Together AI. We’re updating the models available on Lamatic to reflect recent provider changes and improvements. Some models are being deprecated and will be removed, while newer models are being added. If you’re using any of the deprecated models below, we recommend updating your agents or workflows to the newer alternatives. While we do have fallbacks in place to prevent immediate disruptions, updating your configuration ensures optimal performance and compatibility. Manage Models DeprecatedOpenAI gpt-4-0613 gpt-3.5-turbo-16k o4-mini-2025-04-16 gpt-4-turbo gpt-4.1-nano-2025-04-14 gpt-4.1-nano gpt-4 low/1536-x-1024/gpt-image-1 low/1024-x-1536/gpt-image-1 high/1024-x-1536/gpt-image-1 o1-2024-12-17 gpt-3.5-turbo-0125 o3-mini gpt-3.5-turbo gpt-4o-2024-05-13 medium/1024-x-1536/gpt-image-1 o1 gpt-4-turbo-2024-04-09 o4-mini high/1024-x-1024/gpt-image-1 gpt-3.5-turbo-1106 o3-mini-2025-01-31 Cohere north-mini-code-1-0 north-small-translate-09-2026 DeepInfra deepinfra/meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo deepinfra/Gryphe/MythoMax-L2-13b Together AI together_ai/meta-llama/Llama-3.3-70B-Instruct-Turbo AddedCohere north-mini-code-1.0 north-small-translate-1.0 You are receiving this because you have deployed a project on Lamatic. Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "acbf53ffdf080841c64bf375b756356c06b70b4496e83060e2f73f453c88e3c3",
+      "links": [
+        {
+          "href": "https://studio.lamatic.ai/_/project/_/models?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=2e4576d3d9973f92a9774be59857a018e3839630",
+          "text": "Manage Models"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=d10fdb13f35c47bd6a452c5c56e4cf842a1ea349",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=964cd06ef2449544cbfc8a62d298ffb7dfce4aef",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=e1f3f429d6d302f952ed13271c0213b830f2e79e",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=840ab2533b74a31d29d3b8be1e950ee9f30e3db6",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=0a0c5360-8d89-4238-bbb4-5e712e0b06d3&last_resource_guid=Post%3A0a0c5360-8d89-4238-bbb4-5e712e0b06d3&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=1144c29d234d5441fc40df2cec78f512460ba361",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=7570838e3a720da3d0260e47605207809486de4e",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=04c301b3bf3caf2b31981c458a1918270315bc7c",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=0a0c5360-8d89-4238-bbb4-5e712e0b06d3&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=7e00cbdd408dfe4cbe6cd31321d737c4f287699d",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images.vialoops.com/cmrxx3uv502l60jzjjq394thf/cmrxx3uxi02l70jzjujh2jemr.png",
+          "alt": "",
+          "width": "630"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/model-catalog-update-new-models-added-older-models-deprecated-4adf.png",
+        "width": 600,
+        "sha256": "cf896e11530a77f213e04e8035d7cc0fa9fc3e0b22fd121d3f221c3078a124e1"
+      }
+    },
+    {
+      "id": "post_5f9cea36-a3d8-4fbf-ba65-5116628e8be7",
+      "slug": "model-catalog-update-new-models-added-older-models-deprecated-8a7c",
+      "title": "Model catalog update: new models added, older models deprecated",
+      "subject_line": "Model catalog update: new models added, older models deprecated",
+      "preview_text": "We’ve added a new Cloudflare model and deprecated five older models across Gemini and DeepInfra.",
+      "platform": "email",
+      "publish_date_iso": "2026-10-21T15:05:53.000Z",
+      "html_file": "email/raw/model-catalog-update-new-models-added-older-models-deprecated-8a7c.html",
+      "html_bytes": 24870,
+      "html_sha256": "bf3830c25d37eaf40cfe60444e65882306cf04e9dc93597c8f781880f524f2da",
+      "text": "We’ve added a new Cloudflare model and deprecated five older models across Gemini and DeepInfra. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Model catalog update: new models added, older models deprecated We’ve added a new Cloudflare model and deprecated five older models across Gemini and DeepInfra. We’re updating the models available on Lamatic to reflect recent provider changes and improvements. Some models are being deprecated and will be removed, while newer models are being added. If you’re using any of the deprecated models below, we recommend updating your agents or workflows to the newer alternatives. While we do have fallbacks in place to prevent immediate disruptions, updating your configuration ensures optimal performance and compatibility. Manage Models DeprecatedGemini gemini/gemini-2.5-flash-lite gemini/gemini-2.5-pro gemini/gemini-2.5-flash DeepInfra deepinfra/NousResearch/Hermes-3-Llama-3.1-70B deepinfra/NousResearch/Hermes-3-Llama-3.1-405B AddedCloudflare @cf/moondream/moondream3.1-9B-A2B You are receiving this because you have deployed a project on Lamatic. Labs | Docs | Community | Support © 2026 Lamatic.ai 720 SE 8th StreetFort Lauderdale, Florida 33316, United States UnsubscribePowered by beehiiv",
+      "text_sha256": "b506dc76f6536514cd9128e127aba986ff203edfc479f72e374abc5c12162d83",
+      "links": [
+        {
+          "href": "https://studio.lamatic.ai/_/project/_/models?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=2e4576d3d9973f92a9774be59857a018e3839630",
+          "text": "Manage Models"
+        },
+        {
+          "href": "http://lamatic.ai/labs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=d10fdb13f35c47bd6a452c5c56e4cf842a1ea349",
+          "text": "Labs"
+        },
+        {
+          "href": "http://lamatic.ai/docs?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=964cd06ef2449544cbfc8a62d298ffb7dfce4aef",
+          "text": "Docs"
+        },
+        {
+          "href": "http://lamatic.ai/community?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=e1f3f429d6d302f952ed13271c0213b830f2e79e",
+          "text": "Community"
+        },
+        {
+          "href": "http://lamatic.ai/support?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=840ab2533b74a31d29d3b8be1e950ee9f30e3db6",
+          "text": "Support"
+        },
+        {
+          "href": "https://labs.lamatic.ai/subscribe/SUBSCRIBER_ID/preferences?post_id=5f9cea36-a3d8-4fbf-ba65-5116628e8be7&last_resource_guid=Post%3A5f9cea36-a3d8-4fbf-ba65-5116628e8be7&utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=6edea21f0de3d5a8f562ad2582561e6b25f59db0",
+          "text": "Unsubscribe"
+        },
+        {
+          "href": "https://x.com/amanintech?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=7570838e3a720da3d0260e47605207809486de4e",
+          "text": null
+        },
+        {
+          "href": "https://linkedin.com/company/lamatic?utm_source=labs.lamatic.ai&utm_medium=newsletter&utm_campaign=model-catalog-update-new-models-added-older-models-deprecated&_bhlid=04c301b3bf3caf2b31981c458a1918270315bc7c",
+          "text": null
+        },
+        {
+          "href": "https://www.beehiiv.com/powered-by?publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png%3Fv%3D1795750386&publication_name=Lamatic+Labs&utm_campaign=5f9cea36-a3d8-4fbf-ba65-5116628e8be7&utm_medium=post_email&utm_source=lamatic_labs&_bhlid=137a33853cf6635a1d5612618639c3b4113424d1",
+          "text": "Powered by beehiiv"
+        },
+        {
+          "href": "https://hp.beehiiv.com/SUBSCRIBER_ID",
+          "text": null
+        },
+        {
+          "href": "https://email.beehiivstatus.com/{{omnivery_honeypot_hash}}/hclick",
+          "text": null
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images.vialoops.com/cmrxx3uv502l60jzjjq394thf/cmrxx3uxi02l70jzjujh2jemr.png",
+          "alt": "",
+          "width": "630"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png?v=1795750386",
+          "alt": "Lamatic Labs",
+          "width": "38"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/x_light.png",
+          "alt": "x",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/static_assets/linkedin_light.png",
+          "alt": "in",
+          "width": "20"
+        },
+        {
+          "src": "https://media.beehiiv.com/cdn-cgi/image/fit=pad,format=png,onerror=redirect,quality=100,width=14,height=14,gravity=center,background=transparent,dpr=2/output-onlinepngtools.png",
+          "alt": "beehiiv logo",
+          "width": "14"
+        }
+      ],
+      "screenshot": {
+        "file": "email/screenshots/model-catalog-update-new-models-added-older-models-deprecated-8a7c.png",
+        "width": 600,
+        "sha256": "ee96f94a1b63ea5105cecfc72188afb35d410a78c373acce8d291b4ef6df7c52"
+      }
+    }
+  ],
+  "automations": {
+    "see": "sources/automations.json",
+    "active": 0,
+    "note": "All 6 beehiiv automations are drafts with 0 enrolled; no automation emails are live."
+  }
+}

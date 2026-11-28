@@ -1,0 +1,45 @@
+---
+// Newsletter signup. Until Phase 3 (WP 3.2) wires /api/subscribe to Loops, the
+// endpoint is a stub that validates input and stores nothing.
+interface Props {
+	id: string;
+	source: string;
+	variant?: "inline" | "hero";
+}
+const { id, source, variant = "inline" } = Astro.props;
+---
+
+<form class:list={["subscribe", `subscribe--${variant}`]} method="post" action="/api/subscribe" data-subscribe>
+	<label class="sr-only" for={id}>Email address</label>
+	<input id={id} name="email" type="email" required autocomplete="email" placeholder="Enter your email" />
+	<input type="hidden" name="source" value={source} />
+	<input type="hidden" name="signupPage" value={Astro.url.pathname} />
+	<!-- Honeypot: people never see or fill this; bots do. -->
+	<input class="subscribe__hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+	<button type="submit" class="btn btn--red">
+		Subscribe
+	</button>
+	<p class="subscribe__status" role="status" aria-live="polite"></p>
+</form>
+
+<script>
+	document.querySelectorAll<HTMLFormElement>("form[data-subscribe]").forEach((form) => {
+		if (form.dataset.bound) return;
+		form.dataset.bound = "1";
+		form.addEventListener("submit", async (e) => {
+			e.preventDefault();
+			const status = form.querySelector(".subscribe__status")!;
+			const data = Object.fromEntries(new FormData(form));
+			const qs = new URLSearchParams(location.search);
+			for (const k of ["utm_source", "utm_medium", "utm_campaign"]) if (qs.get(k)) (data as Record<string, string>)[k] = qs.get(k)!;
+			status.textContent = "Subscribing…";
+			try {
+				const res = await fetch(form.action, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+				status.textContent = res.ok ? "Thanks! Check your inbox to confirm." : "Something went wrong. Please try again.";
+				if (res.ok) form.reset();
+			} catch {
+				status.textContent = "Something went wrong. Please try again.";
+			}
+		});
+	});
+</script>

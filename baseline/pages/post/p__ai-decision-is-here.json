@@ -1,0 +1,778 @@
+{
+  "path": "/p/ai-decision-is-here",
+  "url": "https://labs.lamatic.ai/p/ai-decision-is-here",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/ai-decision-is-here",
+  "twin": {
+    "path": "/p/ai-decision-is-here/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/ai-decision-is-here/",
+    "error": null
+  },
+  "raw_html_sha256": "86c0c22344e70396231ac158b5f2283eac42b8e9ebc6fd3d52d236c140fef177",
+  "head": {
+    "title": "AI Decision is here, plus confidence scores in the Classifier",
+    "meta_description": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+    "canonical": "https://labs.lamatic.ai/p/ai-decision-is-here",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/ai-decision-is-here",
+      "og:title": "AI Decision is here, plus confidence scores in the Classifier",
+      "og:description": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+      "og:image:alt": "AI Decision is here, plus confidence scores in the Classifier"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/ai-decision-is-here",
+      "twitter:title": "AI Decision is here, plus confidence scores in the Classifier",
+      "twitter:description": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-11-12T06:05:53.847Z",
+      "article:modified_time": "2026-11-26T10:15:40Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+        "dhash": "c1593e3113131708",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+        "dhash": "c1593e3113131708",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "ai-decision-is-here",
+      "url": "https://labs.lamatic.ai/p/ai-decision-is-here",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/ai-decision-is-here"
+      },
+      "headline": "AI Decision is here, plus confidence scores in the Classifier",
+      "description": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+      "datePublished": "2026-11-12T06:05:53.847Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Achal Bajpai",
+          "url": "https://labs.lamatic.ai/authors/achal-bajpai",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/image.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/thumb_image.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-11-26T10:15:40Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/ai-decision-is-here",
+            "name": "AI Decision is here, plus confidence scores in the Classifier"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "A support ticket arrives in your flow. Is it a bug, which team owns it, and how urgent is it? AI Decision answers all three in one call, with a probability for each. When the Classifier isn't confident enough, it sends the ticket to review. Decision models return a typed answer and a probability instead of text. Your flow acts on confident answers and sends the rest to a person. NEW · AI DECISION What shipped AI Decision node. Ask yes/no, choice, and score questions about any text or JSON. One call answers all of them and gives a probability for each answer. Classifier with decision models. Describe your categories and pick a decision model. The Classifier returns the category and its confidence. You don't write a prompt. New models. Decision models such as Jev from TypeSafe AI and Decisions from OpenAI are now available in Studio. A decision model tells you how sure it is Chat model Decision model Output Text to parse Typed answer Certainty Unknown A probability Set it up in Studio Add AI Decision or a Classifier from the AI section. Pick a decision model from OpenAI or TypeSafe. Write your questions or categories. For a Classifier, set a minimum confidence and connect the Uncertain path. How two support tickets move through a flow Ticket What the AI decides What happens next \"Checkout is down. Every sale is blocked.\" AI Decision. It's a bug, at 89%. The Payments team owns it. Urgency is high. Your flow opens a high-priority bug for the Payments team. \"I was charged twice and now I can't sign in.\" Classifier. The model leans to Payments over Account, 61% to 39%. Its confidence is below your 80% minimum. Uncertain path. A person reviews the ticket, so it doesn't reach the wrong team. What teams can automate Team What the flow decides What the business gets Support Bug, owning team, and urgency Agents sort only the unclear tickets. The rest arrive prioritized. Sales Lead fit, segment, and buying intent Strong leads go to a rep right away. The rest go to nurture. Trust & safety Policy violation and severity The flow blocks clear violations. A moderator reviews borderline posts. Finance & ops Approve, reject, or ask for details Routine claims close on their own. A person handles the exceptions. AI agents Which sub-flow handles the message Messages reach the right agent. Unclear ones get a follow-up. Try AI Decision in Studio →",
+    "text_sha256": "e0e4886d2bc3e7ba04b31bff715f756ea6589faf850bac94df5b22bd7d9ec5df",
+    "word_count": 409
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What shipped",
+      "id": "what-shipped"
+    },
+    {
+      "level": 3,
+      "text": "A decision model tells you how sure it is",
+      "id": "a-decision-model-tells-you-how-sure"
+    },
+    {
+      "level": 3,
+      "text": "Set it up in Studio",
+      "id": "set-it-up-in-studio"
+    },
+    {
+      "level": 3,
+      "text": "How two support tickets move through a flow",
+      "id": "how-two-support-tickets-move-throug"
+    },
+    {
+      "level": 3,
+      "text": "What teams can automate",
+      "id": "what-teams-can-automate"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/image.png",
+      "alt": "Achal Bajpai",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "d2b2b0b2f0ccc4da",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+      "alt": "AI Decision is here, plus confidence scores in the Classifier",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "41792e3113133780",
+      "natural_width": 3200,
+      "natural_height": 1800
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/426fb378-eff7-4b0e-b63e-43398826cb96/ai-decision-node.png?t=1794410349",
+      "alt": "AI Decision node in Lamatic Studio",
+      "caption": null,
+      "width": 1214,
+      "height": 758,
+      "loading": null,
+      "link": null,
+      "dhash": "4746060646664242",
+      "natural_width": 1214,
+      "natural_height": 758
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/68ffcf80-fe64-4366-b111-c57a033bf3c3/node-picker.png?t=1794410426",
+      "alt": "Node picker in Lamatic Studio",
+      "caption": null,
+      "width": 696,
+      "height": 362,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "810a8aca5a9a9a9a",
+      "natural_width": 696,
+      "natural_height": 362
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c7f03bc5-aa8f-48cb-84d8-73fa0e747691/classifier-setup.png?t=1794410487",
+      "alt": "Classifier setup in Lamatic Studio",
+      "caption": null,
+      "width": 910,
+      "height": 668,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "252021210c092929",
+      "natural_width": 910,
+      "natural_height": 668
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/763ae1fa-3292-4fe4-aa00-791fda12558e/classifier-branches.png?t=1794410553",
+      "alt": "Classifier branches, including the Uncertain path",
+      "caption": null,
+      "width": 1200,
+      "height": 450,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "3230323032a44969",
+      "natural_width": 1200,
+      "natural_height": 450
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/achal-bajpai",
+      "text": "Achal Bajpai",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog",
+      "text": "Try AI Decision in Studio →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "",
+        "Chat model",
+        "Decision model"
+      ],
+      [
+        "Output",
+        "Text to parse",
+        "Typed answer"
+      ],
+      [
+        "Certainty",
+        "Unknown",
+        "A probability"
+      ]
+    ],
+    [
+      [
+        "Ticket",
+        "What the AI decides",
+        "What happens next"
+      ],
+      [
+        "\"Checkout is down. Every sale is blocked.\"",
+        "AI Decision. It's a bug, at 89%. The Payments team owns it. Urgency is high.",
+        "Your flow opens a high-priority bug for the Payments team."
+      ],
+      [
+        "\"I was charged twice and now I can't sign in.\"",
+        "Classifier. The model leans to Payments over Account, 61% to 39%. Its confidence is below your 80% minimum.",
+        "Uncertain path. A person reviews the ticket, so it doesn't reach the wrong team."
+      ]
+    ],
+    [
+      [
+        "Team",
+        "What the flow decides",
+        "What the business gets"
+      ],
+      [
+        "Support",
+        "Bug, owning team, and urgency",
+        "Agents sort only the unclear tickets. The rest arrive prioritized."
+      ],
+      [
+        "Sales",
+        "Lead fit, segment, and buying intent",
+        "Strong leads go to a rep right away. The rest go to nurture."
+      ],
+      [
+        "Trust & safety",
+        "Policy violation and severity",
+        "The flow blocks clear violations. A moderator reviews borderline posts."
+      ],
+      [
+        "Finance & ops",
+        "Approve, reject, or ask for details",
+        "Routine claims close on their own. A person handles the exceptions."
+      ],
+      [
+        "AI agents",
+        "Which sub-flow handles the message",
+        "Messages reach the right agent. Unclear ones get a follow-up."
+      ]
+    ]
+  ],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 3,
+    "table_cells": 36,
+    "list_items": 7,
+    "ordered_lists": 1,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 5,
+    "paragraphs": 47,
+    "links": 1
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "AI Decision is here, plus confidence scores in the Classifier",
+        "href": null
+      }
+    ],
+    "title": "AI Decision is here, plus confidence scores in the Classifier",
+    "subtitle": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      },
+      {
+        "name": "Achal Bajpai",
+        "href": "https://labs.lamatic.ai/authors/achal-bajpai",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/image.png"
+      }
+    ],
+    "date_text": "Nov 12, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+      "alt": "AI Decision is here, plus confidence scores in the Classifier"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+          "slug": "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+          "aria_label": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program",
+          "subtitle": "IBM Watsonx, Enhancements to Node Functionality, Security Collaboration, and Learning Resources",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jan 24, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/28b28f5c-b32b-494e-ad81-44975842e812/Changelog_Update.png?t=1737753644",
+            "alt": "IBM watsonX Models, Improved Data Extraction + S3 integration, Learning Guides and Bug Bounty Program"
+          }
+        },
+        {
+          "href": "/p/soc-2-gdpr-compliance",
+          "slug": "soc-2-gdpr-compliance",
+          "aria_label": "Lamatic is SOC 2 & GDPR Compliance",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic is SOC 2 & GDPR Compliance",
+          "subtitle": "Our Continuing Commitment to Excellence in Security and Trust",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 12, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4ee18ef7-a716-4c9b-b111-806c4aa99ae1/secure_release.png?t=1754952161",
+            "alt": "Lamatic is SOC 2 & GDPR Compliance"
+          }
+        },
+        {
+          "href": "/p/memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+          "slug": "memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit",
+          "aria_label": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Introducing Memory, New Onboarding Experience, Improved API Request Node",
+          "subtitle": "Introducing Memory Store and Memory Nodes for persistent contextual storage, enhancing LLM interactions. Improvements include a new onboarding experience, API request node upgrades, and enhanced security measures.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Feb 17, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3fdef7c4-001f-4001-994b-6db8380317ca/changelog.png?t=1739800686",
+            "alt": "Introducing Memory, New Onboarding Experience, Improved API Request Node"
+          }
+        }
+      ],
+      "slugs": [
+        "ibm-watsonx-models-improved-data-extraction-s3-integration-learning-guides-and-bug-bounty-program",
+        "soc-2-gdpr-compliance",
+        "memory-store-memory-add-retrieve-node-new-onboarding-experience-api-request-node-enhancement-securit"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=3a86b061-995c-422a-81eb-efb0e1fce235",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

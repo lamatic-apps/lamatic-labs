@@ -1,0 +1,1587 @@
+{
+  "path": "/p/how-to-train-a-generative-ai-model",
+  "url": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model",
+  "twin": {
+    "path": "/p/how-to-train-a-generative-ai-model/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model/",
+    "error": null
+  },
+  "raw_html_sha256": "59a64155e7fe377908a9163a94a32df4175db4ccef742e041cba3454ce7a0d99",
+  "head": {
+    "title": "How To Train a Generative AI Model for Custom Business Applications",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model",
+      "og:title": "How To Train a Generative AI Model for Custom Business Applications",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+      "og:image:alt": "How To Train a Generative AI Model for Custom Business Applications"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model",
+      "twitter:title": "How To Train a Generative AI Model for Custom Business Applications",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-05-05T10:33:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:28Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+        "dhash": "c3d1d1c1e1d1d086",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+        "dhash": "c3d1d1c1e1d1d086",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "how-to-train-a-generative-ai-model",
+      "url": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model"
+      },
+      "headline": "How To Train a Generative AI Model for Custom Business Applications",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-05-05T10:33:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:28Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/how-to-train-a-generative-ai-model",
+            "name": "How To Train a Generative AI Model for Custom Business Applications"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Generative AI models can be a game changer for many businesses, but only if they output the precise, quality results that meet your needs. The trouble is that training these sophisticated machine-learning models can be a complex and overwhelming process, especially if you need to learn how to get started. Fortunately, this guide on how to train a generative AI model will help you tackle this challenge head-on and boost your efficiency, innovation, and competitive advantage. Lamatic's generative AI tech stack offers tailored solutions that simplify the process of training AI models to help you achieve your business goals. With our innovative tools, your team can successfully train generative AI models to deliver the precise, high-quality outputs you need to improve operations and outpace the competition. Why Train Your Generative AI Model? The excitement surrounding generative AI models stems from their remarkable ability to create realistic text, captivating visuals, and innovative product designs. Nevertheless, generic, pre-trained models have limitations that can produce mediocre results for specific tasks. Large Language Models in generative AI are trained on vast amounts of text data, enabling them to generate human-like text based on the input they receive. As powerful as these models can be, they share the same limitations as other pre-trained models. While they can handle a broad range of tasks with remarkable versatility, they may need a more nuanced understanding to navigate the intricacies of specific industries or the unique writing style necessitated by certain tasks. Tailoring LLM Output to Specific Domains and Audiences For instance, an LLM might generate a technically accurate product description, but it wouldn’t capture the technical precision demanded by a scientific paper. Similarly, crafting marketing copy for a legal firm using an LLM necessitates a distinct tone and level of formality compared to a children’s clothing brand. The Limitations of Generic AI Models While generative AI holds immense potential, here are some more reasons why enterprises should exercise caution when using pre-trained LLMs: Hallucination While pre-trained Language Models offer impressive capabilities, they can sometimes exhibit what’s known as hallucination, generating information not present in the training data. This may lead to inaccurate or misleading content, undermining the reliability of the generated text. Compliance Leveraging pre-trained LLMs to generate content raises concerns regarding compliance with privacy laws and industry regulations. There’s a heightened risk of inadvertently violating compliance rules in regulated sectors like healthcare or finance. Content generated by these models may unknowingly breach sensitive data privacy regulations, posing legal and reputational risks for organizations. Security One significant security concern associated with pre-trained models is the potential for reverse-engineering the training data. Malicious actors could exploit this vulnerability to access sensitive information, leading to severe data privacy breaches. Such breaches could enable the creation of harmful content, including deepfakes or phishing emails, posing significant threats to individuals and organizations alike. Bias Without custom training, generative AI models may inadvertently perpetuate biases in the training data. This can generate content that reflects and reinforces existing societal biases, leading to potentially unfair or discriminatory outcomes. Addressing bias in generative AI models is crucial for ensuring equitable and ethical use across various applications and domains. Prompt Toxicity Another challenge arises from the potential toxicity of prompts interacting with pre-trained generative AI models. Toxic prompts can lead these models to produce inappropriate or harmful content, posing risks to users and undermining trust in AI-driven systems. Careful consideration of prompt design and monitoring mechanisms is essential to mitigate the risk of prompt-induced toxicity in generated content. What Custom Training Does This is where the power of custom training a generative AI model shines. One can overcome these limitations by refining the LLM’s comprehension and tailoring its outputs to specific requirements. Custom training allows the generative AI model to understand better and generate content that aligns more closely with the task's specific needs. Custom Training: Honing the Generative Edge Envision custom training as equipping a master chef with a treasure trove of specialized ingredients, such as: Industry reports Company data Successful marketing campaigns These elements are tailored to your niche, enhancing the chef's ability to create exceptional dishes. By feeding these unique elements to the generative model, you educate it in the language of your field. This focused training empowers the model to grasp: Complexities of your domain Preferred writing styles Data formats you typically encounter The Benefits of Custom Training The advantages are undeniable. A meticulously custom-trained model transforms into a master of its domain, generating demonstrably more creative, accurate, and effective outputs. Imagine the efficiency of having an AI tool that can generate product descriptions perfectly aligned with your brand voice or a model that creates legal documents tailored to your firm’s established practices. Enhanced Performance Hallmarks of a meticulously custom-trained model include: Accuracy Efficiency Effectiveness It possesses a profound understanding of your specific requirements and delivers outputs demonstrably superior to generic models. Reduced Bias Pre-trained models can inherit biases from the vast datasets they are trained on. Custom training empowers you to utilize diverse and meticulously controlled data sources, effectively mitigating potential biases and ensuring your model reflects your desired values. Competitive Advantage In today’s data-driven world, a custom-trained model can be a game-changer. It equips you with a powerful tool that can efficiently automate tasks, generate creative ideas that seamlessly align with your brand identity, and ultimately grant you a distinct edge within your industry. Related Reading How to Build AI Gen AI vs AI GenAI Applications Generative AI Customer Experience Generative AI Automation Generative AI Risks How to Create an AI App AI Product Development GenAI Tools Enterprise Generative AI Tools Generative AI Development Services How to Train a Generative AI Model Preparing to train a generative AI model involves several necessary steps before beginning the actual training. Skipping these steps could hinder the model’s production of realistic and diverse outputs. Gather a Diverse Dataset The quality and diversity of the dataset significantly impact the model’s ability to generate realistic and diverse content. Gathering a vast and representative dataset is essential for the model to learn the underlying patterns and complexities of the content it is intended to generate. For example, a large dataset of images spanning different categories, styles, and variations is necessary to train an image generator. Similarly, a diverse collection of audio recordings in various languages and accents is vital for a voice generator. Preprocessing Data preprocessing is a crucial phase that prepares the collected data for practical training. It involves cleaning and transforming the raw data into a suitable format that can be fed into the machine-generated model. Preprocessing may include tasks such as: Resizing and standardizing images to a consistent resolution. Normalizing audio data to ensure consistent volume levels. Converting text data into a standardized format, removing special characters or stopwords. Preprocessing ensures that the data is consistent and structured, making it easier for the model to learn and generate high-quality content. Architecture Selection Selecting the right architecture is an important step. The architecture determines the model’s underlying structure, governing how it learns from the data and generates new content. Two widely used architectures are: Generative Adversarial Networks (GANs): GANs consist of a generator and a discriminator. The generator creates new content, while the discriminator evaluates the generated content against real data. Both networks engage in a competitive learning process, pushing each other to improve. GANs are commonly used for image-generation tasks. Variational Autoencoders (VAEs): VAEs are based on an encoder-decoder architecture. The encoder compresses the input data into a latent space while the decoder reconstructs the data from this latent representation. VAEs are often used for tasks like voice generation and text synthesis. Choosing the appropriate architecture depends on the nature of the data and the desired content generation task. Each architecture has strengths and limitations; selecting the most suitable one is crucial to achieving the best results. Model Implementation This phase involves translating the theoretical design into practical code, creating the neural network, and establishing the necessary structure to enable content generation. It transforms the conceptual framework into a functional AI model capable of generating new and creative outputs. The following steps should be included: Translating the Architecture into Code Developers begin coding the model once the model architecture is chosen (e.g., GANs, VAEs). This stage involves writing the algorithms and instructions defining the structure and functioning of the model’s generator, discriminator, and other components. Building the Neural Network Implementing the model requires building the neural network, which involves: Creating layers Neurons Connections to facilitate data flow and information processing The chosen model architecture determines the structure of the neural network, which should be designed to effectively learn from the training data and generate content that aligns with the defined objective. To expedite the implementation process and benefit from existing resources, developers often leverage popular deep learning frameworks and libraries, such as: TensorFlow PyTorch Keras These frameworks offer pre-built components, ready-to-use functions, and extensive documentation, simplifying the implementation of complex neural networks and reducing development time. Training the Model: Teaching the Generative AI Model to Generate Content In this phase, the model learns from the data and then refines its abilities to generate new content. It is an iterative process that involves: Presenting the training data to the model Adjusting its parameters Continuously fine-tuning to achieve the desired output The training phase is a central stage in unleashing the true potential of generative AI, pushing the boundaries of artificial creativity. Training the Model During the training process, the model is exposed to the labeled training data collected earlier. For image generation, this would be a dataset of real images, while for text generation, it could be a corpus of text samples. The model takes these examples and learns patterns and relationships within the data. The Role of Parameters in Generative AI The model’s performance is strongly influenced by its parameters, which consist of numerical values controlling how it learns and generates content. These parameters essentially act as knobs that determine the model’s behavior during training. The training process focuses on optimizing these parameters so that the generated content becomes as close as possible to the desired output. Loss Functions and Model Optimization During training, the model learns from the input data and tries to adjust these parameters iteratively to minimize the difference, often measured as a loss function, between the generated content and the actual data it was trained on. Loss functions are essential for training a generative AI model. Training Techniques and Parameter Updates They quantify the difference between the generated and desired output, providing feedback to the model during the training process. Depending on the model architecture and the data type being generated, different loss functions may be used to guide the learning process effectively. Techniques like stochastic gradient descent (SGD) or adaptive learning rate algorithms like Adam are also used to update the model’s parameters iteratively. Importance of Monitoring Model Performance For example, consider a chatbot designed to help customers with their queries. If the model is not monitored, it could generate inappropriate or unhelpful responses, damaging the reputation of the company that deployed it. Therefore, monitoring these models’ performance regularly is essential to ensure that they produce accurate and unbiased results. Computational Requirements for Training Training artificial generative models can be computationally intensive, requiring significant computational resources, particularly for large datasets and complex model architectures. High-performance GPUs or TPUs are often employed to accelerate the training process, reducing the time required for convergence.The AI image and voice generator model training phase follows a similar iterative process. Specific tasks are introduced to meet their unique challenges and considerations.AI image generator training, fuelled by generator training, discriminator training, and adversarial training within the GAN framework, has revolutionized the field of artificial intelligence. 1. Generator Training The generator in a GAN is responsible for creating new images. During this phase, the model uses the information gathered from the carefully chosen dataset to create new images that align with the breadth of knowledge it has acquired. This is achieved through a complex interaction of neural networks, where the generator part of the model seeks to produce images that are indistinguishable from real images. This training encourages the generator to produce increasingly realistic images that align with the desired output. To achieve this, the generator’s output is compared to real images from the dataset, and a loss function is used to calculate the difference between the generated and real images. The goal is to minimize this loss, prompting the generator to improve its image generation capabilities with each iteration. 2. Discriminator Training The discriminator, another crucial component of the GAN, acts as a binary classifier. Its primary task is distinguishing between real images from the training dataset and fake images generated by the generator. The discriminator is untrained, and its output is random. During training, the discriminator is presented with real and fake images and learns to differentiate between the two. As the training progresses, the discriminator becomes increasingly skilled at recognizing the nuances that differentiate real from fake images. 3. Adversarial Training The core of AI image generator training lies in the adversarial process between the generator and the discriminator. This process is known as adversarial training, where the generator and discriminator compete in a constant feedback loop. As the generator creates images, the discriminator evaluates them and provides feedback on their authenticity. The generator uses this feedback to improve its image generation, attempting to create images that are increasingly indistinguishable from real ones. Simultaneously, the discriminator continues to improve its ability to correctly classify real and fake images, pushing the generator to produce even more convincing images. VAE Training for AI Voice Generation AI voice generator training is a fascinating process that involves synthesizing natural-sounding and expressive voices from raw audio data. One prominent technique used for this task is VAE training combined with latent space regularization. This approach enables the generation of diverse and high-quality voice samples, making it an essential component in modern AI voice generation systems. 1. VAE Training VAE is a type of neural network architecture capable of encoding and decoding data. In the context of voice generation, a VAE learns to encode raw audio data into a compact and continuous representation known as the latent space. This latent space acts as an abstract feature space that captures the essential characteristics of the voice data. 2. Latent Space Regularization This technique encourages desirable properties in the latent space distribution. It helps ensure the VAE’s latent space is smooth and continuous, crucial for generating coherent and natural-sounding voice samples. One common approach to achieving latent space regularization is the Kullback-Leibler (KL) divergence. The KL divergence term is added to the VAE’s loss function during training. It encourages the latent space to follow a predefined distribution, typically a unit Gaussian distribution, making it smooth and regularized. The regularization term encourages the VAE to learn a disentangled representation of the voice data in the latent space. As a result, similar voice characteristics are represented by nearby points in the latent space, facilitating smooth interpolation between different voice samples during voice generation. The continual progress in VAE training and the refinement of latent space regularization mechanisms persistently propel the evolution of increasingly persuasive AI voice generation systems. Steps After Training: Refining and Deploying the Generative AI Model Once the training phase is completed, the generative AI model is ready to produce new content. Yet, before deploying the model, a few essential steps remain. Evaluating Training Performance During training, close monitoring of the model’s progress is essential to ensure effective learning. Various metrics and visualizations assess how well the model improves over time. This monitoring allows intervention if the model faces challenges, such as overfitting (memorizing the training data) or underfitting (failing to capture the underlying patterns). The model’s performance using a validation dataset is periodically evaluated throughout training. This separate dataset, not used during training, provides an independent measure of the model’s generalization abilities. Evaluating performance helps identify potential issues, guiding developers to adjust the model or training parameters. Iterative Refinement Training an intelligent generative model is rarely a one-shot process. It is an iterative journey requiring continuous refinement and improvement. Developers might fine-tune the model by adjusting hyperparameters, experimenting with different architectures, or augmenting the training dataset to enhance its diversity. Example Workflow: Training a Generative AI Model Let’s consider an example of how to train a generative AI model: Break Your Problem Down First, you need to break down your problem into smaller pieces. In our case, we wanted to take any Figma design and automatically convert that into high-quality code. Try An Established Model First The first thing I'd suggest you always try is… basically, what I just suggested not to do: see if you can solve your problem with a preexisting model. If you find this effective, it could allow you to get a product to market faster, test it on real users, and understand how easy it might be for competitors to replicate. If you find this works well for you, but some of those drawbacks I mentioned become a problem, such as cost, speed, or customization, you could train your model on the side and keep refining it until it outperforms the LLM you tried first. But in many cases, these popular general-purpose models need to be revised for your use case. Training Your Model Many people believe they should make one big giant model where the input is the Figma design, and the output is the fully finished code. We'll just apply millions of Figma designs with millions of code snippets, and it will be done; the AI model will solve all our problems!The reality is a lot more nuanced than that. First, training a large model is extremely expensive. The larger it is and the more data it needs, the more costly it is to train and run. Large models also take a lot of time to train, so as you iterate and make improvements, your iteration cycles can last days at a time while you wait for training to complete. Even if you could afford that amount of time and have the expertise needed to make these large, complicated custom models, you may need help generating all the data you need. Try to Solve Your Problem Without AI When you run into problems like this, I recommend swinging the pendulum to the complete other end and trying as hard as you can to solve as much of it as possible without AI. This forces you to break the problem down into many discrete pieces that you can write normal, traditional code for and see how far you can solve it. You could solve it as far as you might think, but with some iteration and creativity, you can get a lot farther than you think. When we tried to break this problem into plain code, we realized that we had to solve several specific issues. Training a Specialized Model These days, you only need two key things to train your model. The first is to identify the right model type for your use case, and the second is to generate many data examples. In our case, we found a prevalent type of model that people train: an object detection model. This model can take an image and return some bounding boxes where it finds specific types of objects. Could we train this on a slightly novel use case? Take a Figma design, which uses hundreds of vectors throughout. Nevertheless, certain groups of our website or mobile app should be compressed into one image. Can it identify where those image points would be so we can compress those into one and generate the code accordingly? Generating Your Dataset So, wait a second, could we derive this data from somewhere that's public and free? Just like tools like OpenAI did, they crawl through tons of public data on the web and GitHub and use that as the basis of the training. Ultimately, we realized, yes! We wrote a simple crawler that uses a headless browser to pull up a website and then evaluates some JavaScript on the page to identify where the images are and what their bounding boxes are. This generated a lot of training data for us quickly. High-Quality Data for Model Performance Now, keep in mind one critical thing: the quality of your model is entirely dependent on the quality of your data. Let me say that louder: Your model's quality depends entirely on the quality of your data. Don’t make the mistake of spending costly training time on imperfect data only to give you (in the best case) an imperfect model that is only as accurate as the data that went in. Building Tools for Data Generation, QA, and Fixing So, out of hundreds of examples we generated, we manually went through and used engineers to verify that every single bounding box was correct every time and used a visual tool to correct at any time there weren't. This can become one of the most complex areas of machine learning: building your own tools to generate, QA, and fix data to ensure that your dataset is as immaculate as possible so that your model has the highest-quality information to go on. Begin Training There are many tools for training your models, from hosted cloud services to a wide array of great open-source libraries. We chose Vertex AI because it made it incredibly easy to choose our model type, upload data, train our model, and deploy it. I’ll explain how we did this with Vertex AI, but the same steps can be applied to any type of training. Preparing Your Dataset for Training on Google Cloud To begin training, we must first upload our dataset to Google Cloud. To do this, go to the Vertex AI section of the Google Cloud console and upload our database. You can also do it manually by selecting files from your computer and then using their visual tool to outline the areas that matter to us, which is a huge help because we don't have to build that ourselves. Or, in our case, because we generated all of our data programmatically, we can upload it to Google Cloud in this format: you provide a path to an image and then list out the bounding boxes of the objects you want to identify. Training Your Model on Google Cloud Back in Google Cloud, you can manually verify or tweak your data as much as you need using the same visual tool. Once your dataset is in shape, all we need to do is train our model. I use all the default settings and the minimum number of training hours. Note that this is the one piece that will cost you some money (besides having your model hosted at the end). In this case, the minimum training needed costs about $60. Now, that's a lot cheaper than buying your own GPU and letting it run for hours or days at a time. But if you want to avoid paying a cloud provider, training on your machine is still an option. There are many excellent, not-too-complicated Python libraries where you can do this, too. Once you hit “start training,” the training for us took about three real-world hours. Deploy and Test Your Model Once your training is done, you can find your training result and deploy your model with a button click. The deployment can take a few minutes, and then you'll have an API endpoint to which you can send an image and get back a set of bounding boxes with their confidence levels. We can also use the UI right in the dashboard to test our resulting model. So, to test it out now in Figma, I'm just going to take a screen grab of a portion of this Figma file because I'm lazy, and I can upload it to the UI to test. And there we go. It did a decent job, but there are some mistakes here. Finding the Right Confidence Threshold But there's something important to know: this UI shows all possible images regardless of confidence. When I take my cursor and hover over each area with high confidence, those are spot on, and the strange ones are those with shallow confidence. This even gives you an API where you can specify that returned results should be above a certain confidence threshold. Based on this, we want a threshold of at least 0.2. Putting It All Together And there you have it. The specialized model we trained will run faster and be cheaper than an LLM. When we broke down our problem, we found that a specialized model was a better image identification solution. Similarly, we made our specialized model for building the layout hierarchy. Plain Code for Basic Use Cases For styles and essential code generation, plain code was a perfect solution. And don’t forget: plain code is always the fastest, cheapest, easiest to test, most straightforward to debug, the most predictable, and just the best thing for most use cases - so whenever you can use it, absolutely just do that. Leveraging LLMs for Code Customization and Fine-Tuning Different libraries should be used to allow people to customize their code names, and we already support using an LLM for the final step. Now that we can take a design and big baseline code, LLMs are very good at taking basic code and adjusting it, giving you new code with small changes back. So, despite all my complaints about LLMs and the fact that I still hate how slow and costly that step is in this pipeline, it was and continues to be the best solution for that one specific piece. Now, when we bring all that together and launch the Builder.io Figma plugin, all I need to do is click generate code. We will rapidly run through those specialized models and launch them to the Builder.io Visual Editor, where we've converted that design into responsive and pixel-perfect code. Lamatic: Your Managed GenAI Tech Stack Lamatic offers a managed Generative AI Tech Stack. Our solution provides: Managed GenAI Middleware Custom GenAI API (GraphQL) Low Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge deployment via Cloudflare workers Integrated Vector Database (Weaviate) Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on the edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack. Related Reading Gen AI Architecture Generative AI Implementation Gen AI Platforms Generative AI Challenges Generative AI Providers Generative AI Infrastructure AI Middleware Top AI Cloud Business Management Platform Tools Cost Considerations in Generative AI Training Training a Generative AI Model: The Need for Data and Resources. Training a generative AI model requires: Substantial computational resources High-quality training data Ongoing maintenance The cost of training generative AI models depends on several factors, including: Model complexity Dataset size Hardware requirements Cloud service expenses Several key elements influence the overall cost of generative AI training, data processing, and model development: Factor Impact of Cost Example Costs Model complexity Larger and more sophisticated models require more GPUs, storage, and training time. GPT-3 training cost $4.6 million (OpenAI) Dataset size & quality High-quality, diverse datasets increase costs due to licensing, storage, and processing requirements. Datasets $10,000–$100,000+ Computational power Training requires specialized hardware (GPUs, TPUs) or cloud computing services. NVIDIA A100 GPU instance: $32/hour (AWS) Cloud vs. on-premise Cloud solutions scale easily but incur ongoing costs; on-premise setups require a high initial investment. Cloud TPU training $10,000+/month Training duration Longer training cycles increase computing costs, especially for large datasets and complex models. Fine-tuning BERT $7,000+ per run Energy consumption Power-intensive computations impact costs, particularly for large-scale models. AI training energy use is 700,000 kWh per model Ongoing maintenance Continuous fine-tuning, retraining, and updates require additional computing resources and expert oversight. Retraining cost: Up to 20% of the initial training Strategies for Reducing Generative AI Training Costs. Organizations can reduce the high costs of generative AI training through strategic optimization and resource management. Rather than building models from scratch, fine-tuning existing large language models offers significant savings. Cloud platforms like AWS SageMaker, Google Cloud AI, and Azure AI provide scalable infrastructure for efficient training. Techniques like quantization, pruning, and workload distribution across machines help lower compute time and hardware costs. Running training during off-peak hours and using energy-efficient hardware can further reduce power expenses. Ultimately, choosing between building a model or refining an existing one requires balancing cost, complexity, and performance goals. By leveraging cloud tools and clever optimizations, organizations can maintain high-quality AI outcomes while controlling expenses. Common Challenges and Best Practices for Training AI Models Overfitting and Underfitting: The Balancing Act of AI Model Training Training AI models is a balancing act. On one side, you have underfitting, which occurs when a model is too simple to capture the underlying patterns of the data. On the opposite end lies overfitting, where a model learns the training data too well, leading to poor generalization. A model that overfits will produce incredibly accurate results on the training data, but its performance will plummet when exposed to new data. That’s because the model has merely memorized the training data instead of learning the underlying patterns, and those “memorized” results won’t help it make predictions on new data that differs. Data Imbalance: When One Class Dominates Data imbalance occurs when your dataset has a distribution of classes. For example, in a medical diagnosis dataset, if 95% of the records correspond to healthy patients and only 5% belong to patients with a particular disease, a model trained on this data will likely predict that all patients are healthy. While it may achieve an accuracy of 95% on the test set, it will perform poorly on the minority class, which is usually the class of interest. This is because the model has learned to predict the majority class, and the minority class records will be new. Computational Resources: The Need for Speed Deep learning models require high computational power and might need specialized hardware like GPUs or TPUs. Why? Because they contain many layers and nodes (neurons) that must be optimized during training, this can take an incredibly long time, especially on large datasets. The more computational resources you have at your disposal, the better. You can train your model faster, allowing you to experiment with different architectures, hyperparameters, and approaches to improve model performance. Convergence Issues: Getting Stuck Sometimes, models fail to converge, meaning they don’t find the optimal solution during training. This can occur for various reasons, including improper hyperparameter settings, such as learning rates that are too high or too low. When this happens, the model gets stuck on a local minimum and cannot find the global minimum, which is the goal of training. Best Practices for Training AI Models Start Simple and Build Up Gradually It's often best to start simple when approaching a new machine learning problem. If needed, begin with a simple model, such as linear regression or decision trees, and gradually progress to more complex models like deep neural networks. This allows you to build a solid understanding of the problem before investing in computationally expensive models. Use Cross-Validation to Ensure Model Generalization Cross-validation techniques, like k-fold cross-validation, help ensure your model generalizes well to new data. This technique splits the dataset into k parts and trains the model k times, each time using a different part as the test set. This provides a more reliable performance estimate than a simple train-test split. Monitor Model Performance Continuously Regularly monitor the loss function and evaluation metrics (e.g., accuracy, precision) on both the training and validation datasets during training. This will help detect issues like overfitting early on. Implement Regularization Techniques Regularization techniques discourage the model from becoming overly complex. Methods like dropout (for neural networks), L1/L2 regularization, and early stopping can help prevent overfitting by simplifying the model. Tune Hyperparameters Methodically Models have many settings that can be adjusted to improve performance, known as hyperparameters. Tuning these hyperparameters is a crucial step in training machine learning models. Automated hyperparameter tuning methods such as Grid Search, Random Search, or more sophisticated techniques like Bayesian Optimization are used to systematically search for the best hyperparameter values, improving model performance. Balance Data Where Necessary In imbalanced datasets, techniques such as oversampling the minority class or undersampling the majority class are used. You can also experiment with more advanced methods like Synthetic Minority Over-sampling Technique (SMOTE) to generate synthetic examples for the minority class. Scale Your Data Appropriately Many AI models, including neural networks, support vector machines, and logistic regression, are sensitive to the ranges of the input features. Standardizing or normalizing data is crucial for these models, as they must be on the same scale for optimal performance. Experiment with Ensembling Techniques Ensembling, which involves combining the predictions of multiple models, often results in better performance than using a single model. Techniques like bagging (e.g., Random Forest) and boosting (e.g., XGBoost Machine learning) can improve robustness and accuracy. Use Appropriate Data Augmentation Techniques If you are working with images, text, or audio, data augmentation techniques (e.g., image flipping, rotation, text paraphrasing) can help improve generalization by increasing the diversity of your training dataset. Batch Deployment The model processes a batch of data at regular intervals. This is suitable for non-real-time tasks like monthly reporting or offline prediction. Real-Time Deployment The model serves predictions in real-time as requests come in, often through APIs. This is crucial for cases like: Online customer service chatbots Recommendation systems Fraud detection Edge Deployment In some cases, models are deployed on local devices (e.g., smartphones, IoT devices) rather than centralized servers, especially when latency, bandwidth, or privacy is a concern. Performance Monitoring Continuously track the model’s performance in production using key metrics. If the model’s accuracy or F1 score drops below a certain threshold, it might be time to retrain it. Data Drift Detection Data drift occurs when the data the model is processing in production deviates from the data it was trained on. This can lead to a significant drop in model performance. Tools like evidentlyAI or Alibi Detect can help monitor for data drift. Scheduled Retraining Based on the performance metrics and data drift, regularly retrain the model using more recent data to ensure it remains relevant. A/B Testing and Model Versioning When updating a model, deploy it alongside the previous version and run A/B tests to see if the new model performs better. Please keep track of different model versions and their performance over time. Model Explainability Use tools like SHAP or LIME to explain your model’s predictions. This is especially important in industries like healthcare and finance, where understanding model decisions is crucial for compliance and trust. How Do You Source Training Data for Generative AI? Training data is critical for generative AI models. These models analyze vast amounts of data to learn how to generate human-like text. In other words, the better the training data, the better the model. High-quality data helps the model generate more accurate and coherent text, while a diverse dataset allows it to handle a broader range of topics and styles. Lastly, ample training data contributes to the model’s overall proficiency. How to Source Training Data Let’s explore how to source training data effectively for your generative AI projects, considering the specific tasks and use cases: Determine Specific Tasks Before sourcing training data, it’s essential to determine the specific tasks that your model aims to perform. The type of training data you source should align with these tasks. For instance, if your project involves tasks like summarization or question answering, you’ll need a dataset that reflects these. This could mean sourcing datasets that contain long-form content for summarization tasks or datasets with question-answer pairs for question-answering tasks. Define Use Cases The use cases for a generative AI model also dictate the types of data to be sourced. For example, if you’re developing an LLM for customer support chatbots, you would require conversational datasets. These datasets, which contain real-world examples of customer support interactions, can help train your model to understand and generate appropriate responses in a customer support context.On the other hand, if your AI model is intended for image captioning, you would need a dataset consisting of image and caption pairs. This dataset can help your model learn to associate specific images with appropriate descriptive text, enabling it to generate accurate and relevant captions for new images. Curated Datasets One of the most efficient ways to source training data is through curated datasets. These datasets are carefully selected, organized, and cleaned to ensure high quality and relevance to your project. Models trained on diverse, high-quality data perform better and generate more meaningful results. Organizations like Innodata create and curate datasets tailored to specific AI applications. Web Scraping Web scraping involves extracting data from websites and online sources. It can be valuable for sourcing training data, especially for text-based generative AI projects. Nevertheless, it’s essential to respect ethical guidelines and copyrights when scraping data from the Internet. Data Annotation Services Data annotation involves labeling or tagging data to make it suitable for AI training. This process can be time-consuming and requires expertise. Outsourcing data annotation to professionals can save time and ensure the data is labeled accurately. In-House Data Collection Sometimes, you may need to collect data in-house, especially if your project requires domain-specific or proprietary information. This approach gives you full control over the data collection but can be resource-intensive. Data Augmentation Data augmentation involves expanding your training dataset by creating variations of existing data. This technique can be useful when working with limited data but requires careful implementation to maintain data quality. Data Privacy and Compliance Prioritize data privacy and compliance with relevant regulations. This is particularly important when working with user-generated or sensitive data. For example, if you are a financial institution, you must ensure that the data used to train a generative AI model complies with financial data protection regulations. Outsourcing Data Working with trusted partners like Innodata provides access to otherwise inaccessible data sources. How is Reward Modeling Used? Reward modeling is utilized in numerous areas of generative AI. Let’s look at a few examples: Natural Language Processing Reward modeling helps AI models produce more coherent and contextually relevant content. This is especially important in applications like chatbots, content generation, and language translation. Content Creation Reward modeling can be applied to creative content generation, such as music composition or graphic design, ensuring that AI-generated art aligns with artistic standards and user preferences. Drug Discovery In pharmaceutical research, generative AI models can use reward modeling to generate chemical structures for potential new drugs. The reward signal can be based on predicted drug efficacy and safety. Dialogue Systems Reward modeling can help improve the performance of AI dialogue systems or chatbots by rewarding relevant, informative, and engaging responses. Types of Training Data for Generative AI Sourcing training data for generative AI often involves selecting the appropriate data type for your use case. Here are some common types of training data: Text Data Text data is essential for models like GPT, which generate written content. Sources for text data can include: Books Articles Websites Social media and more These corpora should cover various topics, styles, and languages to ensure a broad understanding of human language. For a business, text data can be sourced from: Customer interactions Product descriptions Industry-specific documents For example, a content generation platform might source text data from various web articles and blogs to train a model for automatically generating blog posts and articles. Domain-Specific Data In many cases, it’s essential to use domain-specific data to train generative AI models. For applications in specialized fields like healthcare, finance, or law, it’s crucial to source data specific to that domain. This ensures the AI model can generate contextually accurate text. For example, a medical research institution might source medical journals and research papers to train a generative AI model for automatically summarizing complex medical texts. User-Generated Content Social media posts, user reviews, and forum discussions are rich data sources for training generative AI models. They capture informal language and various perspectives, making the model more versatile. Multimodal Data In addition to text, you can enhance your AI model’s capabilities by incorporating images, audio, and video data. Sourcing such data requires combining various data sources. This is especially useful for tasks like image captioning or generating multimedia content. For example, a social media platform might combine user-generated text and images to train an AI model that generates image captions based on textual input. Structured Data Data in structured formats, such as databases or spreadsheets, can be converted into text data for training. This is useful for AI applications requiring reports or summaries from structured information. Image Data Sourcing diverse image data is vital for generative AI models like DALL-E, designed to produce images from text descriptions. This can come from publicly available: Images Datasets Stock photos In-house collections An e-commerce company might use image data from its product catalog, stock photos, and user-generated content to train an AI model that generates product images based on textual descriptions. Outsourcing vs. Internal Sourcing When sourcing training data for generative AI, organizations face an important decision: internal sourcing or outsourcing. Internal sourcing offers control but demands resources and expertise in data collection, annotation, preprocessing, and compliance with data privacy regulations. On the other hand, outsourcing to a specialized vendor can be a strategic choice. Specialized teams have extensive experience sourcing and handling training data for AI projects, ensuring high-quality and diverse datasets and adherence to data privacy regulations, and can scale our services as your project evolves. Outsourcing allows your team to focus on model development and innovation. Related Reading AI Application Development Best AI App Builder AI Development Platforms AI Development Cost SageMaker Alternatives Gemini Alternatives LangChain Alternatives Flowise AI Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI Tech Stack. Our solution provides: Managed GenAI Middleware Custom GenAI API (GraphQL) Low Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge deployment via Cloudflare workers Integrated Vector Database (Weaviate) Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on the edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack.",
+    "text_sha256": "8cb3c1383cd3e1275a6072371abddbfbce5f4330926c7cb3d0be0fb5dce44362",
+    "word_count": 7107
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Train Your Generative AI Model?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Tailoring LLM Output to Specific Domains and Audiences",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Limitations of Generic AI Models",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Hallucination",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Compliance",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Security",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Bias",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Prompt Toxicity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What Custom Training Does",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Custom Training: Honing the Generative Edge",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Benefits of Custom Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Enhanced Performance",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Reduced Bias",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Competitive Advantage",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How to Train a Generative AI Model",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Gather a Diverse Dataset",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Preprocessing",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Architecture Selection",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Model Implementation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Translating the Architecture into Code",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Building the Neural Network",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Training the Model: Teaching the Generative AI Model to Generate Content",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Training the Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Role of Parameters in Generative AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Loss Functions and Model Optimization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Training Techniques and Parameter Updates",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Importance of Monitoring Model Performance",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Computational Requirements for Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Generator Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Discriminator Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. Adversarial Training",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "VAE Training for AI Voice Generation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. VAE Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Latent Space Regularization",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Steps After Training: Refining and Deploying the Generative AI Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Evaluating Training Performance",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Iterative Refinement",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Example Workflow: Training a Generative AI Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Break Your Problem Down",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Try An Established Model First",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Training Your Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Try to Solve Your Problem Without AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Training a Specialized Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Generating Your Dataset",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "High-Quality Data for Model Performance",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Building Tools for Data Generation, QA, and Fixing",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Begin Training",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Preparing Your Dataset for Training on Google Cloud",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Training Your Model on Google Cloud",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Deploy and Test Your Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Finding the Right Confidence Threshold",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Putting It All Together",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Plain Code for Basic Use Cases",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Leveraging LLMs for Code Customization and Fine-Tuning",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Lamatic: Your Managed GenAI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Cost Considerations in Generative AI Training",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Training a Generative AI Model: The Need for Data and Resources.",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Strategies for Reducing Generative AI Training Costs.",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Common Challenges and Best Practices for Training AI Models",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Overfitting and Underfitting: The Balancing Act of AI Model Training",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Data Imbalance: When One Class Dominates",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Computational Resources: The Need for Speed",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Convergence Issues: Getting Stuck",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Best Practices for Training AI Models",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Start Simple and Build Up Gradually",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Use Cross-Validation to Ensure Model Generalization",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Monitor Model Performance Continuously",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Implement Regularization Techniques",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Tune Hyperparameters Methodically",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Balance Data Where Necessary",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Scale Your Data Appropriately",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Experiment with Ensembling Techniques",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Use Appropriate Data Augmentation Techniques",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Batch Deployment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Real-Time Deployment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Edge Deployment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Performance Monitoring",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Data Drift Detection",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Scheduled Retraining",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "A/B Testing and Model Versioning",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Model Explainability",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How Do You Source Training Data for Generative AI?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "How to Source Training Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Determine Specific Tasks",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Define Use Cases",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Curated Datasets",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Web Scraping",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Annotation Services",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "In-House Data Collection",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Augmentation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Privacy and Compliance",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Outsourcing Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "How is Reward Modeling Used?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Natural Language Processing",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Content Creation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Drug Discovery",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Dialogue Systems",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Types of Training Data for Generative AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Text Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Domain-Specific Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "User-Generated Content",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Multimodal Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Structured Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Image Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Outsourcing vs. Internal Sourcing",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/60d8d7fb-c3d7-4e8d-9bae-2516abd179f7/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532959",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "c3d1d1c1e1c1d086",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3df55d6e-8c40-4e15-9f49-1821649ee9d2/growtika-Nz0LoJB4d0g-unsplash--2-.jpg?t=1768532959",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "1b8f2f1d343eb45c",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/11d8dd73-a65f-4be0-a3fe-8dcba76dd480/growtika-USzXVPP4Mqs-unsplash--3-.jpg?t=1768532961",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "66cd59594b67b696",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2efb3578-5803-4812-8d97-c3e18e80e931/boitumelo-j9F3vQEW5CU-unsplash.jpg?t=1768532962",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1082,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "cd9aeaeeeecca430",
+      "natural_width": 1920,
+      "natural_height": 1082
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/54b0d78b-18f0-410c-9468-e9d2aeefb6ae/jakub-zerdzicki-9VJu3QUgmdA-unsplash.jpg?t=1768532964",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1281,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "64479b59090b0f43",
+      "natural_width": 1920,
+      "natural_height": 1281
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e93a6c37-bd62-4a41-a7ab-8ed63b3bc252/fahim-muntashir-pAgCpLoYXdQ-unsplash.jpg?t=1768532965",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "5f36377d3d051737",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3149018a-9086-4613-8071-0f9f1ae6b310/fahim-muntashir-14JOIxmsOqA-unsplash.jpg?t=1768532966",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b6b7e1619b3a6fcd",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1f863e3d-1729-4d46-8ddb-99e718b00fe1/marllus-fernando-vKwuWSQjq3U-unsplash.jpg?t=1768532967",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "eff6bd6f76cbc953",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://cset.georgetown.edu/article/what-are-generative-ai-large-language-models-and-foundation-models/?ref=blog.lamatic.ai",
+      "text": "Large Language Models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/councils/forbestechcouncil/2023/06/29/six-risks-of-generative-ai/?ref=blog.lamatic.ai",
+      "text": "hallucination",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://cloud.google.com/vertex-ai/docs/training/overview?ref=blog.lamatic.ai",
+      "text": "custom training",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-ai/",
+      "text": "How to Build AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gen-ai-vs-ai/",
+      "text": "Gen AI vs AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/genai-applications/",
+      "text": "GenAI Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-customer-experience/",
+      "text": "Generative AI Customer Experience",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-automation/",
+      "text": "Generative AI Automation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-risks/",
+      "text": "Generative AI Risks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-create-an-ai-app/",
+      "text": "How to Create an AI App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-product-development/",
+      "text": "AI Product Development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/genai-tools/",
+      "text": "GenAI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/enterprise-generative-ai-tools/",
+      "text": "Enterprise Generative AI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-development-services/",
+      "text": "Generative AI Development Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.labellerr.com/blog/top-open-source-datasets-for-multimodal-generative-ai-models/?ref=blog.lamatic.ai",
+      "text": "diversity of the dataset",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.xcubelabs.com/blog/adversarial-attacks-and-defense-mechanisms-in-generative-ai/?ref=blog.lamatic.ai",
+      "text": "adversarial training",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.deepchecks.com/how-to-train-generative-ai-models/?ref=blog.lamatic.ai",
+      "text": "VAE training",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://builder.io/?ref=blog.lamatic.ai",
+      "text": "Builder.io Figma plugin",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gen-ai-architecture/",
+      "text": "Gen AI Architecture",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-implementation/",
+      "text": "Generative AI Implementation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gen-ai-platforms/",
+      "text": "Gen AI Platforms",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-challenges/",
+      "text": "Generative AI Challenges",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-providers/",
+      "text": "Generative AI Providers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-infrastructure/",
+      "text": "Generative AI Infrastructure",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-middleware/",
+      "text": "AI Middleware",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/top-ai-cloud-business-management-platform-tools/",
+      "text": "Top AI Cloud Business Management Platform Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/training-generative-ai-models-data-algorithms-resources-jaafar-ucl1c/?ref=blog.lamatic.ai",
+      "text": "Training a generative AI model requires",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techtarget.com/searchenterpriseai/tip/Reduce-project-expenses-with-AI-cost-optimization-strategies?ref=blog.lamatic.ai",
+      "text": "strategic optimization and resource management",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/overfitting-underfitting-balancing-act-machine-learning-sahil-pansare-7zese/?ref=blog.lamatic.ai",
+      "text": "Training AI models is a balancing act",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/data-science/class-imbalance-strategies-a-visual-guide-with-code-8bc8fae71e1a?ref=blog.lamatic.ai",
+      "text": "distribution of classes",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.datacamp.com/tutorial/k-fold-cross-validation?ref=blog.lamatic.ai",
+      "text": "help ensure your model generalizes",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://en.wikipedia.org/wiki/Bayesian_optimization?ref=blog.lamatic.ai",
+      "text": "Bayesian Optimization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sciencedirect.com/science/article/abs/pii/S0020025519306838?ref=blog.lamatic.ai",
+      "text": "Synthetic Minority Over-sampling Technique (SMOTE)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.datacamp.com/tutorial/complete-guide-data-augmentation?ref=blog.lamatic.ai",
+      "text": "help improve generalization",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@ajayverma23/understanding-and-detecting-different-types-of-drift-20d720c4727a?ref=blog.lamatic.ai",
+      "text": "Data drift occurs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@weidagang/demystifying-a-b-testing-in-machine-learning-a923fe07018d?ref=blog.lamatic.ai",
+      "text": "run A/B tests",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://innodata.com/how-do-you-source-training-data-for-generative-ai/?ref=blog.lamatic.ai",
+      "text": "determine the specific tasks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.softwebsolutions.com/resources/generative-ai-guide.html?ref=blog.lamatic.ai",
+      "text": "use cases",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://stabler.tech/blog/web-scraping-and-generative-ai?ref=blog.lamatic.ai",
+      "text": "Web scraping",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.signitysolutions.com/tech-insights/what-is-data-annotation?ref=blog.lamatic.ai#:~:text=One%20of%20the%20fundamental%20processes,and%20enhance%20decision%2Dmaking%20processes.",
+      "text": "Data annotation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://cognitiveclass.ai/courses/reward-modeling-for-generative-ai-with-hugging-face?ref=blog.lamatic.ai",
+      "text": "Reward modeling",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/1/what-most-commonly-used-datasets-training-bv0ec?ref=blog.lamatic.ai",
+      "text": "Text data",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-application-development",
+      "text": "AI Application Development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-app-builder/",
+      "text": "Best AI App Builder",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-platforms/",
+      "text": "AI Development Platforms",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-cost/",
+      "text": "AI Development Cost",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/sagemaker-alternatives/",
+      "text": "SageMaker Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gemini-alternatives/",
+      "text": "Gemini Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 8,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 88,
+    "ordered_lists": 0,
+    "unordered_lists": 20,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 109,
+    "paragraphs": 247,
+    "links": 53
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How To Train a Generative AI Model for Custom Business Applications",
+        "href": null
+      }
+    ],
+    "title": "How To Train a Generative AI Model for Custom Business Applications",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "May 5, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/how-to-create-an-ai-app",
+          "slug": "how-to-create-an-ai-app",
+          "aria_label": "How To Create an AI App From Scratch & 18 Best Tools for Beginners",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How To Create an AI App From Scratch & 18 Best Tools for Beginners",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Oct 19, 2024",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/83a0a8ae-8f6f-490a-9dbc-6c8adec9a1e7/olaf-val-utk9cxzywag-unsplash.jpg?t=1768532956",
+            "alt": "How To Create an AI App From Scratch & 18 Best Tools for Beginners"
+          }
+        },
+        {
+          "href": "/p/artificial-intelligence-in-web-applications",
+          "slug": "artificial-intelligence-in-web-applications",
+          "aria_label": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications",
+          "subtitle": "",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Dec 17, 2024",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/18aef22b-937a-46cb-bd6b-0c1673bb3755/christina-wocintechchat-com-YVT21p6pO_g-unsplash.jpg?t=1768002186",
+            "alt": "Top 10 Ways to Integrate Artificial Intelligence in Web Applications"
+          }
+        },
+        {
+          "href": "/p/best-ai-apis",
+          "slug": "best-ai-apis",
+          "aria_label": "20 Best AI APIs to Elevate Your Tech Stack in 2025",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "20 Best AI APIs to Elevate Your Tech Stack in 2025",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 4, 2025",
+          "read_time_text": "20 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/95c11a67-bbf0-4f2a-bb0d-3f102c58aa25/boliviainteligente-kECRXz0m42A-unsplash.jpg?t=1768532930",
+            "alt": "20 Best AI APIs to Elevate Your Tech Stack in 2025"
+          }
+        }
+      ],
+      "slugs": [
+        "how-to-create-an-ai-app",
+        "artificial-intelligence-in-web-applications",
+        "best-ai-apis"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=1a38a817-0851-4305-a1a9-7bb7798ce9a8",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

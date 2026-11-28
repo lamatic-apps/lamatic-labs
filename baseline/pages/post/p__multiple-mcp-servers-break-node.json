@@ -1,0 +1,679 @@
+{
+  "path": "/p/multiple-mcp-servers-break-node",
+  "url": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node",
+  "twin": {
+    "path": "/p/multiple-mcp-servers-break-node/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node/",
+    "error": null
+  },
+  "raw_html_sha256": "be332e7ee7dc2b0811c9a49b76d91b118bb34c418fe6b0de1fd3cb01acbd53ea",
+  "head": {
+    "title": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+    "meta_description": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+    "canonical": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node",
+      "og:title": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+      "og:description": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+      "og:image:alt": "Connect AI nodes to multiple MCP servers, plus a new Break node"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node",
+      "twitter:title": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+      "twitter:description": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-11-13T13:59:58.243Z",
+      "article:modified_time": "2026-11-26T10:15:38Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+        "dhash": "c177261117111720",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+        "dhash": "c177261117111720",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "multiple-mcp-servers-break-node",
+      "url": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node"
+      },
+      "headline": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+      "description": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+      "datePublished": "2026-11-13T13:59:58.243Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Himanshu Kaushik",
+          "url": "https://labs.lamatic.ai/authors/himanshu-kaushik",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/41b449ff-12eb-4262-837a-cf9ffc390d78/image.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/41b449ff-12eb-4262-837a-cf9ffc390d78/thumb_image.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-11-26T10:15:38Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/multiple-mcp-servers-break-node",
+            "name": "Connect AI nodes to multiple MCP servers, plus a new Break node"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "A support agent needs to read the ticket in Linear, look up the customer in your CRM, and post an update in Slack. Each of those tools sits behind a different MCP server. Now one AI node can connect to all of them. And when a Loop or Batch already has what it needs, the new Break node ends it there. You skip the runs you don't need. NEW · MULTIPLE MCP SERVERS · BREAK NODE What shipped Multiple MCP servers per AI node. Connect one AI node to several MCP servers. The model gets every tool from all of them in the same run, each prefixed with its server's name. Break node. Exit a Loop or Batch early. Break works only inside Loop and Batch nodes. One agent, every tool it needs Before, each AI node connected to one MCP server. An agent that needed tools from two systems meant splitting the work across nodes. Now you add every server the job needs and keep the agent in one place. Open an AI node in your flow. Add each MCP server you want the agent to use. Run the flow. The model picks the right tool from any connected server. Stop a Loop the moment you're done A Loop runs every item, even after it has the answer. Put a Condition inside the Loop and send the \"done\" path to Break. The Loop ends there and your flow moves on. Without Break With Break Find 20 qualified leads in a list of 500 Checks all 500 Stops at the 20th qualified lead Model calls One per item, every time Only until the goal is met Built by Himanshu Kaushik. Try it in Studio →",
+    "text_sha256": "27a6d0e1101fff326eb8e39e9f2f16c215b30761d7dc0ec0c36c9c6915e293b2",
+    "word_count": 285
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What shipped",
+      "id": "what-shipped"
+    },
+    {
+      "level": 3,
+      "text": "One agent, every tool it needs",
+      "id": "one-agent-every-tool"
+    },
+    {
+      "level": 3,
+      "text": "Stop a Loop the moment you're done",
+      "id": "stop-a-loop-when-done"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/41b449ff-12eb-4262-837a-cf9ffc390d78/image.png",
+      "alt": "Himanshu Kaushik",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "12316de0f0b1b0f2",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+      "alt": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "4177361137113780",
+      "natural_width": 3200,
+      "natural_height": 1800
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/himanshu-kaushik",
+      "text": "Himanshu Kaushik",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=changelog",
+      "text": "Try it in Studio →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "",
+        "Without Break",
+        "With Break"
+      ],
+      [
+        "Find 20 qualified leads in a list of 500",
+        "Checks all 500",
+        "Stops at the 20th qualified lead"
+      ],
+      [
+        "Model calls",
+        "One per item, every time",
+        "Only until the goal is met"
+      ]
+    ]
+  ],
+  "embeds": [],
+  "counts": {
+    "images": 0,
+    "tables": 1,
+    "table_cells": 9,
+    "list_items": 5,
+    "ordered_lists": 1,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 21,
+    "links": 1
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+        "href": null
+      }
+    ],
+    "title": "Connect AI nodes to multiple MCP servers, plus a new Break node",
+    "subtitle": "Give one agent tools from several MCP servers, and end a Loop or Batch as soon as it has what it needs.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      },
+      {
+        "name": "Himanshu Kaushik",
+        "href": "https://labs.lamatic.ai/authors/himanshu-kaushik",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/41b449ff-12eb-4262-837a-cf9ffc390d78/image.png"
+      }
+    ],
+    "date_text": "Nov 13, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/53298b7b-4146-456c-a067-ab7a44428f43/changelog-cover-2026-11-13-mcp-break-dark.png?t=1795610493",
+      "alt": "Connect AI nodes to multiple MCP servers, plus a new Break node"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/global-search-is-here-plus-a-cleaner-sidebar",
+          "slug": "global-search-is-here-plus-a-cleaner-sidebar",
+          "aria_label": "Global search is here, plus a cleaner sidebar",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Global search is here, plus a cleaner sidebar",
+          "subtitle": "Finding your way around a growing project used to mean scanning a sidebar or clicking through sections one at a time. Now there's a faster way in, plus a cleaner home base once you're there.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Aug 6, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/379a6f3b-a2e2-4fa1-b2fa-eb9598fdecfd/changelog_sidebar.png?t=1786035708",
+            "alt": "Global search is here, plus a cleaner sidebar"
+          }
+        },
+        {
+          "href": "/p/ai-decision-is-here",
+          "slug": "ai-decision-is-here",
+          "aria_label": "AI Decision is here, plus confidence scores in the Classifier",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "AI Decision is here, plus confidence scores in the Classifier",
+          "subtitle": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Achal Bajpai",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/image.png"
+            }
+          ],
+          "date_text": "Nov 12, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+            "alt": "AI Decision is here, plus confidence scores in the Classifier"
+          }
+        },
+        {
+          "href": "/p/agentic-security",
+          "slug": "agentic-security",
+          "aria_label": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "tag": "Engineering",
+          "tag_more": null,
+          "title": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "subtitle": "Discover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 24, 2026",
+          "read_time_text": "14 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+            "alt": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents"
+          }
+        }
+      ],
+      "slugs": [
+        "global-search-is-here-plus-a-cleaner-sidebar",
+        "ai-decision-is-here",
+        "agentic-security"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=584bd2cf-931b-437f-af25-b64ed41a34e3",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

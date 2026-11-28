@@ -1,0 +1,748 @@
+{
+  "path": "/p/best-practices-for-implementing-rag-with-lamatic",
+  "url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic",
+  "twin": {
+    "path": "/p/best-practices-for-implementing-rag-with-lamatic/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic/",
+    "error": null
+  },
+  "raw_html_sha256": "d297f19fdc280a8037e4b9832b61c6e5d558704ad51fd0013d34d7796590abf9",
+  "head": {
+    "title": "Best Practices for Implementing RAG with Lamatic",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic",
+      "og:title": "Best Practices for Implementing RAG with Lamatic",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/fdd4d0e1-9061-47a5-b09f-89bd7f9b354f/changelog-may-23.png?t=1768002169",
+      "og:image:alt": "Best Practices for Implementing RAG with Lamatic"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic",
+      "twitter:title": "Best Practices for Implementing RAG with Lamatic",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/fdd4d0e1-9061-47a5-b09f-89bd7f9b354f/changelog-may-23.png?t=1768002169",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-07-11T15:54:46.000Z",
+      "article:modified_time": "2026-01-09T23:43:19Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/fdd4d0e1-9061-47a5-b09f-89bd7f9b354f/changelog-may-23.png?t=1768002169",
+        "dhash": "6970709898b85818",
+        "natural_width": 1200,
+        "natural_height": 691
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/fdd4d0e1-9061-47a5-b09f-89bd7f9b354f/changelog-may-23.png?t=1768002169",
+        "dhash": "6970709898b85818",
+        "natural_width": 1200,
+        "natural_height": 691
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "best-practices-for-implementing-rag-with-lamatic",
+      "url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic"
+      },
+      "headline": "Best Practices for Implementing RAG with Lamatic",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-07-11T15:54:46.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/fdd4d0e1-9061-47a5-b09f-89bd7f9b354f/changelog-may-23.png?t=1768002169"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-09T23:43:19Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic",
+            "name": "Best Practices for Implementing RAG with Lamatic"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Retrieval-Augmented Generation (RAG) is a powerful technique that enhances the performance and reliability of AI models by allowing them to fetch and ground their responses in external data sources. At Lamatic, we’ve built native support to make implementing RAG simple and efficient—whether your data lives on the web, in cloud storage, or in productivity tools. Why Use RAG? By combining the reasoning capabilities of LLMs with real-time, contextual information from your own data, RAG helps: Improve the accuracy and relevance of AI-generated answers Maintain control over the knowledge base used for responses Adapt quickly to updates in source data without retraining models Lamatic includes an inbuilt vector database to store and manage your embeddings without any extra setup. Supported Use Cases with Lamatic Nodes You can easily connect your own data to Lamatic using our built-in Nodes—no heavy setup or coding needed. 1. External URLs with Crawler Node This Node lets you pull in content from public websites or documentation hosted online via Firecrawl. It’s perfect for keeping your AI responses fresh with the latest web-based information, such as FAQs, knowledge bases, or product manuals.Best use case: Build a chatbot that answers customer questions using up-to-date web content.See the guide 2. Google Drive Files with Google Drive Node Connect your Google Drive to access files like PDFs, Google Docs, or Slides. This Node helps you create AI apps that leverage your existing documents and internal resources for richer, contextual answers.Best use case: Create an internal knowledge assistant that helps your team find information in company docs with Google Drive. Learn how to build an intelligent chatbot that can understand and respond to questions based on your Google Drive documents: See the Guide 3. AWS S3 with S3 Node Use this Node to integrate files stored in your AWS S3 buckets. It’s ideal for handling large volumes of structured or unstructured data, making it suitable for enterprise-grade document search or compliance monitoring.Best use case: Build tools for large-scale document retrieval and review workflows. See the Guide 4. Google Sheets with Google Sheet Node This Node connects to live Google Sheets, allowing your AI to access structured data like sales numbers, inventory lists, or any tabular information. It’s great for combining data-driven insights with text-based answers.Best use case: Enable AI to answer questions based on live spreadsheet data like product availability or performance metrics. See the Guide 5. Traditional File Share with File Extract Node If you prefer to upload files directly, this Node lets you extract and index content from PDFs, Word documents, text files, and more—without linking external systems.Best use case: Quickly add documents on the fly to your AI assistant for instant retrieval and response. See the Guide Whether you're building an internal knowledge assistant, a document chatbot, or a data-aware support bot—Lamatic helps you integrate your data seamlessly into your AI apps. Need help getting started? Hop into our Slack for hands-on support.",
+    "text_sha256": "7e377fd0a08923b2ef62af7ad3439610903d1e47034e6bb3ef2f80401826a155",
+    "word_count": 485
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Use RAG?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Supported Use Cases with Lamatic Nodes",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "1. External URLs with Crawler Node",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "2. Google Drive Files with Google Drive Node",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "3. AWS S3 with S3 Node",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "4. Google Sheets with Google Sheet Node",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "5. Traditional File Share with File Extract Node",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5e91cb5d-f280-41c0-9f65-a4d9eba1c748/changelog-may-23.png?t=1768002195",
+      "alt": "",
+      "caption": null,
+      "width": 1771,
+      "height": 1021,
+      "loading": null,
+      "link": null,
+      "dhash": "6870709898b84848",
+      "natural_width": 1771,
+      "natural_height": 1021
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0f751cf6-ab3c-4742-8169-1f20fb9aea25/image-2.png?t=1768002196",
+      "alt": "",
+      "caption": null,
+      "width": 1531,
+      "height": 842,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "c2081cdcd83c3c43",
+      "natural_width": 1531,
+      "natural_height": 842
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/897177c7-9a29-4891-97cf-db2142b0af45/image-6.png?t=1768002197",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03061f8d8d191f3f",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6b4a1abe-4736-474a-9369-fc71d4996da5/image-3.png?t=1768002197",
+      "alt": "",
+      "caption": null,
+      "width": 1000,
+      "height": 563,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03070fd5cd1f3f1f",
+      "natural_width": 1000,
+      "natural_height": 563
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/60ae0d27-3a30-4802-af46-5f6bc189ac3f/image-4.png?t=1768002198",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0f1e1e979f1d1f3f",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/97907d86-e64c-411c-a22e-791f4801d051/image-5.png?t=1768002199",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03061f858d191f1f",
+      "natural_width": 1292,
+      "natural_height": 727
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/concepts/rag?ref=blog.lamatic.ai",
+      "text": "Retrieval-Augmented Generation (RAG)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context?ref=blog.lamatic.ai",
+      "text": "inbuilt vector database",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl?ref=blog.lamatic.ai",
+      "text": "See the guide",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-with-google-drive?ref=blog.lamatic.ai",
+      "text": "See the Guide",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-with-aws-s3?ref=blog.lamatic.ai",
+      "text": "See the Guide",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/google-sheet-rag?ref=blog.lamatic.ai",
+      "text": "See the Guide",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-101?ref=blog.lamatic.ai",
+      "text": "See the Guide",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/slack?ref=blog.lamatic.ai",
+      "text": "Slack for hands-on support.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 3,
+    "ordered_lists": 0,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 7,
+    "paragraphs": 18,
+    "links": 8
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Best Practices for Implementing RAG with Lamatic",
+        "href": null
+      }
+    ],
+    "title": "Best Practices for Implementing RAG with Lamatic",
+    "subtitle": null,
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Jul 11, 2025",
+    "read_time_text": null,
+    "tags": [],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+          "slug": "lamatic-cli-and-real-time-cost-in-logs",
+          "aria_label": "Lamatic CLI and real-time cost in logs",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Lamatic CLI and real-time cost in logs",
+          "subtitle": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 22, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+            "alt": "Lamatic CLI and real-time cost in logs"
+          }
+        },
+        {
+          "href": "/p/your-agents-can-now-search-your-files",
+          "slug": "your-agents-can-now-search-your-files",
+          "aria_label": "Your agents can now search your files",
+          "tag": null,
+          "tag_more": null,
+          "title": "Your agents can now search your files",
+          "subtitle": "Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once.",
+          "authors_text": "Lamatic Labs, +2",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            },
+            {
+              "name": "Ramandeep Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+            }
+          ],
+          "date_text": "Nov 2, 2026",
+          "read_time_text": "6 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e9adb178-4b14-417c-a7e4-2e426f47a51e/feedback-api-hero.png?t=1792778874",
+            "alt": "Your agents can now search your files"
+          }
+        },
+        {
+          "href": "/p/lamatic-ai-renews-soc-2-type-2",
+          "slug": "lamatic-ai-renews-soc-2-type-2",
+          "aria_label": "Lamatic.ai Renews SOC 2 Type 2 ",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic.ai Renews SOC 2 Type 2",
+          "subtitle": "Now Covering Security, Confidentiality, and Availability | Improved Performance, Better Security",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 14, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/99da374e-4867-4e28-bc3d-71944bbe2490/image__4_.png?t=1786722225",
+            "alt": "Lamatic.ai Renews SOC 2 Type 2 "
+          }
+        }
+      ],
+      "slugs": [
+        "lamatic-cli-and-real-time-cost-in-logs",
+        "your-agents-can-now-search-your-files",
+        "lamatic-ai-renews-soc-2-type-2"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=5b254b92-8df4-41fb-a03d-d73d5cae1951",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

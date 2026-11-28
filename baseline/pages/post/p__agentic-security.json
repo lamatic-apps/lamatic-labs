@@ -1,0 +1,1372 @@
+{
+  "path": "/p/agentic-security",
+  "url": "https://labs.lamatic.ai/p/agentic-security",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/agentic-security",
+  "twin": {
+    "path": "/p/agentic-security/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/agentic-security/",
+    "error": null
+  },
+  "raw_html_sha256": "70d08cfe5b65753100497a7adbc34f7738004f88e874d60614251b80dc3f96b1",
+  "head": {
+    "title": "Agentic Security: Building AI-Secure Infrastructure for Modern Threats",
+    "meta_description": "Learn how Lamatic.ai builds agentic security with continuous AI-powered defense, zero-trust controls, and resilient infrastructure for modern AI applications.",
+    "canonical": "https://labs.lamatic.ai/p/agentic-security",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/agentic-security",
+      "og:title": "Agentic Security: Building AI-Secure Infrastructure for Modern Threats",
+      "og:description": "Learn how Lamatic.ai builds agentic security with continuous AI-powered defense, zero-trust controls, and resilient infrastructure for modern AI applications.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+      "og:image:alt": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/agentic-security",
+      "twitter:title": "Agentic Security: Building AI-Secure Infrastructure for Modern Threats",
+      "twitter:description": "Learn how Lamatic.ai builds agentic security with continuous AI-powered defense, zero-trust controls, and resilient infrastructure for modern AI applications.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-08-24T23:30:00.000Z",
+      "article:modified_time": "2026-11-10T20:48:22Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+        "dhash": "8a0d2a2a0e8e0e86",
+        "natural_width": 1200,
+        "natural_height": 634
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+        "dhash": "8a0d2a2a0e8e0e86",
+        "natural_width": 1200,
+        "natural_height": 634
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "agentic-security",
+      "url": "https://labs.lamatic.ai/p/agentic-security",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/agentic-security"
+      },
+      "headline": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+      "description": "Discover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure.",
+      "datePublished": "2026-08-24T23:30:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Aman Sharma",
+          "url": "https://labs.lamatic.ai/authors/aman-sharma",
+          "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+          },
+          "sameAs": [
+            "https://x.com/amanintech",
+            "https://www.linkedin.com/in/amanintech/"
+          ],
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-11-10T20:48:22Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/agentic-security",
+            "name": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Why Traditional Security Falls Short For decades, most security programs have followed the same rhythm: conduct an annual penetration test, run periodic audits, patch vulnerabilities after they are reported, and add controls around a network perimeter. That approach is no longer enough for modern AI infrastructure. Applications change daily. Dependencies change constantly. APIs, models, tools, and agent workflows introduce new paths through which data can be accessed, or actions can be performed. At the same time, attackers can use AI agents to scan systems faster, automate reconnaissance, test many attack paths at once, and adapt their techniques as environments change. A security program that only evaluates risk periodically cannot keep pace with an attack surface that evolves continuously. ❝ The future of security is not simply more automation. It is agentic: continuous, contextual, adaptive, and built into every layer of the platform. Aman @ Lamatic At Lamatic.ai, we build agentic infrastructure that is secure in two directions: Secure from agents: Our platform is designed to resist malicious autonomous behavior, unauthorized tool use, data exposure, prompt injection, and automated exploitation. Secure for agents: Legitimate agents operate with clear identity, narrowly scoped access, isolated execution environments, observable actions, and enforceable policy boundaries. Our Security Partners Strong security requires depth. Rather than relying on a single tool or a once-a-year assessment, Lamatic combines specialist security, compliance, and testing partners with controls built into our own engineering workflows. Vanta: Continuous Trust and Compliance Vanta helps automate the operational work behind compliance programs such as SOC 2, ISO 27001, HIPAA, and GDPR. Instead of manually collecting screenshots and evidence before an audit, we use continuous monitoring to identify controls that drift out of compliance before they become audit or customer issues. For Lamatic, compliance automation supports security rather than replacing it. It gives the team an ongoing view of device posture, access-control coverage, policy acknowledgment, vendor reviews, and evidence collection. This helps turn compliance from a periodic documentation exercise into a continuously measured operating practice. What this enables: Continuous monitoring of security controls and compliance evidence Faster identification of missing controls, stale access, or configuration drift A centralized source of truth for policies, risk management, and audit readiness More time for engineering teams to focus on risk reduction instead of manual evidence collection Lamatic.ai Trust Center Trust Centers are the fastest and most transparent way to demonstrate your company's commitment to security trust.lamatic.ai Aikido Security: Security Built Into Development Aikido provides application-security coverage across the software development lifecycle. It helps identify issues in source code, third-party dependencies, infrastructure-as-code, containers, cloud configuration, and running applications. This matters because a vulnerability can enter a system in many ways. It may be introduced through a code change, a vulnerable open-source package, an exposed cloud service, a misconfigured Terraform resource, or a container image. A unified platform helps us see these risks in context and prioritize the issues most relevant to the services we operate. What we use this layer to detect: Vulnerable dependencies and supply-chain risks Hardcoded secrets, API keys, and exposed credentials Insecure application patterns in source code Risky cloud and infrastructure configurations Vulnerabilities in container images and running services Prescient Assurance: Independent Validation Independent assurance is important because internal teams can become accustomed to their own assumptions and operating patterns. Prescient Assurance supports independent security and compliance validation, helping verify that our controls are designed, documented, and operating as intended. External review adds rigor to our security program. It challenges our evidence, tests our processes, and provides customers with greater confidence that Lamatic’s security posture is evaluated beyond internal claims. HackerOne: Continuous Human-Validated Offensive Security Traditional penetration tests are useful, but they are point-in-time assessments. When the application changes, the test scope can quickly become outdated. HackerOne’s agentic pentesting model combines autonomous testing capacity with human security expertise. AI agents can continuously explore known attack paths and environmental changes, while experienced security researchers validate the impact of significant findings and help distinguish real risk from noise. This provides a stronger offensive-security loop: Continuous testing as applications, APIs, and infrastructure change Broader attack-surface coverage than a manual-only test can provide Human validation for high-impact or complex vulnerabilities Actionable findings that engineering teams can reproduce and remediate Secure Development Lifecycle Security should not be something added before release. It needs to be part of how software is planned, written, reviewed, tested, deployed, and monitored. Agent-Assisted Code Review Every code change can introduce security consequences. A new endpoint may expose information, an authorization check may be missed, a dependency may introduce a known vulnerability, or a small configuration change may accidentally broaden access. Lamatic uses automated and agent-assisted review to continuously examine code changes. These agents look beyond simple keyword matching: they evaluate patterns, data flows, permissions, and the security implications of a change in context. AI review does not replace engineering judgment. Instead, it acts as an always-on additional reviewer that can flag risky patterns early, before code reaches production. Engineers remain accountable for reviewing findings, validating their relevance, and making the final design decisions. Agent-assisted review focuses on: Authentication and authorization changes Input validation and unsafe data handling Secret exposure and insecure configuration Dependency changes and known vulnerabilities Data-flow paths that could expose customer information Business-logic gaps that conventional scanners may miss Security Gates in CI/CD A secure development process needs enforceable checkpoints. Security gates prevent code from being promoted when it fails critical security requirements. At Lamatic, automated checks run throughout the CI/CD pipeline. Developers receive feedback while the change is still small and easy to fix, rather than discovering a problem after it has been deployed to production. Our security gates include: Static application security testing (SAST): Reviews source code for common insecure patterns such as injection risks, unsafe deserialization, weak cryptography, and missing validation. Software composition analysis (SCA): Checks open-source dependencies for known vulnerabilities, license issues, and outdated packages. Secrets detection: Blocks commits that include credentials, private keys, tokens, or connection strings. Infrastructure-as-code scanning: Reviews Terraform, Kubernetes manifests, Dockerfiles, and cloud configuration for insecure defaults or over-permissive access. Container image scanning: Identifies vulnerable libraries, operating-system packages, and misconfigurations before an image is deployed. Dynamic and API security testing: Tests running staging environments for weaknesses that only appear when services interact. Release-risk review: Applies deeper analysis and agentic pentesting to material changes or major releases. Production is not the first place where security checks happen. It is the last place a validated change is allowed to go. Continuous Agentic Pentesting A traditional penetration test is a snapshot. It is valuable, but it cannot represent the security state of a fast-moving platform for an entire year or quarter. Agentic pentesting makes offensive testing continuous. Autonomous agents can map authorized attack surfaces, replay relevant tests after a deployment, look for new exposure caused by configuration changes, and test newly disclosed vulnerabilities against the current environment. Every automated finding still needs prioritization. We combine continuous machine-scale testing with human validation to ensure security teams focus on vulnerabilities that are practical, impactful, and relevant to customers. Area Traditional Pentest Continuous Agentic Pentesting Timing Scheduled periodically Runs continuously and after meaningful changes Scope Defined before the engagement Evolves with the approved attack surface Detection speed Often weeks after a release Can identify issues shortly after change Validation Primarily manual Autonomous testing plus human validation Retesting Usually a separate engagement Automated after remediation or deployment Continuous testing helps us: Detect exposures introduced by new releases or configuration changes Validate whether newly published vulnerabilities affect our environment Test APIs, web applications, cloud services, and integration boundaries together Verify fixes by retesting the original attack path Give engineering teams actionable evidence instead of abstract alerts Static Analysis Plus Agentic Reasoning Static analysis is fast and reliable for detecting known insecure patterns. It is an essential part of secure software delivery, but it does not always understand why a feature exists or whether a sequence of valid actions creates a business-logic vulnerability. Agentic analysis adds contextual reasoning. It can evaluate how data moves through an application, how identity and permission checks are used across services, and whether a user could perform an action that their role should not permit. Together, these layers provide broader coverage: Security Layer What It Does Best Static analysis Finds known patterns such as injection, weak cryptography, exposed secrets, and unsafe functions Dependency analysis Finds vulnerable or outdated third-party packages Agentic reasoning Investigates data flow, authorization paths, business logic, and multi-step attack scenarios Human review Validates product intent, threat model assumptions, and risk trade-offs CVE Exploitability Analysis Not every critical CVE is equally dangerous. A CVSS 9.8 vulnerability in a library you don't use or a code path that's never executed poses little real risk. At Lamatic, we use CVE exploitability analysis to separate theoretical severity from actual exploitability in our environment. Our approach: Initial triage within 24 hours: Identify affected components, map to our services, and check for known exploits in the wild Contextual risk assessment: Evaluate attack surface, authentication requirements, network position, data sensitivity, existing mitigating controls, and business criticality Exploitability scoring: Classify as Exploitable (immediate action), Conditionally Exploitable (planned remediation), or Not Exploitable in Context (documented risk acceptance) Targeted remediation: Patch exploitable vulnerabilities within SLA targets while avoiding alert fatigue from theoretical risks We combine automated dependency scanning, static analysis, and threat intelligence with human judgment from engineers who understand our codebase and architecture. The result is faster response to real threats and informed risk decisions on everything else. Data Security and Zero Trust Customer data is the most sensitive part of an AI infrastructure platform. Our approach assumes that no request, service, identity, or environment should receive more access than it needs. This is the foundation of zero trust: verify explicitly, use least privilege, and limit the duration and scope of access. Separate Environments We separate development, staging, and production environments so that experimentation and testing do not expose production systems or customer data. Development: Used for engineering work with isolated services and non-production data. Staging: Mirrors production architecture as closely as possible while using synthetic, masked, or otherwise non-sensitive data. Production: Hosts customer workloads and is isolated from lower environments through separate identities, resources, networks, and access controls. Environment separation limits blast radius. A mistake in development should not provide a path to production data or infrastructure. Authentication and Access Control Identity is the starting point for security. Before a person, service, or agent can access a resource, Lamatic verifies who or what is making the request and whether that identity has a legitimate reason to perform the action. Our access-control model includes: 2FA/MFA: Multi-factor authentication is required for user and administrative access, reducing the risk that a stolen password alone can compromise an account. OAuth 2.0 and OIDC: Federated identity standards enable scoped, revocable, and short-lived authorization rather than persistent shared credentials. RBAC (Role-Based Access Control): Permissions are granted according to defined roles, so users and services receive only the capabilities required for their responsibilities. RLS (Row-Level Security): Database policies restrict which records a requester can access, creating another enforcement layer even if application logic fails. Service identities: Services and agents use distinct identities with narrowly scoped permissions rather than sharing broad administrator credentials. Encryption in Depth Encryption protects data while it is moving, stored, and accessed. We use multiple layers because no single control should be responsible for protecting sensitive information. Layer How It Protects Data Encryption in transit TLS protects data moving between users, services, APIs, and infrastructure endpoints from interception or tampering Encryption at rest AES-256 protects stored databases, backups, files, and persistent infrastructure resources Per-project keys Each project or tenant receives unique encryption key material, limiting the impact of any individual key exposure Key separation Encryption keys and salts are stored separately from the encrypted data they protect Just-in-time decryption Data is decrypted only for the authorized operation, for the minimum necessary time, and then re-encrypted Key rotation Key material is rotated according to policy and operational requirements to reduce long-term exposure Just-in-time decryption is especially important for agentic systems. An agent should not receive a permanent decrypted dataset simply because it has a valid task. It should receive only the data and access required for the specific approved action. Data Lifecycle Management Security includes what happens to data after it has been created. We define how information is stored, retained, recovered, accessed, and deleted. Point-in-Time Recovery (PITR): Continuous backup capabilities allow data to be restored to a precise moment, reducing the impact of accidental deletion, corruption, or operational failure. Data retention policies: Data is retained only for an approved business, legal, operational, or customer-defined purpose. When the retention period ends, deletion is automated and documented. Immutable audit logs: Security-relevant actions are recorded in tamper-evident storage to support investigations, compliance evidence, and accountability. Controlled backups: Backups are encrypted, access-controlled, and subject to retention and deletion requirements. Data Hosting and Backups Where your data lives should not be a guessing game. Lamatic separates persistent storage, operational telemetry, edge endpoints, and compute services across defined hosting locations. We currently host data and stateful containers within US region but will have plans to be provide EU hosting as well in future. Component Hosting Location Data Handling User Data & Backups Northern Virginia, US (us-east-1) User data and backups reside in this region. Backups are encrypted, access-controlled, and governed by retention and deletion policies. Logs & Telemetry Iowa, US (us-central1) Operational logs and telemetry are hosted separately from primary user data and backups. Project Endpoints Global edge deployment Zero Data Retention at the endpoint layer; this does not extend to separately stored user data, backups, or telemetry. Containers & ETL Services New York City and San Francisco, US Container workloads and extract, transform, and load (ETL) services run in these US locations. Backup controls and data lifecycle policies apply to persistent storage; edge processing and its retention boundaries remain distinct. Tenant and Resource Isolation Multi-tenant platforms must be designed so that one customer cannot access, affect, or infer information about another customer. Lamatic applies isolation at multiple layers, including database policies, storage boundaries, compute resources, network segmentation, identity controls, and encryption keys. Where a workload requires stronger separation, dedicated tenant infrastructure can provide an additional boundary. Lamatic Tenant Isolated Architecture ❝ The principle is simple: a tenant’s access is limited to its own approved resources, and boundaries are enforced by more than one control. People, Policy, and Accountability Technology alone does not create a secure organization. Security also depends on how people make decisions, how quickly teams respond, and whether responsibilities are clear. Annual Security Training Every employee completes annual security awareness training. The goal is practical behavior, not checkbox compliance. Training covers phishing and social engineering, secure handling of customer information, password and device hygiene, incident reporting, secure development expectations, and privacy obligations. We reinforce that security concerns should be reported early, even when the impact is uncertain. Quarterly Disaster Recovery and Incident Response Exercises A plan that has never been tested is only a document. Lamatic runs quarterly disaster recovery and incident response exercises to validate people, tooling, escalation paths, communications, and recovery procedures. Exercises may simulate data-exfiltration attempts, ransomware, a cloud-provider outage, compromised credentials, DDoS events, or service failures. Each exercise produces lessons, follow-up actions, and owners so that our response capabilities improve over time. Vulnerability Disclosure Program Security researchers play an important role in improving the security of the broader ecosystem. Our Vulnerability Disclosure Program provides a responsible path for researchers to report potential issues. We aim to acknowledge reports quickly, triage them transparently, and provide clear remediation expectations based on severity. A good disclosure program creates a constructive relationship with researchers and gives Lamatic another channel for discovering issues before they can be abused. Vulnerability Disclosure - Lamatic.ai Docs At Lamatic, we believe in collaborating with the global security researcher community to enhance the security of our products. lamatic.ai/company/vulnerability-disclosure Security Service-Level Objectives Not every vulnerability carries the same risk. We use severity-based service-level objectives to ensure the highest-risk issues receive the fastest attention. Severity Initial Response Target Remediation Target Typical Examples Critical Within 24 hours Within 5 business days Confirmed data exposure, remote code execution, authentication bypass High Within 72 hours Within 10 business days Significant privilege escalation or exploitable service weakness Medium Within 1 week Within 30 business days Limited-impact configuration or application weakness Low Within 2 weeks Within 60 business days Hardening opportunities with low exploitability or impact These targets guide prioritization, but active exploitation, customer impact, and business context can always accelerate response. Managed Device Security Corporate devices are part of the security perimeter. A compromised laptop can bypass otherwise strong cloud controls through stolen sessions, source code access, or credential theft. All corporate endpoints are enrolled in Mobile Device Management (MDM). This supports consistent requirements for full-disk encryption, supported operating-system versions, screen-lock policies, remote wipe, approved software, and jailbreak or root detection. Automated and Human Review Automation gives us speed and consistency. Human review adds context, accountability, and judgment. Automated controls continuously monitor identity, code, dependencies, infrastructure, runtime signals, and compliance posture. Human reviews assess architecture, high-severity findings, exceptions, vendor risk, incident learnings, and changes with meaningful business impact. The combination is intentional: agents detect and analyze at machine speed, while people decide, prioritize, and remain accountable for outcomes. Infrastructure and Runtime Security Secure AI infrastructure requires more than secure code. The platform must also protect the way services run, communicate, store data, and respond to malicious traffic. Serverless Microservices Architecture Lamatic uses serverless microservices, including Cloudflare Workers and DigitalOcean Cloud Functions, to separate responsibilities into smaller services with explicit interfaces and limited permissions. This architecture can reduce operational risk when implemented carefully. Services can scale automatically, execution is often short-lived, and each component can be assigned a dedicated identity with only the permissions it needs. A compromise in one service should not automatically become unrestricted access across the environment. Core principles: Least-privilege IAM for every workload Separate service identities rather than shared credentials Explicit APIs and network paths between services Short-lived, ephemeral execution where appropriate Controlled deployment through validated CI/CD pipelines Dedicated Tenant-Isolated Infrastructure For sensitive workloads, infrastructure isolation may need to go beyond logical access controls. Dedicated tenant-isolated infrastructure can provide separate compute, storage, network, database, and encryption boundaries for a customer or workload. This option reduces shared-resource exposure, simplifies customer security reviews, and supports strict data-separation requirements. It is particularly valuable for organizations operating in regulated environments or handling highly sensitive data. Full OpenTelemetry Tracing Security cannot be effective if critical actions are invisible. Lamatic instruments services with OpenTelemetry (OTEL) to provide end-to-end traces across distributed systems. Observability helps us understand how a request moved through services, where an authorization decision occurred, which tool an agent invoked, and what data-access operation was attempted. These signals support reliability engineering, security monitoring, incident response, and auditability. Security-relevant telemetry includes: Authentication events and failed login attempts Authorization decisions, including denied requests Privileged administrative actions Agent tool calls and runtime behavior Data-access events and sensitive configuration changes API errors, abuse patterns, and anomalous traffic Edge Protection: WAF, Rate Limiting, Bots, and DDoS Public-facing applications need edge protection before malicious traffic reaches internal services. We use layered controls because attacks range from simple credential-stuffing attempts to sophisticated application-layer DDoS campaigns. Web Application Firewall (WAF): Filters common malicious request patterns, enforces custom rules, and helps protect against common web vulnerabilities. Rate limiting: Limits how frequently a client can call a sensitive endpoint, reducing brute force, scraping, abuse, and resource exhaustion. Bot detection and mitigation: Identifies suspicious automated traffic while minimizing impact on legitimate users and integrations. DDoS mitigation: Absorbs or blocks volumetric and application-layer attacks so legitimate customers can keep using the platform. Audit Logs and Intrusion Detection Audit logs establish accountability. They record who performed an action, what action occurred, where it originated, and when it happened. These records support investigations, customer assurance, and detection of unusual patterns. Intrusion detection adds another layer by analyzing network, host, application, and identity signals for behavior that may indicate compromise. Alerts are routed through defined severity and escalation paths so the right people can investigate quickly. Zero Data Retention Options Some customers need stronger control over how long data remains available. For eligible workloads, Lamatic can provide Zero Data Retention (ZDR) options that minimize or eliminate persistence beyond the active session or approved processing window. Depending on the configuration, ZDR can include ephemeral processing, reduced logging, no storage of prompts or outputs, and destruction of session-specific encryption material after use. Exact behavior is defined by the product configuration and customer agreement. Agent Container Sandboxing AI agents can take actions, use tools, process inputs, and interact with external systems. That makes the agent runtime a critical security boundary. Lamatic runs agents in isolated container sandboxes with explicit constraints. A sandbox limits what an agent can access and do, even if its instructions, tool inputs, or dependencies behave unexpectedly. Sandbox controls include: CPU, memory, execution-time, and process limits Read-only or ephemeral filesystems where possible Restricted system calls through security profiles Explicit ingress and egress network policies Scoped secrets and short-lived credentials Per-agent identity and logging of tool actions Isolation between customer workloads and agent sessions The goal is to ensure that an agent can perform its intended task without receiving unrestricted access to the host, network, data plane, or other tenants. What Makes Security Agentic Traditional security is often reactive and periodic. Agentic security is designed for a world where software, infrastructure, agents, and threats all change continuously. Characteristic Traditional Security Agentic Security at Lamatic Monitoring Periodic reviews and alerting Continuous signals across code, identity, runtime, and infrastructure Testing Scheduled scans and annual assessments Continuous validation triggered by changes and emerging threats Analysis Rules and manual investigation Rules, AI-assisted context analysis, and human judgment Response Often ticket-driven and delayed Prioritized workflows, rapid triage, and repeatable remediation Agent controls Generic application permissions Scoped identity, sandboxing, policy enforcement, and observable tool use Data protection Broad encryption and access policies Per-tenant isolation, key separation, just-in-time decryption, and least privilege Agentic security does not mean handing security decisions entirely to AI. It means using agents responsibly to make security continuous, scalable, and context-aware—while keeping humans accountable for high-impact decisions. At Lamatic.ai, we are building more than an AI platform. We are building infrastructure designed to protect customers as the threat landscape becomes more autonomous. ❝ Secure from agents. Secure for agents. Built for what comes next. Aman @ Lamatic Get in Touch Want to learn more about Lamatic.ai’s approach to agentic security? Explore our Trust Center for security and compliance information Read our security documentation for architecture details Contact our team for security questionnaires, customer reviews, or product discussions Get a demo | Lamatic AI Schedule a one-on-one session with a GenAI expert to explore how Lamatic can enhance your use case. Join 1500+ AI founders and builders today. lamatic.ai/request-demo ❝ Security is not a feature. It is the foundation. Aman @ Lamatic Appendix: Security Capabilities Compliance Programs SOC 2 Type II ISO 27001 GDPR Development Security Coverage SAST: JavaScript, TypeScript, Python, Go, Java, and other supported languages SCA: Dependency and package analysis across common ecosystems IaC scanning: Terraform, Kubernetes, Docker, and CloudFormation DAST: Web applications, REST APIs, and GraphQL APIs Container scanning: Base images, operating-system packages, and application dependencies Platform Security Controls Multi-factor authentication and federated identity RBAC and row-level security Encryption in transit and at rest Per-project encryption keys and key separation Point-in-time recovery and defined data-retention policies Dedicated tenant-isolated infrastructure options WAF, rate limiting, bot mitigation, and DDoS protection Audit logging, intrusion detection, and OpenTelemetry tracing Sandboxed agent execution with scoped permissions",
+    "text_sha256": "6cddfc9dfe455ac9920a9b6e43d2c5aeeb27a3ad9a9d39fda865fbf608284f31",
+    "word_count": 3929
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Traditional Security Falls Short",
+      "id": "why-traditional-security-falls-shor"
+    },
+    {
+      "level": 2,
+      "text": "Our Security Partners",
+      "id": "our-security-partners"
+    },
+    {
+      "level": 3,
+      "text": "Vanta: Continuous Trust and Compliance",
+      "id": "vanta-continuous-trust-and-complian"
+    },
+    {
+      "level": 3,
+      "text": "Aikido Security: Security Built Into Development",
+      "id": "aikido-security-security-built-into"
+    },
+    {
+      "level": 3,
+      "text": "Prescient Assurance: Independent Validation",
+      "id": "prescient-assurance-independent-val"
+    },
+    {
+      "level": 3,
+      "text": "HackerOne: Continuous Human-Validated Offensive Security",
+      "id": "hacker-one-continuous-human-validat"
+    },
+    {
+      "level": 2,
+      "text": "Secure Development Lifecycle",
+      "id": "secure-development-lifecycle"
+    },
+    {
+      "level": 3,
+      "text": "Agent-Assisted Code Review",
+      "id": "agent-assisted-code-review"
+    },
+    {
+      "level": 3,
+      "text": "Security Gates in CI/CD",
+      "id": "security-gates-in-cicd"
+    },
+    {
+      "level": 3,
+      "text": "Continuous Agentic Pentesting",
+      "id": "continuous-agentic-pentesting"
+    },
+    {
+      "level": 3,
+      "text": "Static Analysis Plus Agentic Reasoning",
+      "id": "static-analysis-plus-agentic-reason"
+    },
+    {
+      "level": 3,
+      "text": "CVE Exploitability Analysis",
+      "id": "cve-exploitability-analysis"
+    },
+    {
+      "level": 2,
+      "text": "Data Security and Zero Trust",
+      "id": "data-security-and-zero-trust"
+    },
+    {
+      "level": 3,
+      "text": "Separate Environments",
+      "id": "separate-environments"
+    },
+    {
+      "level": 3,
+      "text": "Authentication and Access Control",
+      "id": "authentication-and-access-control"
+    },
+    {
+      "level": 3,
+      "text": "Encryption in Depth",
+      "id": "encryption-in-depth"
+    },
+    {
+      "level": 3,
+      "text": "Data Lifecycle Management",
+      "id": "data-lifecycle-management"
+    },
+    {
+      "level": 3,
+      "text": "Data Hosting and Backups",
+      "id": "data-hosting-and-backups"
+    },
+    {
+      "level": 3,
+      "text": "Tenant and Resource Isolation",
+      "id": "tenant-and-resource-isolation"
+    },
+    {
+      "level": 2,
+      "text": "People, Policy, and Accountability",
+      "id": "people-policy-and-accountability"
+    },
+    {
+      "level": 3,
+      "text": "Annual Security Training",
+      "id": "annual-security-training"
+    },
+    {
+      "level": 3,
+      "text": "Quarterly Disaster Recovery and Incident Response Exercises",
+      "id": "quarterly-disaster-recovery-and-inc"
+    },
+    {
+      "level": 3,
+      "text": "Vulnerability Disclosure Program",
+      "id": "vulnerability-disclosure-program"
+    },
+    {
+      "level": 3,
+      "text": "Security Service-Level Objectives",
+      "id": "security-service-level-objectives"
+    },
+    {
+      "level": 3,
+      "text": "Managed Device Security",
+      "id": "managed-device-security"
+    },
+    {
+      "level": 3,
+      "text": "Automated and Human Review",
+      "id": "automated-and-human-review"
+    },
+    {
+      "level": 2,
+      "text": "Infrastructure and Runtime Security",
+      "id": "infrastructure-and-runtime-security"
+    },
+    {
+      "level": 3,
+      "text": "Serverless Microservices Architecture",
+      "id": "serverless-microservices-architectu"
+    },
+    {
+      "level": 3,
+      "text": "Dedicated Tenant-Isolated Infrastructure",
+      "id": "dedicated-tenant-isolated-infrastru"
+    },
+    {
+      "level": 3,
+      "text": "Full OpenTelemetry Tracing",
+      "id": "full-open-telemetry-tracing"
+    },
+    {
+      "level": 3,
+      "text": "Edge Protection: WAF, Rate Limiting, Bots, and DDoS",
+      "id": "edge-protection-waf-rate-limiting-b"
+    },
+    {
+      "level": 3,
+      "text": "Audit Logs and Intrusion Detection",
+      "id": "audit-logs-and-intrusion-detection"
+    },
+    {
+      "level": 3,
+      "text": "Zero Data Retention Options",
+      "id": "zero-data-retention-options"
+    },
+    {
+      "level": 3,
+      "text": "Agent Container Sandboxing",
+      "id": "agent-container-sandboxing"
+    },
+    {
+      "level": 2,
+      "text": "What Makes Security Agentic",
+      "id": "what-makes-security-agentic"
+    },
+    {
+      "level": 2,
+      "text": "Get in Touch",
+      "id": "get-in-touch"
+    },
+    {
+      "level": 2,
+      "text": "Appendix: Security Capabilities",
+      "id": "appendix-security-capabilities"
+    },
+    {
+      "level": 3,
+      "text": "Compliance Programs",
+      "id": "compliance-programs"
+    },
+    {
+      "level": 3,
+      "text": "Development Security Coverage",
+      "id": "development-security-coverage"
+    },
+    {
+      "level": 3,
+      "text": "Platform Security Controls",
+      "id": "platform-security-controls"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+      "alt": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "8a0f2aaa0e8e0e86",
+      "natural_width": 4078,
+      "natural_height": 2156
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b2bb4564-b2e5-4977-96b7-a549bbd3d451/image_5.png?t=1787224597",
+      "alt": "",
+      "caption": null,
+      "width": 3344,
+      "height": 1882,
+      "loading": null,
+      "link": null,
+      "dhash": "8649554d8f55028e",
+      "natural_width": 3344,
+      "natural_height": 1882
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/82837674-d408-439e-b616-29c6d3cf34c2/image.png?t=1787126602",
+      "alt": "",
+      "caption": null,
+      "width": 2048,
+      "height": 791,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "8020d06969d2e1e2",
+      "natural_width": 2048,
+      "natural_height": 791
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7efe79c4-5832-4779-b2fa-dcabf761a011/Screenshot_2026-08-19_at_1.43.34_PM.png?t=1787127229",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://trust.lamatic.ai/",
+      "dhash": "3976b69198688487",
+      "natural_width": 2818,
+      "natural_height": 792
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4da6e645-59e7-4990-a4a1-da1c20a76fdb/Frame_2.png?t=1787224651",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "984c0c0c0c0c8e80",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/224dd641-0744-4613-8ba0-45d7ed09382b/jbjbj.png?t=1787307134",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "800012233b290080",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bc4c9659-62c6-4cce-b7d3-fcdefc312401/ijik.png?t=1787305905",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "82032b0f17070b82",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/312ea672-9b22-4951-b9c6-c3cdd07fa2a0/dvcadcxas.png?t=1787307246",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "8080a12922028080",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1e283a1a-3e74-466a-b176-80389adf8265/csasx.png?t=1787305943",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "00231b1323131300",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/dcd476b4-3417-48c2-9233-dc2f15d4db1b/Frame_6.png?t=1787224906",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "80032b2b2b2b0380",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6ce46ffc-8b00-4e7e-92ea-71ace02649be/Frame_7.png?t=1787225049",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "802b2b2b132b0b80",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/aeb04dc2-2f0d-4cdd-8bf8-5753f77f19a2/vsvsvds__1_.png?t=1787313029",
+      "alt": "",
+      "caption": null,
+      "width": 3010,
+      "height": 1496,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "084c2a8e0e8e9606",
+      "natural_width": 3010,
+      "natural_height": 1496
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c1b8d88d-f1c9-47ba-b84a-be5b21311e07/image.png?t=1787127348",
+      "alt": "",
+      "caption": "Lamatic Tenant Isolated Architecture",
+      "width": 1194,
+      "height": 1518,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "e860687864486830",
+      "natural_width": 1194,
+      "natural_height": 1518
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7db1c1d8-a04f-4553-937b-3dc645fbc97f/Frame_9.png?t=1787225094",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "820b0f0f2f0f0f82",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/171e435b-9b86-425b-95ef-9a7a05ba4e9d/ascasc__1_.png?t=1787312915",
+      "alt": "",
+      "caption": null,
+      "width": 3396,
+      "height": 1238,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0029543c00010000",
+      "natural_width": 3396,
+      "natural_height": 1238
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Vulnerability%20Disclosure&description=At%20Lamatic%2C%20we%20believe%20in%20collaborating%20with%20the%20global%20security%20researcher%20community%20to%20enhance%20the%20security%20of%20our%20products.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/company/vulnerability-disclosure",
+      "dhash": "5646882745696001",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/dbb1894f-f9fa-4ea4-ba8c-69bb10664b60/dscsdcca.png?t=1787308153",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "808cac2b2fac8c80",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/125465d0-00ec-4378-9fd0-5ec4d73736c1/image.png?t=1787559709",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "012f1b0707072704",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2942125f-c697-43d5-a196-2861a1692101/gyghbhb.png?t=1787306890",
+      "alt": "",
+      "caption": null,
+      "width": 4810,
+      "height": 2416,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "80008e330f8c0080",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8e92321c-fe15-415b-a690-f7829212be63/Frame_15__1___1_.png?t=1787312798",
+      "alt": "",
+      "caption": null,
+      "width": 3112,
+      "height": 1671,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "191919591b031908",
+      "natural_width": 3112,
+      "natural_height": 1671
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4c223f4a-2fb2-43f5-9a47-078609f99337/Frame_16__1_.png?t=1787312864",
+      "alt": "",
+      "caption": null,
+      "width": 3001,
+      "height": 2004,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "7133733373333373",
+      "natural_width": 3001,
+      "natural_height": 2004
+    },
+    {
+      "region": "main",
+      "src": "https://cdn.prod.website-files.com/68f8ccad7279343c42017bd3/6919f5be7535c4f23585f88a_Frame%202147259045.png",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/request-demo",
+      "dhash": "3030696107395939",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/engineering",
+      "text": "Engineering",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://trust.lamatic.ai/",
+      "text": "Lamatic.ai Trust CenterTrust Centers are the fastest and most transparent way to demonstrate your company's commitment to securitytrust.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/company/vulnerability-disclosure",
+      "text": "Vulnerability Disclosure - Lamatic.ai DocsAt Lamatic, we believe in collaborating with the global security researcher community to enhance the security of our products.lamatic.ai/company/vulnerability-disclosure",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://trust.lamatic.ai/",
+      "text": "Explore our Trust Center",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/security",
+      "text": "Read our security documentation",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://product.lamatic.ai/help",
+      "text": "Contact our team",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a demo | Lamatic AISchedule a one-on-one session with a GenAI expert to explore how Lamatic can enhance your use case. Join 1500+ AI founders and builders today.lamatic.ai/request-demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Area",
+        "Traditional Pentest",
+        "Continuous Agentic Pentesting"
+      ],
+      [
+        "Timing",
+        "Scheduled periodically",
+        "Runs continuously and after meaningful changes"
+      ],
+      [
+        "Scope",
+        "Defined before the engagement",
+        "Evolves with the approved attack surface"
+      ],
+      [
+        "Detection speed",
+        "Often weeks after a release",
+        "Can identify issues shortly after change"
+      ],
+      [
+        "Validation",
+        "Primarily manual",
+        "Autonomous testing plus human validation"
+      ],
+      [
+        "Retesting",
+        "Usually a separate engagement",
+        "Automated after remediation or deployment"
+      ]
+    ],
+    [
+      [
+        "Security Layer",
+        "What It Does Best"
+      ],
+      [
+        "Static analysis",
+        "Finds known patterns such as injection, weak cryptography, exposed secrets, and unsafe functions"
+      ],
+      [
+        "Dependency analysis",
+        "Finds vulnerable or outdated third-party packages"
+      ],
+      [
+        "Agentic reasoning",
+        "Investigates data flow, authorization paths, business logic, and multi-step attack scenarios"
+      ],
+      [
+        "Human review",
+        "Validates product intent, threat model assumptions, and risk trade-offs"
+      ]
+    ],
+    [
+      [
+        "Layer",
+        "How It Protects Data"
+      ],
+      [
+        "Encryption in transit",
+        "TLS protects data moving between users, services, APIs, and infrastructure endpoints from interception or tampering"
+      ],
+      [
+        "Encryption at rest",
+        "AES-256 protects stored databases, backups, files, and persistent infrastructure resources"
+      ],
+      [
+        "Per-project keys",
+        "Each project or tenant receives unique encryption key material, limiting the impact of any individual key exposure"
+      ],
+      [
+        "Key separation",
+        "Encryption keys and salts are stored separately from the encrypted data they protect"
+      ],
+      [
+        "Just-in-time decryption",
+        "Data is decrypted only for the authorized operation, for the minimum necessary time, and then re-encrypted"
+      ],
+      [
+        "Key rotation",
+        "Key material is rotated according to policy and operational requirements to reduce long-term exposure"
+      ]
+    ],
+    [
+      [
+        "Component",
+        "Hosting Location",
+        "Data Handling"
+      ],
+      [
+        "User Data & Backups",
+        "Northern Virginia, US (us-east-1)",
+        "User data and backups reside in this region. Backups are encrypted, access-controlled, and governed by retention and deletion policies."
+      ],
+      [
+        "Logs & Telemetry",
+        "Iowa, US (us-central1)",
+        "Operational logs and telemetry are hosted separately from primary user data and backups."
+      ],
+      [
+        "Project Endpoints",
+        "Global edge deployment",
+        "Zero Data Retention at the endpoint layer; this does not extend to separately stored user data, backups, or telemetry."
+      ],
+      [
+        "Containers & ETL Services",
+        "New York City and San Francisco, US",
+        "Container workloads and extract, transform, and load (ETL) services run in these US locations."
+      ]
+    ],
+    [
+      [
+        "Severity",
+        "Initial Response Target",
+        "Remediation Target",
+        "Typical Examples"
+      ],
+      [
+        "Critical",
+        "Within 24 hours",
+        "Within 5 business days",
+        "Confirmed data exposure, remote code execution, authentication bypass"
+      ],
+      [
+        "High",
+        "Within 72 hours",
+        "Within 10 business days",
+        "Significant privilege escalation or exploitable service weakness"
+      ],
+      [
+        "Medium",
+        "Within 1 week",
+        "Within 30 business days",
+        "Limited-impact configuration or application weakness"
+      ],
+      [
+        "Low",
+        "Within 2 weeks",
+        "Within 60 business days",
+        "Hardening opportunities with low exploitability or impact"
+      ]
+    ],
+    [
+      [
+        "Characteristic",
+        "Traditional Security",
+        "Agentic Security at Lamatic"
+      ],
+      [
+        "Monitoring",
+        "Periodic reviews and alerting",
+        "Continuous signals across code, identity, runtime, and infrastructure"
+      ],
+      [
+        "Testing",
+        "Scheduled scans and annual assessments",
+        "Continuous validation triggered by changes and emerging threats"
+      ],
+      [
+        "Analysis",
+        "Rules and manual investigation",
+        "Rules, AI-assisted context analysis, and human judgment"
+      ],
+      [
+        "Response",
+        "Often ticket-driven and delayed",
+        "Prioritized workflows, rapid triage, and repeatable remediation"
+      ],
+      [
+        "Agent controls",
+        "Generic application permissions",
+        "Scoped identity, sandboxing, policy enforcement, and observable tool use"
+      ],
+      [
+        "Data protection",
+        "Broad encryption and access policies",
+        "Per-tenant isolation, key separation, just-in-time decryption, and least privilege"
+      ]
+    ]
+  ],
+  "embeds": [],
+  "counts": {
+    "images": 21,
+    "tables": 6,
+    "table_cells": 98,
+    "list_items": 93,
+    "ordered_lists": 1,
+    "unordered_lists": 19,
+    "blockquotes": 0,
+    "pull_quotes": 4,
+    "quotes_total": 4,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 40,
+    "paragraphs": 295,
+    "links": 9
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+        "href": null
+      }
+    ],
+    "title": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+    "subtitle": "Discover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      },
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Aug 24, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Engineering",
+        "href": "/t/engineering"
+      },
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+      "alt": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+          "slug": "we-went-deep-on-reliability-this-week-here-is-what-changed",
+          "aria_label": "We went deep on reliability this week. Here's what changed.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "We went deep on reliability this week. Here's what changed.",
+          "subtitle": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+          "authors_text": "Lamatic Labs, +2",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            },
+            {
+              "name": "Arun Addagatla",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+            }
+          ],
+          "date_text": "Apr 21, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+            "alt": "We went deep on reliability this week. Here's what changed."
+          }
+        },
+        {
+          "href": "/p/boost-ai-workflows-with-aws-s3-smart-models-pro-guides",
+          "slug": "boost-ai-workflows-with-aws-s3-smart-models-pro-guides",
+          "aria_label": "Boost AI Workflows with AWS S3, Smart Models & Pro Guides",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Boost AI Workflows with AWS S3, Smart Models & Pro Guides",
+          "subtitle": "Enhance your AI workflows with seamless AWS S3 integration, smart model recommendations, and expert-guided resources for optimized performance and ease.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 10, 2025",
+          "read_time_text": "4 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/823250b8-0597-4575-bd3a-ddf4a3c0272d/Screenshot_2025-01-11_at_12.19.14_AM.png?t=1736534990",
+            "alt": "Boost AI Workflows with AWS S3, Smart Models & Pro Guides"
+          }
+        },
+        {
+          "href": "/p/search-widget-structure-generator-scheduled-jobs-much-release",
+          "slug": "search-widget-structure-generator-scheduled-jobs-much-release",
+          "aria_label": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release.",
+          "subtitle": "This massive release might burn 🔥 your PC. JK ;-)",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 28, 2024",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6fc86a84-7a64-4bc6-bbba-94f6ecfd0396/Newsletter_1200x630__3_.png?t=1724815171",
+            "alt": "🔍 Search Widget, Structure Generator, Scheduled Jobs and much more in this release."
+          }
+        }
+      ],
+      "slugs": [
+        "we-went-deep-on-reliability-this-week-here-is-what-changed",
+        "boost-ai-workflows-with-aws-s3-smart-models-pro-guides",
+        "search-widget-structure-generator-scheduled-jobs-much-release"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=6facf789-0ab1-4a1a-9348-782ca21be807",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

@@ -1,0 +1,1136 @@
+{
+  "path": "/p/langchain-vs-rag",
+  "url": "https://labs.lamatic.ai/p/langchain-vs-rag",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/langchain-vs-rag",
+  "twin": {
+    "path": "/p/langchain-vs-rag/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/langchain-vs-rag/",
+    "error": null
+  },
+  "raw_html_sha256": "cd8ac37e7256a7a23b40fcde4bad4348ece726559fd7a485643d9b015e47c4fd",
+  "head": {
+    "title": "Comparing LangChain vs RAG for AI Knowledge Management",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/langchain-vs-rag",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/langchain-vs-rag",
+      "og:title": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b0550dc3-35dd-4cd5-992a-f7462f028769/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516365",
+      "og:image:alt": "Comparing LangChain vs RAG for AI Knowledge Management"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/langchain-vs-rag",
+      "twitter:title": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b0550dc3-35dd-4cd5-992a-f7462f028769/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516365",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-03-03T02:46:05.000Z",
+      "article:modified_time": "2025-12-23T18:59:57Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b0550dc3-35dd-4cd5-992a-f7462f028769/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516365",
+        "dhash": "9deea7adaa9ce4cc",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b0550dc3-35dd-4cd5-992a-f7462f028769/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516365",
+        "dhash": "9deea7adaa9ce4cc",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "langchain-vs-rag",
+      "url": "https://labs.lamatic.ai/p/langchain-vs-rag",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/langchain-vs-rag"
+      },
+      "headline": "Comparing LangChain vs RAG for AI Knowledge Management",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-03-03T02:46:05.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b0550dc3-35dd-4cd5-992a-f7462f028769/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516365"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-12-23T18:59:57Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/langchain-vs-rag",
+            "name": "Comparing LangChain vs RAG for AI Knowledge Management"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "As businesses rush to integrate GenAI into their products, they often hit a wall trying to figure out the best knowledge retrieval and generation approach. Do they build a custom solution or rely on a framework to speed development? How do they choose the best framework if they go with a framework? Multi Agent AI LangChain and Retrieval-Augmented Generation (RAG) are popular approaches, and there’s a lot of noise around both. In this blog, we’ll cut through the chaos and help you quickly identify which option to use for your project so you can achieve accurate, scalable, and efficient knowledge retrieval and generation without unnecessary complexity. Lamatic's generative AI tech stack can help you achieve your goals faster by offering a customizable solution based on LangChain, RAG, and the latest advancements in AI. Instead of starting from scratch, you can use our solution to get up and running quickly to focus on what matters most—delivering results for your business and your customers. What are LangChain and RAG? LangChain is an open-source framework for developers to build applications around large language models (LLMs). With its modular design, LangChain allows these applications to tap into external data, tools, and services to provide more accurate and up-to-date results. Key Features of LangChain Language Model Interactions LangChain primarily manages how LLMs interact with external data, other models, or systems. This allows developers to create more sophisticated applications than just using a single LLM in isolation. Chains and Pipelines LangChain enables the creation of chains of models or actions, where the output of one model is fed into another. For example, you can chain models that retrieve web data, process it using natural language processing, and then summarize it. Memory & State Management One of the significant challenges in LLMs is maintaining a conversation’s context. LangChain introduces a system to manage memory across interactions, allowing models to have more consistent conversations and reasoning capabilities. Tool Integration LangChain provides built-in integrations with databases, APIs, web services, and other external tools. This allows LLMs to fetch up-to-date data from the web or databases and process it on the fly. Use Cases for LangChain Conversational Agents LangChain can be used to build chatbots that rely on predefined responses and dynamically fetch and synthesize information from multiple sources. Text Processing Pipelines For example, retrieving and summarizing scientific papers or legal documents from multiple databases. Question Answering Systems LangChain can build QA systems that leverage multiple information sources to answer complex questions. What is Retrieval-Augmented Generation (RAG)? Retrieval-Augmented Generation (RAG) is a technique that combines two main AI components: retrieval models and generative models. This architecture is designed to generate answers by retrieving relevant information from a large corpus and combining it with a generative language model to provide an accurate, contextually relevant response. Key Features of RAG Retrieval + Generation The core of RAG lies in using retrieval-based systems to pull relevant data from an extensive knowledge base (e.g., Wikipedia or a custom dataset) and passing that information to a generative model (like GPT-3) to formulate a response. Contextual Understanding RAG uses retrieval to ensure that the generative model operates with up-to-date or context-specific information, preventing it from “hallucinating” or providing incorrect answers due to its training data’s limitations. Modular Design RAG is modular and can be paired with different retrievers (e.g., dense vector retrievers like DPR or BM25) and generative models (e.g., BERT, GPT). This flexibility makes it adaptable to a variety of tasks. Real-Time Information Since RAG retrieves the most relevant information from external sources before generating a response, it is better suited for answering questions related to recent or dynamic events, which a pre-trained generative model might not have seen during training. Use Cases for RAG Open-Domain Question Answering Systems like Google’s search engine or customer service bots can use RAG to generate precise, informative answers by pulling data from a vast knowledge base. Document Retrieval & Summarization RAG can retrieve the most relevant parts and coherently summarize them when processing lengthy documents. Knowledge Management Companies can use RAG to allow their employees to query large internal databases and retrieve actionable information. Related Reading What is Agentic AI How to Integrate AI Into an App Generative AI Tech Stack Application Integration Framework Mobile App Development Frameworks How to Build an AI app How to Build an AI Agent Crewai vs Autogen Types of AI Agents Ultimate LangChain vs RAG Comparison To start with LangChain, you’ll first need to run a pip install langchain command in your terminal. This fetches the package from PyPI and installs it into your Python environment. Then, instantiate the LangChain with your desired components. For example, you could use ChatPromptTemplate or StrOutputParser to process conversations. Alternatively, you can set up VectorStores to handle document retrieval efficiently, enabling chatbots and other AI agents to perform better across various domains. Building with RAG: Constructing the Basics With RAG, you’re piecing together a rich architecture that consists of a generator and a retriever module. You can leverage libraries like Hugging Face’s transformers to build your RAG setup. It’s essential to ensure the retriever can fetch pertinent documents to aid the generator in crafting responses, thus integrating RAG into different AI model frameworks that organizations use. RAG Implementation with LangChain: Key Components Retrieval-Augmented Generation (RAG) is a transformative approach that enhances the capabilities of language models by integrating them with external document retrieval systems. This section delves into implementing RAG using LangChain, focusing on its practical applications and advantages. Core Concepts of RAG with LangChain LangChain provides a robust framework for implementing RAG, allowing developers to create applications that generate responses based on specific documents. Integrating vector databases is crucial as it enables efficient retrieval of relevant information. Here are some key components: Vector Stores: LangChain utilizes vector stores to manage and retrieve document embeddings. This allows for quick access to relevant information based on user queries. DocChatAgent: This built-in agent incorporates advanced RAG techniques, making it easier for developers to implement and customize their applications. Advantages of Using LangChain for RAG Implementing RAG with LangChain offers several benefits: Grounded Responses: By ensuring that responses are based on specific documents, LangChain provides more accurate and reliable information. Source Citations: Every response generated through RAG includes citations from the source documents, enhancing transparency and trustworthiness. Cost-Effectiveness: RAG is a more economical solution than traditional model training, as it leverages existing documents without needing extensive labeled datasets. Practical Implementation Steps: How to Get RAG with LangChain Up and Running To implement RAG with LangChain, follow these steps: 1. Set Up Vector Database Choose a vector database that suits your needs, such as Pinecone or Weaviate, and configure it to store your document embeddings. 2. Document Ingestion Load your documents into the vector database, ensuring they are adequately embedded for efficient retrieval. 3. Integrate with LangChain Use LangChain's APIs to connect your vector database with the DocChatAgent, enabling it to access and retrieve relevant documents based on user queries. 4. Testing and Optimization Test the system with various queries to ensure accurate and relevant responses. Optimize the retrieval process as needed to improve performance. Performance and Fine-Tuning: Tweaking LangChain and RAG for Better Responses To boost the performance of both LangChain and RAG, fine-tuning is crucial. It requires a precise mix of parameters and training data tailored to your target domains. Whether refining the settings of an ensemble retriever or tweaking a generator’s memory and history preferences, remember that fine-tuning is as much an art as it is a science, especially within the diverse AI community. Utilizing External Knowledge: How RAG and LangChain Improve AI Memory LangChain and RAG can integrate an external knowledge source, such as a database or a vector database. Indexing and semantic search capabilities enable the retrieval of contextually relevant documents, allowing AI models to answer queries with heightened accuracy. Tools like FAISS for efficient similarity search and Hugging Face’s openaiembeddings come in handy to do this. Working with APIs: How to Connect External Tools with LangChain Finally, you can augment your AI projects by incorporating APIs. Secure your access by managing API keys properly. For example, here’s a snippet to connect the ChatOpenAI API in Python: ```python from langchain.apis import ChatOpenAI chat_api = ChatOpenAI(api_key=\"Your-OpenAI-API-Key-Here\") response = chat_api.chat(\"Your chat message here.\") ``` Once set up, you can interact through the API, customizing the user experience and allowing your AI to operate across multiple platforms. Remember that working with APIs means you’re also working with source documents, so use proper indexing and retrieval methods to make your chatbot as bright as possible. Practical Applications and Use Cases: Exploring How LangChain and RAG Differ In exploring LangChain versus retrieval-augmented generation (RAG), you’ll find that each has unique applications that can revolutionize how we interact with data and AI. Let’s dive into specific use cases where these technologies make a difference. Enhancing Chatbots Chatbots powered by LangChain or RAG can provide more nuanced and informative conversations. Thanks to conversational retrieval chains, the performance of chatbots in customer service might see improvement as they recall history and context better, leading to more relevant responses. Performance: RAG can sharpen a chatbot’s memory by retrieving information from a vast data pool. Applications: Companies use these technologies for help desks, online shopping assistants, and more. Question-Answering Systems These systems become more efficient using language models like BERT integrated into an RAG framework. Use cases: Medical diagnosis tools, educational platforms, and interactive maps. Performance: The retrieval step in RAG helps answer questions accurately by pulling relevant facts to support generative answers. Semantic Search and Retrieval Semantic search engines leveraging LangChain or RAG can understand the intent behind your queries, not just the keywords. Performance: Improved retrieval accuracy as these models understand context. Applications: Online libraries and research databases offer precise search results, enhancing user experience. Boosting Research and Development RAG systems can aid research by combining academic papers and patents — a true asset for R&D departments. Use cases: Synthesizing information for literature reviews or market analysis reports. Performance: Saves time by sifting through vast content, allowing researchers to focus on innovation. Domain-Specific Implementations LangChain and RAG can tailor conversational agents for specialized fields. Domains: Legal, medical, and scientific domains benefit by getting succinct, domain-specific information. Performance: Reduces the gap between domain expertise and general AI capabilities. The LangChain and RAG approach can be transformative for knowledge-intensive NLP tasks within various domains with careful implementation. Whether it’s enhancing content generation or improving semantic search performance, these technologies pave the way for more intelligent and responsive AI agents. When to Use LangChain vs. RAG: Key Differences for Practical Applications Use LangChain When: You must build an AI system integrating multiple models, services, or data sources. You want the model to maintain a memory or context over prolonged interactions (e.g., for a customer support bot). You’re working on applications that require interaction with multiple external tools like: APIs Databases Live web data Use RAG When: You must answer questions or generate text based on real-time or external knowledge. You’re dealing with a large corpus of domain-specific knowledge and want to ensure your language model is leveraging the most relevant information. You want to avoid hallucination (i.e., incorrect responses) from the generative model by providing it with accurate, retrieved data. Related Reading Llamaindex vs Langchain LLM Agents Langsmith Alternatives LangChain vs LangSmith Crewai vs Langchain AutoGPT vs AutoGen GPT vs LLM AI Development Tools Rapid Application Development Tools Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI Tech Stack. Our solution provides: Managed GenAI Middleware Custom GenAI API (GraphQL) Low-Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge deployment via Cloudflare workers Integrated Vector Database (Weaviate) Lamatic empowers teams to implement GenAI solutions rapidly without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack. Related Reading Best No Code App Builders LLM vs Generative AI Langchain Alternatives Autogen vs Langchain Langflow vs Flowise SLM vs LLM Langgraph vs Langchain Haystack vs Langchain Semantic Kernel vs Langchain UiPath Competitors Agentic Definition AI Developers Best AI Models Best AI Coding Assistant LangChain Agent Best AI Code Generator AI Developer Tools",
+    "text_sha256": "253205b05ca5d743111db0e48c1fdf99ecb2a47d07c0f3a8704fdb5b77c7c97a",
+    "word_count": 2055
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What are LangChain and RAG?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Key Features of LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Language Model Interactions",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Chains and Pipelines",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Memory & State Management",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Tool Integration",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Use Cases for LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Conversational Agents",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Text Processing Pipelines",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Question Answering Systems",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What is Retrieval-Augmented Generation (RAG)?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Key Features of RAG",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Retrieval + Generation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Contextual Understanding",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Modular Design",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Real-Time Information",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Use Cases for RAG",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Open-Domain Question Answering",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Document Retrieval & Summarization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Knowledge Management",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Ultimate LangChain vs RAG Comparison",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Building with RAG: Constructing the Basics",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "RAG Implementation with LangChain: Key Components",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Core Concepts of RAG with LangChain",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Advantages of Using LangChain for RAG",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Practical Implementation Steps: How to Get RAG with LangChain Up and Running",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "1. Set Up Vector Database",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "2. Document Ingestion",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "3. Integrate with LangChain",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "4. Testing and Optimization",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Performance and Fine-Tuning: Tweaking LangChain and RAG for Better Responses",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Utilizing External Knowledge: How RAG and LangChain Improve AI Memory",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Working with APIs: How to Connect External Tools with LangChain",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Practical Applications and Use Cases: Exploring How LangChain and RAG Differ",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Enhancing Chatbots",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Question-Answering Systems",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Semantic Search and Retrieval",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Boosting Research and Development",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Domain-Specific Implementations",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When to Use LangChain vs. RAG: Key Differences for Practical Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bebbd6ce-bd78-4cfc-b87c-5ab9d1f7e2e1/linkedin-sales-solutions-Jk3u514GJes-unsplash.jpg?t=1766516394",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": null,
+      "link": null,
+      "dhash": "9deea7adaa9ce4cc",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cdecb14a-d82d-41ec-8a34-9952ec148290/crew-IXHNBGTKJfw-unsplash.jpg?t=1766516396",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1281,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "6c2d1d5753667899",
+      "natural_width": 1920,
+      "natural_height": 1281
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b99c2125-8ec0-4f1a-af08-7c33aec326a0/kaitlyn-baker-vZJdYl5JVXY-unsplash-1.jpg?t=1766516396",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "ceb23cefc3960686",
+      "natural_width": 1920,
+      "natural_height": 1280
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multi-agent-ai/",
+      "text": "Multi Agent AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.igi-global.com/dictionary/healthcare-conversational-chatbot-for-medical-diagnosis/92306?ref=blog.lamatic.ai",
+      "text": "conversation’s context",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://developers.google.com/machine-learning/gan/generative?ref=blog.lamatic.ai#:~:text=A%20generative%20model%20includes%20the,to%20a%20sequence%20of%20words.",
+      "text": "generative models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-agentic-ai/",
+      "text": "What is Agentic AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-tech-stack/",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/application-integration-framework/",
+      "text": "Application Integration Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/mobile-app-development-frameworks",
+      "text": "Mobile App Development Frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-app",
+      "text": "How to Build an AI app",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-agent/",
+      "text": "How to Build an AI Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-autogen/",
+      "text": "Crewai vs Autogen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/types-of-ai-agents/",
+      "text": "Types of AI Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://help.sap.com/docs/SAP_ERP/9b4c44ea02be42ac9dff47d670803a78/4c10c73b2daf4c6c9e63da6abbd3dda1.html?ref=blog.lamatic.ai",
+      "text": "external document retrieval systems",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/vector-database?ref=blog.lamatic.ai#:~:text=A%20vector%20database%20stores%2C%20manages,are%20clustered%20based%20on%20similarity.",
+      "text": "vector database",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/?ref=blog.lamatic.ai",
+      "text": "retrieval-augmented generation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://aws.amazon.com/what-is/api/?ref=blog.lamatic.ai#:~:text=API%20stands%20for%20Application%20Programming,other%20using%20requests%20and%20responses.",
+      "text": "APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llamaindex-vs-langchain/",
+      "text": "Llamaindex vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-agents/",
+      "text": "LLM Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langsmith-alternatives/",
+      "text": "Langsmith Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-langsmith/",
+      "text": "LangChain vs LangSmith",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-langchain",
+      "text": "Crewai vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogpt-vs-autogen/",
+      "text": "AutoGPT vs AutoGen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gpt-vs-llm/",
+      "text": "GPT vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-tools/",
+      "text": "AI Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rapid-application-development-tools/",
+      "text": "Rapid Application Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-no-code-app-builders/",
+      "text": "Best No Code App Builders",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-alternatives",
+      "text": "Langchain Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogen-vs-langchain/",
+      "text": "Autogen vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langflow-vs-flowise/",
+      "text": "Langflow vs Flowise",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/slm-vs-llm/",
+      "text": "SLM vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langgraph-vs-langchain/",
+      "text": "Langgraph vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/haystack-vs-langchain/",
+      "text": "Haystack vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/semantic-kernel-vs-langchain/",
+      "text": "Semantic Kernel vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/uipath-competitors/",
+      "text": "UiPath Competitors",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/agentic-definition/",
+      "text": "Agentic Definition",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-developers/",
+      "text": "AI Developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 3,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 66,
+    "ordered_lists": 0,
+    "unordered_lists": 14,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 44,
+    "paragraphs": 113,
+    "links": 40
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Comparing LangChain vs RAG for AI Knowledge Management",
+        "href": null
+      }
+    ],
+    "title": "Comparing LangChain vs RAG for AI Knowledge Management",
+    "subtitle": null,
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Mar 2, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/langsmith-alternatives",
+          "slug": "langsmith-alternatives",
+          "aria_label": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Feb 9, 2025",
+          "read_time_text": "20 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6f3042ef-96bf-4982-9b69-68d9cb9e4faf/christin-hume-mfB1B1s4sMc-unsplash.jpg?t=1768532919",
+            "alt": "11 Best Langsmith Alternatives for Smarter LLM Apps & Faster AI Development"
+          }
+        },
+        {
+          "href": "/p/application-integration-framework",
+          "slug": "application-integration-framework",
+          "aria_label": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 31, 2025",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b7841df-a215-41fa-803e-987a44322412/mohammad-rahmani-gA396xahf-Q-unsplash--1-.jpg?t=1768532920",
+            "alt": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack"
+          }
+        },
+        {
+          "href": "/p/what-llm-does-copilot-use",
+          "slug": "what-llm-does-copilot-use",
+          "aria_label": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 28, 2024",
+          "read_time_text": "13 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3d1f4098-7504-45cb-a12a-a478d1ff8990/boitumelo-fP9VEkZ-L0s-unsplash--1-.jpg?t=1768532951",
+            "alt": "What LLM Does Copilot Use? How AI Transforms Your Workflow"
+          }
+        }
+      ],
+      "slugs": [
+        "langsmith-alternatives",
+        "application-integration-framework",
+        "what-llm-does-copilot-use"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=3f481053-b264-49a2-a016-3f512eedf804",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

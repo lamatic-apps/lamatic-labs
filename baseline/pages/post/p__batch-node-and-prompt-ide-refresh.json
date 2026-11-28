@@ -1,0 +1,694 @@
+{
+  "path": "/p/batch-node-and-prompt-ide-refresh",
+  "url": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh",
+  "twin": {
+    "path": "/p/batch-node-and-prompt-ide-refresh/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh/",
+    "error": null
+  },
+  "raw_html_sha256": "a1c354fa38724d361f6d5147cb454ae34da24a88d49ac0ff7f2b9f6e15505f75",
+  "head": {
+    "title": "Major Updates: Batch Node Speeds Up Flows & Prompt IDE Simplified",
+    "meta_description": "Introducing Batch Node for parallel execution and a rebuilt Prompt IDE. Speed up your flows 5-10x and simplify prompt building with major performance improvements.",
+    "canonical": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh",
+      "og:title": "Major Updates: Batch Node Speeds Up Flows & Prompt IDE Simplified",
+      "og:description": "Introducing Batch Node for parallel execution and a rebuilt Prompt IDE. Speed up your flows 5-10x and simplify prompt building with major performance improvements.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+      "og:image:alt": "Your flows just got a lot faster. And building prompts got a lot simpler."
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh",
+      "twitter:title": "Major Updates: Batch Node Speeds Up Flows & Prompt IDE Simplified",
+      "twitter:description": "Introducing Batch Node for parallel execution and a rebuilt Prompt IDE. Speed up your flows 5-10x and simplify prompt building with major performance improvements.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-03-24T21:00:00.000Z",
+      "article:modified_time": "2026-03-24T22:00:32Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+        "dhash": "814d6d6363658000",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+        "dhash": "814d6d6363658000",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "batch-node-and-prompt-ide-refresh",
+      "url": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh"
+      },
+      "headline": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+      "description": "Two big ones this release. Batch Node brings parallel execution to your flows, making them faster. The Prompt IDE is rebuilt from the ground up. Plus a round of smaller improvements across logs, docs, and the editor.",
+      "datePublished": "2026-03-24T21:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-03-24T22:00:32Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/batch-node-and-prompt-ide-refresh",
+            "name": "Your flows just got a lot faster. And building prompts got a lot simpler."
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "New Batch Node: your flows can now run in parallel. The Loop node processes one item at a time. Batch Node processes all of them at once. The difference is not subtle: 100 tasks that take 50 seconds sequentially finish in 5 seconds at a concurrency of 10. For I/O-bound workflows, that is a 5 to 10x speed improvement out of the box. Built for the people who watched Loop nodes crawl through large datasets and wondered if there was a better way. There is now. Parallel Execution: Processes multiple iterations at the same time instead of one by one Concurrency Control: Set a limit to scale fast without hitting rate limits or overloading downstream services Lists and Ranges: Works with both list inputs and numeric ranges Batch Node Docs → Batch Node - Lamatic.ai Docs The Batch Node iterates over a list or a range and runs each iteration in parallel with a configurable concurrency limit. lamatic.ai/docs/nodes/logic/batch-node New The Prompt IDE is rebuilt. Write Prompts, test them, and see costs all in one place now. Prompt engineering now has a proper home in Lamatic. Structured blocks, an AI assistant working alongside you, and instant cost feedback before anything goes to production. All in one screen. This came from watching people bounce between the editor and external tools just to test one prompt. System and User Blocks: Separate role-based sections so your prompt structure is clear from the start Prompt Assistant: Writes and refines prompts alongside you, right inside the editor Instant Testing: Run prompts in real time and see output, token usage, and cost before your flow ever deploys [Prompt IDE docs →] Prompt IDE - Lamatic.ai Docs Prompt IDE Inside lamatic.ai studio lamatic.ai/docs/ide/prompt-ide Improved Five things we shipped this week. Some small. All worth it. Docs: Copy any page as Markdown or open it directly in Claude or ChatGPT. Less tab switching, faster iteration Dark Mode: Cleaned up styling on AI suggestion buttons and separators Node Config: Better node configuration layout and a cleaner Code IDE Text Rendering: Text no longer overflows or wraps awkwardly in prompts and logs Code Editor: Removed variable previews and auto-formatting for a more stable editing experience Try it in Studio →",
+    "text_sha256": "587d1d0a700f54853ca4dca8716415419dd0c4b995dfe21773c0e4983590c296",
+    "word_count": 369
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "New Batch Node: your flows can now run in parallel.",
+      "id": "new-batch-node-your-flows-can-now-r"
+    },
+    {
+      "level": 2,
+      "text": "New The Prompt IDE is rebuilt. Write Prompts, test them, and see costs all in one place now.",
+      "id": "new-the-prompt-ide-is-rebuilt-write"
+    },
+    {
+      "level": 2,
+      "text": "Improved Five things we shipped this week. Some small. All worth it.",
+      "id": "improved-five-things-we-shipped-thi"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+      "alt": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "814d6c6363658000",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1bb130b7-1600-4403-a81d-315171f6915e/batchnode.png?t=1774249522",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "411f371f3f1f3f4b",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Batch%20Node&description=The%20Batch%20Node%20iterates%20over%20a%20list%20or%20a%20range%20and%20runs%20each%20iteration%20in%20parallel%20with%20a%20configurable%20concurrency%20limit.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/logic/batch-node",
+      "dhash": "5606c07071537600",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/978b2986-992b-4c1d-9ea1-2ae25e76d02a/prompt_ide.png?t=1774249532",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0961154d0d271b11",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Prompt%20IDE&description=Prompt%20IDE%20Inside%20lamatic.ai%20studio&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/ide/prompt-ide",
+      "dhash": "564640f0747c4c00",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/logic/batch-node",
+      "text": "Batch Node Docs →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/logic/batch-node",
+      "text": "Batch Node - Lamatic.ai DocsThe Batch Node iterates over a list or a range and runs each iteration in parallel with a configurable concurrency limit.lamatic.ai/docs/nodes/logic/batch-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/ide/prompt-ide",
+      "text": "[Prompt IDE docs →]",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/ide/prompt-ide",
+      "text": "Prompt IDE - Lamatic.ai DocsPrompt IDE Inside lamatic.ai studiolamatic.ai/docs/ide/prompt-ide",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://studio.lamatic.ai/",
+      "text": "Try it in Studio →",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 11,
+    "ordered_lists": 0,
+    "unordered_lists": 3,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 24,
+    "links": 5
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+        "href": null
+      }
+    ],
+    "title": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+    "subtitle": "Two big ones this release. Batch Node brings parallel execution to your flows, making them faster. The Prompt IDE is rebuilt from the ground up. Plus a round of smaller improvements across logs, docs, and the editor.",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      }
+    ],
+    "date_text": "Mar 24, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+      "alt": "Your flows just got a lot faster. And building prompts got a lot simpler."
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+          "slug": "multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+          "aria_label": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements",
+          "subtitle": "Support history, improved flow testing and More",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Oct 15, 2024",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/268f2d3d-ac6e-4144-a2ee-71069249a09a/Produce_release.png?t=1729005881",
+            "alt": "Multimodal Generator, Low Code, Hybrid Search and Logs Improvements"
+          }
+        },
+        {
+          "href": "/p/google-drive-actions",
+          "slug": "google-drive-actions",
+          "aria_label": "Google Drive Actions, Lamatic Agentkits and Template",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Google Drive Actions, Lamatic Agentkits and Template",
+          "subtitle": "Manage Google Drive files and Folders thought Google Drive Action node, Build Smarter Flows with Lamatic Templates & AgentKit",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Feb 14, 2026",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2c5cca8a-a3fc-4d2f-88eb-3aa52c189441/ch31.png?t=1769801778",
+            "alt": "Google Drive Actions, Lamatic Agentkits and Template"
+          }
+        },
+        {
+          "href": "/p/agentic-security",
+          "slug": "agentic-security",
+          "aria_label": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "tag": "Engineering",
+          "tag_more": null,
+          "title": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "subtitle": "Discover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 24, 2026",
+          "read_time_text": "14 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+            "alt": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents"
+          }
+        }
+      ],
+      "slugs": [
+        "multimodal-generator-low-code-hybrid-search-and-logs-improvements",
+        "google-drive-actions",
+        "agentic-security"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=35e63bb6-dbb5-4f70-b979-169b47eb6de1",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

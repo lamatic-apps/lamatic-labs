@@ -1,0 +1,782 @@
+{
+  "path": "/p/why-real-ai-systems-need-more-than-clever-prompts",
+  "url": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts",
+  "twin": {
+    "path": "/p/why-real-ai-systems-need-more-than-clever-prompts/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts/",
+    "error": null
+  },
+  "raw_html_sha256": "ddb71cf77b8c89a70d9b5064e3a06119929fbdb11867f8f9525da203fac4b99a",
+  "head": {
+    "title": "RAG Deep Dive: Why Prompts Alone Can't Power Real AI Systems",
+    "meta_description": "Explore why clever prompting falls short in AI systems and discover the essential strategies for building reliable, contextually-aware agentic systems with advanced data integration.",
+    "canonical": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Arun Addagatla",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts",
+      "og:title": "RAG Deep Dive: Why Prompts Alone Can't Power Real AI Systems",
+      "og:description": "Explore why clever prompting falls short in AI systems and discover the essential strategies for building reliable, contextually-aware agentic systems with advanced data integration.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601",
+      "og:image:alt": "Why real AI systems need more than clever prompts?"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts",
+      "twitter:title": "RAG Deep Dive: Why Prompts Alone Can't Power Real AI Systems",
+      "twitter:description": "A complete guide to building reliable contextual Agentic Systems",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@https://www.linkedin.com/in/arun-addagatla/"
+    },
+    "article": {
+      "article:author": "Arun Addagatla",
+      "article:published_time": "2026-01-15T21:16:46.094Z",
+      "article:modified_time": "2026-01-15T21:16:47Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601",
+        "dhash": "0f363b797375840a",
+        "natural_width": 1023,
+        "natural_height": 740
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601",
+        "dhash": "0f363b797375840a",
+        "natural_width": 1023,
+        "natural_height": 740
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "why-real-ai-systems-need-more-than-clever-prompts",
+      "url": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts"
+      },
+      "headline": "Why real AI systems need more than clever prompts?",
+      "description": "A complete guide to building reliable contextual Agentic Systems",
+      "datePublished": "2026-01-15T21:16:46.094Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Arun Addagatla",
+        "url": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/thumb_Screenshot_2025-12-17_at_4.11.41_AM.png"
+        },
+        "sameAs": [
+          "https://x.com/https://www.linkedin.com/in/arun-addagatla/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-15T21:16:47Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/why-real-ai-systems-need-more-than-clever-prompts",
+            "name": "Why real AI systems need more than clever prompts?"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Large language models (LLMs) like GPT or Claude have revolutionized NLP by training on massive text corpora to predict and generate human-like text. They learn deep statistical patterns and semantics (via self-supervised learning) but do not store up-to-the-minute facts or have real-time access to your data. In other words, an LLM’s “knowledge” is fixed at training time, it can’t on its own access or query your internal databases, documents, or systems. The model generates output via next-token prediction over its learned parameters, without access to real-time or external data sources. ❝ “LLMs are great at language accessing proprietary, dynamic, or real-time data” Some people argue that this problem can be solved by simply putting all documents directly into the LLM prompt. In reality, that approach breaks down quickly. Why “just prompting” doesn’t scale: Fixed context limits: LLMs have a maximum context window (only a few thousand tokens for older models, and ~100k even for newer ones). Anything beyond that gets truncated or ignored. Information overload: Packing too much data into a prompt increases the chances of hallucinations or missing critical details. Difficult to debug: Large, complex prompts are harder to maintain, harder to debug, and lead to inconsistent behavior across queries. Inconsistent results: Long, complex prompts tend to produce higher error rates and less reliable outputs over time. ❝ In short, Prompts are great for shaping behavior, but they are not a scalable way to supply data. To build reliable systems, LLMs need a mechanism to access and ground themselves in relevant external data beyond the prompt. So how do we ground LLMs with relevant information? To ground LLMs we need to add a retrieval layer that fetches the exact information the model needs to generate an answer. That’s where RAG comes in. What is Retrieval-Augmented Generation (RAG)? Retrieval-Augmented Generation (RAG) adds a retrieval step to large language models. Instead of relying only on what the model already knows, RAG first pulls relevant information from external sources — such as documents, databases, or APIs — based on the user’s question. This information is then passed to the model as context, allowing it to generate more accurate and up-to-date responses. In the original RAG paper, it is described as a way to connect any LLM to any knowledge source without fine0tuning them. Typical RAG Workflow The RAG workflow typically works in three steps: The user query triggers a retrieval of top-matching documents or data (semantic search) Those results are combined into an augmented prompt LLM then generates a response using both the original query and this retrieved context. ❝ In other words: “User Query + Retrieved Context ⇒ LLM” This grounded prompt dramatically reduces hallucinations and other issues related to discussed above. How RAG Works: Embeddings and Vector Search Semantic Search is the heart of RAG. To find relevant info: We first need to convert text into vector embeddings (a high-dimensional numerical representations that encode meaning). Intuitively, similar texts map to nearby vectors. For instance, phrases like “refund policy” and “return rules” would have close vectors. We can generate embedding of text using pre-trained embedding models (e.g. a BERT or OpenAI embedding model). A vector database then stores these embeddings. When a user asks a question, the query is also embedded into this semantic space. The system computes the nearest neighbors (e.g. by cosine similarity or L2 distance) in the vector DB to retrieve the top-k most relevant chunks. ❝ “Vector Search matches on semantic meaning, not exact keywords” For example, a user query about “stop a container” can return results about “terminate instance” because their vectors are similar. This semantic retrieval works even when wording differs, making RAG far more flexible than keyword search alone. End-to-End RAG Pipelines RAG consists of two pipelines: Indexing Pipeline The indexing pipeline is responsible for transforming raw external data and storing it in a vector database. A typical indexing pipeline includes the following steps: Extract Data from External Sources: Data is collected from multiple sources such as PDFs, Word documents, databases, APIs, web pages, internal tools (e.g., Notion), or data lakes. Data Processing: Once data is extracted, it is normalized into a common text format, Cleaned to remove noise headers, footers, boilerplate text) and duplicates then enriched with metadata (source, timestamps, permissions, tags) to support filtering and access control during retrieval Chunking: Large documents are split into smaller, semantically meaningful chunks to improve retrieval accuracy and reduce context loss. Embedding Generation: Each chunk is converted into a vectors using an embedding model. Vector Storage: The embeddings, along with their metadata, are stored in a vector database to enable fast similarity search. Query Pipeline The query pipeline processes user questions and generates responses. It typically follows these steps: User Query: The user submits a question in natural language. Query Embedding: The query is converted into a vector using the same embedding model used during indexing. Retrieval: The query vector is used to retrieve the most relevant document chunks from the vector database using nearest-neighbor search. Prompt Construction: The retrieved text is combined with the original user query to form an augmented prompt. LLM Response: This augmented prompt is sent to the LLM, which generates an answer. These pipelines essentially treats the LLM like a completion engine over your data. ❝ In short RAG: “Crafts an enriched prompt by augmenting the user’s original prompt with additional contextual information — and passes it on as input to the LLMs” Implementing RAG with Lamatic.ai In this guide, we’ll walk through how to build a Retrieval-Augmented Generation (RAG) pipeline using Lamatic.ai. As part of this walkthrough, we’ll create a chatbot capable of answering user queries based on documents stored in Google Drive. Step 1: Create a Lamatic Project Before getting started, you’ll need to create an account and set up a project in Lamatic. Sign up to Lamatic.ai and access the Studio: https://studio.lamatic.ai/signup Create a new organization and set up a project within it. Step 2: Build the Indexing Pipeline Once your project is ready, the next step is to create the indexing pipeline. This pipeline will ingest documents from Google Drive, process them, and store their embeddings for retrieval. Step 3: Build the Query Pipeline After the indexing pipeline is set up, we’ll move on to creating the query pipeline. This pipeline will handle user questions, retrieve the most relevant context from the indexed data, and generate accurate responses using an LLM. 👇🏻 Watch this recording to see how you can build a production-ready RAG pipeline in under 10 minutes Common RAG Pitfalls and Limits While powerful, RAG has its own failure modes. ❝ Garbage in, garbage out — if retrieval goes wrong, generation will too. Common mistakes include: Poor chunking: Breaking documents into chunks is an art. Too-large chunks may mix unrelated info; too-small chunks can lose context. When chunks aren’t aligned with logical or semantic boundaries, retrieval quality drops significantly. Retrieving too much or too little: Fetching too many chunks can exceed the LLM’s context window. Fetching too few risks missing key facts. Getting the “top-k” right (and possibly re-ranking) is crucial. Ignoring latency: RAG systems introduce additional retrieval steps before generation. As document stores grow or queries become more complex, these lookups can increase response times. For real-time applications, this added latency must be carefully optimized or masked to maintain a smooth user experience. Blind trust in outputs: Even with retrieved data, the LLM can misinterpret or hallucinate based on that context. RAG reduces hallucinations but doesn’t eliminate them. Each answer should still be verified (e.g. with citations or human review) to optimize the system. When RAG Falls Short Complex reasoning across many documents: RAG struggles when answers require stitching together insights from a large set of documents with deep cross-references. Missing or stale data: Retrieval can only surface what exists; outdated, incomplete, or incorrect data leads to unreliable outputs. Multi-step workflows: Tasks that require planning, state, or iterative reasoning across steps often exceed what simple retrieve-then-generate can handle. High-precision requirements: In domains like legal or medical systems, even small inaccuracies are unacceptable, limiting RAG’s reliability. What to Do Instead (or Alongside RAG) To build robust AI systems, RAG can be one component of a larger architecture. For example: Agentic workflows (Tools): Rather than relying on a single monolithic prompt, build agents that can dynamically invoke external APIs or “tools” (including vector databases) at inference time. ❝ Modern LLMs support structured function-calling Deterministic Systems + LLMs: Use rule-based or programmatic logic for tasks that require certain results such as validation, calculations, and strict comparisons, while leveraging LLMs for natural language understanding and generation. Critical operations like exact date checks or sensitive decision rules should never depend solely on LLMs. Human-in-the-loop: For high-stakes or ambiguous scenarios, a human should validate or make the final decision. LLMs often “flag” uncertainties for human review, much like cruise-control in a car: the system handles routine driving, but a human steps in when conditions become complex or unsafe. This hybrid approach combines the speed and scale of machines with humans’ judgment. Hybrid search: Many modern RAG systems combine keyword-based search with semantic (vector) search. This hybrid approach improves both accuracy and robustness by capturing exact term matches as well as semantic relevance. In practice, a fast BM25-based retriever is often used alongside a vector database, with results merged to provide stronger grounding for the LLM. ❝ At Lamatic, we support this natively through a dedicated hybrid search node. Key Takeaways Prompts can’t do everything: Even the best prompt engineering hits a ceiling. LLMs don’t have access to real-time or proprietary data, and without guidance, they’re prone to hallucinations. RAG hooks models with real data: RAG works by pulling in fresh, relevant context before generation — leading to responses that are more accurate, grounded, and useful. Data beats clever prompting: A RAG system is only as strong as the data behind it. Well-curated sources, clean structure, and smart chunking matter far more than longer or more complex prompts. Design systems, not prompt tricks: Move beyond one-off hacks. Combine retrieval, agents, APIs, hybrid search, and even human-in-the-loop workflows. A well-engineered architecture beats endlessly tweaking prompts. In summary, an LLMs should be treated as just one component of a larger system. Strong engineering — spanning data pipelines, retrieval, fallbacks, and monitoring — will consistently outperform endless prompt tweaking. ❝ “Great AI products are engineered, not merely prompted” Thanks for reading! 🙌 If you’ve made it this far, you already know the core message: prompting alone won’t get you to production-grade AI. If this article resonated, don’t stop at theory. The teams that win in 2026 will be the ones turning LLMs into grounded, reliable, measurable systems — not just impressive chat interfaces.",
+    "text_sha256": "1c02c9598a8e8a7a1ef536e85d75cbc31637dad4ccb5913466e253196eb72696",
+    "word_count": 1779
+  },
+  "headings": [
+    {
+      "level": 3,
+      "text": "Why “just prompting” doesn’t scale:",
+      "id": "why-just-prompting-doesnt-scale"
+    },
+    {
+      "level": 3,
+      "text": "So how do we ground LLMs with relevant information?",
+      "id": "so-how-do-we-ground-ll-ms-with-rele"
+    },
+    {
+      "level": 3,
+      "text": "What is Retrieval-Augmented Generation (RAG)?",
+      "id": "what-is-retrieval-augmented-generat"
+    },
+    {
+      "level": 3,
+      "text": "Typical RAG Workflow",
+      "id": "typical-rag-workflow"
+    },
+    {
+      "level": 3,
+      "text": "How RAG Works: Embeddings and Vector Search",
+      "id": "how-rag-works-embeddings-and-vector"
+    },
+    {
+      "level": 2,
+      "text": "End-to-End RAG Pipelines",
+      "id": "endto-end-rag-pipelines"
+    },
+    {
+      "level": 3,
+      "text": "Indexing Pipeline",
+      "id": "indexing-pipeline"
+    },
+    {
+      "level": 3,
+      "text": "Query Pipeline",
+      "id": "query-pipeline"
+    },
+    {
+      "level": 2,
+      "text": "Implementing RAG with Lamatic.ai",
+      "id": "implementing-rag-with-lamaticai"
+    },
+    {
+      "level": 3,
+      "text": "Step 1: Create a Lamatic Project",
+      "id": "step-1-create-a-lamatic-project"
+    },
+    {
+      "level": 3,
+      "text": "Step 2: Build the Indexing Pipeline",
+      "id": "step-2-build-the-indexing-pipeline"
+    },
+    {
+      "level": 3,
+      "text": "Step 3: Build the Query Pipeline",
+      "id": "step-3-build-the-query-pipeline"
+    },
+    {
+      "level": 4,
+      "text": "👇🏻 Watch this recording to see how you can build a production-ready RAG pipeline in under 10 minutes",
+      "id": "watch-this-recording-to-see-how-you"
+    },
+    {
+      "level": 3,
+      "text": "Common RAG Pitfalls and Limits",
+      "id": "common-rag-pitfalls-and-limits"
+    },
+    {
+      "level": 3,
+      "text": "When RAG Falls Short",
+      "id": "when-rag-falls-short"
+    },
+    {
+      "level": 3,
+      "text": "What to Do Instead (or Alongside RAG)",
+      "id": "what-to-do-instead-or-alongside-rag"
+    },
+    {
+      "level": 3,
+      "text": "Key Takeaways",
+      "id": "key-takeaways"
+    },
+    {
+      "level": 3,
+      "text": "Thanks for reading! 🙌",
+      "id": "thanks-for-reading"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png",
+      "alt": "Arun Addagatla",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "016760602dce35b1",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601",
+      "alt": "Why real AI systems need more than clever prompts?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "0f363b797374840a",
+      "natural_width": 1023,
+      "natural_height": 740
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/df7fe52c-8e71-4fab-95ed-b3b037e7f58e/1__BMUNj3iudMKbYaP29Q6ZA.png?t=1768506910",
+      "alt": "",
+      "caption": null,
+      "width": 1280,
+      "height": 482,
+      "loading": null,
+      "link": null,
+      "dhash": "8401928c9c480180",
+      "natural_width": 1280,
+      "natural_height": 482
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f80f3bf3-58a1-40c8-ab99-24ef910ac654/1_IUmT5AerQ5pmk9OYS_qTvA.png?t=1768506910",
+      "alt": "",
+      "caption": null,
+      "width": 1280,
+      "height": 401,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "8001b2c2c2ce8480",
+      "natural_width": 1280,
+      "natural_height": 401
+    },
+    {
+      "region": "main",
+      "src": "https://i.ytimg.com/vi/anrdnTJLs1c/hqdefault.jpg",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "337b29634d41616d",
+      "natural_width": 480,
+      "natural_height": 360
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+      "text": "Arun Addagatla",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/research",
+      "text": "Research",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://arxiv.org/abs/2005.11401",
+      "text": "RAG paper",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/signup",
+      "text": "https://studio.lamatic.ai/signup",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://platform.openai.com/docs/guides/function-calling",
+      "text": "function-calling",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.geeksforgeeks.org/nlp/what-is-bm25-best-matching-25-algorithm/",
+      "text": "BM25-based retriever",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/data/hybrid-search-node",
+      "text": "dedicated hybrid search node.",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [
+    {
+      "type": "youtube",
+      "id": "anrdnTJLs1c",
+      "src": "https://www.youtube.com/watch?v=anrdnTJLs1c"
+    }
+  ],
+  "counts": {
+    "images": 3,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 39,
+    "ordered_lists": 4,
+    "unordered_lists": 7,
+    "blockquotes": 0,
+    "pull_quotes": 9,
+    "quotes_total": 9,
+    "embeds": 1,
+    "code_blocks": 0,
+    "headings": 18,
+    "paragraphs": 79,
+    "links": 8
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Why real AI systems need more than clever prompts?",
+        "href": null
+      }
+    ],
+    "title": "Why real AI systems need more than clever prompts?",
+    "subtitle": "A complete guide to building reliable contextual Agentic Systems",
+    "authors": [
+      {
+        "name": "Arun Addagatla",
+        "href": "https://labs.lamatic.ai/authors/arun-addagatla",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+      }
+    ],
+    "date_text": "Jan 15, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Research",
+        "href": "/t/research"
+      },
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/643af13a-f075-467f-aa24-eb0bc8575b6c/Gemini_Generated_Image__23_.png?t=1768507601",
+      "alt": "Why real AI systems need more than clever prompts?"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/n8n-alternatives-in-2026-features-security-scaling-pricing",
+          "slug": "n8n-alternatives-in-2026-features-security-scaling-pricing",
+          "aria_label": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+          "tag": "Compare",
+          "tag_more": null,
+          "title": "n8n alternatives in 2026: Features, security, scaling & pricing.",
+          "subtitle": "The best n8n alternatives for developers in 2026. Compare features, security, scaling & pricing across Lamatic, Pipedream, Temporal, ZenML and Airflow.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 27, 2026",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/fe338ea2-e1a1-4114-ae6d-05802e836fc2/n8n_alternatives_2026_blog_header.webp?t=1776797916",
+            "alt": "n8n alternatives in 2026: Features, security, scaling & pricing."
+          }
+        },
+        {
+          "href": "/p/benefits-of-apis",
+          "slug": "benefits-of-apis",
+          "aria_label": "9 Strategic Benefits of APIs for Effortless GenAI Integration",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "9 Strategic Benefits of APIs for Effortless GenAI Integration",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 5, 2025",
+          "read_time_text": "16 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/781c732a-8f17-47e5-8ed6-bc9bbe5a24ed/icons8-team-yTwXpLO5HAA-unsplash.jpg?t=1768532929",
+            "alt": "9 Strategic Benefits of APIs for Effortless GenAI Integration"
+          }
+        },
+        {
+          "href": "/p/how-to-integrate-ai-into-an-app",
+          "slug": "how-to-integrate-ai-into-an-app",
+          "aria_label": "How to Integrate AI Into an App for Smarter User Experiences",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How to Integrate AI Into an App for Smarter User Experiences",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 29, 2025",
+          "read_time_text": "25 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b6fe4a23-cbb4-4343-93a0-16a8052e2086/charlesdeluvio-pjAH2Ax4uWk-unsplash--5-.jpg?t=1768532924",
+            "alt": "How to Integrate AI Into an App for Smarter User Experiences"
+          }
+        }
+      ],
+      "slugs": [
+        "n8n-alternatives-in-2026-features-security-scaling-pricing",
+        "benefits-of-apis",
+        "how-to-integrate-ai-into-an-app"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=1db2f3d6-4a16-4fd6-b40f-51b29b1b2e67",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

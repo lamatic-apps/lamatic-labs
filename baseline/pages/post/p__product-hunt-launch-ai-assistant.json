@@ -1,0 +1,820 @@
+{
+  "path": "/p/product-hunt-launch-ai-assistant",
+  "url": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant",
+  "twin": {
+    "path": "/p/product-hunt-launch-ai-assistant/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant/",
+    "error": null
+  },
+  "raw_html_sha256": "000133d7952fe3a843bd08607ff6f256cb0abef22ebf95579ddbb96c1c016af1",
+  "head": {
+    "title": "Product Hunt Launch & AI Assistant",
+    "meta_description": "Releasing family of AI Assistant to help you vibe build your agent",
+    "canonical": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant",
+      "og:title": "Product Hunt Launch & AI Assistant",
+      "og:description": "Releasing family of AI Assistant to help you vibe build your agent",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+      "og:image:alt": "Product Hunt Launch & AI Assistant"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant",
+      "twitter:title": "Product Hunt Launch & AI Assistant",
+      "twitter:description": "Releasing family of AI Assistant to help you vibe build your agent",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-11-21T14:01:56.095Z",
+      "article:modified_time": "2025-11-21T15:05:03Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+        "dhash": "c42b232343475751",
+        "natural_width": 1200,
+        "natural_height": 675
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+        "dhash": "c42b232343475751",
+        "natural_width": 1200,
+        "natural_height": 675
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "product-hunt-launch-ai-assistant",
+      "url": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant"
+      },
+      "headline": "Product Hunt Launch & AI Assistant",
+      "description": "Releasing family of AI Assistant to help you vibe build your agent",
+      "datePublished": "2025-11-21T14:01:56.095Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-11-21T15:05:03Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/product-hunt-launch-ai-assistant",
+            "name": "Product Hunt Launch & AI Assistant"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Now Live on Product Hunt 🚀 Lamatic 3 on Product Hunt Join the launch with an exclusive 50% off your first 3 months. Support us with your upvote and share your thoughts—we’d love to hear from you! AI Assistant We are excited to introduce family of AI Assistant embedded in Lamatic Studio. These are designed to make it easier to build AI Agents. Vibe Builder The Vibe Build surface helps you generate full Lamatic agents from a single screen. Simply describe what you’re building and Vibe helps you choose the interaction style, connect data, and start from curated templates. Describe what you want → pick the interaction style → connect data → start from curated templates. From a single unified screen, you can: Describe what you want to build Choose your interaction style Connect data sources Start from curated templates Docs → https://lamatic.ai/docs/vibe-build Flow Assistant The Flow AI Assistant lives inside your Flow Editor, offering real-time, contextual help as you build. It shows you what to do next, helps configure nodes, answers questions about your workflow, and provides step-by-step instructions, all without leaving the editor. It reduces trial-and-error and helps you understand how to build powerful flows without jumping to docs. Inside the Flow Editor, the assistant provides contextual guidance: Real-time guidance Step-by-step instructions Instant answers about building flows Context-aware help based on your workflow Docs → https://lamatic.ai/docs/flows/flow-assistant Node Assistant The Node AI Assistant understands the specific node you’re working on and guides you through configuring inputs, outputs, prompts, parameters, and error fixes, making complex nodes easier to set up and optimize. It’s like having a mini-expert for every node, ensuring you don’t misconfigure anything. Understands the node you’re editing Suggests improvements Helps optimize parameters Explains concepts inline Think of it as a mini-expert living inside every node. Docs → https://lamatic.ai/docs/node-assistant Code Assistant Write & Debug Code Effortlessly The Code Assistant helps you write, refine, and debug code anywhere inside Lamatic, ensuring your transformations, function nodes, and integrations are clean, optimized, and error-free. It accelerates coding by understanding your context and producing the exact logic you need. Understands the code you're trying to write Suggests improvements and fixes Helps optimize logic and structure Explains snippets and concepts inline Docs → https://lamatic.ai/docs/ide/code-ide#code-assistant Prompt Assistant Craft Better Prompts, Faster The Prompt Assistant helps you craft clearer, more effective prompts for your agents, flows, and nodes, ensuring consistent and reliable AI outputs. It removes guesswork by guiding you toward stronger language, structure, and best practices. Understands the prompt you're creating Suggests clearer phrasing and structure Helps optimize tone, instructions, and examples Explains prompt-writing techniques inline Docs → https://lamatic.ai/docs/ide/prompt-ide#prompt-assistant Conclusion That's a wrap on our launch week—5 major features live and ready for you to explore! We hope you enjoyed these updates as much as we loved building them. Which feature stood out to you? Drop your favorite in the comments or share your thoughts—your feedback shapes our roadmap. Thank you for the amazing support, encouragement, and energy throughout this week. We couldn’t do it without you. We’re not stopping here—see you at our next launch! 🚀 Have questions or want to chat? Join us anytime on Slack or send a note to [email protected].",
+    "text_sha256": "8c611a0286ccdf40be3a6aa8ed16b7d684e154171fec1ac83983b95761d4b321",
+    "word_count": 531
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Now Live on Product Hunt 🚀",
+      "id": "now-live-on-product-hunt"
+    },
+    {
+      "level": 1,
+      "text": "AI Assistant",
+      "id": "ai-assistant"
+    },
+    {
+      "level": 2,
+      "text": "Vibe Builder",
+      "id": "vibe-builder"
+    },
+    {
+      "level": 2,
+      "text": "Flow Assistant",
+      "id": "flow-assistant"
+    },
+    {
+      "level": 2,
+      "text": "Node Assistant",
+      "id": "node-assistant"
+    },
+    {
+      "level": 2,
+      "text": "Code Assistant",
+      "id": "code-assistant"
+    },
+    {
+      "level": 2,
+      "text": "Prompt Assistant",
+      "id": "prompt-assistant"
+    },
+    {
+      "level": 1,
+      "text": "Conclusion",
+      "id": "conclusion"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+      "alt": "Product Hunt Launch & AI Assistant",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "d403232743075751",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/834db1c8-5b06-4938-8c14-9b7a91d1c4ed/Lamatic_Launch_Week_3_Frame_44__1_.png?t=1763731575",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://www.producthunt.com/posts/lamatic-3-0",
+      "dhash": "f61e8e0f0f071706",
+      "natural_width": 1920,
+      "natural_height": 1920
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a713091a-991a-403d-9319-14fb2bd7d4c5/famm.jpg?t=1763727537",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "c88f0f33333e6141",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/497458e5-4b47-4490-be5c-ca5a6a93799b/vibe.png?t=1763727549",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "d04f0f6969610d0f",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fe35cf50-8d15-491f-b155-4fac373cc4ed/flowai.png?t=1763562959",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "f00d0f0f6f0f1f1b",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/743e763a-9e92-408a-95d9-2aa3a03bab75/nodeai.png?t=1763562976",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "d08f0f0f2b2f2307",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/dce42e1e-7a32-4049-bea8-7781310583a6/codeai.png?t=1763562992",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "d08f0f2179591927",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/74b23374-bacd-403d-92f2-410f3c25a61e/promptai.png?t=1763562992",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "e08f0f2b3919390f",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/63e810df-a03b-4be9-bc64-613863fae316/last.png?t=1763727300",
+      "alt": "",
+      "caption": null,
+      "width": 1080,
+      "height": 1150,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "6d6d617d59797d5d",
+      "natural_width": 1080,
+      "natural_height": 1150
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/launch-week",
+      "text": "Launch Week",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://www.producthunt.com/posts/lamatic-3-0",
+      "text": "Lamatic 3 on Product HuntJoin the launch with an exclusive 50% off your first 3 months.Support us with your upvote and share your thoughts—we’d love to hear from you!",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/vibe-build",
+      "text": "https://lamatic.ai/docs/vibe-build",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/flows/flow-assistant",
+      "text": "https://lamatic.ai/docs/flows/flow-assistant",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/node-assistant",
+      "text": "https://lamatic.ai/docs/node-assistant",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/ide/code-ide#code-assistant",
+      "text": "https://lamatic.ai/docs/ide/code-ide#code-assistant",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/ide/prompt-ide#prompt-assistant",
+      "text": "https://lamatic.ai/docs/ide/prompt-ide#prompt-assistant",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/slack",
+      "text": "Slack",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/cdn-cgi/l/email-protection#523a373e3e3d123e333f33263b317c333b",
+      "text": "[email protected]",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 8,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 20,
+    "ordered_lists": 0,
+    "unordered_lists": 5,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 8,
+    "paragraphs": 48,
+    "links": 8
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Product Hunt Launch & AI Assistant",
+        "href": null
+      }
+    ],
+    "title": "Product Hunt Launch & AI Assistant",
+    "subtitle": "Releasing family of AI Assistant to help you vibe build your agent",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Nov 21, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Launch Week",
+        "href": "/t/launch-week"
+      },
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/715fe9b4-0f60-46dc-8a2d-d85d7e8978ac/1aa.jpg?t=1763727413",
+      "alt": "Product Hunt Launch & AI Assistant"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/new-node-selector",
+          "slug": "new-node-selector",
+          "aria_label": "40+ nodes now live in a selector built for speed",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "40+ nodes now live in a selector built for speed",
+          "subtitle": "The node library is at 40+ and growing, so we rebuilt the selector to keep up. Keyboard navigation, recently used nodes, cleaner tooltips. The Prompt Editor also gets better controls this release.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Mar 31, 2026",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9fa74365-e20a-43a3-8796-eb19b6012b14/thanmg2.png?t=1774943413",
+            "alt": "40+ nodes now live in a selector built for speed"
+          }
+        },
+        {
+          "href": "/p/we-went-deep-on-reliability-this-week-here-is-what-changed",
+          "slug": "we-went-deep-on-reliability-this-week-here-is-what-changed",
+          "aria_label": "We went deep on reliability this week. Here's what changed.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "We went deep on reliability this week. Here's what changed.",
+          "subtitle": "We found gaps in how token usage and costs were calculated, and deployments needed better structure at scale. This release closes both.",
+          "authors_text": "Lamatic Labs, +2",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            },
+            {
+              "name": "Arun Addagatla",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/ef618463-324e-4fcb-a020-d8543c1b8964/Screenshot_2025-12-17_at_4.11.41_AM.png"
+            }
+          ],
+          "date_text": "Apr 21, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3c0e91f2-65cf-4594-93c5-a31d71642b5a/choverasd.png?t=1776751136",
+            "alt": "We went deep on reliability this week. Here's what changed."
+          }
+        },
+        {
+          "href": "/p/new-reports-enhance-multimedia-file-extractions-xai-models",
+          "slug": "new-reports-enhance-multimedia-file-extractions-xai-models",
+          "aria_label": "New Reports, Enhance multimedia file extractions,  xAI Models",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "New Reports, Enhance multimedia file extractions, xAI Models",
+          "subtitle": "Convert PDFs to images with Extract File Node, dive deep into your flow metrics, expand AI capabilities with xAI, and enjoy smoother deployment and project management.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 24, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/26690665-a3c5-4c91-9b75-531a0caf9e64/ASD.png?t=1755962515",
+            "alt": "New Reports, Enhance multimedia file extractions,  xAI Models"
+          }
+        }
+      ],
+      "slugs": [
+        "new-node-selector",
+        "we-went-deep-on-reliability-this-week-here-is-what-changed",
+        "new-reports-enhance-multimedia-file-extractions-xai-models"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=62f60135-999b-4dd8-80aa-8083cf27435b",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

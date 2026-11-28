@@ -2,20 +2,22 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "lamatic-labs",
 	"main": "./src/worker.ts",
-	"compatibility_date": "2026-02-24",
+	"compatibility_date": "2026-11-20",
 	"compatibility_flags": ["nodejs_compat"],
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "lamatic-labs","database_id": "6fb6149f-38d0-42ef-be77-35dddb3a7502",
+			"database_name": "lamatic-labs", "database_id": "6fb6149f-38d0-42ef-be77-35dddb3a7502",
 		},
 	],
 	"r2_buckets": [
 		{
 			"binding": "MEDIA",
-			"bucket_name": "my-emdash-media","preview_bucket_name": "my-emdash-media",
+			"bucket_name": "lamatic-labs-media", "preview_bucket_name": "lamatic-labs-media",
 		},
 	],
+	// Public origin for links in emails, sitemaps and canonicals (labs.lamatic.ai at cutover)
+	"vars": { "EMDASH_SITE_URL": "https://lamatic-labs.lamatic.workers.dev" },
 	// Co-editing rooms, one Durable Object per entry being edited
 	"durable_objects": {
 		"bindings": [{ "name": "EMDASH_ROOMS", "class_name": "EmDashRoom" }],

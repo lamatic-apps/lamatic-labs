@@ -1,0 +1,122 @@
+[
+  {
+    "id": "seg_030da4ef-57d1-40b2-9e4d-cfff3cc10d00",
+    "name": "Opened Most Recent Post",
+    "type": "static",
+    "last_calculated": 1720619644,
+    "total_results": 208,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": true
+  },
+  {
+    "id": "seg_60b10464-a08c-49e3-930b-ec59bcafbad2",
+    "name": "Delivery Errors",
+    "type": "dynamic",
+    "last_calculated": 1761548461,
+    "total_results": 0,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_087bbcd3-8c56-48ca-bae0-748bbdab2cb1",
+    "name": "Inactive",
+    "type": "static",
+    "last_calculated": 1784129802,
+    "total_results": 0,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": true
+  },
+  {
+    "id": "seg_9a1bdc18-409e-4793-ab81-f147ca59cd3d",
+    "name": "Delete",
+    "type": "dynamic",
+    "last_calculated": 1786688739,
+    "total_results": 253,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_d27a6b7b-815b-4210-8c2f-ed081c773453",
+    "name": "Never Opened",
+    "type": "dynamic",
+    "last_calculated": 1786685828,
+    "total_results": 5,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_8de6c5b2-1856-4c1b-a7d7-65406b4df597",
+    "name": "Testers",
+    "type": "dynamic",
+    "last_calculated": 1786692748,
+    "total_results": 68,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_09173c75-0697-4770-982b-5ec6cff171c7",
+    "name": "hello lamatic",
+    "type": "dynamic",
+    "last_calculated": 1771134746,
+    "total_results": 0,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_0d87315d-845c-4e29-8495-8a02e3541cad",
+    "name": "Unsubscribed",
+    "type": "dynamic",
+    "last_calculated": 1786692687,
+    "total_results": 217,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_6856517d-0f8a-4820-b98f-6f7b8831ca6c",
+    "name": "Automation",
+    "type": "dynamic",
+    "last_calculated": 1786688749,
+    "total_results": 0,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_6f472dee-dde5-4aea-8d7c-d4cf619c2690",
+    "name": "Pro Plan",
+    "type": "manual",
+    "last_calculated": 1791237889,
+    "total_results": 18,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": true
+  },
+  {
+    "id": "seg_4d8e0d2b-405b-4aa3-bc40-829e70ef86f7",
+    "name": "Enterprise",
+    "type": "dynamic",
+    "last_calculated": 1794386431,
+    "total_results": 80,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": false
+  },
+  {
+    "id": "seg_60de0f8f-f111-4d0e-8bc0-5652de567b7c",
+    "name": "Enterprise Set",
+    "type": "manual",
+    "last_calculated": 1791821945,
+    "total_results": 80,
+    "status": "completed",
+    "metrics_pending": false,
+    "active": true
+  }
+]

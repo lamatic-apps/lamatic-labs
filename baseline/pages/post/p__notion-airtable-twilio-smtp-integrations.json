@@ -1,0 +1,789 @@
+{
+  "path": "/p/notion-airtable-twilio-smtp-integrations",
+  "url": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations",
+  "twin": {
+    "path": "/p/notion-airtable-twilio-smtp-integrations/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations/",
+    "error": null
+  },
+  "raw_html_sha256": "b18c9d0bcd2f64637a44440f9c00f6e98f7637e7acb54d86c76007d4a7868d1c",
+  "head": {
+    "title": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+    "meta_description": "We’re expanding the Lamatic.ai ecosystem with new integrations and smarter workflow capabilities — helping you automate more, faster, and with greater flexibility than ever before.",
+    "canonical": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations",
+      "og:title": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "og:description": "We’re expanding the Lamatic.ai ecosystem with new integrations and smarter workflow capabilities — helping you automate more, faster, and with greater flexibility than ever before.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c2b36d35-69d2-4774-aaef-33bb9956b0e7/CHANGELOG.png?t=1760357135",
+      "og:image:alt": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations",
+      "twitter:title": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "twitter:description": "We’re expanding the Lamatic.ai ecosystem with new integrations and smarter workflow capabilities — helping you automate more, faster, and with greater flexibility than ever before.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c2b36d35-69d2-4774-aaef-33bb9956b0e7/CHANGELOG.png?t=1760357135",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-10-14T17:00:00.000Z",
+      "article:modified_time": "2025-10-14T17:01:28Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c2b36d35-69d2-4774-aaef-33bb9956b0e7/CHANGELOG.png?t=1760357135",
+        "dhash": "70f0d9c9d2d96c50",
+        "natural_width": 1200,
+        "natural_height": 691
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c2b36d35-69d2-4774-aaef-33bb9956b0e7/CHANGELOG.png?t=1760357135",
+        "dhash": "70f0d9c9d2d96c50",
+        "natural_width": 1200,
+        "natural_height": 691
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "notion-airtable-twilio-smtp-integrations",
+      "url": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations"
+      },
+      "headline": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+      "description": "We’re expanding the Lamatic.ai ecosystem with new integrations and smarter workflow capabilities — helping you automate more, faster, and with greater flexibility than ever before.",
+      "datePublished": "2025-10-14T17:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/c2b36d35-69d2-4774-aaef-33bb9956b0e7/CHANGELOG.png?t=1760357135"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-10-14T17:01:28Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/notion-airtable-twilio-smtp-integrations",
+            "name": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Notion Integration You can bring your Notion workspace to life with seamless automation using Lamatic.ai Studio. With Lamatic.ai Studio’s Notion Integration, you can now automate your workspace effortlessly. It supports both trigger-based and action-based workflows, allowing you to manage pages, content, and comments in real-time — all without leaving your automation flow. Key Highlights: Event Triggers: Respond to workspace events instantly Actions: Create, update, archive, and manage pages and comments effortlessly. Multiple Action Types: Add Content to Page, New Comment, New Page, Page Updated, and more. Real-time Processing: React to content changes as they happen. Checkout the Documentation Notion Node - Lamatic.ai Docs The Notion Node automates content management and page operations with Notion workspaces, enabling both trigger-based workflows and action-based operations for comprehensive Notion integration. lamatic.ai/docs/nodes/apps/notion-node Airtable Integration Introducing Airtable Integration — keeping your bases updated and in sync across teams often means switching between tables and manually managing records. With Lamatic.ai Studio, you can now automate your entire workflow. It supports both trigger-based and action-driven automations for real-time data synchronization and seamless record management — saving time while keeping everything perfectly aligned. Key Highlights: Event Trigger Support: Respond to Airtable events through webhook endpoints. Action Operations: Create, update, and manage records, fields, tables, and comments. Multiple Action Types: Includes List Bases, Create Record, Create Table, Create Field, and more. Comprehensive Base Management: Work across multiple bases and tables seamlessly. Checkout the Documentation Airtable Node - Lamatic.ai Docs The Airtable Node automates data synchronization and manipulation with Airtable bases, enabling both trigger-based workflows and action-based operations for comprehensive Airtable integration. lamatic.ai/docs/nodes/apps/airtable-node Twilio Integration Managing communication across SMS, calls, and WhatsApp can quickly become fragmented and hard to scale. With Twilio Integration, you can automate all your communication channels in one place. Send messages, make voice calls, and deliver WhatsApp updates through trigger-based flows, ensuring fast, consistent, and reliable engagement with your users. Key Highlights: Send SMS: Deliver messages with custom content and delivery options. Send Voice Call: Automate voice calls with dynamic messaging and control features. Send WhatsApp Message: Send text or media content directly to WhatsApp-enabled numbers. Checkout the Documentation Twilio Node - Lamatic.ai Docs The Twilio Node provides communication automation capabilities through SMS, voice calls, and WhatsApp messaging, enabling multi-channel communication within workflows. lamatic.ai/docs/nodes/apps/twilio-node SMTP Integration SMTP Integration in Lamatic.ai Studio streamlines this process by automating your email workflows using the standard SMTP protocol. Send personalized messages, include attachments, and ensure reliable delivery, all directly within your automated flows. Key Highlights: Action – Send Email: Compose and send fully customized emails with attachments. Authentication: Supports multiple SMTP authentication methods. HTML & Plain Text Support: Choose the format that fits your needs. Multiple Recipients: Easily include CC and BCC recipients. Checkout the Documentation SMTP Node - Lamatic.ai Docs The SMTP Node provides email automation capabilities through SMTP protocol, enabling email sending and management within workflows. lamatic.ai/docs/nodes/apps/smtp-node Additional Improvements LLM Node Image Support: Now supports image inputs and outputs, enabling visual prompt interactions. Responses include an images field, and when only images are returned, the text content is auto-derived intelligently. RAG Node Enhancements: Added multi-vector database selection, allowing hybrid or parallel retrieval configurations. Chat Debugger Upgrade: Includes sample metadata in initial history and test requests, improving testing visibility and traceability. Project Selection Improvements: Added status-based filtering for easier navigation and faster access to active or archived projects. Gemini Nano Banana Model Support Added Gemini Nano Banana model support, expanding compatibility to Generate and modify the images. Contribute to Lamatic Open Source – Hacktoberfest 2025 - Lamatic.ai Docs lamatic.ai/docs/hacktoberfest Let’s keep building the future of AI together",
+    "text_sha256": "dac59cca04bba98da4224d15f26880769689a51dcba5c3c4e5d4f2c7e898b375",
+    "word_count": 597
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Notion Integration",
+      "id": "notion-integration"
+    },
+    {
+      "level": 2,
+      "text": "Airtable Integration",
+      "id": "airtable-integration"
+    },
+    {
+      "level": 2,
+      "text": "Twilio Integration",
+      "id": "twilio-integration"
+    },
+    {
+      "level": 2,
+      "text": "SMTP Integration",
+      "id": "smtp-integration"
+    },
+    {
+      "level": 2,
+      "text": "Additional Improvements",
+      "id": "additional-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ac785daa-7b8f-46a3-9382-2e4073a16b7a/notion.png?t=1760356940",
+      "alt": "",
+      "caption": null,
+      "width": 1771,
+      "height": 808,
+      "loading": null,
+      "link": null,
+      "dhash": "7263cb8b89ab2b19",
+      "natural_width": 1771,
+      "natural_height": 808
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Notion%20Node&description=The%20Notion%20Node%20automates%20content%20management%20and%20page%20operations%20with%20Notion%20workspaces%2C%20enabling%20both%20trigger-based%20workflows%20and%20action-based%20operations%20for%20comprehensive%20Notion%20integration.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/apps/notion-node",
+      "dhash": "5616c0347b536340",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/016536c8-0b4a-478c-9ece-ec7f823e683e/Airtable.png?t=1760356940",
+      "alt": "",
+      "caption": null,
+      "width": 1771,
+      "height": 808,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "72634be3b3f36363",
+      "natural_width": 1771,
+      "natural_height": 808
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Airtable%20Node&description=The%20Airtable%20Node%20automates%20data%20synchronization%20and%20manipulation%20with%20Airtable%20bases%2C%20enabling%20both%20trigger-based%20workflows%20and%20action-based%20operations%20for%20comprehensive%20Airtable%20integration.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/apps/airtable-node",
+      "dhash": "5616c0585b434900",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/018939c8-246f-4ec1-a083-bf6cc0275d93/twilio.png?t=1760356940",
+      "alt": "",
+      "caption": null,
+      "width": 1771,
+      "height": 808,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "7666664652260602",
+      "natural_width": 1771,
+      "natural_height": 808
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Twilio%20Node&description=The%20Twilio%20Node%20provides%20communication%20automation%20capabilities%20through%20SMS%2C%20voice%20calls%2C%20and%20WhatsApp%20messaging%2C%20enabling%20multi-channel%20communication%20within%20workflows.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/apps/twilio-node",
+      "dhash": "5616c134135b5340",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9d1a54ab-7f9a-4e92-b978-cf171d025291/smtp.png?t=1760356940",
+      "alt": "",
+      "caption": null,
+      "width": 1771,
+      "height": 808,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "7666664646260604",
+      "natural_width": 1771,
+      "natural_height": 808
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=SMTP%20Node&description=The%20SMTP%20Node%20provides%20email%20automation%20capabilities%20through%20SMTP%20protocol%2C%20enabling%20email%20sending%20and%20management%20within%20workflows.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/apps/smtp-node",
+      "dhash": "5606c070354f4b00",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Contribute%20to%20Lamatic%20Open%20Source%20%E2%80%93%20Hacktoberfest%202025&description=&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/hacktoberfest",
+      "dhash": "564600c067451000",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "http://Lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/notion-node",
+      "text": "Documentation",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/notion-node",
+      "text": "Notion Node - Lamatic.ai DocsThe Notion Node automates content management and page operations with Notion workspaces, enabling both trigger-based workflows and action-based operations for comprehensive Notion integration.lamatic.ai/docs/nodes/apps/notion-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/airtable-node",
+      "text": "Documentation",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/airtable-node",
+      "text": "Airtable Node - Lamatic.ai DocsThe Airtable Node automates data synchronization and manipulation with Airtable bases, enabling both trigger-based workflows and action-based operations for comprehensive Airtable integration.lamatic.ai/docs/nodes/apps/airtable-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/twilio-node",
+      "text": "Documentation",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/twilio-node",
+      "text": "Twilio Node - Lamatic.ai DocsThe Twilio Node provides communication automation capabilities through SMS, voice calls, and WhatsApp messaging, enabling multi-channel communication within workflows.lamatic.ai/docs/nodes/apps/twilio-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/smtp-node",
+      "text": "Documentation",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/smtp-node",
+      "text": "SMTP Node - Lamatic.ai DocsThe SMTP Node provides email automation capabilities through SMTP protocol, enabling email sending and management within workflows.lamatic.ai/docs/nodes/apps/smtp-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/hacktoberfest",
+      "text": "Contribute to Lamatic Open Source – Hacktoberfest 2025 - Lamatic.ai Docslamatic.ai/docs/hacktoberfest",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 9,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 20,
+    "ordered_lists": 0,
+    "unordered_lists": 5,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 5,
+    "paragraphs": 48,
+    "links": 10
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+        "href": null
+      }
+    ],
+    "title": "Agents Just Got Smarter - Notion, Airtable, Twilio & SMTP Integrations and More",
+    "subtitle": "We’re expanding the Lamatic.ai ecosystem with new integrations and smarter workflow capabilities — helping you automate more, faster, and with greater flexibility than ever before.",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Oct 14, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/boost-ai-workflows-with-aws-s3-smart-models-pro-guides",
+          "slug": "boost-ai-workflows-with-aws-s3-smart-models-pro-guides",
+          "aria_label": "Boost AI Workflows with AWS S3, Smart Models & Pro Guides",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Boost AI Workflows with AWS S3, Smart Models & Pro Guides",
+          "subtitle": "Enhance your AI workflows with seamless AWS S3 integration, smart model recommendations, and expert-guided resources for optimized performance and ease.",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 10, 2025",
+          "read_time_text": "4 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/823250b8-0597-4575-bd3a-ddf4a3c0272d/Screenshot_2025-01-11_at_12.19.14_AM.png?t=1736534990",
+            "alt": "Boost AI Workflows with AWS S3, Smart Models & Pro Guides"
+          }
+        },
+        {
+          "href": "/p/batch-node-and-prompt-ide-refresh",
+          "slug": "batch-node-and-prompt-ide-refresh",
+          "aria_label": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Your flows just got a lot faster. And building prompts got a lot simpler.",
+          "subtitle": "Two big ones this release. Batch Node brings parallel execution to your flows, making them faster. The Prompt IDE is rebuilt from the ground up. Plus a round of smaller improvements across logs, docs, and the editor.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Mar 24, 2026",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9c0016b8-ad42-46d4-92d0-abd4f3b727aa/chbt.png?t=1774249510",
+            "alt": "Your flows just got a lot faster. And building prompts got a lot simpler."
+          }
+        },
+        {
+          "href": "/p/mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+          "slug": "mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments",
+          "aria_label": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments",
+          "subtitle": "Excited to introduce MCP integration for secure external data access and tool connectivity, announcing cohere model support, launch the new unified Firecrawl Node for streamlined data crawling, and deliver faster, more stable deployments, built to support growing teams.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 1, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4627f0da-b851-4bd5-a00a-65940d65e982/Aug_2_asd.png?t=1754061334",
+            "alt": "MCP Server, New Cohere Models, Improvements to Firecrawl and Deployments"
+          }
+        }
+      ],
+      "slugs": [
+        "boost-ai-workflows-with-aws-s3-smart-models-pro-guides",
+        "batch-node-and-prompt-ide-refresh",
+        "mcp-server-new-cohere-models-improvements-to-firecrawl-and-deployments"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=deb96d90-c111-47e8-986d-501bd23486de",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

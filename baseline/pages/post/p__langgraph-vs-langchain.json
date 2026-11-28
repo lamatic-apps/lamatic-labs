@@ -1,0 +1,1181 @@
+{
+  "path": "/p/langgraph-vs-langchain",
+  "url": "https://labs.lamatic.ai/p/langgraph-vs-langchain",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/langgraph-vs-langchain",
+  "twin": {
+    "path": "/p/langgraph-vs-langchain/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/langgraph-vs-langchain/",
+    "error": null
+  },
+  "raw_html_sha256": "c3bf20796e8dd95b6da0f61ec58ed95b684552bf6b278f883a3a3bf8a17a2a62",
+  "head": {
+    "title": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/langgraph-vs-langchain",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/langgraph-vs-langchain",
+      "og:title": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+      "og:image:alt": "Expert Langgraph vs Langchain Guide to Master AI Automation"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/langgraph-vs-langchain",
+      "twitter:title": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-03-31T10:37:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:29Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+        "dhash": "b9b1b9b84c3636fc",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+        "dhash": "b9b1b9b84c3636fc",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "langgraph-vs-langchain",
+      "url": "https://labs.lamatic.ai/p/langgraph-vs-langchain",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/langgraph-vs-langchain"
+      },
+      "headline": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-03-31T10:37:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/707ffdce-eecf-4f03-beba-681af7c6cec8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:29Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/langgraph-vs-langchain",
+            "name": "Expert Langgraph vs Langchain Guide to Master AI Automation"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Imagine you’ve built a scalable multi agent AI application using LLMs. Users love it, but your team struggles to keep up with the increasing requests. Creating efficient workflows to automate tasks and ensure the app runs smoothly is crucial to maintaining performance and user satisfaction. So, how do you tackle this challenge? You turn to frameworks like Langchain and Langgraph to help you build the application’s internal structure. This article will explore Langgraph vs Langchain to help you determine which framework is better suited for your goals.You can also use Lamatic’s generative AI tech stack to build your AI workflows. This solution has built-in support for Langchain and Langgraph, so you can easily transition between the two as you develop your app, ensuring you have the right tools for your project’s specific needs. What are LangChain and LangGraph? LangChain and LangGraph are frameworks designed to help developers build applications powered by large language models (LLMs). While LangChain is constructed to create modular applications by chaining operations, LangGraph extends LangChain by introducing graph-based workflows for more complex, multi-step AI applications. LangChain: Chaining LLM Operations LangChain is built around the idea of chaining operations. At its core, it’s a framework for executing a sequence of functions in a chain. Think of it as a pipeline where each step depends on the output of the previous one. Retrieve, Summarize, Respond For example, imagine you’re building an application that needs to retrieve data from a website, summarize it, and then answer user questions based on that summary. LangChain helps you break this down into three steps: Retrieve Summarize Respond To retrieve data, use a LangChain component called a document loader. This fetches content from various sources. If the documents are large, use a text splitter to break them into smaller, meaningful chunks. Modular AI Workflows For summarization, you’d use a chain that orchestrates the process. This might involve constructing a prompt to instruct the LLM and passing the request to the model. The answer step would involve another chain, possibly with a memory component to store conversation history and context, along with another prompt and LLM to generate the final response.One of LangChain's strengths is its modularity. You can mix and match components to build complex workflows. For instance, the LLM used for answering questions might differ entirely from the one used for summarization. This flexibility makes it an excellent choice for applications where you know the exact sequence of steps needed. LangGraph: Stateful, Nonlinear Workflows LangGraph, on the other hand, is designed for more complex, stateful workflows. It’s a specialized library within the LangChain ecosystem, tailored for building multi-agent systems that handle nonlinear processes.Consider a task management assistant. The workflow here isn’t linear. It involves processing user input, adding, completing, and summarizing tasks. LangGraph models this as a graph structure, where each action is a node and the transitions between actions are edges. Adaptive, Context-Aware Workflows The central node is the process input node, where user input is received and routed to the appropriate action node. There’s also a state component that maintains the task list across interactions. Nodes like “add task” and “complete task” modify this state, while the “summarize” node generates an overview of current tasks.The graph structure allows for loops and revisiting previous states, making it ideal for interactive systems where the next step depends on evolving conditions or user input. This flexibility is what sets LangGraph apart. It’s designed for applications that need to maintain context over extended interactions, like virtual assistants or complex task management systems. Related Reading What is Agentic AI How to Integrate AI Into an App Generative AI Tech Stack Application Integration Framework Mobile App Development Frameworks How to Build an AI app How to Build an AI Agent Crewai vs Autogen Types of AI Agents An In-Depth Langgraph vs Langchain Comparison Before exploring the differences between LangGraph and LangChain, it’s worth noting their key similarities. Both frameworks are excellent for building LLM applications. Although they have unique approaches, each makes it easy for developers to manage tasks and dependencies, allowing them to create sophisticated LLM applications. Primary Focus on LLM-Oriented Workflows LangChain and LangGraph orchestrate LLM-based applications, allowing developers to build pipelines involving multiple models and tasks. This core focus on LLMs distinguishes them from general-purpose workflow orchestration tools like Apache Airflow or Luigi. Support for Task Chaining Both frameworks support chaining multiple tasks or operations, often involving different LLMs or data processing steps. This is crucial for creating complex applications in which the outputs of one step feed into subsequent ones. Integration with External Data Sources LangChain and LangGraph can connect to various data sources (e.g., databases, APIs, and files) to retrieve, process, and enrich data for LLMs. This enables developers to combine static prompts with dynamic, real-time data. Open-Source Community and Extensibility Both open-source frameworks foster active developer communities and a collaborative development approach. They allow users to contribute modules, connectors, or other extensions to expand functionality, a significant advantage for both platforms. This will enable users to tailor the tools to their specific needs. Focus on Customization and Flexibility Customizability is a core component of both frameworks, with each enabling developers to adapt components (e.g., prompts, memory storage, and response handling) to the needs of a particular application. This flexibility is essential in the diverse field of NLP, where no one-size-fits-all solution exists. Langgraph vs Langchain: Workflow Representation When considering LangChain vs LangGraph, one of the first differences to explore is how each framework represents workflows. LangChain Workflow Representation LangChain utilizes a code-based workflow structure, meaning workflows are written and managed through Python. This approach is straightforward for developers who are comfortable with coding, allowing them to define the flow through scripts without needing additional tools. LangChain’s modular design lets users link different tasks through custom scripts and functions, which can lead to flexibility but may require more complex code for intricate workflows. LangGraph Workflow Representation LangGraph, on the other hand, is structured around a graph-based or declarative model that emphasizes visual representation. Users can create and manage workflows through a graphical interface, making it more accessible for users who may not have extensive coding experience. This visual approach helps us understand complex dependencies, making tracking and managing task interactions within a complex workflow easier. Langgraph vs Langchain: Flexibility vs. Simplicity Another key difference between LangGraph and LangChain is their approach to flexibility and simplicity. LangChain’s Flexibility Known for its flexibility, LangChain provides more freedom for custom implementations. Users have extensive control over how prompts are constructed, models are chained, and outputs are processed. This flexibility may come at the cost of simplicity, as developers must write more code to build sophisticated applications. LangGraph’s Simplicity LangGraph prioritizes simplicity by offering a more constrained but streamlined approach. Its declarative, visual framework minimizes the need for extensive coding. LangGraph’s setup makes it easier to set up standard workflows, but may limit advanced customizations that LangChain users can achieve through more detailed code. Langgraph vs Langchain: Use Case Specialization The two platforms also differ in their use case specialization. LangChain Use Cases This highly versatile framework is used across various LLM applications, from chatbots to summarization tools. Its flexibility makes it suitable for developers who need fine control over application logic and want to experiment with advanced integrations. LangGraph Use Case LangGraph is often favored for applications requiring precise, traceable workflows and process visualization, such as: Decision trees Compliance workflows Complex pipelines with dependencies Its graph-based design is beneficial for cases where understanding the flow and dependencies between tasks is critical. Langgraph vs Langchain: Developer Ecosystem and Maturity LangChain and LangGraph also differ in terms of their maturity and developer ecosystems. LangChain Ecosystem LangChain has an extensive developer ecosystem as an older framework with a robust library of pre-built connectors, utilities, and integrations. This maturity makes it a reliable choice for developers looking for a well-documented and actively supported framework. LangGraph Ecosystem While newer, LangGraph has rapidly grown in popularity due to its ease of use and visual workflow design. Although its developer community is smaller, it has gained traction among users who prioritize visual management and task orchestration for complex pipelines. Langgraph vs Langchain: Performance Optimization and Resource Management Both frameworks allow for performance optimization and resource management, but LangGraph and LangChain differ in their approaches. LangChain Resource Management LangChain offers more granular control over memory and resource management, allowing advanced users to optimize performance for large-scale applications. This control is ideal for hardware configurations, multi-threading, or cloud deployment tasks. LangGraph Resource Management While LangGraph also supports performance tuning, it tends to abstract some lower-level details to simplify the user experience. It focuses on managing task dependencies and workflow execution rather than extensive performance optimization, which might be less suitable for high-performance, resource-intensive applications. Langgraph vs Langchain: Ease of Integration with LLMs When comparing the ease of integration with LLMs, LangChain has the advantage. LangChain Integration LangChain seamlessly integrates with models like OpenAI’s GPT and Hugging Face Transformers. You can spin up a pipeline with just a few lines of code. For example, here’s how I integrated OpenAI’s GPT-4 using LangChain:pythonfrom langchain import OpenAI, PromptTemplate, LLMChain Define the model and prompt llm = OpenAI(model=\"text-davinci-004\", api_key=\"your_openai_key\")prompt = PromptTemplate(input_variables=[\"question\"], template=\"What is {question}?\") Create a chain chain = LLMChain(llm=llm, prompt=prompt) Run the chain response = chain.run(\"What is LangChain?\")print(response)``` LangGraph IntegrationIn comparison, LangGraph takes a more modular, node-based approach. While it requires more upfront setup, this structure can be a game-changer for complex workflows. Here’s how I connected a node for querying an LLM:pythonfrom langgraph import Graph, LLMNode Create the graph graph = Graph() Define an LLM node llm_node = LLMNode(api_key=\"your_openai_key\", model=\"text-davinci-004\")graph.add_node(llm_node, id=\"llm_query\") Execute the graph result = graph.run(\"llm_query\", inputs={\"prompt\": \"What is LangGraph?\"})print(result)For me, LangChain wins here if you want to get started quickly, but LangGraph’s structure is unbeatable for highly interconnected tasks. Langgraph vs Langchain: Performance and Scalability This might surprise you: LangChain handles smaller pipelines beautifully, but when I scaled to processing thousands of records, LangGraph’s parallelism showed its strengths. For example, LangGraph lets you run multiple nodes simultaneously:pythongraph.parallel_run(inputs=batch_data)Meanwhile, LangChain required some custom handling to batch process data effectively.Langgraph vs Langchain: Modular Pipelines LangChain feels like chaining LEGO blocks—it’s modular, clean, and intuitive. Here’s how I created a pipeline for summarizing and answering questions:```pythonfrom langchain import PromptTemplate, LLMChain Summarization summary_prompt = PromptTemplate(input_variables=[\"text\"], template=\"Summarize: {text}\")summary_chain = LLMChain(llm=llm, prompt=summary_prompt) Question Answering qa_prompt = PromptTemplate(input_variables=[\"summary\"], template=\"What can you tell me about: {summary}?\")qa_chain = LLMChain(llm=llm, prompt=qa_prompt) Run Pipeline ```LangGraph approaches modular workflows differently—think of it as a flowchart you build node by node: Langgraph vs Langchain: Debugging and Observability “Debugging workflows is where the rubber meets the road. If you’ve ever spent hours chasing a bug in a pipeline, you know how crucial good observability tools are.” LangChain’s Debugging Utilities LangChain offers debugging utilities like verbose=True that I’ve relied on to pinpoint issues in complex chains. For instance, here’s how I debugged a multi-step chain: python from langchain import LLMChain, PromptTemplate, OpenAI Define verbose mode Create chain with verbose I’ve found this incredibly useful for identifying where prompts break down or where input/output mismatches occur. For deeper insights into execution, you might discover LangGraph’s approach to be more visual and interactive. Langgraph vs Langchain: State Management LangChain can pass information through the chain, but doesn’t easily maintain persistent state across multiple runs. LangGraph has robust state management. The state is a core component that all nodes can access and modify, enabling more complex, context-aware behaviors. Langgraph vs Langchain: Use Cases LangChain excels at sequential tasks, like retrieving, processing, and outputting data. LangGraph is better suited for complex, adaptive systems that require ongoing interaction, such as virtual assistants that need to maintain context over long conversations. Which Should You Use? The choice between LangChain and LangGraph depends on what you’re building. If your application involves a precise sequence of steps, LangChain is likely the better option. Its modular design and focus on chaining operations make it ideal for straightforward workflows. But if you’re building something more complex, like a virtual assistant or a system that needs to handle multiple, interdependent tasks, LangGraph is the way to go. Its graph structure and robust state management make it perfect for applications that require flexibility and context awareness. Choosing the Right LLM Framework Both frameworks are powerful tools for building LLM applications. The key is to understand the strengths of each and choose the one that best fits your needs. Whether chaining operations or navigating complex workflows, LangChain and LangGraph give you the tools to build something great. Related Reading Llamaindex vs Langchain LLM Agents LangChain vs LangSmith Langsmith Alternatives LangChain vs RAG Crewai vs Langchain AutoGPT vs AutoGen GPT vs LLM AI Development Tools Rapid Application Development Tools Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic provides a managed generative AI tech stack that simplifies and accelerates the implementation of AI solutions for teams. Our platform streamlines the deployment of products with AI capabilities, reducing technical debt and cutting time to market. With Lamatic, teams can build on a reliable framework that integrates with existing infrastructure and automates workflows to ensure seamless production-grade deployments. Managed GenAI Middleware Middleware helps software applications communicate with each other. GenAI middleware improves the integration of generative AI applications into existing systems, enabling teams to build reliable solutions that enhance operational efficiency, reduce time to market, and limit technical debt. Lamatic’s managed GenAI middleware automates workflows for faster deployments and ensures smooth, reliable integration for production applications. Custom GenAI API (GraphQL) Lamatic features a customizable GraphQL API to help teams build applications tailored to their unique use cases. This flexible API allows developers to create efficient applications that pull the precise data needed to enhance performance, improve user experiences, and reduce technical debt. Low Code Agent Builder Lamatic’s agent builder provides a low-code interface for creating GenAI solutions, so teams can work immediately without extensive training or expertise. The tool’s visual framework simplifies the development process and allows users to focus on building unique applications that address their specific needs. Automated GenAI Workflow (CI/CD) Continuous integration and continuous deployment (CI/CD) processes automate the workflows for GenAI applications to make updates and changes more efficient. Lamatic automates CI/CD workflows for GenAI applications to ensure smooth and reliable performance for production applications. GenOps (DevOps for GenAI) Lamatic enables teams to implement GenAI solutions faster and more efficiently with GenOps, or DevOps for Generative AI. GenOps helps teams streamline operations for GenAI applications and improve collaboration between Data Science and IT for more reliable and robust production applications. Edge Deployment via Cloudflare Workers Lamatic deploys applications on the edge via Cloudflare Workers to improve performance, reduce latency, and enhance user experiences. Edge deployment creates a more efficient solution by reducing the reliance on a central server to process data requests. Integrated Vector Database (Weaviate) Lamatic integrates Weaviate, an open-source vector database, to enhance the performance of GenAI applications. Weaviate stores and organizes vector data generated by AI applications to improve response times and boost performance. Related Reading Best No Code App Builders LLM vs Generative AI Langchain Alternatives Autogen vs Langchain Langflow vs Flowise SLM vs LLM Haystack vs Langchain Semantic Kernel vs Langchain UiPath Competitors Agentic Definition AI Developers Best AI Models Best AI Coding Assistant LangChain Agent Best AI Code Generator AI Developer Tools",
+    "text_sha256": "e69d780022aad06201dc07f17ec27b6151d7f49d732588853c60c197903748c0",
+    "word_count": 2553
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What are LangChain and LangGraph?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LangChain: Chaining LLM Operations",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Retrieve, Summarize, Respond",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Modular AI Workflows",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "LangGraph: Stateful, Nonlinear Workflows",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Adaptive, Context-Aware Workflows",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "An In-Depth Langgraph vs Langchain Comparison",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Primary Focus on LLM-Oriented Workflows",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Support for Task Chaining",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integration with External Data Sources",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Open-Source Community and Extensibility",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Focus on Customization and Flexibility",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Workflow Representation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain Workflow Representation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangGraph Workflow Representation",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Flexibility vs. Simplicity",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain’s Flexibility",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangGraph’s Simplicity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Use Case Specialization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain Use Cases",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangGraph Use Case",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Developer Ecosystem and Maturity",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain Ecosystem",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangGraph Ecosystem",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Performance Optimization and Resource Management",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain Resource Management",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangGraph Resource Management",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Ease of Integration with LLMs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain Integration",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Define the model and prompt",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Create a chain",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Run the chain",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Create the graph",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Define an LLM node",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Execute the graph",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Performance and Scalability",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Summarization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Question Answering",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Run Pipeline",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Debugging and Observability",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "LangChain’s Debugging Utilities",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Define verbose mode",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Create chain with verbose",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: State Management",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Langgraph vs Langchain: Use Cases",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Which Should You Use?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Choosing the Right LLM Framework",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Managed GenAI Middleware",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Custom GenAI API (GraphQL)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Low Code Agent Builder",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automated GenAI Workflow (CI/CD)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "GenOps (DevOps for GenAI)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Edge Deployment via Cloudflare Workers",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integrated Vector Database (Weaviate)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fda3078f-45f7-4007-b200-173973de86b8/linkedin-sales-solutions-c-xZktTrmJ0-unsplash.jpg?t=1768532963",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1281,
+      "loading": null,
+      "link": null,
+      "dhash": "b9b1b9b84c3636fc",
+      "natural_width": 1920,
+      "natural_height": 1281
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b80e6366-ccd3-41fd-891f-14a59355cb3d/christina-wocintechchat-com-glRqyWJgUeY-unsplash--2-.jpg?t=1768532965",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "e320892924644c1e",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d8d5585a-aa99-412e-a987-4f41b3479d44/image-1.png?t=1768532965",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 719,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "262b59535d4f7347",
+      "natural_width": 1920,
+      "natural_height": 719
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b9a9be82-0966-444a-8ea2-34ec0606843a/charlesdeluvio-Lks7vei-eAg-unsplash--6-.jpg?t=1768532966",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2e0e1e26b49b9be7",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/14c64796-e13f-4e13-b496-4053e025ad0b/image.png?t=1768532967",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 795,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b2b23070697048f0",
+      "natural_width": 1920,
+      "natural_height": 795
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/multi-agent-ai/",
+      "text": "multi agent AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/docs/en/integration-bus/10.0?topic=use-input-nodes&ref=blog.lamatic.ai",
+      "text": "input node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.encyclopedia.com/computing/news-wires-white-papers-and-books/interactive-systems?ref=blog.lamatic.ai",
+      "text": "interactive systems",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/what-is-agentic-ai/",
+      "text": "What is Agentic AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-tech-stack/",
+      "text": "Generative AI Tech Stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/application-integration-framework/",
+      "text": "Application Integration Framework",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/mobile-app-development-frameworks",
+      "text": "Mobile App Development Frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-app",
+      "text": "How to Build an AI app",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-an-ai-agent/",
+      "text": "How to Build an AI Agent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-autogen/",
+      "text": "Crewai vs Autogen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/types-of-ai-agents/",
+      "text": "Types of AI Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://hbr.org/1964/07/decision-trees-for-decision-making?ref=blog.lamatic.ai",
+      "text": "Decision trees",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.sealug.org/glossary/?ref=blog.lamatic.ai#:~:text=Brick%20%3A%20An%20all%20encompassing%20term,opposed%20to%20using%20molded%20pieces.",
+      "text": "LEGO blocks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://ksdetasn.org/resources/891?ref=blog.lamatic.ai#:~:text=Chaining%20is%20an%20instructional%20strategy,within%20the%20sequence%20by%20itself.",
+      "text": "chaining operations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llamaindex-vs-langchain/",
+      "text": "Llamaindex vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-agents/",
+      "text": "LLM Agents",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-langsmith/",
+      "text": "LangChain vs LangSmith",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langsmith-alternatives/",
+      "text": "Langsmith Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-vs-rag",
+      "text": "LangChain vs RAG",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/crewai-vs-langchain",
+      "text": "Crewai vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogpt-vs-autogen/",
+      "text": "AutoGPT vs AutoGen",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gpt-vs-llm/",
+      "text": "GPT vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-tools/",
+      "text": "AI Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/rapid-application-development-tools/",
+      "text": "Rapid Application Development Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-no-code-app-builders/",
+      "text": "Best No Code App Builders",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/llm-vs-generative-ai/",
+      "text": "LLM vs Generative AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langchain-alternatives",
+      "text": "Langchain Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/autogen-vs-langchain/",
+      "text": "Autogen vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/langflow-vs-flowise/",
+      "text": "Langflow vs Flowise",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/slm-vs-llm/",
+      "text": "SLM vs LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/haystack-vs-langchain/",
+      "text": "Haystack vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/semantic-kernel-vs-langchain/",
+      "text": "Semantic Kernel vs Langchain",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/uipath-competitors/",
+      "text": "UiPath Competitors",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/agentic-definition/",
+      "text": "Agentic Definition",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-developers/",
+      "text": "AI Developers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 41,
+    "ordered_lists": 0,
+    "unordered_lists": 5,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 58,
+    "paragraphs": 107,
+    "links": 39
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+        "href": null
+      }
+    ],
+    "title": "Expert Langgraph vs Langchain Guide to Master AI Automation",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Mar 31, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/llm-parameters-for-better-llm-results",
+          "slug": "llm-parameters-for-better-llm-results",
+          "aria_label": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results",
+          "subtitle": "How to get more useful answers from ChatGPT or AI tools by tweaking a few key settings.",
+          "authors_text": "Naitik Kapadia",
+          "author_avatars": [
+            {
+              "name": "Naitik Kapadia",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png"
+            }
+          ],
+          "date_text": "Jan 13, 2026",
+          "read_time_text": "6 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2f8b6c3a-ded2-4b40-891a-eb8669809b45/Google_Gemini_Generated_Image__1_.png?t=1768337175",
+            "alt": "🤖 Understanding LLM Parameters: The Secret to Better LLM Results"
+          }
+        },
+        {
+          "href": "/p/llm-vs-generative-ai",
+          "slug": "llm-vs-generative-ai",
+          "aria_label": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 12, 2024",
+          "read_time_text": "20 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/acd63f0c-f3bf-4d6e-9e8f-e5e99d03a980/insung-yoon-wINr8sBcGbw-unsplash.jpg?t=1768532945",
+            "alt": "LLM vs Generative AI Insights for a Robust AI Tech Stack"
+          }
+        },
+        {
+          "href": "/p/how-to-train-a-generative-ai-model",
+          "slug": "how-to-train-a-generative-ai-model",
+          "aria_label": "How To Train a Generative AI Model for Custom Business Applications",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How To Train a Generative AI Model for Custom Business Applications",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "May 5, 2025",
+          "read_time_text": "41 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0c0240fd-d879-405c-aea8-0b5d6201f11b/charlesdeluvio-pjAH2Ax4uWk-unsplash--2-.jpg?t=1768532958",
+            "alt": "How To Train a Generative AI Model for Custom Business Applications"
+          }
+        }
+      ],
+      "slugs": [
+        "llm-parameters-for-better-llm-results",
+        "llm-vs-generative-ai",
+        "how-to-train-a-generative-ai-model"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=de6a7042-06a0-4fbe-a6cd-47929436846d",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

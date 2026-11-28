@@ -1,5 +1,12 @@
 This is an EmDash site -- a CMS built on Astro with a full admin UI.
 
+## Migration from beehiiv
+
+This repo is being rebuilt as labs.lamatic.ai. The execution spec is
+[docs/migration/PLAN.md](docs/migration/PLAN.md), and the current gate, decisions and pending
+human actions are in [docs/migration/STATUS.md](docs/migration/STATUS.md). Read both before
+starting any migration work. Respect the human gates and stop conditions in the plan.
+
 ## Commands
 
 ```bash

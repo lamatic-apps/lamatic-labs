@@ -1,0 +1,850 @@
+{
+  "path": "/p/how-do-engineering-teams-choose-ai-infrastructure",
+  "url": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+  "twin": {
+    "path": "/p/how-do-engineering-teams-choose-ai-infrastructure/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure/",
+    "error": null
+  },
+  "raw_html_sha256": "0633fcf47311216c440ad941ad39e26cac011d91ccfb42d985582d8a9e74a747",
+  "head": {
+    "title": "How Do Engineering Teams Choose AI Infrastructure?",
+    "meta_description": "A practical framework comparing the three different paths teams take when building AI-powered products.",
+    "canonical": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+      "og:title": "How Do Technical Teams Choose AI Infrastructure?",
+      "og:description": "A practical framework to understand the three common paths technical teams take when choosing AI infrastructure.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/621b1974-f17f-4d24-b3df-12a6012feedb/Screenshot_2025-09-25_at_9.57.55_PM.png?t=1758817822",
+      "og:image:alt": "How Do Engineering Teams Choose AI Infrastructure?"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+      "twitter:title": "How Do Technical Teams Choose AI Infrastructure?",
+      "twitter:description": "A practical framework comparing the three different paths teams take when building AI-powered products.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/621b1974-f17f-4d24-b3df-12a6012feedb/Screenshot_2025-09-25_at_9.57.55_PM.png?t=1758817822",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-09-25T17:00:00.000Z",
+      "article:modified_time": "2025-09-25T17:01:25Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/621b1974-f17f-4d24-b3df-12a6012feedb/Screenshot_2025-09-25_at_9.57.55_PM.png?t=1758817822",
+        "dhash": "1fcee2334997972f",
+        "natural_width": 1200,
+        "natural_height": 626
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/621b1974-f17f-4d24-b3df-12a6012feedb/Screenshot_2025-09-25_at_9.57.55_PM.png?t=1758817822",
+        "dhash": "1fcee2334997972f",
+        "natural_width": 1200,
+        "natural_height": 626
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "how-do-engineering-teams-choose-ai-infrastructure",
+      "url": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure"
+      },
+      "headline": "How Do Engineering Teams Choose AI Infrastructure?",
+      "description": "A practical framework comparing three alternative paths teams take when building AI-powered products.",
+      "datePublished": "2025-09-25T17:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/621b1974-f17f-4d24-b3df-12a6012feedb/Screenshot_2025-09-25_at_9.57.55_PM.png?t=1758817822"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-09-25T17:01:25Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/how-do-engineering-teams-choose-ai-infrastructure",
+            "name": "How Do Engineering Teams Choose AI Infrastructure?"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "TL;DR — Diagnostic framework, not a prescription Direct API: Fast start; ceiling emerges as requirements evolve Custom Middleware: Control and customization, at the cost of ongoing maintenance Managed Platform: Predictable operations; trade control for velocity Decide by team structure, scale trajectory, compliance needs, and plumbing vs product focus The Framework at a Glance The Three Paths: Direct API Integration — Minimal wiring for maximum simplicity Custom Middleware — In-house abstraction layers Managed Middleware — Adopt existing platform solutions This framework summarizes observed patterns across production deployments to clarify options and typical outcomes for teams building AI-powered products (Lamatic analysis, 2024–2025). Where Does This Framework Come From? Lamatic's founding story mirrors a common industry arc: starting by integrating directly with LLMs, then building middleware as flows become more complex—chaining steps, handling exceptions, and meeting higher reliability demands. Over time, this middleware absorbs engineering that could be devoted to customer features - becoming a product in its own right. This “infrastructure tax” emerges not just with rising usage but as the complexity and mission-criticality of AI flows increase—a theme echoed in interviews with dozens of experienced teams. Research into how teams navigate AI infrastructure reveals three distinct approaches, each with predictable characteristics and evolution patterns. What Is AI Middleware? The infrastructure layer between an application and the required resources which handles the routing, reliability, observability, cost-control, compliance, and ongoing optimization demands that emerge as applications mature. Operational responsibilities include request routing/model selection, failover/fallbacks, retries/backoff, rate limiting, and connection management (provider production guides). Business responsibilities include cost tracking, usage analytics, multi-tenant isolation, budget controls, compliance audit trails (SOC2 requirements are extensive), and collaboration features such as role-based permissions and automated workflow to eliminate error-prone handoffs and manual work. Technical responsibilities include caching strategies, context management, embeddings and vector operations, prompt/version testing, and continuous testing/evaluation of quality, cost, and speed to support rapid optimization. Why Do AI Systems Require Different Infrastructure? Compounding Complexity Single requests touch many steps—validation, context retrieval, embedding generation, model calls, fallbacks, parsing, caching—compunding system complexity (GitHub discussions document common patterns). Production Orchestration Example # Orchestrated request with rate limits, cache, audit, fallbacks (illustrative) async def handle_ai_request(prompt, user_ctx): if not await rate_limiter.check(\"openai\", user_ctx.id): return await call_provider(\"anthropic\", prompt, user_ctx) audit = AuditLogger(user_ctx) key = cache_key(prompt, user_ctx) if cached := await cache.get(key): audit.log(\"cache_hit\") return cached for provider in [\"openai\", \"anthropic\", \"cohere\"]: try: resp = await providers[provider].complete( prompt, user_ctx, timeout=30 ) audit.log(\"success\", provider) await cache.set(key, resp) return resp except (RateLimit, Timeout) as e: audit.log(\"fallback\", provider, str(e)) raise ServiceUnavailable(\"all_providers_failed\") The snippet above is a small example of the type of plumbing that bloats code bases and draws focus away from the product itself. Path Analysis: Detailed Examination Path 1 — Direct API Integration Optimizing for discovery and initial velocity Characteristics: Minimal integration, direct dependencies, limited abstractions, fast deployment. Typical evolution (patterns across implementations): Initial period: Rapid prototyping Growth period: Begin adding platform features to the product roadmap Scaling period: Patch solutions accumulate Decision period: Architecture choice becomes necessary Common conditions: Works when usage and business requirements are stable, single provider suffices, downtime tolerance exists, compliance requirements minimal. Teams may begin building custom middleware in response to production issues without considering strategic options. Path 2 — Custom Middleware (DIY) Optimizing for unique infrastructure requirements and control \"Our middleware started simple, but grew complex; eventually, it was more complex than our product.\" (Reveal case study, one team's experience.) Scope vs Investment Source note: Patterns from Lamatic engagements; experiences vary. \"Each client needed similar infrastructure. We were rebuilding the same solutions repeatedly.\" (Raza Noorani testimony, one software development agency’s experience.) Path 3 — Managed Middleware Optimizing for operational efficiency \"For us, DIY meant months on SOC2 and maintenance; using a managed platform accelerated timelines and allowed us to focus on features.\" (Beehive interview, one team's experience.) Implementation traits: Configuration over construction, standardized patterns, vendor relationship management, predictable operations. How Do Teams Evaluate Their Options? Scale Considerations Matrix Source note: Lamatic observations + public best-practice docs. Decision Factors Framework (parallel lenses) Source note: Patterns from Lamatic case work; experiences vary. When Does Each Path Typically Fit? Direct API Integration fits when: Building prototypes and POCs Creating internal tools with known patterns Exploring early product-market fit Running cost-sensitive experiments Custom Middleware fits when: Infrastructure provides competitive moat Unique technical requirements exist Complete control requirements dominate R&D and experimentation drive value Managed Platforms fits when: Product differentiation takes priority Rapid scaling requirements exist Compliance deadlines approach Engineering resources are constrained What Hidden Costs Emerge? Each path carries its own infrastructure tax: Direct Integration considerations: Timeouts and exceptions impact end-users, evolving requirements may be unsupportable, limited observability and cost control. Custom Middleware considerations: Infrastructure sprints displacing product feature work, continuous maintenance burden, slowing release velocity, infrastructure hiring needs, effective lock-in due to engineering opportunity cost. Managed Platform considerations: Vendor relationship management, platform learning investment, customization limitations, subscription costs. See provider production guidance and Lamatic case studies for detailed patterns. How Do Teams Navigate Path Changes? Teams that migrate typically run in parallel, shift traffic gradually, and monitor reliability and costs throughout. Exact timelines vary by context. The process is achievable but requires planning. For examples, checklists and live support, access the migration resources referenced in our documentation. Frequently Asked Questions How do teams know when to change paths? Triggers often include reaching operational limits, compliance requirements emerging, or engineering resources becoming constrained. The decision often crystallizes around specific incidents. What about lock-in considerations? Custom middleware creates internal technical debt; managed adds vendor relationships. Both are forms of dependency. Choose the constraint that aligns with your priorities and risk tolerance. How do compliance timelines typically differ? Custom middleware requires building the compliance layer from scratch; platforms with existing certifications can accelerate significantly (provider guides; Beehive interview). Is changing paths mid-stream realistic? Yes—many teams successfully migrate. Clear objectives, realistic timelines, and staged cutovers matter most. Should “unique\" requirements automatically mean Custom Middleware? First validate whether uniqueness lies in infrastructure needs or product differentiation. Many \"unique\" infrastructure requirements prove common in practice. About This Framework Developed by Chuck Whiteman (Lamatic CEO) with technical contributions from Aman Sharma (CTO). Based on analysis of production deployments, interviews including Reveal and Beehive, and community reports (2024–2025). Last Updated: September 2025 Meta Description: AI infrastructure framework analyzing how teams choose between direct API integration, custom middleware, and managed platforms—with patterns and trade-offs.",
+    "text_sha256": "059cebe15567578e3b0eb0003d34d11f37500f218792d97edfce0775d0ef2b26",
+    "word_count": 1053
+  },
+  "headings": [
+    {
+      "level": 3,
+      "text": "TL;DR — Diagnostic framework, not a prescription",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Framework at a Glance",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Where Does This Framework Come From?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Why Do AI Systems Require Different Infrastructure?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Compounding Complexity",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Production Orchestration Example",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Path Analysis: Detailed Examination",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Path 1 — Direct API Integration",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Path 2 — Custom Middleware (DIY)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Scope vs Investment",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Path 3 — Managed Middleware",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How Do Teams Evaluate Their Options?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Scale Considerations Matrix",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Decision Factors Framework (parallel lenses)",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "When Does Each Path Typically Fit?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Direct API Integration fits when:",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Custom Middleware fits when:",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Managed Platforms fits when:",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "What Hidden Costs Emerge?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How Do Teams Navigate Path Changes?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Frequently Asked Questions",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "How do teams know when to change paths?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "What about lock-in considerations?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "How do compliance timelines typically differ?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Is changing paths mid-stream realistic?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Should “unique\" requirements automatically mean Custom Middleware?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "About This Framework",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/981e2c22-81e5-4ffb-8a91-024451a5067d/Screenshot_2025-09-25_at_1.21.42_AM.png?t=1758743507",
+      "alt": "Three AI infrastructure approaches with icons and key characteristics. Direct API Integration (rocket icon) optimizes for initial velocity with rapid prototyping capability, minimal infrastructure setup, and direct provider dependencies. Custom Middleware (wrench icon) optimizes for control and customization with full architectural flexibility, custom business logic integration, and engineering resource investment. Managed Platform (lightning bolt icon) optimizes for operational efficiency with standardized best practices, built-in monitoring and compliance, and predictable scaling patterns.",
+      "caption": null,
+      "width": 1558,
+      "height": 550,
+      "loading": null,
+      "link": null,
+      "dhash": "b2b292b2b6b6b636",
+      "natural_width": 1558,
+      "natural_height": 550
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4af3e00d-de97-4441-bb01-00cb66e734b5/Screenshot_2025-09-25_at_6.15.57_PM.png?t=1758804370",
+      "alt": "Four-stage timeline showing custom middleware evolution. Initial stage: basic utilities, small investment, minimal ongoing maintenance, quick wins focus. Growth stage: service layer development, growing investment, dedicated sprints, feature expansion. Mature stage: platform capabilities, technical debt accumulation, continuous maintenance, performance optimization. Platform stage: full infrastructure, dedicated teams, supporting multiple products, mission-critical system. Below shows resource evolution trajectory with three tracks: Complexity Scope progressing from simple utilities to full infrastructure, Investment Level from minimal budget to major investment, and Team Commitment from part-time effort to dedicated teams.",
+      "caption": null,
+      "width": 1403,
+      "height": 862,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0caaaaaa323e2a2a",
+      "natural_width": 1403,
+      "natural_height": 862
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6eb7cbd4-f31a-4e48-8cca-d151eb40afc8/Screenshot_2025-09-25_at_1.03.42_AM.png?t=1758742433",
+      "alt": "Table showing how daily request volume affects AI infrastructure path viability. Low volume: Direct API often viable, Custom Middleware has unclear specific requirements, Managed Platform should be evaluated for growth. Medium volume: Direct API challenges emerge, Custom Middleware is common choice, Managed Platform shows efficiency gains. High volume: Direct API not applicable, Custom Middleware focuses on performance and cost optimization, Managed Platform scales well. Very high volume: Direct API not applicable, Custom Middleware has heavy resource consumption, Managed Platform focuses on managing vendor risk.",
+      "caption": null,
+      "width": 1504,
+      "height": 612,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "31b29a52123212c1",
+      "natural_width": 1504,
+      "natural_height": 612
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a770e849-5bfc-4652-a071-e49c8ce0d22e/Screenshot_2025-09-25_at_1.02.27_AM.png?t=1758742360",
+      "alt": "Table showing five decision factors for choosing AI infrastructure paths: team structure (resource availability leads smaller teams to favor efficiency), growth trajectory (fast scaling favors managed solutions), core competency (focus engineers on product value unless infrastructure differentiates), compliance needs (complex regulations shape implementation timelines), and total cost (include opportunity cost and maintenance). Source note indicates patterns from Lamatic case work with varying experiences.",
+      "caption": null,
+      "width": 1920,
+      "height": 879,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "69b28e0d2c0d4c89",
+      "natural_width": 1920,
+      "natural_height": 879
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "Lamatic analysis, 2024–2025",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/announcements/pre-seed-announcement/",
+      "text": "Lamatic's founding story",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/posts/chuckwhiteman_why-conventional-wisdom-collapses-under-activity-7309595846940020737-W_hL",
+      "text": "interviews",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://platform.openai.com/docs/guides/production-best-practices",
+      "text": "provider production guides",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://trust.lamatic.ai/",
+      "text": "SOC2 requirements are extensive",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://github.com/langchain-ai/langchain/issues",
+      "text": "GitHub discussions",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/reveal",
+      "text": "Reveal case study",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/posts/chuckwhiteman_ai-producthunt-softwaredevelopment-activity-7310085635128610817-BpU-",
+      "text": "Raza Noorani testimony",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://riverside.fm/shared/exported-clip/c3fd62bb93d360f56d89",
+      "text": "Beehive interview",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://anthropic.skilljar.com/",
+      "text": "best-practice docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "Lamatic case work",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://platform.openai.com/docs/guides/production-best-practices",
+      "text": "provider production guidance",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "Lamatic case studies",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "migration resources",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://platform.openai.com/docs/guides/production-best-practices",
+      "text": "provider guides",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/beehiive",
+      "text": "Beehive interview",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/reveal",
+      "text": "Reveal",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/case-studies/beehiive",
+      "text": "Beehive",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 23,
+    "ordered_lists": 1,
+    "unordered_lists": 5,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 1,
+    "headings": 27,
+    "paragraphs": 61,
+    "links": 18
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How Do Engineering Teams Choose AI Infrastructure?",
+        "href": null
+      }
+    ],
+    "title": "How Do Engineering Teams Choose AI Infrastructure?",
+    "subtitle": "A practical framework comparing three alternative paths teams take when building AI-powered products.",
+    "authors": [],
+    "date_text": "Sep 25, 2025",
+    "read_time_text": null,
+    "tags": [],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/alerts",
+          "slug": "alerts",
+          "aria_label": "Errors don't wait for you to check the logs. Now you don't have to either.",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Errors don't wait for you to check the logs. Now you don't have to either.",
+          "subtitle": "We built error alerts so you're never the last to know something broke.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Jun 25, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3cd0ffa7-c806-412a-9f34-88687dedfbf0/Edit_Changelog_Featurebase__2_.png?t=1782415156",
+            "alt": "Errors don't wait for you to check the logs. Now you don't have to either."
+          }
+        },
+        {
+          "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+          "slug": "lamatic-cli-and-real-time-cost-in-logs",
+          "aria_label": "Lamatic CLI and real-time cost in logs",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Lamatic CLI and real-time cost in logs",
+          "subtitle": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 22, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+            "alt": "Lamatic CLI and real-time cost in logs"
+          }
+        },
+        {
+          "href": "/p/ai-decision-is-here",
+          "slug": "ai-decision-is-here",
+          "aria_label": "AI Decision is here, plus confidence scores in the Classifier",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "AI Decision is here, plus confidence scores in the Classifier",
+          "subtitle": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Achal Bajpai",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/image.png"
+            }
+          ],
+          "date_text": "Nov 12, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+            "alt": "AI Decision is here, plus confidence scores in the Classifier"
+          }
+        }
+      ],
+      "slugs": [
+        "alerts",
+        "lamatic-cli-and-real-time-cost-in-logs",
+        "ai-decision-is-here"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=18133f3e-1e6a-4992-8411-0a65607d7e94",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

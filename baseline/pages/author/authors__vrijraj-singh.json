@@ -1,0 +1,513 @@
+{
+  "path": "/authors/vrijraj-singh",
+  "url": "https://labs.lamatic.ai/authors/vrijraj-singh",
+  "kind": "author",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/authors/vrijraj-singh",
+  "twin": {
+    "path": "/authors/vrijraj-singh/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/authors/vrijraj-singh/",
+    "error": null
+  },
+  "raw_html_sha256": "d90d258a9da07347c5adedf0fe0910ed3fe6c6bcde9c31567d3bf8477582220f",
+  "head": {
+    "title": "Vrijraj Singh | Lamatic Labs",
+    "meta_description": "Leading DevRel efforts to bridge product, engineering, and the developer community through documentation, SDKs, and integration guides.",
+    "canonical": "https://labs.lamatic.ai/authors/vrijraj-singh",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/authors/vrijraj-singh",
+      "og:title": "Vrijraj Singh | Lamatic Labs",
+      "og:description": "Leading DevRel efforts to bridge product, engineering, and the developer community through documentation, SDKs, and integration guides.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "Leading DevRel efforts to bridge product, engineering, and the developer community through documentation, SDKs, and integration guides."
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/authors/vrijraj-singh",
+      "twitter:title": "Vrijraj Singh | Lamatic Labs",
+      "twitter:description": "Leading DevRel efforts to bridge product, engineering, and the developer community through documentation, SDKs, and integration guides.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://labs.lamatic.ai/authors/vrijraj-singh",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Vrijraj Singh",
+        "url": "https://labs.lamatic.ai/authors/vrijraj-singh",
+        "description": "Leading DevRel efforts to bridge product, engineering, and the developer community through documentation, SDKs, and integration guides.",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/thumb_Vrijraj_Singh_Profile.jpeg"
+        },
+        "sameAs": [
+          "https://x.com/SVrijraj",
+          "https://www.linkedin.com/in/vrijrajsingh/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      }
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Vrijraj Singh Leading DevRel efforts to bridge product, engineering, and the developer community through documentation, SDKs, and integration guides. Feb 21, 2026 • 4 min read Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems Stop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows. Vrijraj Singh Community Feb 6, 2026 • 7 min read Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup Discover how Model Context Protocol (MCP) is set to revolutionize AI integration, eliminating complex custom connections and enabling seamless, plug-and-play connectivity for startups. Vrijraj Singh",
+    "text_sha256": "4e79a68bd2db32df9e55fed98e937b056647c547a67a5ea5ed635d8fbffbc155",
+    "word_count": 120
+  },
+  "headings": [
+    {
+      "level": 5,
+      "text": "Vrijraj Singh",
+      "id": "a1c37dcf-1f2c-4481-bd71-4e292ceed2f9"
+    },
+    {
+      "level": 3,
+      "text": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+      "alt": "Vrijraj Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "c7c6d2c8c9e5c8d2",
+      "natural_width": 1200,
+      "natural_height": 1200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+      "alt": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "dhash": "0707210b0b0b0707",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+      "alt": "Vrijraj Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "dhash": "c7c6c2c8c9f5c892",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/035cf0f5-d7d5-4721-aedd-1fd4ccd47b57/ChatGPT_Image_Feb_3__2026__02_28_39_AM.png?t=1770065934",
+      "alt": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/mcp",
+      "dhash": "0707616565050b07",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg",
+      "alt": "Vrijraj Singh",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/mcp",
+      "dhash": "c7c6c2c8c9f5c892",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "https://www.x.com/SVrijraj",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/in/vrijrajsingh/",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "text": "Feb 21, 2026•4 min readLong-Term Memory for Agentic flows: From Stateless Scripts to Intelligent SystemsStop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows.Vrijraj Singh",
+      "aria_label": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/mcp",
+      "text": "CommunityFeb 6, 2026•7 min readBeyond Custom API: Why MCPs are the \"USB-C moment\" for AI StartupDiscover how Model Context Protocol (MCP) is set to revolutionize AI integration, eliminating complex custom connections and enabling seamless, plug-and-play connectivity for startups.Vrijraj Singh",
+      "aria_label": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 10,
+    "links": 4
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "slug": "long-term-memory-for-agentic-flows-from-stateless-scripts-to-intelligent-systems",
+      "aria_label": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "tag": null,
+      "tag_more": null,
+      "title": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "subtitle": "Stop building AI agents that reset every session and start creating systems that learn and persist over time. This blog explores how Lamatic.ai’s Memory Node handles the infrastructure heavy-lifting to turn temporary chats into durable workflows.",
+      "authors_text": "Vrijraj Singh",
+      "author_avatars": [
+        {
+          "name": "Vrijraj Singh",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg"
+        }
+      ],
+      "date_text": "Feb 21, 2026",
+      "read_time_text": "4 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/696d79d7-1b6a-4372-9d68-d025dcee58b4/ChatGPT_Image_Feb_21__2026__07_01_32_PM.png?t=1771680835",
+        "alt": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems"
+      }
+    },
+    {
+      "href": "/p/mcp",
+      "slug": "mcp",
+      "aria_label": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "tag": "Community",
+      "tag_more": null,
+      "title": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "subtitle": "Discover how Model Context Protocol (MCP) is set to revolutionize AI integration, eliminating complex custom connections and enabling seamless, plug-and-play connectivity for startups.",
+      "authors_text": "Vrijraj Singh",
+      "author_avatars": [
+        {
+          "name": "Vrijraj Singh",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/76453a1c-081b-480c-a1fd-cb7bd0cdca24/Vrijraj_Singh_Profile.jpeg"
+        }
+      ],
+      "date_text": "Feb 6, 2026",
+      "read_time_text": "7 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/035cf0f5-d7d5-4721-aedd-1fd4ccd47b57/ChatGPT_Image_Feb_3__2026__02_28_39_AM.png?t=1770065934",
+        "alt": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 5,
+      "text": "Vrijraj Singh",
+      "id": "a1c37dcf-1f2c-4481-bd71-4e292ceed2f9"
+    },
+    {
+      "level": 3,
+      "text": "Long-Term Memory for Agentic flows: From Stateless Scripts to Intelligent Systems",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Beyond Custom API: Why MCPs are the \"USB-C moment\" for AI Startup",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "path": "/p/postgres-action-node-azure-ai-deepseek-models",
+  "url": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models",
+  "twin": {
+    "path": "/p/postgres-action-node-azure-ai-deepseek-models/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models/",
+    "error": null
+  },
+  "raw_html_sha256": "40fcc4676ae00b18381872c8515b53c5b69b08bfa69b605f0c9a9c1d6a232b75",
+  "head": {
+    "title": "Postgres & Azure AI: Supercharge Your Flows with New Nodes 🚀",
+    "meta_description": "Unlock powerful database and AI integrations with Postgres Action Node, Azure AI support, and Deepseek Models - transform your workflow automation effortlessly. 🚀",
+    "canonical": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models",
+      "og:title": "Postgres & Azure AI: Supercharge Your Flows with New Nodes 🚀",
+      "og:description": "Unlock powerful database and AI integrations with Postgres Action Node, Azure AI support, and Deepseek Models - transform your workflow automation effortlessly. 🚀",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cb05dacd-4193-483f-ae41-8aa59728e262/Changelog_July_31_p2.png?t=1752242237",
+      "og:image:alt": "Postgres Action Node, Azure AI & Deepseek Models"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models",
+      "twitter:title": "Postgres & Azure AI: Supercharge Your Flows with New Nodes 🚀",
+      "twitter:description": "Unlock powerful database and AI integrations with Postgres Action Node, Azure AI support, and Deepseek Models - transform your workflow automation effortlessly. 🚀",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cb05dacd-4193-483f-ae41-8aa59728e262/Changelog_July_31_p2.png?t=1752242237",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-07-12T08:00:00.000Z",
+      "article:modified_time": "2025-07-12T12:05:02Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cb05dacd-4193-483f-ae41-8aa59728e262/Changelog_July_31_p2.png?t=1752242237",
+        "dhash": "3064959151510d42",
+        "natural_width": 1200,
+        "natural_height": 691
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cb05dacd-4193-483f-ae41-8aa59728e262/Changelog_July_31_p2.png?t=1752242237",
+        "dhash": "3064959151510d42",
+        "natural_width": 1200,
+        "natural_height": 691
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "postgres-action-node-azure-ai-deepseek-models",
+      "url": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models"
+      },
+      "headline": "Postgres Action Node, Azure AI & Deepseek Models",
+      "description": "Query databases directly in your flows, connect Azure AI models without custom code, and use advanced AI reasoning with our new Deepseek integration.",
+      "datePublished": "2025-07-12T08:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cb05dacd-4193-483f-ae41-8aa59728e262/Changelog_July_31_p2.png?t=1752242237"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-07-12T12:05:02Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/postgres-action-node-azure-ai-deepseek-models",
+            "name": "Postgres Action Node, Azure AI & Deepseek Models"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Postgres Action Node — Run Postgres Queries from Agent Flows With Postgres Action Node, Now you can run SQL queries directly within your flow. No external setup or backend scripting required just connect and query. Why it’s useful: Read data from your database on the fly Log outputs directly into your tables Run real-time inserts and updates during flow execution Build dynamic, data-powered automations without custom code 👉 Explore how to use it PostgreSQL Node - Lamatic.ai Docs PostgreSQL Node automates data synchronization from PostgreSQL databases, enabling scheduled fetching of rows from specified tables. lamatic.ai/docs/nodes/apps/postgres-node Extended Azure AI Support — Use Azure Models Seamlessly in Your Flows You can now bring your Azure AI Foundry or Azure OpenAI models directly into Lamatic. It’s never been easier to connect your enterprise AI infrastructure. Why it’s useful: Easily plug Azure-hosted LLMs into your workflows Stay within your organization’s secure cloud environment Deploy models for summarization, RAG, chatbots, and more Avoid the need for custom API connectors or extra dev time 👉 Get started in the docs Azure AI Foundry - Lamatic.ai Docs Azure AI Foundry provides a unified platform for enterprise AI operations, model building, and application development with flexible deployment lamatic.ai/docs/models/providers/azure/azure-ai-foundry Deepseek Model Now Available — High Reasoning AI at Your Fingertips We’ve added support for the Deepseek Model, designed for long-context understanding and deep technical reasoning. Handle long documents and complex inputs easily Perform advanced reasoning and multi-step Q&A Improve performance on analytical, structured, or technical content Generate more accurate and complete responses in your flows 👉 Checkout the docs DeepSeek - Lamatic.ai Docs DeepSeek is a leading AI research company that develops advanced large language models, offering powerful text generation and reasoning capabilities for various applications. lamatic.ai/docs/models/providers/deepseek Other Improvements Clearer Error Messages: Better error explanations when setting up integrations like Google Drive, Google Sheets, OneDrive, S3, and SharePoint - easier to fix problems. Improved Settings: Smoother experience when adding or updating security credentials. Faster Loading: Quicker loading times when setting up vector databases. Ship your first AI feature within Minutes studio.lamatic.ai",
+    "text_sha256": "ffd26f6d145de808bf2851a65b68645487f71a46f1fed014080bd2bb02a39081",
+    "word_count": 342
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Postgres Action Node — Run Postgres Queries from Agent Flows",
+      "id": "postgres-action-node-run-postgres-q"
+    },
+    {
+      "level": 1,
+      "text": "Extended Azure AI Support — Use Azure Models Seamlessly in Your Flows",
+      "id": "extended-azure-ai-support-use-azure"
+    },
+    {
+      "level": 1,
+      "text": "Deepseek Model Now Available — High Reasoning AI at Your Fingertips",
+      "id": "deepseek-model-now-available-high-r"
+    },
+    {
+      "level": 1,
+      "text": "Other Improvements",
+      "id": "other-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/02e32b06-910e-4fba-8648-61efc86714d6/pgsql_20Node.png?t=1752228587",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 589,
+      "loading": null,
+      "link": null,
+      "dhash": "7363e397d7539289",
+      "natural_width": 1292,
+      "natural_height": 589
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=PostgreSQL%20Node&description=The%20PostgreSQL%20Node%20automates%20data%20synchronization%20from%20PostgreSQL%20databases%2C%20enabling%20scheduled%20fetching%20of%20rows%20from%20specified%20tables%20and%20supporting%20vectorization%20and%20indexing%20for%20RAG%20workflows.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/apps/postgres-node",
+      "dhash": "564ec0787b474540",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5e8b5f78-8b3b-423e-a0cc-06d4277bed88/AZUREE.png?t=1752228587",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 817,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "85a52d8d854db0b0",
+      "natural_width": 1292,
+      "natural_height": 817
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Azure%20AI%20Foundry&description=Azure%20AI%20Foundry%20provides%20a%20unified%20platform%20for%20enterprise%20AI%20operations%2C%20model%20building%2C%20and%20application%20development%20with%20flexible%20deployment%20options%20including%20AI%20Services%2C%20Managed%2C%20and%20Serverless%20deployments.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/models/providers/azure/azure-ai-foundry",
+      "dhash": "560ed0584f576340",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f7734e82-c7e4-49e0-b06a-a7c7869e2089/deepseek.png?t=1752228587",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 817,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "84a5cdcda58db230",
+      "natural_width": 1292,
+      "natural_height": 817
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=DeepSeek&description=DeepSeek%20is%20a%20leading%20AI%20research%20company%20that%20develops%20advanced%20large%20language%20models%2C%20offering%20powerful%20text%20generation%20and%20reasoning%20capabilities%20for%20various%20applications.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/models/providers/deepseek",
+      "dhash": "5606c06073575300",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/41bc3641-3362-457d-8916-071aec149763/Screenshot_2025-07-02_at_12.39.53_PM.png?t=1751474436",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://studio.lamatic.ai/_/project/_/use-cases",
+      "dhash": "94a494d484a4d4d2",
+      "natural_width": 1292,
+      "natural_height": 819
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/postgres-node",
+      "text": "Explore how to use it",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/apps/postgres-node",
+      "text": "PostgreSQL Node - Lamatic.ai DocsPostgreSQL Node automates data synchronization from PostgreSQL databases, enabling scheduled fetching of rows from specified tables.lamatic.ai/docs/nodes/apps/postgres-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models/providers/azure/azure-ai-foundry",
+      "text": "Get started in the docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models/providers/azure/azure-ai-foundry",
+      "text": "Azure AI Foundry - Lamatic.ai DocsAzure AI Foundry provides a unified platform for enterprise AI operations, model building, and application development with flexible deploymentlamatic.ai/docs/models/providers/azure/azure-ai-foundry",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models/providers/deepseek",
+      "text": "Checkout the docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/models/providers/deepseek",
+      "text": "DeepSeek - Lamatic.ai DocsDeepSeek is a leading AI research company that develops advanced large language models, offering powerful text generation and reasoning capabilities for various applications.lamatic.ai/docs/models/providers/deepseek",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/_/project/_/use-cases",
+      "text": "Ship your first AI feature within Minutesstudio.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 7,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 15,
+    "ordered_lists": 0,
+    "unordered_lists": 4,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 4,
+    "paragraphs": 36,
+    "links": 7
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Postgres Action Node, Azure AI & Deepseek Models",
+        "href": null
+      }
+    ],
+    "title": "Postgres Action Node, Azure AI & Deepseek Models",
+    "subtitle": "Query databases directly in your flows, connect Azure AI models without custom code, and use advanced AI reasoning with our new Deepseek integration.",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Jul 12, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+          "slug": "unstructured-document-extraction-just-got-an-agentic-upgrade",
+          "aria_label": "Unstructured Document Extraction just got an Agentic Upgrade",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Unstructured Document Extraction just got an Agentic Upgrade",
+          "subtitle": "Agentic Doc Extractor that hands you Markdown, structured JSON, and every image from a single flow step.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Dhruv Pamneja",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png"
+            }
+          ],
+          "date_text": "Aug 5, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a701445c-98ff-4af1-8d08-06a95b836bad/agentic_doc_ch.png?t=1785903350",
+            "alt": "Unstructured Document Extraction just got an Agentic Upgrade"
+          }
+        },
+        {
+          "href": "/p/global-search-is-here-plus-a-cleaner-sidebar",
+          "slug": "global-search-is-here-plus-a-cleaner-sidebar",
+          "aria_label": "Global search is here, plus a cleaner sidebar",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Global search is here, plus a cleaner sidebar",
+          "subtitle": "Finding your way around a growing project used to mean scanning a sidebar or clicking through sections one at a time. Now there's a faster way in, plus a cleaner home base once you're there.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            }
+          ],
+          "date_text": "Aug 6, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/379a6f3b-a2e2-4fa1-b2fa-eb9598fdecfd/changelog_sidebar.png?t=1786035708",
+            "alt": "Global search is here, plus a cleaner sidebar"
+          }
+        },
+        {
+          "href": "/p/product-updates-web-search-nodes-improved-logs-and-exports",
+          "slug": "product-updates-web-search-nodes-improved-logs-and-exports",
+          "aria_label": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports",
+          "subtitle": "Search anything from the internet within your flow, improved telemetry and ability to export",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Dec 13, 2024",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/b0d858dd-f653-4215-9e8a-9ace94b2422b/Screenshot_2024-12-13_at_3.18.05_PM.png?t=1734121988",
+            "alt": "🔔 Product Updates → Web Search Nodes, Improved Logs and Exports"
+          }
+        }
+      ],
+      "slugs": [
+        "unstructured-document-extraction-just-got-an-agentic-upgrade",
+        "global-search-is-here-plus-a-cleaner-sidebar",
+        "product-updates-web-search-nodes-improved-logs-and-exports"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=9f407960-cb36-4f52-9ad4-5113bf7a55b5",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

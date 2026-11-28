@@ -1,0 +1,609 @@
+{
+  "path": "/authors/dhruv-pamneja",
+  "url": "https://labs.lamatic.ai/authors/dhruv-pamneja",
+  "kind": "author",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/authors/dhruv-pamneja",
+  "twin": {
+    "path": "/authors/dhruv-pamneja/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/authors/dhruv-pamneja/",
+    "error": null
+  },
+  "raw_html_sha256": "b170bf9d8755297cb1fe9af7ab166e0d0814638723d1a408f6caa226dd1f09b4",
+  "head": {
+    "title": "Dhruv Pamneja | Lamatic Labs",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/authors/dhruv-pamneja",
+    "robots": null,
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "website",
+      "og:url": "https://labs.lamatic.ai/authors/dhruv-pamneja",
+      "og:title": "Dhruv Pamneja | Lamatic Labs",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "og:image:alt": "🧪 Distilling the best tips, tricks & techniques for GenAI application development"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/authors/dhruv-pamneja",
+      "twitter:title": "Dhruv Pamneja | Lamatic Labs",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png?v=1795750386",
+        "dhash": "20c8828264f169e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://labs.lamatic.ai/authors/dhruv-pamneja",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Dhruv Pamneja",
+        "url": "https://labs.lamatic.ai/authors/dhruv-pamneja",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/thumb_dhruv.png"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      }
+    }
+  ],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "Dhruv Pamneja Product Updates Sep 1, 2026 • 2 min read Handle documents with ease: Merge, split, and edit PDFs right from your flow Merge, split, edit pages, bookmarks, and metadata without wiring together a chain of nodes. Lamatic Labs, +1 Product Updates Aug 5, 2026 • 1 min read Unstructured Document Extraction just got an Agentic Upgrade Agentic Doc Extractor that hands you Markdown, structured JSON, and every image from a single flow step. Lamatic Labs, +1 Product Updates Jul 24, 2026 • 1 min read More Agent Controls with S3 Integration Upload, move, copy and delete your S3 node can finally do more than just watch. Lamatic Labs, +1",
+    "text_sha256": "9c41fef66824865242ad4c4404e571138f10d3b7c5e44fb54dc552d18971af1e",
+    "word_count": 111
+  },
+  "headings": [
+    {
+      "level": 5,
+      "text": "Dhruv Pamneja",
+      "id": "a1c37dcf-1f2c-4481-bd71-4e292ceed2f9"
+    },
+    {
+      "level": 3,
+      "text": "Handle documents with ease: Merge, split, and edit PDFs right from your flow",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "More Agent Controls with S3 Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png",
+      "alt": "Dhruv Pamneja",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "faf4f6b7dbce8627",
+      "natural_width": 1200,
+      "natural_height": 1200
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a1aed141-b138-4784-a367-287c6445c746/doc_handling.png?t=1787655863",
+      "alt": "Handle documents with ease: Merge, split, and edit PDFs right from your flow",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/handle-documents-with-ease-merge-split-and-edit-pdfs-right-from-your-flow",
+      "dhash": "23332b2b0b333323",
+      "natural_width": 4810,
+      "natural_height": 2416
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/handle-documents-with-ease-merge-split-and-edit-pdfs-right-from-your-flow",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png",
+      "alt": "Dhruv Pamneja",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/handle-documents-with-ease-merge-split-and-edit-pdfs-right-from-your-flow",
+      "dhash": "faf4f6b6dbce8627",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a701445c-98ff-4af1-8d08-06a95b836bad/agentic_doc_ch.png?t=1785903350",
+      "alt": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "dhash": "0070694d4d6979fc",
+      "natural_width": 1897,
+      "natural_height": 908
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png",
+      "alt": "Dhruv Pamneja",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "dhash": "faf4f6b6dbce8627",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6e495828-a702-421f-87dc-d9d13608c474/changelog_s3_node.png?t=1784880281",
+      "alt": "More Agent Controls with S3 Integration",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy",
+      "link": "/p/more-agent-controls-with-s3-integration",
+      "dhash": "8071694d4d6971fa",
+      "natural_width": 7680,
+      "natural_height": 3780
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/more-agent-controls-with-s3-integration",
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 96,
+      "natural_height": 96
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png",
+      "alt": "Dhruv Pamneja",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "/p/more-agent-controls-with-s3-integration",
+      "dhash": "faf4f6b6dbce8627",
+      "natural_width": 96,
+      "natural_height": 96
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/p/handle-documents-with-ease-merge-split-and-edit-pdfs-right-from-your-flow",
+      "text": "Product UpdatesSep 1, 2026•2 min readHandle documents with ease: Merge, split, and edit PDFs right from your flowMerge, split, edit pages, bookmarks, and metadata without wiring together a chain of nodes. Lamatic Labs, +1",
+      "aria_label": "Handle documents with ease: Merge, split, and edit PDFs right from your flow",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "text": "Product UpdatesAug 5, 2026•1 min readUnstructured Document Extraction just got an Agentic UpgradeAgentic Doc Extractor that hands you Markdown, structured JSON, and every image from a single flow step.Lamatic Labs, +1",
+      "aria_label": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/p/more-agent-controls-with-s3-integration",
+      "text": "Product UpdatesJul 24, 2026•1 min readMore Agent Controls with S3 IntegrationUpload, move, copy and delete your S3 node can finally do more than just watch.Lamatic Labs, +1",
+      "aria_label": "More Agent Controls with S3 Integration",
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 10,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 4,
+    "paragraphs": 15,
+    "links": 3
+  },
+  "rendered": true,
+  "cards": [
+    {
+      "href": "/p/handle-documents-with-ease-merge-split-and-edit-pdfs-right-from-your-flow",
+      "slug": "handle-documents-with-ease-merge-split-and-edit-pdfs-right-from-your-flow",
+      "aria_label": "Handle documents with ease: Merge, split, and edit PDFs right from your flow",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Handle documents with ease: Merge, split, and edit PDFs right from your flow",
+      "subtitle": "Merge, split, edit pages, bookmarks, and metadata without wiring together a chain of nodes.",
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Dhruv Pamneja",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png"
+        }
+      ],
+      "date_text": "Sep 1, 2026",
+      "read_time_text": "2 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a1aed141-b138-4784-a367-287c6445c746/doc_handling.png?t=1787655863",
+        "alt": "Handle documents with ease: Merge, split, and edit PDFs right from your flow"
+      }
+    },
+    {
+      "href": "/p/unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "slug": "unstructured-document-extraction-just-got-an-agentic-upgrade",
+      "aria_label": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "subtitle": "Agentic Doc Extractor that hands you Markdown, structured JSON, and every image from a single flow step.",
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Dhruv Pamneja",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png"
+        }
+      ],
+      "date_text": "Aug 5, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a701445c-98ff-4af1-8d08-06a95b836bad/agentic_doc_ch.png?t=1785903350",
+        "alt": "Unstructured Document Extraction just got an Agentic Upgrade"
+      }
+    },
+    {
+      "href": "/p/more-agent-controls-with-s3-integration",
+      "slug": "more-agent-controls-with-s3-integration",
+      "aria_label": "More Agent Controls with S3 Integration",
+      "tag": "Product Updates",
+      "tag_more": null,
+      "title": "More Agent Controls with S3 Integration",
+      "subtitle": "Upload, move, copy and delete your S3 node can finally do more than just watch.",
+      "authors_text": "Lamatic Labs, +1",
+      "author_avatars": [
+        {
+          "name": "Lamatic Labs",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+        },
+        {
+          "name": "Dhruv Pamneja",
+          "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/1451ab3f-13e4-47d3-a4b2-68b02f997d3c/dhruv.png"
+        }
+      ],
+      "date_text": "Jul 24, 2026",
+      "read_time_text": "1 min read",
+      "cover_image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/6e495828-a702-421f-87dc-d9d13608c474/changelog_s3_node.png?t=1784880281",
+        "alt": "More Agent Controls with S3 Integration"
+      }
+    }
+  ],
+  "rendered_headings": [
+    {
+      "level": 5,
+      "text": "Dhruv Pamneja",
+      "id": "a1c37dcf-1f2c-4481-bd71-4e292ceed2f9"
+    },
+    {
+      "level": 3,
+      "text": "Handle documents with ease: Merge, split, and edit PDFs right from your flow",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "Unstructured Document Extraction just got an Agentic Upgrade",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    },
+    {
+      "level": 3,
+      "text": "More Agent Controls with S3 Integration",
+      "id": "e5135411-ae9d-4684-b1f9-75c93f62d2a5"
+    }
+  ]
+}

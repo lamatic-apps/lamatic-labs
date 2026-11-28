@@ -1,0 +1,683 @@
+{
+  "path": "/p/improving-large-language-model-llm-responses",
+  "url": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+  "twin": {
+    "path": "/p/improving-large-language-model-llm-responses/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses/",
+    "error": null
+  },
+  "raw_html_sha256": "d150c228086a6db4d6c4ec646030953109ea32a9a86f27e9fd09076fd653eb2e",
+  "head": {
+    "title": "Improving Large Language Model (LLM) Responses",
+    "meta_description": "Improving LLMs involves RAG for external knowledge, Prompt Engineering (e.g., chain-of-thought), and Fine-Tuning to enhance task-specific accuracy and reasoning.",
+    "canonical": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+      "og:title": "Improving Large Language Model (LLM) Responses",
+      "og:description": "Improving LLMs involves RAG for external knowledge, Prompt Engineering (e.g., chain-of-thought), and Fine-Tuning to enhance task-specific accuracy and reasoning.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+      "og:image:alt": "Improving Large Language Model (LLM) Responses"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+      "twitter:title": "Improving Large Language Model (LLM) Responses",
+      "twitter:description": "Improving LLMs involves RAG for external knowledge, Prompt Engineering (e.g., chain-of-thought), and Fine-Tuning to enhance task-specific accuracy and reasoning.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-03-15T16:00:00.000Z",
+      "article:modified_time": "2026-01-14T15:20:52Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+        "dhash": "170b7747731b071f",
+        "natural_width": 1024,
+        "natural_height": 676
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068",
+        "dhash": "170b7747731b071f",
+        "natural_width": 1024,
+        "natural_height": 676
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "improving-large-language-model-llm-responses",
+      "url": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses"
+      },
+      "headline": "Improving Large Language Model (LLM) Responses",
+      "description": "Improving LLMs involves RAG for external knowledge, Prompt Engineering (e.g., chain-of-thought), and Fine-Tuning to enhance task-specific accuracy and reasoning.",
+      "datePublished": "2025-03-15T16:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a1d354b2-934e-4fbd-a1d4-eddd049a7afc/Gemini_Generated_Image__22_.png?t=1768404068"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-14T15:20:52Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+            "name": "Improving Large Language Model (LLM) Responses"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "In the rapidly evolving field of artificial intelligence, optimizing the performance of Large Language Models (LLMs) is paramount. This edition explores three advanced techniques—Retrieval-Augmented Generation (RAG), Prompt Engineering, and Fine-Tuning—that significantly enhance LLM responses. 1. Retrieval-Augmented Generation (RAG): Integrating External Knowledge Retrieval-Augmented Generation (RAG) is a technique that enhances LLMs by integrating external information retrieval capabilities. Unlike traditional models that rely solely on pre-existing knowledge, RAG-equipped models can access and incorporate up-to-date, domain-specific information during response generation. This process involves retrieving relevant documents based on user queries and using this data to augment the model's responses, thereby improving accuracy and reducing instances of hallucination. Read online 2. Prompt Engineering: Crafting Effective Inputs When working with AI language models, how you ask questions matters tremendously. Prompt engineering is about crafting your requests in ways that get you the best possible answers. Think of it like learning to communicate effectively with a brilliant but very literal assistant: Zero-Shot Approach: Just ask your question directly without examples. This works when your request is straightforward: \"Summarize this article\" or \"Explain quantum computing.\" One-Shot Approach: Show the AI one example of what you want. It's like saying, \"I'd like something similar to this...\" This helps when you need a specific format or style. Few-Shot Approach: Provide multiple examples to establish a clear pattern. This is particularly useful for complex or nuanced requests where you need the AI to recognize specific patterns. Read online 3. Fine-Tuning: Customizing Model Behavior Fine-tuning transforms a pre-trained language model into a tool that better understands your specific needs. By training the model on your own specialized dataset, you can teach it to recognise the unique terminology, context, and response patterns that matter in your field. Launch Week #2 We’ve been working on the next evolution of AI workflows at Lamatic.. A new interface, enhanced DevX, collaboration tools, and more – all launching March 24-28! Follow us on Product Hunt to be the first to see it! 🔥 More info: Click here Continue Learning with these resources Powerful Knowledge Chatbot with Firecrawl and RAG - Lamatic.ai Docs Powerful Knowledge Chatbot with Firecrawl and RAG lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl RAG with Google Drive - Lamatic.ai Docs Learn how to build an intelligent chatbot that can understand and respond to questions based on your Google Drive documents using Lamatic.ai and RAG technology. lamatic.ai/guides/tutorials/rag-with-google-drive Slack Internal Support Bot with Scraper - Lamatic.ai Docs Learn how to build an intelligent bot that can answer questions based on your documentation and RAG technology in a given Slack channel. lamatic.ai/guides/tutorials/slack-bot-with-scraper Stay ahead with the latest AI advancements—dive in today!",
+    "text_sha256": "e175bd27f5013e721d543ae10cba9bf459d9a974a77e4206a5980da40660e44f",
+    "word_count": 429
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "1. Retrieval-Augmented Generation (RAG): Integrating External Knowledge",
+      "id": "1-retrieval-augmented-generation-ra"
+    },
+    {
+      "level": 2,
+      "text": "2. Prompt Engineering: Crafting Effective Inputs",
+      "id": "2-prompt-engineering-crafting-effec"
+    },
+    {
+      "level": 2,
+      "text": "3. Fine-Tuning: Customizing Model Behavior",
+      "id": "3-fine-tuning-customizing-model-beh"
+    },
+    {
+      "level": 2,
+      "text": "Launch Week #2",
+      "id": "launch-week-2"
+    },
+    {
+      "level": 1,
+      "text": "Continue Learning with these resources",
+      "id": "continue-learning-with-these-resour"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bfc53468-007f-4394-ae91-df5fd345ed0e/rag_image.png?t=1741983110",
+      "alt": "",
+      "caption": null,
+      "width": 1080,
+      "height": 491,
+      "loading": null,
+      "link": null,
+      "dhash": "e2a21d58d8f83c78",
+      "natural_width": 1080,
+      "natural_height": 491
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/aa69d170-ca13-4424-9518-f1f020963fac/FINETUING.png?t=1741982911",
+      "alt": "",
+      "caption": null,
+      "width": 1080,
+      "height": 491,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "8092535332b6b654",
+      "natural_width": 1080,
+      "natural_height": 491
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0504f399-4d40-43f2-8192-12b0afea2d7a/image.png?t=1742050001",
+      "alt": "",
+      "caption": null,
+      "width": 719,
+      "height": 415,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "9191c3cc6ccba034",
+      "natural_width": 719,
+      "natural_height": 415
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Powerful%20Knowledge%20Chatbot%20with%20Firecrawl%20and%20RAG&description=Powerful%20Knowledge%20Chatbot%20with%20Firecrawl%20and%20RAG&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl",
+      "dhash": "5646904b57151100",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=RAG%20with%20Google%20Drive&description=Learn%20how%20to%20build%20an%20intelligent%20chatbot%20that%20can%20understand%20and%20respond%20to%20questions%20based%20on%20your%20Google%20Drive%20documents%20using%20Lamatic.ai%20and%20RAG%20technology.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/rag-with-google-drive",
+      "dhash": "560656564b574100",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Slack%20Internal%20Support%20Bot%20with%20Scraper&description=Learn%20how%20to%20build%20an%20intelligent%20bot%20that%20can%20answer%20questions%20based%20on%20your%20documentation%20and%20RAG%20technology%20in%20a%20given%20Slack%20channel.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/slack-bot-with-scraper",
+      "dhash": "56066757394f4d00",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/how-to",
+      "text": "How-to",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/p/improving-large-language-model-llm-responses",
+      "text": "Read online",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/concepts/llm-prompting",
+      "text": "Read online",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://dub.sh/lamatic-launch-ph",
+      "text": "Product Hunt",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/p/launch-week-2",
+      "text": "Click here",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl",
+      "text": "Powerful Knowledge Chatbot with Firecrawl and RAG - Lamatic.ai DocsPowerful Knowledge Chatbot with Firecrawl and RAGlamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-with-google-drive",
+      "text": "RAG with Google Drive - Lamatic.ai DocsLearn how to build an intelligent chatbot that can understand and respond to questions based on your Google Drive documents using Lamatic.ai and RAG technology.lamatic.ai/guides/tutorials/rag-with-google-drive",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/slack-bot-with-scraper",
+      "text": "Slack Internal Support Bot with Scraper - Lamatic.ai DocsLearn how to build an intelligent bot that can answer questions based on your documentation and RAG technology in a given Slack channel.lamatic.ai/guides/tutorials/slack-bot-with-scraper",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 3,
+    "ordered_lists": 0,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 5,
+    "paragraphs": 22,
+    "links": 7
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Improving Large Language Model (LLM) Responses",
+        "href": null
+      }
+    ],
+    "title": "Improving Large Language Model (LLM) Responses",
+    "subtitle": "Improving LLMs involves RAG for external knowledge, Prompt Engineering (e.g., chain-of-thought), and Fine-Tuning to enhance task-specific accuracy and reasoning.",
+    "authors": [],
+    "date_text": "Mar 15, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "How-to",
+        "href": "/t/how-to"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/devops-genai",
+          "slug": "devops-genai",
+          "aria_label": "DevOps for GenAI",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "DevOps for GenAI",
+          "subtitle": "Stay in the Fast Lane 🛣️ Tips for Product Teams",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Jun 12, 2024",
+          "read_time_text": "4 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+            "alt": "DevOps for GenAI"
+          }
+        },
+        {
+          "href": "/p/4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+          "slug": "4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+          "aria_label": "4 ways SaaS teams collaborate to make AI feature at scale",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "4 ways SaaS teams collaborate to make AI feature at scale",
+          "subtitle": "Explore 4 collaborative strategies for SaaS teams to streamline AI feature development, bridging the gap between developers and non-technical product professionals.",
+          "authors_text": "Ramandeep Singh",
+          "author_avatars": [
+            {
+              "name": "Ramandeep Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+            }
+          ],
+          "date_text": "Oct 31, 2025",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2213c22a-7537-4252-899a-255e21b2c40d/Gemini_Generated_Image__33_.png?t=1770046708",
+            "alt": "4 ways SaaS teams collaborate to make AI feature at scale"
+          }
+        },
+        {
+          "href": "/p/back-to-basics-genai",
+          "slug": "back-to-basics-genai",
+          "aria_label": "🔙 Back to Basics : GenAI",
+          "tag": "How-to",
+          "tag_more": null,
+          "title": "🔙 Back to Basics : GenAI",
+          "subtitle": "5 things that you should know to talk like a GenAI expert in 5 mins",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Feb 28, 2025",
+          "read_time_text": "7 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/8a50dbab-bbeb-4453-82d9-f4a885fd7f33/Collaborate_Flow_1_Animated.gif?t=1740775716",
+            "alt": "🔙 Back to Basics : GenAI"
+          }
+        }
+      ],
+      "slugs": [
+        "devops-genai",
+        "4-ways-saas-teams-collaborate-to-make-ai-feature-at-scale",
+        "back-to-basics-genai"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=74e3d137-79ea-4802-9490-6d0b7bc0b7dd",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

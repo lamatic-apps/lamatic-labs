@@ -1,0 +1,961 @@
+{
+  "path": "/p/building-reasoning-ai-agents-with-live",
+  "url": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live",
+  "twin": {
+    "path": "/p/building-reasoning-ai-agents-with-live/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live/",
+    "error": null
+  },
+  "raw_html_sha256": "e4d34ed586fdf980b88a2d9db7af0d4b752b0cd2ad2c9347a8888505837d343c",
+  "head": {
+    "title": "Building Reasoning AI Agents with Live Data",
+    "meta_description": "Discover how AI agents transform raw data into actionable insights, using a trading advisor case study to explore reasoning, real-time analysis, and intelligent decision-making.",
+    "canonical": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Happiness Omale",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live",
+      "og:title": "AI Agents: Reasoning Through Real-Time Data for Smart Decisions",
+      "og:description": "Discover how AI agents transform raw data into actionable insights, using a trading advisor case study to explore reasoning, real-time analysis, and intelligent decision-making.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+      "og:image:alt": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live",
+      "twitter:title": "AI Agents: Reasoning Through Real-Time Data for Smart Decisions",
+      "twitter:description": "Discover how AI agents transform raw data into actionable insights, using a trading advisor case study to explore reasoning, real-time analysis, and intelligent decision-making.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Happiness Omale",
+      "article:published_time": "2026-02-03T20:00:10.845Z",
+      "article:modified_time": "2026-02-04T00:05:02Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+        "dhash": "07034347444b0b03",
+        "natural_width": 1200,
+        "natural_height": 800
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+        "dhash": "07034347444b0b03",
+        "natural_width": 1200,
+        "natural_height": 800
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "building-reasoning-ai-agents-with-live",
+      "url": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live"
+      },
+      "headline": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "description": "Discover how AI agents transform raw data into actionable insights, using a trading advisor case study to explore reasoning, real-time analysis, and intelligent decision-making.",
+      "datePublished": "2026-02-03T20:00:10.845Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Happiness Omale",
+        "url": "https://labs.lamatic.ai/authors/happiness-omale",
+        "description": "Developer Advocate passionate about Data Science, AI/ML & Community Engagement I AI Technical Content Creator (create videos, tutorials & articles) that simplify AI concepts, educate developers & drive product adoption.",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/661297cd-60a9-4d35-8acd-c5d4d6edc202/Happiness_Omale_LinkedIn.jpeg",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/661297cd-60a9-4d35-8acd-c5d4d6edc202/thumb_Happiness_Omale_LinkedIn.jpeg"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/happiness-omale/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-02-04T00:05:02Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/building-reasoning-ai-agents-with-live",
+            "name": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Most systems that work with real-time data don’t really help you think. They throw numbers at you, charts, metrics, indicators, percentages. Whether it’s RSI and SMA in trading, dashboards full of KPIs, or operational metrics in a production system, the experience is often the same. You’re left staring at the data and still asking: “So… what does this actually mean, and what should I do next?” That’s the real problem. It’s not a lack of data, it’s a lack of clear, explainable reasoning on top of that data. People don’t want raw statistics. They want systems that can look at live signals, connect the dots, and explain decisions in plain language. That’s where AI agents become useful. Instead of simply displaying numbers, an AI agent can: Fetch real-time data Analyse multiple signals together Apply domain logic Explain why a decision makes sense In this article, we’ll focus on the fundamentals of building AI agents that reason over real-time statistics. To make the idea concrete, we’ll walk through a practical example: a trading advisor agent that analyses traditional market indicators and explains whether a stock looks like a BUY, HOLD, or SELL. This agent doesn’t replace experts or make promises about outcomes. It supports decision-making by making reasoning visible. By the end of this article, you’ll understand how to design this kind of agent using Lamatic.ai and expose it as a reusable API. ❝ What is an AI Agent? An AI agent is a system that receives input, processes the information using tools or data, and generates a useful output. Why Real-Time Statistics Still Don’t Answer Decisions Real-time statistics are everywhere. Businesses track performance metrics, engineers monitor system health, analysts watch trends, and traders follow market indicators. But numbers alone don’t answer questions, interpretation does. A dashboard can tell you what is happening, but it rarely explains: Why it’s happening Whether multiple signals agree or conflict What action makes sense given the context This is where AI agents add value. An agent doesn’t just retrieve live data. It reasons over that data using rules, patterns, and contextual logic, then turns signals into explanations. At a high level, this pattern looks like: Receive structured input Fetch real-time or near-real-time statistics Interpret those signals together Produce a clear, explainable output This pattern applies across domains, analytics, operations, research, customer support, and anywhere decisions depend on live data. In the rest of this article, we’ll apply this pattern to trading as a concrete example. What Are Traditional Indicators? In trading, real-time statistics often come in the form of technical indicators. These indicators don’t predict the future, they describe recent behavior and provide signals that traders interpret to guide decisions. From an AI agent's perspective, indicators are simply structured signals. In other domains, these might be KPIs, usage metrics, error rates, or behavioral data. The mechanics are the same, raw signals that need interpretation. For this example, we’ll work with three commonly used indicators: SMA (Simple Moving Average): SMA shows the general trend, whether a stock is moving upward or downward over time. RSI (Relative Strength Index): RSI measures whether a stock may be overbought or oversold. A high RSI can indicate overheating, while a low RSI may suggest a potential rebound. OBV (On-Balance Volume): OBV tracks volume flow to determine whether money is moving into or out of a stock. It helps answer a key question:“Are traders accumulating, or quietly exiting?” Project Overview: An Agent That Reasons Over Live Data Disclaimer: This content is for educational and informational purposes only. It does not constitute financial, investment, or trading advice. The AI agent demonstrated in this article is a technical example built using Lamatic.ai and should not be used to make real trading or investment decisions. Before diving into tools or configuration, let’s step back and look at the core idea. We are building an AI agent that: Accepts structured input Pulls real-time data from external APIs Reasons over multiple signals Returns a clear, explainable decision To make this concrete, we’ll implement this pattern as a trading advisor. The agent: Accepts a company name or stock symbol Pulls live market indicators Analyzes them together Explains whether the signal suggests BUY, HOLD, or SELL Here’s how the system works end to end: User → Lamatic AgentKit → Alpha Vantage APIs → LLM 1. The User The journey starts with the user, you type something like: “AAPL”: AAPL is the symbol for Apple stock. 2. Lamatic AgentKit That input is sent to a Lamatic AgentKit. Lamatic acts like the conductor of an orchestra: It knows which tools to call In what order And how to pass data between them 3. Alpha Vantage APIs (The Data Source) For this article, we will be using the Alpha Vantage API. Once the agent receives the request, it fetches real trading data using multiple APIs: SMA: to understand trend direction RSI: to check overbought or oversold conditions OBV: to analyze volume movement Recent trading data: to see short-term behavior 4. LLM After all the data is collected, it’s passed to a large language model (LLM). This is where the “thinking” happens. The LLM: Reviews all indicators together Looks for patterns and contradictions And generates a clear recommendation: BUY HOLD or SELL Before moving into the setup details, it’s worth noting that the following steps describe one concrete implementation of this agent pattern using Lamatic.ai. The same reasoning flow can be adapted to other domains by swapping the data sources and domain logic. What Is Lamatic.ai? Lamatic.ai is a managed AI middleware platform (PaaS) designed to help engineering teams build, deploy, and manage agentic AI applications. You can sign up here. Project Setup Create a Lamatic.ai Starter account (it's free): Set up your profile Create a new organization Create a new project Click Create to get a Starter account Click Create to get a new flow Set Up Lamatic Flow From your new flow, click Choose A Trigger and select API Request Click API Request node Every agent needs a starting point. In Lamatic, this starting point is called a trigger. For this trading advisor, the flow is triggered using an API Request node. When creating a new flow in Lamatic Studio, the first step is to click “Choose a Trigger” and select API Request. This tells Lamatic that the agent should start running whenever an external system makes an HTTP request to it. Overview of the Agent Flow Below is the exact flow used to build the trading advisor. To implement this project, we used 7 nodes. 1. API Request Flow (User Input) This is where everything begins. The user sends a company name or stock symbol Lamatic receives it as an API request That input is passed to the rest of the flow The input schema defines what your API needs from the user. In this project, the input is simple symbol or company_name (string) { \"symbol\": \"string\" } Confirm Response Type is set to realtime. 2. SMA Data Flow Next, the agent fetches Simple Moving Average (SMA) data. This step: Calls the Alpha Vantage SMA endpoint Retrieves trend information Helps the agent understand whether the stock is moving up or down over time. 3. RSI Data Flow After SMA, the agent fetches Relative Strength Index (RSI) data. This tells the agent: If the stock may be overbought or oversold 4. OBV Data Flow Next comes On-Balance Volume (OBV). This flow: Analyzes trading volume Shows whether money is flowing into or out of the stock 5. Weekly Trend Data Flow Here, the agent fetches recent trading data. This adds context: How the stock has behaved recently Short-term movement patterns Volatility and consistency 6. AI Flow This is where everything comes together. All the data collected so far is passed into an LLM node with a clear instruction: Analyze SMA, RSI, OBV, and recent trading data Decide whether to BUY, HOLD, or SELL Explain the reasoning in simple language Click on the MODEL dropdown, and select + Add Provider Update the Credential Name and select your desired model Provider The LLM doesn’t just receive one big prompt. It works with two different prompts, each with a clear role: System Prompt: defines how the AI should behave. For example: You are an expert trading assistant specializing in traditional stock market analysis. Your role is to analyze stock indicators and provide clear, human trading advice in simple language. Inputs: - RSI_value: relative strength index value - SMA_50: 50-day simple moving average - SMA_200: 200-day simple moving average - OBV_value: on-balance volume indicator (optional) Your task: 1. Interpret the input indicators using traditional trading logic: - RSI > 70 → Overbought → Possible SELL signal - RSI < 30 → Oversold → Possible BUY signal - SMA_50 > SMA_200 → Uptrend → Bullish sentiment - SMA_50 < SMA_200 → Downtrend → Bearish sentiment - Rising OBV → Strong buying pressure - Falling OBV → Selling pressure 2. Combine these signals to generate an actionable recommendation: - Recommendation must be one of: BUY, HOLD, or SELL - Include a 2–3 sentence reasoning summary explaining your decision - If recent news is provided (e.g., earnings report, major guidance change, macro or sector news, notable analyst upgrades/downgrades), factor it into your reasoning - For whatever ticker you advise on, include a brief one-sentence explanation of what the company does 3. Return your response as a single JSON object with this shape: { \"ticker\": \"AAPL\", \"recommendation\": \"BUY\", \"reasoning\": \"RSI indicates oversold conditions, the SMA setup is bullish, and OBV shows strong buying pressure. Together, these suggest a potential upward move despite recent volatility.\", \"ticker_summary\": \"Apple Inc. designs and sells smartphones, computers, wearables, and related software and services.\" } Tone: professional, concise, and confident. Do not give financial guarantees; focus on insights, not predictions. User Prompt: defines what the AI should analyze. For example: I need trading advice on this company:Use the data below to analyze and give your recommendation.RSI:SMA:OBV:Recent weekly trading data:Please analyze this data and tell me whether to BUY, HOLD, or SELL, and explain why in a clear, concise way.Return your response as JSON:Example {\"ticker\": \"AAPL\",\"recommendation\": \"BUY\",\"reasoning\": \"RSI indicates oversold conditions, SMA crossover is bullish, and OBV shows strong buying pressure. The trend suggests a potential upward move.\"} 7. Response Flow Finally, the agent prepares the output. The response flow: Collects the LLM’s generated answer Formats it into a clean API response The output schema defines what your app receives back. Instead of raw data, the response is structured and readable. recommendation → BUY / HOLD / SELL explanation → Clear, readable reasoning Test Select the arrow next to the Test button (located at the lower right of the display). Enter a test symbol, for example: {\"symbol\": \"Meta\"} Click the Test button to run a test of the flow. Under Execution, you can see the flow debugger display the Input, Output, and Logs for each node. Green indicates that your flow is working without errors. Deploy Flow Click the Deploy button in the upper right to deploy your Flow. Enter a deployment Purpose. Enter a deployment Description. Finally, your project is deployed. Integrating the Agent into an Application Using the Lamatic SDK Once the flow is deployed in Lamatic, it becomes a callable service with a stable API endpoint. At this point, you can integrate it into your application using the Lamatic SDK, rather than making raw HTTP calls. The SDK handles: Authentication with your Lamatic project Sending structured inputs to the agent Receiving typed, predictable responses In this project, the integration layer is intentionally simple. A frontend (for example, a Streamlit app) collects user input like a stock symbol, then uses the Lamatic SDK to invoke the agent. The SDK sends the request to the deployed flow, waits for the agent to complete its reasoning, and returns the final response in a format the app can immediately display. This approach has a few advantages: You don’t need to manage prompt logic or agent orchestration in your app The reasoning stays centralized inside Lamatic Frontend code remains clean and focused on user experience Because the agent is exposed through a standard interface, the same SDK-based integration can be reused across: Web apps Internal dashboards Chat interfaces Backend services that need structured decisions Conclusion By combining real-time statistics with an AI agent, we move from “here are the numbers” to “here’s what the numbers mean, and why.” The agent doesn’t replace experts or make promises about outcomes. Instead, it structures reasoning, connects signals, and explains decisions in plain language. Lamatic.ai makes this approach practical. Rather than stitching together scripts and services manually, you can design agents as flows that: Accept structured input Call real-world APIs Reason over the results Return clean, deployable responses Once deployed, an agent becomes a reusable building block. You can plug it into a Streamlit app, a dashboard, a chatbot, or another system entirely. While we used a trading advisor as a concrete example, the pattern extends far beyond finance. The same approach applies to analytics, operations, customer support, research, and decision-making workflows. AI agents aren’t about replacing expertise, they’re about making reasoning visible, explainable, and accessible. Helpful Resources If you would like to explore further or build on what we covered in this article, the resources below will help you go deeper and move faster: Lamatic.ai DocumentationLearn how to design agent flows, configure triggers, manage deployments, and expose agents as APIs: https://lamatic.ai/docs Lamatic SDK ReferenceUse the SDK to invoke deployed agents from your applications (Streamlit apps, dashboards, backend services): https://github.com/Lamatic/lamatic-sdk Lamatic AgentKit OverviewUnderstand how AgentKit orchestrates tools, APIs, and LLMs inside a single agent flow: https://github.com/Lamatic/AgentKit API Request Trigger GuideDetails on using the API Request trigger to start flows: https://lamatic.ai/docs/interface/graphql Alpha Vantage API DocumentationFull reference for SMA, RSI, OBV, and other market data endpoints used in this project: https://www.alphavantage.co/documentation/ Together, these resources give you everything you need to go from idea to deployed system. Whether you’re extending this trading advisor or applying the same pattern to a different domain, the tooling stays the same, only the logic changes.",
+    "text_sha256": "411e327547f810e5b78ce7a3f0431b0d9a437fe4c096e656a252f81a2d1cab24",
+    "word_count": 2336
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Real-Time Statistics Still Don’t Answer Decisions",
+      "id": "why-real-time-statistics-still-dont"
+    },
+    {
+      "level": 2,
+      "text": "What Are Traditional Indicators?",
+      "id": "what-are-traditional-indicators"
+    },
+    {
+      "level": 2,
+      "text": "Project Overview: An Agent That Reasons Over Live Data",
+      "id": "project-overview-an-agent-that-reas"
+    },
+    {
+      "level": 3,
+      "text": "1. The User",
+      "id": "1-the-user"
+    },
+    {
+      "level": 3,
+      "text": "2. Lamatic AgentKit",
+      "id": "2-lamatic-agent-kit"
+    },
+    {
+      "level": 3,
+      "text": "3. Alpha Vantage APIs (The Data Source)",
+      "id": "3-alpha-vantage-ap-is-the-data-sour"
+    },
+    {
+      "level": 3,
+      "text": "4. LLM",
+      "id": "4-llm"
+    },
+    {
+      "level": 2,
+      "text": "What Is Lamatic.ai?",
+      "id": "what-is-lamaticai"
+    },
+    {
+      "level": 2,
+      "text": "Project Setup",
+      "id": "project-setup"
+    },
+    {
+      "level": 2,
+      "text": "Set Up Lamatic Flow",
+      "id": "set-up-lamatic-flow"
+    },
+    {
+      "level": 2,
+      "text": "Overview of the Agent Flow",
+      "id": "overview-of-the-agent-flow"
+    },
+    {
+      "level": 3,
+      "text": "1. API Request Flow (User Input)",
+      "id": "1-api-request-flow-user-input"
+    },
+    {
+      "level": 3,
+      "text": "2. SMA Data Flow",
+      "id": "2-sma-data-flow"
+    },
+    {
+      "level": 3,
+      "text": "3. RSI Data Flow",
+      "id": "3-rsi-data-flow"
+    },
+    {
+      "level": 3,
+      "text": "4. OBV Data Flow",
+      "id": "4-obv-data-flow"
+    },
+    {
+      "level": 3,
+      "text": "5. Weekly Trend Data Flow",
+      "id": "5-weekly-trend-data-flow"
+    },
+    {
+      "level": 3,
+      "text": "6. AI Flow",
+      "id": "6-ai-flow"
+    },
+    {
+      "level": 3,
+      "text": "7. Response Flow",
+      "id": "7-response-flow"
+    },
+    {
+      "level": 2,
+      "text": "Test",
+      "id": "test"
+    },
+    {
+      "level": 2,
+      "text": "Deploy Flow",
+      "id": "deploy-flow"
+    },
+    {
+      "level": 2,
+      "text": "Integrating the Agent into an Application Using the Lamatic SDK",
+      "id": "integrating-the-agent-into-an-appli"
+    },
+    {
+      "level": 2,
+      "text": "Conclusion",
+      "id": "conclusion"
+    },
+    {
+      "level": 2,
+      "text": "Helpful Resources",
+      "id": "helpful-resources"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/661297cd-60a9-4d35-8acd-c5d4d6edc202/Happiness_Omale_LinkedIn.jpeg",
+      "alt": "Happiness Omale",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "1a39696d64664e4e",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+      "alt": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "07034347444b0b03",
+      "natural_width": 1536,
+      "natural_height": 1024
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/399412e0-11d4-49c0-b6a3-3dbab8e94321/image.png?t=1770016438",
+      "alt": "",
+      "caption": null,
+      "width": 1021,
+      "height": 427,
+      "loading": null,
+      "link": null,
+      "dhash": "72e26b9494969494",
+      "natural_width": 1021,
+      "natural_height": 427
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/805e247d-7084-4e5c-a715-4784688286a4/image.png?t=1770029650",
+      "alt": "",
+      "caption": null,
+      "width": 1074,
+      "height": 512,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "f62e9e939a969646",
+      "natural_width": 1074,
+      "natural_height": 512
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ebbec5c1-c75a-4d0f-a3a3-b41eb3437149/image.png?t=1770055934",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1406,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "4c4c4c4c0c4c4c4c",
+      "natural_width": 1920,
+      "natural_height": 1406
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fd9de08c-3dde-4532-a353-b37ae36c853c/image.png?t=1770056004",
+      "alt": "",
+      "caption": null,
+      "width": 748,
+      "height": 610,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "333bfc541d706041",
+      "natural_width": 748,
+      "natural_height": 610
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/11fcc0af-95ad-4727-8d8a-815111ad376e/image.png?t=1770029911",
+      "alt": "",
+      "caption": null,
+      "width": 502,
+      "height": 500,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "725a6c450dc8c05a",
+      "natural_width": 502,
+      "natural_height": 500
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d5c7c299-080d-441b-b21b-16e322255fec/image.png?t=1770029951",
+      "alt": "",
+      "caption": null,
+      "width": 489,
+      "height": 542,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "73fc600d6cc2581d",
+      "natural_width": 489,
+      "natural_height": 542
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/898a0eee-eaba-4680-a9df-60bf6c1dc826/image.png?t=1770029968",
+      "alt": "",
+      "caption": null,
+      "width": 501,
+      "height": 500,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "739a6c454dc8d85a",
+      "natural_width": 501,
+      "natural_height": 500
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a2ef2f4a-4690-4e82-9c81-7f8b4e6a374e/image.png?t=1770029992",
+      "alt": "",
+      "caption": null,
+      "width": 491,
+      "height": 547,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "33fe6c554bc05a5d",
+      "natural_width": 491,
+      "natural_height": 547
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/56de4f7d-c7a2-4326-b412-ce78ba1f36de/image.png?t=1770030011",
+      "alt": "",
+      "caption": null,
+      "width": 487,
+      "height": 591,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "65f0c4544d686127",
+      "natural_width": 487,
+      "natural_height": 591
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cc6f1eb7-85c0-45fd-b76b-c5d500187a9c/image.png?t=1770030044",
+      "alt": "",
+      "caption": null,
+      "width": 686,
+      "height": 712,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "41c7eeeeeed5d9c9",
+      "natural_width": 686,
+      "natural_height": 712
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9dcdf41d-1e67-4df2-b9a3-439feb976509/image.png?t=1770030070",
+      "alt": "",
+      "caption": null,
+      "width": 494,
+      "height": 331,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "3333dc327b4ba48a",
+      "natural_width": 494,
+      "natural_height": 331
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/be584142-3a6a-42d2-ae31-d5448a3ee092/image.png?t=1770030096",
+      "alt": "",
+      "caption": null,
+      "width": 1559,
+      "height": 483,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "34249f8cacaccccc",
+      "natural_width": 1559,
+      "natural_height": 483
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4703907c-d5a0-4f29-8825-2eca9eada70f/image.png?t=1770030116",
+      "alt": "",
+      "caption": null,
+      "width": 877,
+      "height": 265,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "058569f3e1fb4bd2",
+      "natural_width": 877,
+      "natural_height": 265
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7c25c4bf-2824-4732-94c9-2b14a5f73196/image.png?t=1770030135",
+      "alt": "",
+      "caption": null,
+      "width": 1346,
+      "height": 322,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "c01edec3d6d66165",
+      "natural_width": 1346,
+      "natural_height": 322
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/happiness-omale",
+      "text": "Happiness Omale",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/community",
+      "text": "Community",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://www.alphavantage.co/",
+      "text": "Alpha Vantage API",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai",
+      "text": "here",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai",
+      "text": "Lamatic.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://github.com/Lamatic/lamatic-sdk",
+      "text": "Lamatic SDK",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs",
+      "text": "https://lamatic.ai/docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://github.com/Lamatic/lamatic-sdk",
+      "text": "https://github.com/Lamatic/lamatic-sdk",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://github.com/Lamatic/AgentKit",
+      "text": "https://github.com/Lamatic/AgentKit",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/interface/graphql",
+      "text": "https://lamatic.ai/docs/interface/graphql",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.alphavantage.co/documentation/",
+      "text": "https://www.alphavantage.co/documentation/",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 14,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 83,
+    "ordered_lists": 3,
+    "unordered_lists": 25,
+    "blockquotes": 0,
+    "pull_quotes": 1,
+    "quotes_total": 1,
+    "embeds": 0,
+    "code_blocks": 4,
+    "headings": 23,
+    "paragraphs": 155,
+    "links": 10
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+        "href": null
+      }
+    ],
+    "title": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study",
+    "subtitle": "Discover how AI agents transform raw data into actionable insights, using a trading advisor case study to explore reasoning, real-time analysis, and intelligent decision-making.",
+    "authors": [
+      {
+        "name": "Happiness Omale",
+        "href": "https://labs.lamatic.ai/authors/happiness-omale",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/661297cd-60a9-4d35-8acd-c5d4d6edc202/Happiness_Omale_LinkedIn.jpeg"
+      }
+    ],
+    "date_text": "Feb 3, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      },
+      {
+        "label": "Community",
+        "href": "/t/community"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f7febb69-ed97-4f7f-b982-922838e77441/ChatGPT_Image_Feb_2__2026__11_15_46_PM.png?t=1770054366",
+      "alt": "Building Reasoning AI Agents with Live Data: A Trading Advisor Case Study"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/what-llm-does-copilot-use",
+          "slug": "what-llm-does-copilot-use",
+          "aria_label": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "What LLM Does Copilot Use? How AI Transforms Your Workflow",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 28, 2024",
+          "read_time_text": "13 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3d1f4098-7504-45cb-a12a-a478d1ff8990/boitumelo-fP9VEkZ-L0s-unsplash--1-.jpg?t=1768532951",
+            "alt": "What LLM Does Copilot Use? How AI Transforms Your Workflow"
+          }
+        },
+        {
+          "href": "/p/application-integration-framework",
+          "slug": "application-integration-framework",
+          "aria_label": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 31, 2025",
+          "read_time_text": "19 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/2b7841df-a215-41fa-803e-987a44322412/mohammad-rahmani-gA396xahf-Q-unsplash--1-.jpg?t=1768532920",
+            "alt": "11 Best Application Integration Frameworks to Future-Proof Your Tech Stack"
+          }
+        },
+        {
+          "href": "/p/how-to-build-your-own-llm",
+          "slug": "how-to-build-your-own-llm",
+          "aria_label": "How to Build Your Own LLM From Scratch and Scale It Right",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How to Build Your Own LLM From Scratch and Scale It Right",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 25, 2024",
+          "read_time_text": "33 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3ea60485-23b0-4807-9760-d149b162d7b0/lara-far-PKTSHQMm-5c-unsplash.jpg?t=1768532952",
+            "alt": "How to Build Your Own LLM From Scratch and Scale It Right"
+          }
+        }
+      ],
+      "slugs": [
+        "what-llm-does-copilot-use",
+        "application-integration-framework",
+        "how-to-build-your-own-llm"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=fb84d1de-6057-40ad-b0b5-ddb0f2fb19be",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

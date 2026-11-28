@@ -1,0 +1,774 @@
+{
+  "path": "/p/launchweek-3",
+  "url": "https://labs.lamatic.ai/p/launchweek-3",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/launchweek-3",
+  "twin": {
+    "path": "/p/launchweek-3/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/launchweek-3/",
+    "error": null
+  },
+  "raw_html_sha256": "82366acc7e12b7335260b3b66d36f6386cce4d20c38cdaaba075e73afe12ba0b",
+  "head": {
+    "title": "Lamatic Launch Week #3",
+    "meta_description": "Lamatic Launch Week #3: Unleashing platform upgrades, collaborative tools, and innovative opportunities to revolutionize AI-powered automation and human-AI synergy.",
+    "canonical": "https://labs.lamatic.ai/p/launchweek-3",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/launchweek-3",
+      "og:title": "Lamatic Launch Week #3: Uniting AI, Automation & Innovation",
+      "og:description": "Lamatic Launch Week #3: Unleashing platform upgrades, collaborative tools, and innovative opportunities to revolutionize AI-powered automation and human-AI synergy.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/79ce914a-63b9-41fc-93c7-6aa5b208738c/Lamatic_Launch_Week_3_Announcement_Medium.jpeg?t=1763256812",
+      "og:image:alt": "Lamatic LaunchWeek #3"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/launchweek-3",
+      "twitter:title": "Lamatic Launch Week #3: Uniting AI, Automation & Innovation",
+      "twitter:description": "Lamatic Launch Week #3: Unleashing platform upgrades, collaborative tools, and innovative opportunities to revolutionize AI-powered automation and human-AI synergy.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/79ce914a-63b9-41fc-93c7-6aa5b208738c/Lamatic_Launch_Week_3_Announcement_Medium.jpeg?t=1763256812",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-11-16T16:00:48.822Z",
+      "article:modified_time": "2025-11-16T16:01:18Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/79ce914a-63b9-41fc-93c7-6aa5b208738c/Lamatic_Launch_Week_3_Announcement_Medium.jpeg?t=1763256812",
+        "dhash": "6067767871332134",
+        "natural_width": 640,
+        "natural_height": 640
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/79ce914a-63b9-41fc-93c7-6aa5b208738c/Lamatic_Launch_Week_3_Announcement_Medium.jpeg?t=1763256812",
+        "dhash": "6067767871332134",
+        "natural_width": 640,
+        "natural_height": 640
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "launchweek-3",
+      "url": "https://labs.lamatic.ai/p/launchweek-3",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/launchweek-3"
+      },
+      "headline": "Lamatic LaunchWeek #3",
+      "description": "Launching Lamatic 3 next week with a complete platform refresh and so much more",
+      "datePublished": "2025-11-16T16:00:48.822Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/79ce914a-63b9-41fc-93c7-6aa5b208738c/Lamatic_Launch_Week_3_Announcement_Medium.jpeg?t=1763256812"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-11-16T16:01:18Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/launchweek-3",
+            "name": "Lamatic LaunchWeek #3"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Launch Week #3 Welcome to Lamatic Launch Week 3 — our biggest launch yet, celebrating creativity, innovation, and the community that makes Lamatic come alive. lamatic.ai/launch-week 🪄 What is Lamatic Launch Week 3? Lamatic Launch Week is an electrifying celebration of new releases, community stories, and creative breakthroughs built on Lamatic. This edition marks a new chapter — featuring upgraded tools, collaboration programs, and hands-on opportunities to shape the future of automation. Our goal: Unite Domain Experts, Developers, and pro users worldwide to amplify what’s possible when humans and AI build together. ✨ Key Highlights 🌐 Major product unveilings — smarter agents, faster workflows, and New UI 🤝 Partnerships and beta opportunities for top creators 🧠 Creator features and spotlight stories throughout the week 💬 Exclusive community AMA and live hangout sessions 🎁 Rewards, referral bonuses, and early access to Lamatic Studio upgrades 🔔 Launch Timeline 🎉 Events We are doing virtual and in person events throughout the week. We would love for you to join us. Build Reliable Agent | Live Launch Webinar 📍Online → November 18 Turn Domain Expertise into Reliable Agents | Launch Live 🌐 lamatic.ai/launch-week Join us for an exclusive Lamatic Launch Week webinar exploring how domain experts can now build powerful, reliable AI agents with… luma.com/lamatic-3 Product Hunt Launch 📍Online → November 21 Lamatic.ai ProductHunt Launch Lamatic 3 is here—your fastest way to turn domain expertise into production-grade AI agents. Whether you’re building internal copilots, customer-facing AI Products, Lamatic 3 has got your back. Join us on the launch → Give us a review for Lamatic credits and some exclusive goodies. luma.com/lamatic-ph 🛎️ Get Notified 👇🏻 Launch Week #3 - 🛎️ Get Notified Welcome to Lamatic Launch Week 3 — our biggest launch yet, celebrating creativity, innovation, and the community that makes Lamatic come alive. lamatic.ai/launch-week",
+    "text_sha256": "4ca9b9b4b41fd691c2b08a1532d7d7738f452e9a7dec1e9939f62757536df3a2",
+    "word_count": 301
+  },
+  "headings": [
+    {
+      "level": 3,
+      "text": "🪄 What is Lamatic Launch Week 3?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "✨ Key Highlights",
+      "id": "key-highlights"
+    },
+    {
+      "level": 1,
+      "text": "🔔 Launch Timeline",
+      "id": "launch-timeline"
+    },
+    {
+      "level": 1,
+      "text": "🎉 Events",
+      "id": "events"
+    },
+    {
+      "level": 2,
+      "text": "Build Reliable Agent | Live Launch Webinar",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Product Hunt Launch",
+      "id": null
+    },
+    {
+      "level": 1,
+      "text": "🛎️ Get Notified 👇🏻",
+      "id": "get-notified"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/79ce914a-63b9-41fc-93c7-6aa5b208738c/Lamatic_Launch_Week_3_Announcement_Medium.jpeg?t=1763256812",
+      "alt": "Lamatic LaunchWeek #3",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "7167767873332534",
+      "natural_width": 640,
+      "natural_height": 640
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1bbd09ef-33e8-4ae2-84a9-665d00f95410/Lamatic_Launch_Week_3_Announcement__1_.png?t=1763256086",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/launch-week",
+      "dhash": "00c8cc4c464c0908",
+      "natural_width": 1920,
+      "natural_height": 480
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fc30dc04-d473-40e1-a9b5-36c16ac0654b/Lamatic_Launch_Week_3_Vector__1__Background_Removed.png?t=1763259933",
+      "alt": "",
+      "caption": null,
+      "width": 651,
+      "height": 833,
+      "loading": null,
+      "link": null,
+      "dhash": "2c5c3eb6b5b8be2f",
+      "natural_width": 651,
+      "natural_height": 833
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6a2be21a-e977-416c-8337-2e7d5f57e80e/image.png?t=1763257205",
+      "alt": "",
+      "caption": null,
+      "width": 1764,
+      "height": 988,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "601e9e9696969685",
+      "natural_width": 1764,
+      "natural_height": 988
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/48ea0e65-4dc7-45d7-8639-f6e97933df96/image.png?t=1763258086",
+      "alt": "",
+      "caption": null,
+      "width": 619,
+      "height": 660,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "2d6d637559797d5f",
+      "natural_width": 619,
+      "natural_height": 660
+    },
+    {
+      "region": "main",
+      "src": "https://og.luma.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=419/api/event-one?calendar_avatar=https%3A%2F%2Fimages.lumacdn.com%2Fcalendars%2F7r%2Fb58c66d6-d5b0-46f1-ab00-af0b80bb7ddc.png&calendar_name=Lamatic.ai&color0=%23121010&color1=%23461818&color2=%23fefefe&color3=%23ed3836&host_avatar=https%3A%2F%2Fimages.lumacdn.com%2Favatars%2Fxy%2F54aaf261-1173-4503-a438-6d11c4236637.png&host_name=Lamatic%20AI&img=https%3A%2F%2Fimages.lumacdn.com%2Fevent-covers%2F89%2F884f1ee2-833e-42ca-a634-f7bf1f39d165.png&name=Turn%20Domain%20Expertise%20into%20Reliable%20Agents%20%7C%20Launch%20Live",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://luma.com/lamatic-3",
+      "dhash": "676559397367535f",
+      "natural_width": 800,
+      "natural_height": 419
+    },
+    {
+      "region": "main",
+      "src": "https://og.luma.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=419/api/event-one?calendar_avatar=https%3A%2F%2Fimages.lumacdn.com%2Fcalendars%2F7r%2Fb58c66d6-d5b0-46f1-ab00-af0b80bb7ddc.png&calendar_name=Lamatic.ai&color0=%23131213&color1=%23fdfcfd&color2=%23e54034&host_avatar=https%3A%2F%2Fimages.lumacdn.com%2Favatars%2Fo5%2F0924ad17-edc0-495e-8afb-a82266f1dffb&host_name=Aman%20Sharma&img=https%3A%2F%2Fimages.lumacdn.com%2Fevent-covers%2Fh5%2F10c1a4b6-1a85-481c-b023-5efe9ea38dfe.png&name=Lamatic.ai%20ProductHunt%20Launch",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://luma.com/lamatic-ph",
+      "dhash": "3b137b7b7b5d5b5f",
+      "natural_width": 800,
+      "natural_height": 419
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1bbd09ef-33e8-4ae2-84a9-665d00f95410/Lamatic_Launch_Week_3_Announcement__1_.png?t=1763256086",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/launch-week",
+      "dhash": "00c8cc4c464c0908",
+      "natural_width": 1920,
+      "natural_height": 480
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/announcements",
+      "text": "Announcements",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/launch-week",
+      "text": "Launch Week #3Welcome to Lamatic Launch Week 3 — our biggest launch yet, celebrating creativity, innovation, and the community that makes Lamatic come alive.lamatic.ai/launch-week",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/launch-week",
+      "text": "Launch Week 3",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/launch-week",
+      "text": "Launch Week",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://luma.com/lamatic-3",
+      "text": "Turn Domain Expertise into Reliable Agents | Launch Live 🌐 lamatic.ai/launch-week Join us for an exclusive Lamatic Launch Week webinar exploring how domain experts can now build powerful, reliable AI agents with…luma.com/lamatic-3",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://luma.com/lamatic-ph",
+      "text": "Lamatic.ai ProductHunt Launch Lamatic 3 is here—your fastest way to turn domain expertise into production-grade AI agents. Whether you’re building internal copilots, customer-facing AI Products, Lamatic 3 has got your back.Join us on the launch → Give us a review for Lamatic credits and some exclusive goodies.luma.com/lamatic-ph",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/launch-week",
+      "text": "Launch Week #3 - 🛎️ Get NotifiedWelcome to Lamatic Launch Week 3 — our biggest launch yet, celebrating creativity, innovation, and the community that makes Lamatic come alive.lamatic.ai/launch-week",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 7,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 5,
+    "ordered_lists": 0,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 7,
+    "paragraphs": 24,
+    "links": 6
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Lamatic LaunchWeek #3",
+        "href": null
+      }
+    ],
+    "title": "Lamatic LaunchWeek #3",
+    "subtitle": "Launching Lamatic 3 next week with a complete platform refresh and so much more",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Nov 16, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Announcements",
+        "href": "/t/announcements"
+      },
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/79ce914a-63b9-41fc-93c7-6aa5b208738c/Lamatic_Launch_Week_3_Announcement_Medium.jpeg?t=1763256812",
+      "alt": "Lamatic LaunchWeek #3"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/lamatic-agentsnexus-india-2025",
+          "slug": "lamatic-agentsnexus-india-2025",
+          "aria_label": "Lamatic @ AgentsNexus India 2025",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic @ AgentsNexus India 2025",
+          "subtitle": "This September, join a vibrant gathering of developers, researchers, and technology leaders for an immersive experience dedicated to the next wave of AI-powered, autonomous systems.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Sep 12, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5a38f5d9-ff06-4493-9976-6e3a5674f5c4/Screenshot_2025-09-12_at_12.57.04_PM.png?t=1757696236",
+            "alt": "Lamatic @ AgentsNexus India 2025"
+          }
+        },
+        {
+          "href": "/p/mysql",
+          "slug": "mysql",
+          "aria_label": "MySQL Integration for AI Workflows: Direct Database Connections",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "MySQL Integration for AI Workflows: Direct Database Connections",
+          "subtitle": "Your MySQL database can now talk directly to Lamatic. Use it as a flow trigger, a query layer, or both. Operational data straight into your RAG flows, copilots, and pipelines. No extra infrastructure. Just connect and build.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Mar 18, 2026",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/7b779b3c-79de-40b3-9935-1b8fd50377d5/thumbmysql.png?t=1773744240",
+            "alt": "MySQL Integration for AI Workflows: Direct Database Connections"
+          }
+        },
+        {
+          "href": "/p/flow-control-crawler-modes-usability-boosts",
+          "slug": "flow-control-crawler-modes-usability-boosts",
+          "aria_label": "Flow Control, Crawler Modes & Usability Boosts",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Flow Control, Crawler Modes & Usability Boosts",
+          "subtitle": "Introducing the new Wait Node for customizable delays and enhanced Crawler Node with both sync and async modes—making your flows more flexible and reliable. Plus, enjoy smoother design with sticky note improvements and a smarter search widget.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "May 20, 2025",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4340b9dd-2040-4b8b-8e6c-2274e7f3adf2/changelog_may_19.png?t=1747677033",
+            "alt": "Flow Control, Crawler Modes & Usability Boosts"
+          }
+        }
+      ],
+      "slugs": [
+        "lamatic-agentsnexus-india-2025",
+        "mysql",
+        "flow-control-crawler-modes-usability-boosts"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=d708a61a-ae7c-425b-918d-9298fbcca91e",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

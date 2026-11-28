@@ -1,0 +1,107 @@
+{
+  "path": "/p/baseline-404-probe-does-not-exist",
+  "url": "https://labs.lamatic.ai/p/baseline-404-probe-does-not-exist",
+  "kind": "post",
+  "status": 404,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/baseline-404-probe-does-not-exist",
+  "twin": {
+    "path": "/p/baseline-404-probe-does-not-exist/",
+    "status": 404,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/baseline-404-probe-does-not-exist/",
+    "error": null
+  },
+  "raw_html_sha256": "7f9b05ff6881a9c12c6370cdde02aceecaa031d17c286f9964a5f26ef0898637",
+  "head": {
+    "title": "Lamatic Labs",
+    "meta_description": null,
+    "canonical": null,
+    "robots": null,
+    "keywords": null,
+    "author": null,
+    "fb_app_id": null,
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {},
+    "twitter": {},
+    "article": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": []
+  },
+  "json_ld": [],
+  "main": {
+    "scope": "body minus header nav and footer",
+    "text": "404 This page doesn't exist Please check the URL in the address bar and try again.",
+    "text_sha256": "3f17a109e128f362c141160eba6a6ab55f1c2243c2957aba298ad4c72c047f10",
+    "word_count": 16
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "This page doesn't exist",
+      "id": null
+    }
+  ],
+  "images": [],
+  "links": [],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 0,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 1,
+    "paragraphs": 2,
+    "links": 0
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [],
+    "title": null,
+    "subtitle": null,
+    "authors": [],
+    "date_text": null,
+    "read_time_text": null,
+    "tags": [],
+    "hero_image": null,
+    "keep_reading": null,
+    "recommended_posts_api": null
+  },
+  "popups_seen": []
+}

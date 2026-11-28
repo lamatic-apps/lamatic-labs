@@ -1,0 +1,773 @@
+{
+  "path": "/p/not-build-genai-apps",
+  "url": "https://labs.lamatic.ai/p/not-build-genai-apps",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/not-build-genai-apps",
+  "twin": {
+    "path": "/p/not-build-genai-apps/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/not-build-genai-apps/",
+    "error": null
+  },
+  "raw_html_sha256": "c79b03a63c37882a119e3df7849f5fd4aae2333b8a7178aa4000661a5138a310",
+  "head": {
+    "title": "How not to build GenAI apps?",
+    "meta_description": "🎓Lessons learned from startup Esther.ai",
+    "canonical": "https://labs.lamatic.ai/p/not-build-genai-apps",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/not-build-genai-apps",
+      "og:title": "How not to build GenAI apps?",
+      "og:description": "🎓Lessons learned from startup Esther.ai",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "og:image:alt": "How not to build GenAI apps?"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/not-build-genai-apps",
+      "twitter:title": "How not to build GenAI apps?",
+      "twitter:description": "🎓Lessons learned from startup Esther.ai",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2024-03-28T21:27:07.160Z",
+      "article:modified_time": "2025-04-14T17:49:18Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "dhash": "20c0808044f069e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "dhash": "20c0808044f069e9",
+        "natural_width": 1200,
+        "natural_height": 630
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "not-build-genai-apps",
+      "url": "https://labs.lamatic.ai/p/not-build-genai-apps",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/not-build-genai-apps"
+      },
+      "headline": "How not to build GenAI apps?",
+      "description": "🎓Lessons learned from startup Esther.ai",
+      "datePublished": "2024-03-28T21:27:07.160Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-04-14T17:49:18Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/not-build-genai-apps",
+            "name": "How not to build GenAI apps?"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "We’re builders. And we’re fortunate to talk with lots of other builders each week. One thing we know from these conversations is that builders are constantly learning - often by swapping war stories about things that didn’t go exactly according to plan. Whether it’s something unexpected - or unexpectedly hard - each usually offers at least one hard-won lesson. You are most welcome 🤗 This week we spotlight Rick Hensbergen, the CEO & Founder of Esther.ai, and invite you to benefit from his experience building an AI-powered automated testing platform. Esther.ai - Lessons from a GenAI SaaS Builder About Esther.ai - During my 25 years in the software development world I’ve observed development getting faster and faster, while testing has become more and more of a bottleneck. There are many reasons for this, but the solution isn’t bigger test teams or better testers. Our market research confirmed my own experience with our testing clients that most want more test automation earlier in the life cycle. But there simply aren’t enough testers with automation skills. There are over 27 million software developers in the world and about 4.5 million testers. But only a tiny fraction of those testers can automate. So we created Esther.ai to fill the gap by automating the entire testing process: design, build, execute and report. Today, Esther.ai executes 500,000 test cases an hour - fully automated with the output available in different formats and through APIs back to tools like JIRA. The worst part? As the founder of a bootstrapped startup, the continuous stress of being able to fund the next step has been the most challenging part. Every change costs time and money. That isn’t surprising. But what has surprised me is that the changes we’re having to make aren’t optional. My entire career has revolved around systematically testing changes we’ve made to software. When you build on top of these fast evolving LLMs, things break even when we don’t make changes. And they break without warning - so it’s always a fire drill to fix. And not even a drill really, because these things happen in Production. I’ll give you 2 examples from just this quarter. In January, OpenAI deprecated the model we were using. This caused over a week’s worth of unplanned work. This month they made a change to the new model that broke everything again. I’m from the Netherlands - a quarter of which is built on polder - which is basically swamp land. To build a house in the Netherlands, you need to pour concrete pilings that go down 15 to 20 meters before they hit a solid base. I now realize that the way we built Esther.ai by connecting directly to OpenAI APIs is like building a house in the Netherlands without those concrete pilings. I see Lamatic as a way to fix this problem which is why we’re planning to migrate. Top 3 take aways - 1) More Modular & More Managed Services Things are changing so fast. There are a lot of things I’ve learned in the last 12 months that aren’t even relevant now. And I’m sure that will be just as true in 12 months. My development philosophy now is to focus on modularity and eliminating custom code wherever possible. And it isn’t just about LLM integrations. For instance, a year ago we started out on MySQL. Then we had a major project to move to MongoDB - because MySQL didn’t scale well. We did it all again when we moved to Postgres - because MongoDB had become too slow. Each of these migrations was costly and time-consuming. So, of course, one thing I’d do differently is to build on top of the Lamatic’s managed platform. Esther.ai currently supports 6 production test types. I’m convinced that if we had started on Lamatic’s platform, we’d have all 42 test types on our roadmap live right now. 2) More Market Research The second thing I’d do differently is to gather more market insight earlier. In retrospect, I relied too heavily on my own experience to direct our product roadmap. I’ve learned that this is a really common mistake which I’m working right now to correct by re-engaging potential clients to explore their challenges, frustrations, current solutions and hopes for the future more deeply. Not only will this help us get our product roadmap right, it will also create a level of understanding and engagement that will help us bring on new clients. 3) Sell, Sell, Sell Finally, I’d focus way more energy on selling. And getting our product into the hands of early adopters sooner. Looking back at the last 12 months, I can see my experience in the banking industry conditioned me to see failed test conditions as something to avoid. What I’ve learned is that for an entrepreneur, these failures are the fastest way to learn and iterate. Book a demo to talk to Lamatic about your own AI-powered custom application and development framework. dinnerfy.typeform.com/to/iNZRe2f4 ❝ Are you ready for a beefy engineering challenge ? 👉🏻 Join the Lamatic team. Share it with your nerdy friend who had too many Redbulls.",
+    "text_sha256": "a2a13dd871ff29b7ebe738f861018ca94a3dbc5dc3cb84e0d90ff464c212aca8",
+    "word_count": 855
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Esther.ai - Lessons from a GenAI SaaS Builder",
+      "id": "estherai-lessons-from-a-gen-ai-saa-"
+    },
+    {
+      "level": 3,
+      "text": "About Esther.ai -",
+      "id": "about-estherai"
+    },
+    {
+      "level": 3,
+      "text": "The worst part?",
+      "id": "the-worst-part"
+    },
+    {
+      "level": 3,
+      "text": "Top 3 take aways -",
+      "id": "top-3-take-aways"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "How not to build GenAI apps?",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "20c8828264f169e9",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a6d4b6ab-90ce-4473-8b64-def621b72b1c/image.png?t=1711643668",
+      "alt": "",
+      "caption": "You are most welcome 🤗",
+      "width": 481,
+      "height": 456,
+      "loading": null,
+      "link": null,
+      "dhash": "90918a9cf3dfcfff",
+      "natural_width": 481,
+      "natural_height": 456
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/83bbae28-fea0-447a-a0fa-b7465bdaf85d/Esther_website.png?t=1711636193",
+      "alt": "",
+      "caption": null,
+      "width": 1094,
+      "height": 599,
+      "loading": "lazy",
+      "link": "https://www.esther.ai/about-us/",
+      "dhash": "3c0d0bdc999bdd8d",
+      "natural_width": 1094,
+      "natural_height": 599
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c569338c-e2d0-41c1-93f3-bc9c8a026fe5/Polder_Image.png?t=1711635974",
+      "alt": "",
+      "caption": null,
+      "width": 838,
+      "height": 527,
+      "loading": "lazy",
+      "link": "https://www.channelnewsasia.com/climatechange/netherlands-climate-change-5-things-polders-sea-level-1338461",
+      "dhash": "9e98cececb70128a",
+      "natural_width": 838,
+      "natural_height": 527
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6437a7e8-8609-4d4b-9d2a-9ce8279952a2/image.png?t=1711660916",
+      "alt": "",
+      "caption": null,
+      "width": 1200,
+      "height": 1200,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b8e834e8daf0d47a",
+      "natural_width": 1200,
+      "natural_height": 1200
+    },
+    {
+      "region": "main",
+      "src": "https://images.typeform.com/images/cPgG8RXhH5Y2/image/default",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://dinnerfy.typeform.com/to/iNZRe2f4",
+      "dhash": "016492b0b0bab886",
+      "natural_width": 799,
+      "natural_height": 448
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/spotlight",
+      "text": "Spotlight",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "http://Esther.ai",
+      "text": "Esther.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Esther.ai",
+      "text": "Esther.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.esther.ai/about-us/",
+      "text": null,
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Esther.ai",
+      "text": "Esther.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Esther.ai",
+      "text": "Esther.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Esther.ai",
+      "text": "Esther.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.channelnewsasia.com/climatechange/netherlands-climate-change-5-things-polders-sea-level-1338461",
+      "text": null,
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Esther.ai",
+      "text": "Esther.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://Esther.ai",
+      "text": "Esther.ai",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://dinnerfy.typeform.com/to/iNZRe2f4",
+      "text": "Book a demoto talk to Lamatic about your own AI-powered custom application and development framework.dinnerfy.typeform.com/to/iNZRe2f4",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://amanin.tech/talent-network",
+      "text": "Join the Lamatic team",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 0,
+    "ordered_lists": 0,
+    "unordered_lists": 0,
+    "blockquotes": 0,
+    "pull_quotes": 1,
+    "quotes_total": 1,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 4,
+    "paragraphs": 20,
+    "links": 11
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How not to build GenAI apps?",
+        "href": null
+      }
+    ],
+    "title": "How not to build GenAI apps?",
+    "subtitle": "🎓Lessons learned from startup Esther.ai",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Mar 28, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Spotlight",
+        "href": "/t/spotlight"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+      "alt": "How not to build GenAI apps?"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/lamatic-cli-and-real-time-cost-in-logs",
+          "slug": "lamatic-cli-and-real-time-cost-in-logs",
+          "aria_label": "Lamatic CLI and real-time cost in logs",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Lamatic CLI and real-time cost in logs",
+          "subtitle": "Two things in this release. The Lamatic CLI is now on npm. Manage your entire org from the terminal. And logs now show real-time model pricing per run, so you always know what a flow costs.",
+          "authors_text": "Lamatic Labs",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            }
+          ],
+          "date_text": "Jun 22, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/0f656003-bde1-42d3-8557-0cd01c69af4a/CLI_changelog.png?t=1781698285",
+            "alt": "Lamatic CLI and real-time cost in logs"
+          }
+        },
+        {
+          "href": "/p/your-agents-can-now-search-your-files",
+          "slug": "your-agents-can-now-search-your-files",
+          "aria_label": "Your agents can now search your files",
+          "tag": null,
+          "tag_more": null,
+          "title": "Your agents can now search your files",
+          "subtitle": "Knowledge Stack is live, and the Feedback API can now rate a multi-step answer once.",
+          "authors_text": "Lamatic Labs, +2",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Ian D'souza",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/922d8cee-0cc2-41fc-a858-67db8c3af933/Screenshot_2026-03-31_at_4.19.16_PM.png"
+            },
+            {
+              "name": "Ramandeep Singh",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/static_assets/gradient_avatar_1.png"
+            }
+          ],
+          "date_text": "Nov 2, 2026",
+          "read_time_text": "6 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/e9adb178-4b14-417c-a7e4-2e426f47a51e/feedback-api-hero.png?t=1792778874",
+            "alt": "Your agents can now search your files"
+          }
+        },
+        {
+          "href": "/p/agentic-security",
+          "slug": "agentic-security",
+          "aria_label": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "tag": "Engineering",
+          "tag_more": null,
+          "title": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "subtitle": "Discover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 24, 2026",
+          "read_time_text": "14 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+            "alt": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents"
+          }
+        }
+      ],
+      "slugs": [
+        "lamatic-cli-and-real-time-cost-in-logs",
+        "your-agents-can-now-search-your-files",
+        "agentic-security"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=4f631d64-a9f9-4467-8373-911f14826e53",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

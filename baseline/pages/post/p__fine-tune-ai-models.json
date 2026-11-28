@@ -1,0 +1,1564 @@
+{
+  "path": "/p/fine-tune-ai-models",
+  "url": "https://labs.lamatic.ai/p/fine-tune-ai-models",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/fine-tune-ai-models",
+  "twin": {
+    "path": "/p/fine-tune-ai-models/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/fine-tune-ai-models/",
+    "error": null
+  },
+  "raw_html_sha256": "8093d6097692a5334af11de05ffcf0d5377c1bf4d5128e1db453db3d9b53c867",
+  "head": {
+    "title": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/fine-tune-ai-models",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/fine-tune-ai-models",
+      "og:title": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945",
+      "og:image:alt": "How to Fine-Tune AI Models with Your Data for Maximum Performance"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/fine-tune-ai-models",
+      "twitter:title": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2024-12-17T01:33:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:11Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945",
+        "dhash": "11199d9d2c0c1f9d",
+        "natural_width": 1200,
+        "natural_height": 801
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945",
+        "dhash": "11199d9d2c0c1f9d",
+        "natural_width": 1200,
+        "natural_height": 801
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "fine-tune-ai-models",
+      "url": "https://labs.lamatic.ai/p/fine-tune-ai-models",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/fine-tune-ai-models"
+      },
+      "headline": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2024-12-17T01:33:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/9360b8e4-9d75-4b18-b977-cb75cd8011b1/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532945"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:11Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/fine-tune-ai-models",
+            "name": "How to Fine-Tune AI Models with Your Data for Maximum Performance"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "For many organizations, artificial intelligence represents a promising solution to some of their most pressing challenges. However, many businesses quickly discover that deploying AI models effectively requires much more than simply applying these technologies to a problem. Before organizations can achieve their desired results, they often need to customize pre-trained models using their data and fine-tune them for optimal performance. Fine-tuning AI models helps improve accuracy and deliver results tailored to an organization’s unique needs. This article will explore the fine-tuning process and offer actionable insights to help you achieve your goals with AI app development. We aim to help you effortlessly customize pre-trained AI models with your organization's data to achieve superior performance, accuracy, and results tailored to your unique business needs. Lamatic's generative AI tech stack simplifies fine-tuning AI models for organizations by streamlining and making the customization process more efficient. What Is Fine-Tuning an AI Model? Fine-tuning in machine learning involves adapting a pre-trained model for specific tasks or use cases. It has become a fundamental deep learning technique, particularly in the training process of foundation models used for generative AI. Fine-tuning is a subset of the broader transfer learning technique, which leverages knowledge an existing model has already learned as the starting point for understanding new tasks. Why Fine-Tuning Pre-Trained Models is More Cost-Effective Than Training From Scratch The intuition behind fine-tuning is that it’s easier and cheaper to hone the capabilities of a pre-trained base model that has already acquired broad learnings relevant to the task rather than to train a new model from scratch for that specific purpose. This is especially true for deep learning models with millions or even billions of parameters like: Large language models (LLMs) that have risen to prominence in the field of natural language processing (NLP) or Complex convolutional neural networks (CNNs) Vision transformers (ViTs) used for computer vision tasks like image classification, object detection or image segmentation. The Role of Fine-Tuning in Customizing AI Models for Niche Use Cases and Business Applications By leveraging prior model training through transfer learning, fine-tuning can reduce the amount of expensive computing power and labeled data needed to obtain large models tailored to niche use cases and business needs. For example, fine-tuning can be used to simply adjust the conversational tone of a pre-trained LLM or the illustration style of a pre-trained image generation model. It could also supplement learnings from a model’s original training dataset with proprietary data or specialized, domain-specific knowledge. Fine-tuning thus plays a vital role in the real-world application of machine learning models, helping democratize access to and customization of sophisticated models. A Quick Comparison: Fine-Tuning vs. Training While fine-tuning is ostensibly a technique used in model training, it’s a process distinct from what is conventionally called “training.” For disambiguation, data scientists typically refer to the latter as pre-training in this context. (Pre-)Training At the onset of training (or, in this context, pre-training), the model has not yet “learned” anything. Training begins with a random initialization of model parameters—the varying weights and biases applied to the mathematical operations occurring at each node in the neural network. Training occurs iteratively in two phases: In a forward pass, the model makes predictions for a batch of sample inputs from the training dataset A loss function measures the difference (or loss) between the model’s predictions for each input and the “correct” answers (or ground truth) Supervised vs. Self-Supervised Learning: Key Approaches to Pre-Training AI Models During backpropagation, an optimization algorithm, typically gradient descent, adjusts model weights across the network to reduce loss. These adjustments to model weights are how the model “learns.” The process is repeated across multiple training epochs until the model is sufficiently trained. Conventional supervised learning is typically used to pre-train models for computer vision tasks like: Image classification Object detection Image segmentation Uses Labeled Data: Labels (or annotations) provide the range of possible answers and the ground truth output for each sample. LLMs are typically pre-trained through self-supervised learning (SSL), in which models learn through pretext tasks designed to derive ground truth from the inherent structure of unlabeled data. How Pretext Tasks Drive Self-Supervised Learning in NLP and Computer Vision These pretext tasks impart valuable knowledge for downstream tasks. They typically take one of two approaches: Self-Prediction The dominant training mode for LLMs involves masking some part of the original input and tasking the model with reconstructing it. Contrastive Learning Training models to learn similar embeddings for related inputs and different embeddings for unrelated inputs. This is used prominently in computer vision models designed for few-shot or zero-shot learning, like Contrasting Language-Image Pretraining (CLIP). SSL thus allows for the use of massively large datasets in training without the burden of annotating millions or billions of data points. This saves a tremendous amount of labor but requires substantial computational resources. How Fine-Tuning Prevents Overfitting and Enhances Task-Specific Generalization Fine-tuning entails techniques to train further a model whose weights have already been updated through prior training. Using the base model’s previous knowledge as a starting point, fine-tuning tailors the model by training it on a smaller, task-specific dataset. While that task-specific dataset could have been used for the initial training, training a large model from scratch on a small dataset risks overfitting: the model might learn to perform well on the training examples but generalize poorly to new data. This would render the model ill-suited to its given task and defeat the purpose of model training. The Advantages of Fine-Tuning Open-Source Foundation Models for Specific Applications Thus, fine-tuning provides the best of both worlds: leveraging the broad knowledge and stability gained from pre-training on a massive data set and honing the model’s understanding of more detailed, specific concepts. Given the increasing prowess of open-source foundation models, the benefits can often be enjoyed without the burden of pre-training, like the: Financial Computational Logistical When Should I Fine-Tune AI Models? Here are some examples of when fine-tuning can be beneficial: Adapting to a new domain or genre: Fine-tune a general model on technical documents to specialize in that field. Improving performance on a specific task: Fine-tune a model to generate better poetry or translate between two languages. Customizing output characteristics: Fine-tune, a model to adjust its tone, personality, or level of detail. Adapting to new data: If your data distribution changes over time, fine-tune the model to keep up. Fine-tuning is helpful when you want to specialize in a general model for your specific needs. When Should I Avoid Fine-Tuning AI Models? While fine-tuning is powerful, it isn’t always the best approach. Here are some cases where it may not be beneficial: Your dataset is minimal. Fine-tuning requires hundreds to thousands of quality examples, and your task is highly dissimilar from the original model’s training data. The model may need help to connect its existing knowledge to this new domain. You need to update or modify the model frequently. Retraining from scratch allows for more flexibility. Your problem can be solved with more straightforward methods. Fine-tuning large models can take time and effort. Understanding the strengths and limitations of fine-tuning will help guide you to the best approach. Related Reading Artificial Intelligence in Web Applications How to Integrate AI Into an App AI API Integration How to Fine Tune GPT How to Use AI in an App How to Integrate ChatGPT Into an App How to Integrate AI Into Smart Home Application Step-By-Step Guide for Fine-Tuning AI Models with Your Organization's Data Fine-tuning an AI model with your organization's data involves several steps to ensure optimal performance and relevance to your specific use cases. Here are the general steps involved in the fine-tuning process: Preparing and Uploading Training Data Training a New Fine-Tuned Model Using Your Fine-Tuned Model Available Pretrained Models for Fine-Tuning Before starting the fine-tuning process, knowing about the different pre-trained models that can be adapted is essential. These models have already been trained with a lot of data, and your organization’s data can be used to make them even better fit your needs. Some of the most popular models for fine-tuning that have already been trained are: BERT Bidirectional Encoder Representations from Transformers (BERT) is a transformer-based model with exceptional performance in natural language understanding tasks. BERT is pre-trained on large-scale text data and can be fine-tuned for various applications such as: Sentiment analysis Question-answering Named entity recognition ALBERT A Lite BERT (ALBERT) is a smaller and faster variant of BERT, which maintains the same level of performance while using fewer parameters. ALBERT is an excellent choice for organizations looking to optimize resource usage without compromising model performance. Vicuna Vicuna is a pre-trained model designed for information extraction and text classification tasks. Its architecture allows for efficient training and fine-tuning, making it suitable for organizations with limited computational resources. Alpaca Alpaca is another pre-trained model that excels in tasks related to natural language understanding. Its unique architecture focuses on capturing long-range dependencies in text data, making it ideal for: Summarization Translation Sentiment analysis tasks Alpaca-LoRA Alpaca-LoRA (LoRA stands for lo-rank adaptation) is a variant of the Alpaca model optimized for low-resource and low-latency applications. It balances performance and resource usage, making it suitable for organizations with strict constraints. GPT A Generative Pre-trained Transformer (GPT) is a powerful language model based on the Transformer architecture. It has demonstrated remarkable capabilities in language translation, summarization, and text generation tasks. GPT is pre-trained on a vast corpus of text data, enabling it to generate coherent and contextually relevant text when given a prompt. GPT models have continued to evolve and improve, offering increasingly sophisticated language understanding and generation capabilities: GPT-2 GPT-3 The latest GPT-4 Fine-tuning OpenAI Models OpenAI has several models that can be fine-tuned with proprietary data to accelerate their performance and specialize in completing specific tasks.According to OpenAI fine-tuning documentation, several models can be fine-tuned. These include: GPT-3.5-turbo-1106: with a 16k context window GPT-3.5-turbo-0613: with a 4k context window Babbage-002 Davinci-002 There is also a GPT-4 model that can be fine-tuned, but it’s only available as part of a closed invite-only testing program at the time of this posting. I’m looking forward to fine-tuning GPT-4, so hopefully, I can get access to it sometime soon. Layered Fine-Tuning: Maximizing GPT’s Potential for Business-Specific Applications OpenAI also mentions that you can fine-tune a fine-tuned model, which sounds helpful! You won’t have to retrain the model again, enabling you to save on training costs.We chose to focus on fine-tuning the GPT model for this guide because it is so good at processing: Normal language Making text Understanding complex data Using your company’s data to fine-tune GPT, you can maximize its potential and tailor it to your business’s needs. Getting Started with Fine-Tuning Gathering Data Within Your Organization One of the most critical steps in fine-tuning an AI model is obtaining relevant and high-quality data. This information will be used to train and customize the AI model for your unique use cases. Here are some ways to get information from within your company: Internal Documents And Reports Your company probably creates a lot of data in the form of: Internal documents Reports Meeting transcripts Other written communications By collecting and analyzing this data, you can fine-tune AI models to understand your better: Company’s internal processes Jargon Communication patterns You shouldn't include any private or sensitive details. Working With Other Departments Working with other departments in your company can help you collect data applicable to their area. For example, working with the marketing team can inform you about customer preferences and trends. Conversely, working with the human resources department can provide information about employee success and engagement. Data From Your Industry That Is Available To The Public You can get data from your business, but you can also use data from your industry that is available to the public. For example, you can use industry reports, study articles, news articles, and social media posts to find business-related information. This data can be invaluable for fine-tuning AI models for jobs like: Analyzing the market Predicting trends Analyzing competitors Ensuring Data Quality and Diversity for Effective AI Fine-Tuning When gathering data to fine-tune your AI model, it's essential to ensure that the data is varied, representative, and high-quality. The more accurate and complete the data, the better the AI model will understand and meet your company’s needs and requirements. In the following sections, we'll talk about the general steps you need to take to fine-tune an AI model using data from your company. General Steps in Fine-Tuning an AI Model Fine-tuning an AI model with your organization's data involves several steps to ensure optimal performance and relevance to your specific use cases. Here are the general steps involved in the fine-tuning process: Preparing And Uploading Training Data Format And Structure Of The Data Your training data should be structured in a specific format, typically as a JSONL document, where each line represents a prompt-completion pair corresponding to a training example. Ensuring the data is well-structured and clean is crucial to achieving the best results during the fine-tuning process. Using the Cli Data Preparation Tool To simplify preparing your data for fine-tuning, you can use a Command Line Interface (CLI) data preparation tool. This tool can validate, provide suggestions, and reformat your data into the required format. Training A New Fine-Tuned Model Selecting The Base Model Choose the base model you want to fine-tune, such as GPT-4, which we focus on in this guide. The base model is the foundation for your fine-tuned model and influences its capabilities and performance. Customizing The Model Name When creating a fine-tuned model, you can customize its name using the suffix parameter. This allows you to identify and manage different fine-tuned models within your organization efficiently. Using Your Fine-Tuned Model Testing And Evaluation Once your model has been fine-tuned, testing and evaluating its performance using a separate dataset is essential. This step helps ensure the model performs as expected and effectively addresses your organization’s needs. Integration Into Your Organization's Systems After testing and validating the performance of your fine-tuned model, you can integrate it into your: Organization's existing systems Processes Applications This enables you to leverage the power of AI to drive better decision-making, enhance productivity, and achieve your business objectives. Step-by-Step Guide to Preparing and Fine-Tuning AI Models with Organizational Data Following these steps, you can fine-tune an AI model, such as GPT-4, with your organization's data. In the subsequent sections, we will discuss the process of preparing your dataset and provide specific guidelines and best practices for fine-tuning your AI model. Preparing Your Dataset Properly preparing your dataset is a crucial aspect of fine-tuning, as it ensures that the AI model can effectively learn from your organization's data. This section will discuss data formatting, general best practices, and guidelines for specific use cases. Data Formatting To fine-tune a model, you'll need a set of training examples that each consist of a single input (\"prompt\") and its associated output (\"completion\"). This is notably different from using base models, where you might input detailed instructions or multiple examples in a single prompt. Some key considerations for data formatting include: Using a fixed separator to indicate the end of the prompt and the beginning of the completion, such as \"\\n\\n###\\n\\n.” Ensure that each completion starts with whitespace due to the tokenization process. Including a fixed stop sequence to indicate the end of the completion, such as \"\\n\" or \"###.” General Best Practices When preparing your dataset for fine-tuning, it is essential to follow some general best practices to achieve optimal results: Provide sufficient high-quality examples, ideally vetted by human experts. Aim for at least a few hundred examples to ensure the fine-tuned model performs better than a high-quality prompt with base models. Increase the number of examples for better performance. Doubling the dataset size typically leads to a linear increase in model quality. For classification problems, consider using smaller models like \"ada,\" which perform only slightly worse than more capable models once fine-tuned while being significantly faster and cheaper. Guidelines For Specific Use Cases Depending on your specific use case, you may need to follow additional guidelines when preparing your dataset: Classification In classification problems, each input in the prompt should be classified into one of the predefined classes. For this type of problem, we recommend using a separator at the end of the prompt, choosing classes that map to a single token, ensuring that the prompt and completion do not exceed 2048 tokens, aiming for at least 100 examples per class, and using similar dataset structures during fine-tuning and model usage. Sentiment Analysis When fine-tuning a model for sentiment analysis, ensure that your dataset includes a diverse range of sentiment categories, such as: Positive Negative Neutral Include examples with varying degrees of sentiment intensity to train the model to recognize subtle differences in sentiment. Text Summarization Your dataset should include long-form text examples and corresponding summaries for text summarization tasks. Ensure that the summaries accurately capture the main points of the original text while maintaining readability and coherence. Text Generation When preparing your dataset for text generation tasks, include a diverse range of prompts and corresponding completions representing the text types you want the model to generate. Ensure that the dataset covers various topics, styles, and formats to enable the model to generate coherent and contextually relevant text across a wide range of scenarios. The Impact of Data Quality on AI Fine-Tuning: Avoiding the 'Garbage In, Garbage Out' Pitfall Please remember that there is one overarching rule when creating datasets. It’s pretty easy to remember: “garbage in, garbage out.” If your data are low-quality, the resulting model will also be low-quality.Following these data preparation guidelines, you can create a high-quality dataset, enabling your fine-tuned AI model to effectively address your organization’s specific needs and requirements. Fine-Tuning GPT with Your Data Now that you have gathered and prepared your dataset, it's time to fine-tune your AI model using GPT-4. This section will walk you through preparing the training data, creating a fine-tuned model, and testing and evaluating your model. Preparing The Training Data Ensure your training data is structured in the required JSONL format, with each line representing a prompt-completion pair corresponding to a training example.Then, you may use the CLI data preparation tool from OpenAI to validate, provide suggestions, and reformat your data into the required format for fine-tuning. This tool streamlines the data preparation process and ensures your data is ready for fine-tuning. Creating A Fine-Tuned Model Start by selecting a base GPT model (such as text-davinci-003) for fine-tuning. This model has demonstrated exceptional capabilities in natural language processing, text generation, and understanding complex data. Customize your fine-tuned model's name using the suffix parameter to identify and manage different fine-tuned models within your organization easily. Using the prepared training data, use the OpenAI CLI to create and train your fine-tuned model. Depending on the size of your dataset and the number of jobs in the queue, this process may take minutes or hours. Testing and evaluating your model: Once your GPT-4 model has been fine-tuned, test and evaluate its performance using a separate dataset. This step helps ensure the model performs as expected and effectively addresses your organization’s needs. Continuous Evaluation and Iterative Fine-Tuning for Optimal AI Model Performance Continuous evaluation and refinement of the model can help in achieving better performance and adaptability to your organization's requirements: Analyze the results of the testing phase Identify areas of improvement Fine-tune the model further if necessary Related Reading List of Generative AI Tools Create Your Own AI Application Generative AI Applications How to Build AI Software ChatGPT Integration Services Custom ChatGPT Integration Services AI Integration Services Best Generative AI API AI Integration Strategies AI Integration Tools Best AI APIs Benefits of APIs Common Fine Tuning Use Cases and Best Practices in Fine Tuning Fine-tuning AI models can be a robust process, but it has hurdles. Knowing its challenges and best practices helps you achieve the best results with your AI model. Overfitting: Fine-tuning on a small dataset can lead to overfitting, where the model learns noise instead of meaningful patterns, reducing its ability to generalize to new data. Catastrophic forgetting: The model may forget some of the knowledge it learned from the pre-trained dataset, resulting in decreased performance on the original task. Best Practices to Simplify Fine-Tuning AI Models Understanding its challenges and best practices sets the foundation for successful fine-tuning. Let’s see how this process is applied in real-world AI scenarios. Use transfer learning selectively.Transfer learning is most effective when the target task is related to the pre-trained model’s original task. Start with lower learning rates.Begin with a lower learning rate to prevent drastic changes to the pre-trained weights. Freeze layers selectively.Consider freezing some layers of the pre-trained model, especially those that capture general features. This practice helps preserve learned knowledge while fine-tuning the new task. Real-World Applications of Fine-Tuning in AI Fine-tuning can be used for various purposes, from customizing to supplementing the model’s core knowledge to extending the model to entirely new tasks and domains. Customizing Style Models can be fine-tuned to reflect a brand’s desired tone, from implementing complex behavioral patterns and idiosyncratic illustration styles to simple modifications like beginning each exchange with a polite salutation. Specialization LLMs’ general linguistic abilities can be honed for specific tasks. For example, Meta’s Llama 2 models were released as base foundation models, chatbot-tuned variants (Llama-2-chat), and code-tuned variants (Code Llama). Adding Domain-Specific Knowledge While LLMs are pre-trained on a massive corpus of data, they are not omniscient. Supplementing the base model’s knowledge with additional training samples is particularly relevant in legal, financial, or medical settings, which typically entail using specialized, esoteric vocabulary that may not have been sufficiently represented in pre-training. Few-Shot Learning Models with strong generalized knowledge can often be fine-tuned for more specific classification texts using comparatively few demonstrative examples. Addressing Edge Cases Your model should handle certain situations that are unlikely to have been covered in pre-training in a specific way. Fine-tuning a model on labeled examples of such conditions effectively ensures they are handled appropriately. Incorporating Proprietary Data Your company may have a proprietary data pipeline relevant to your specific use case. Fine-tuning allows this knowledge to be incorporated into the model without training it from scratch. Related Reading Filestack Alternatives Amazon Lex Alternatives DeepBrain AI Alternatives Clarifai Alternatives Wit.ai Alternatives DeepAI Alternatives Anthropic API vs OpenAI API Anthropic API vs Claude Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Imagine you want to build a new application that features advanced AI capabilities. You went to bed excited, dreaming about how this app would improve lives. But reality hit you when you woke up and began the development process. The first step would be to assemble a team of AI experts to help you build a custom model. You’d need to gather the tools and resources necessary to create an infrastructure for your application. You must devise a plan to avoid technical debt during the development process. Unfortunately, this is the reality for many organizations looking to implement generative AI solutions. Lamatic’s generative AI middleware dramatically reduces technical debt by providing an intuitive framework to build, deploy, and manage your applications. With Lamatic, you avoid starting from scratch and instead work with an existing infrastructure that ensures your application is production-ready from the very start. Custom GenAI API (GraphQL) Developers often need to create APIs to communicate between different application components. With Lamatic’s custom GenAI API, you can eliminate complex and tedious API development processes so you can focus on what matters: building your generative AI application. Low Code Agent Builder for Faster Development With Lamatic’s low-code agent builder, you can easily create application agents that manage automated workflows. This low-code approach means you don’t need to be an expert developer to build agents for your generative AI application. Instead, you can focus on creating intelligent agents that improve the functionality of your application and enhance user experience. Automated GenAI Workflows (CI/CD) Continuous integration and continuous delivery (CI/CD) are crucial to the development and deployment of any application. Lamatic’s automated GenAI workflows enhance traditional CI/CD processes by streamlining the integration of generative AI components into your existing application infrastructure. With Lamatic, you can ensure that adding AI capabilities won’t disrupt your application’s performance or user experience. GenOps: DevOps for GenAI With the rise of generative AI, new tools and methodologies are emerging to help teams better manage and deploy their AI applications. One of these methodologies is GenOps, which focuses on deploying generative AI and improving teams’ workflows for building and maintaining these applications. GenOps borrows heavily from traditional DevOps practices, specifically focusing on deployment processes and improving the functionality of AI applications over time. Lamatic’s managed generative AI tech stack helps teams implement GenOps from the very start to ensure smooth sailing for their applications during and after development. Edge Deployment via Cloudflare Workers Generative AI applications need to be fast. Users expect immediate responses when interacting with AI, and anything that slows down this process can lead to poor user experiences and lost business. Lamatic’s serverless edge deployment via Cloudflare Workers enhances the performance of your generative AI application by reducing latency. With Lamatic, you can deploy your application’s AI components at the edge to respond to user requests in real-time. Integrated Vector Database (Weaviate) Storing data generated from AI applications can be complex. Lamatic simplifies this process by integrating Weaviate into its managed generative AI tech stack. Weaviate is an open-source vector database that uses machine learning to help you store and manage unstructured data. With Weaviate, you can improve the performance and functionality of your generative AI applications while making it easier for your team to locate and access important information as needed. Lamatic’s integration of Weaviate streamlines storing data generated from your AI applications and enhances your application’s performance.",
+    "text_sha256": "254cc658cada4ca92013292e1b6bbfd0ab3ff63ee55c7b0ce68cfda16328fece",
+    "word_count": 4314
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What Is Fine-Tuning an AI Model?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Why Fine-Tuning Pre-Trained Models is More Cost-Effective Than Training From Scratch",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Role of Fine-Tuning in Customizing AI Models for Niche Use Cases and Business Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "A Quick Comparison: Fine-Tuning vs. Training",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Supervised vs. Self-Supervised Learning: Key Approaches to Pre-Training AI Models",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "How Pretext Tasks Drive Self-Supervised Learning in NLP and Computer Vision",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Self-Prediction",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Contrastive Learning",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "How Fine-Tuning Prevents Overfitting and Enhances Task-Specific Generalization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Advantages of Fine-Tuning Open-Source Foundation Models for Specific Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When Should I Fine-Tune AI Models?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "When Should I Avoid Fine-Tuning AI Models?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Step-By-Step Guide for Fine-Tuning AI Models with Your Organization's Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Available Pretrained Models for Fine-Tuning",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "BERT",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "ALBERT",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Vicuna",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Alpaca",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Alpaca-LoRA",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "GPT",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Fine-tuning OpenAI Models",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Layered Fine-Tuning: Maximizing GPT’s Potential for Business-Specific Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Getting Started with Fine-Tuning",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Gathering Data Within Your Organization",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Internal Documents And Reports",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Working With Other Departments",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Data From Your Industry That Is Available To The Public",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Ensuring Data Quality and Diversity for Effective AI Fine-Tuning",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "General Steps in Fine-Tuning an AI Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Preparing And Uploading Training Data",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Format And Structure Of The Data",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Using the Cli Data Preparation Tool",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Training A New Fine-Tuned Model",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Selecting The Base Model",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Customizing The Model Name",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Using Your Fine-Tuned Model",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Testing And Evaluation",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Integration Into Your Organization's Systems",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Step-by-Step Guide to Preparing and Fine-Tuning AI Models with Organizational Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Preparing Your Dataset",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Formatting",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "General Best Practices",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Guidelines For Specific Use Cases",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Classification",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Sentiment Analysis",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Text Summarization",
+      "id": null
+    },
+    {
+      "level": 5,
+      "text": "Text Generation",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "The Impact of Data Quality on AI Fine-Tuning: Avoiding the 'Garbage In, Garbage Out' Pitfall",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Fine-Tuning GPT with Your Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Preparing The Training Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Creating A Fine-Tuned Model",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Continuous Evaluation and Iterative Fine-Tuning for Optimal AI Model Performance",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Common Fine Tuning Use Cases and Best Practices in Fine Tuning",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Best Practices to Simplify Fine-Tuning AI Models",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Real-World Applications of Fine-Tuning in AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Customizing Style",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Specialization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Adding Domain-Specific Knowledge",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Few-Shot Learning",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Addressing Edge Cases",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Incorporating Proprietary Data",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Custom GenAI API (GraphQL)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Low Code Agent Builder for Faster Development",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Automated GenAI Workflows (CI/CD)",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "GenOps: DevOps for GenAI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Edge Deployment via Cloudflare Workers",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Integrated Vector Database (Weaviate)",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e3f5df3a-8285-4e49-b487-1ce4f06fb080/christina-wocintechchat-com-4GpcEI8cqUk-unsplash.jpg?t=1768532946",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": null,
+      "link": null,
+      "dhash": "11199d9d2c0c1f9c",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9a684f33-6e8e-4fb5-b3b9-213016e20eda/jona-ft6TweD_VPU-unsplash--3-.jpg?t=1768532947",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0c0c0c160e160400",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/500d51e9-367e-4a0c-812d-a2b57297be8e/mapbox-iSYdI8padLM-unsplash--1-.jpg?t=1768532948",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "071313313336149c",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a6c67ec0-96b4-44b1-a309-4b16a05c482f/christina-wocintechchat-com-SxQkvBfajHc-unsplash--1-.jpg?t=1768532949",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "b1adaca4ace464e4",
+      "natural_width": 1920,
+      "natural_height": 1282
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-app-development/",
+      "text": "AI app development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@prabhuss73/fine-tuning-ai-models-a-guide-c515bcd4b580?ref=blog.lamatic.ai",
+      "text": "Fine-tuning in machine learning",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://hbr.org/2022/04/the-power-of-natural-language-processing?ref=blog.lamatic.ai",
+      "text": "natural language processing (NLP)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://en.wikipedia.org/wiki/Vision_transformer?ref=blog.lamatic.ai",
+      "text": "Vision transformers (ViTs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://en.wikipedia.org/wiki/Large_language_model?ref=blog.lamatic.ai",
+      "text": "LLM",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://dassum.medium.com/fine-tune-large-language-model-llm-on-a-custom-dataset-with-qlora-fb60abdeba07?ref=blog.lamatic.ai",
+      "text": "While fine-tuning is ostensibly",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://masteringllm.medium.com/llm-training-a-simple-3-step-guide-you-wont-find-anywhere-else-98ee218809e5?ref=blog.lamatic.ai",
+      "text": "Training begins with",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/1/what-supervised-learning-how-does-work-qn4if?ref=blog.lamatic.ai",
+      "text": "Conventional supervised learning",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/self-supervised-transfer-learning-revolutionizing-ai-data-raja-phd-fcuwc/?ref=blog.lamatic.ai",
+      "text": "self-supervised learning (SSL)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@ManishChablani/clip-contrastive-language-image-pretraining-summary-and-intuition-52e329a67377?ref=blog.lamatic.ai",
+      "text": "Contrasting Language-Image Pretraining (CLIP)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/1/how-do-you-prevent-overfitting-improve-generalization?ref=blog.lamatic.ai",
+      "text": "generalize poorly to new data",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@abhilasha.sinha/fine-tuning-open-source-language-models-enhancing-ai-solutions-for-your-unique-needs-93e521fa6124?ref=blog.lamatic.ai",
+      "text": "open-source foundation models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/councils/forbestechcouncil/2023/10/10/the-power-of-fine-tuning-in-generative-ai/?ref=blog.lamatic.ai",
+      "text": "Fine-tuning is helpful",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/consequences-skipping-fine-tuning-deep-learning-models-torres-0rtsc/?ref=blog.lamatic.ai",
+      "text": "fine-tuning is powerful",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/artificial-intelligence-in-web-applications/",
+      "text": "Artificial Intelligence in Web Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-an-app/",
+      "text": "How to Integrate AI Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-api-integration/",
+      "text": "AI API Integration",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-fine-tune-gpt/",
+      "text": "How to Fine Tune GPT",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-use-ai-in-an-app/",
+      "text": "How to Use AI in an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-chatgpt-into-an-app/",
+      "text": "How to Integrate ChatGPT Into an App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-integrate-ai-into-smart-home-application/",
+      "text": "How to Integrate AI Into Smart Home Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/fine-tuning-ai-models-part-2-ezat-mohammed-2c1uf/?ref=blog.lamatic.ai",
+      "text": "Fine-tuning an AI model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/3/what-best-pre-trained-models-transfer-learning-lvtoe%5C?ref=blog.lamatic.ai",
+      "text": "different pre-trained models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://gayathri-siva.medium.com/bert-bidirectional-encoder-representations-from-transformer-8c84bd4c9021?ref=blog.lamatic.ai",
+      "text": "BERT",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://sh-tsang.medium.com/review-albert-a-lite-bert-for-self-supervised-learning-of-language-representations-14e1fcc05ba9?ref=blog.lamatic.ai",
+      "text": "ALBERT",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@busterram/the-significance-of-vicuna-an-open-source-large-language-model-for-chatbots-23b4765711ff?ref=blog.lamatic.ai",
+      "text": "Vicuna is a pre-trained model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/stanford-alpaca-leading-way-affordable-llm-rany-elhousieny-phd%E1%B4%AC%E1%B4%AE%E1%B4%B0-yz7qc/?ref=blog.lamatic.ai",
+      "text": "Alpaca is another pre-trained model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.kdnuggets.com/2023/05/learn-run-alpacalora-device-steps.html?ref=blog.lamatic.ai",
+      "text": "Alpaca-LoRA",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.coursera.org/articles/what-is-gpt?ref=blog.lamatic.ai",
+      "text": "Generative Pre-trained Transformer (GPT)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@garethcull/fine-tuning-ai-models-a-practical-guide-for-beginners-dc313b2e0f76?ref=blog.lamatic.ai",
+      "text": "OpenAI has",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.youtube.com/watch?v=Q0GSZD0Na1s&ref=blog.lamatic.ai",
+      "text": "that you can fine-tune",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/3/how-do-you-ensure-data-quality-ai-optimization?ref=blog.lamatic.ai",
+      "text": "and high-quality",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.theserverside.com/definition/JSON-Javascript-Object-Notation?ref=blog.lamatic.ai",
+      "text": "JSONL document",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techopedia.com/definition/3337/command-line-interface-cli?ref=blog.lamatic.ai",
+      "text": "Command Line Interface (CLI)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@amanatulla1606/fine-tuning-the-model-what-why-and-how-e7fa52bc8ddf?ref=blog.lamatic.ai",
+      "text": "model you want to fine-tune",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/0/how-can-you-effectively-evaluate-performance-fine-tuned-w8obf?ref=blog.lamatic.ai",
+      "text": "fine-tuned, testing and evaluating",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/ai-consulting-strategy-unleashing-power-artificial-intelligence-/?ref=blog.lamatic.ai",
+      "text": "achieve your business objectives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/unlocking-potential-fine-tuning-generative-ai-pablo-junco-boquer/?ref=blog.lamatic.ai",
+      "text": "To fine-tune a model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@hugmanskj/classification-overview-235b53ab1b5e?ref=blog.lamatic.ai",
+      "text": "In classification problems",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/0/how-do-you-train-fine-tune-sentiment-analysis-1f?ref=blog.lamatic.ai",
+      "text": "a model for sentiment analysis",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/3/what-do-you-your-text-summarization-needs-improving-vakce?ref=blog.lamatic.ai",
+      "text": "for text summarization tasks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/3/what-best-practices-challenges-text-generation-deep?ref=blog.lamatic.ai",
+      "text": "for text generation tasks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/0/heres-how-you-can-avoid-potential-pitfalls-machine-gaj5c?ref=blog.lamatic.ai",
+      "text": "garbage in, garbage out",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/fine-tune-openais-gpt-4o-mini-free-limited-time-only-mudakka-idtee/?ref=blog.lamatic.ai",
+      "text": "it's time to fine-tune your AI model using GPT-4",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/gptalk/real-world-example-building-a-fine-tuned-model-with-openai-58a0557143af?ref=blog.lamatic.ai",
+      "text": "Ensure your training data",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/list-of-generative-ai-tools/",
+      "text": "List of Generative AI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/create-your-own-ai-application/",
+      "text": "Create Your Own AI Application",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-applications/",
+      "text": "Generative AI Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-ai-software/",
+      "text": "How to Build AI Software",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/chatgpt-integration-services/",
+      "text": "ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/custom-chatgpt-integration-services/",
+      "text": "Custom ChatGPT Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-services/",
+      "text": "AI Integration Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-generative-ai-api/",
+      "text": "Best Generative AI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-strategies/",
+      "text": "AI Integration Strategies",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-integration-tools/",
+      "text": "AI Integration Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/best-ai-apis/",
+      "text": "Best AI APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/benefits-of-apis/",
+      "text": "Benefits of APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/3/what-implications-overfitting-machine-learning-statistical-bvzhf?ref=blog.lamatic.ai",
+      "text": "can lead to overfitting",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/1/how-does-transfer-learning-work-deep-skills-data-science-pphhf?ref=blog.lamatic.ai",
+      "text": "Transfer learning is most effective",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@lipeng2/cyclical-learning-rates-for-training-neural-networks-4de755927d46?ref=blog.lamatic.ai",
+      "text": "Begin with a lower learning rate",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/advice/0/how-can-you-determine-which-layers-freeze-when-okd8f?ref=blog.lamatic.ai",
+      "text": "Consider freezing some layers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://pratikbarjatya.medium.com/fine-tuning-llms-specializing-models-for-specific-tasks-a7de1d205147?ref=blog.lamatic.ai",
+      "text": "honed for specific tasks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/barnacle-labs/beyond-data-hoovering-the-nuanced-reality-of-training-large-language-models-llms-79aa107c17db?ref=blog.lamatic.ai",
+      "text": "represented in pre-training",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/filestack-alternatives/",
+      "text": "Filestack Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/amazon-lex-alternatives/",
+      "text": "Amazon Lex Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepBrain AI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/clarifai-alternatives/",
+      "text": "Clarifai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/wit-ai-alternatives/",
+      "text": "Wit.ai Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/deepai-alternatives/",
+      "text": "DeepAI Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-openai-api",
+      "text": "Anthropic API vs OpenAI API",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/anthropic-api-vs-claude/",
+      "text": "Anthropic API vs Claude",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@yonatanvlevin/a-developers-journey-to-the-ai-and-graphql-galaxy-3e8e7fd41928?ref=blog.lamatic.ai",
+      "text": "need to create APIs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.coursera.org/articles/ci-cd?ref=blog.lamatic.ai",
+      "text": "CI/CD",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@dmosyan/genops-devops-for-generative-ai-applications-031367b6139a?ref=blog.lamatic.ai",
+      "text": "GenOps",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://medium.com/@segersian/serverless-edge-with-cloudflare-workers-9d9b13534e1e?ref=blog.lamatic.ai",
+      "text": "via Cloudflare Workers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/introduction-weaviate-vector-database-feat-bob-van-luijt-snowpal-rg1re/?ref=blog.lamatic.ai",
+      "text": "With Weaviate",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 101,
+    "ordered_lists": 0,
+    "unordered_lists": 27,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 71,
+    "paragraphs": 193,
+    "links": 81
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+        "href": null
+      }
+    ],
+    "title": "How to Fine-Tune AI Models with Your Data for Maximum Performance",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Dec 16, 2024",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/autogpt-vs-autogen",
+          "slug": "autogpt-vs-autogen",
+          "aria_label": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Mar 2, 2025",
+          "read_time_text": "12 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/632283a5-78d5-41d5-8b4e-1345acd5aa16/nicole-wolf--xTBn1YBrTE-unsplash.jpg?t=1768532919",
+            "alt": "Comparing AutoGPT vs AutoGen for AI-Driven Workflows"
+          }
+        },
+        {
+          "href": "/p/llm-distillation",
+          "slug": "llm-distillation",
+          "aria_label": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 5, 2024",
+          "read_time_text": "21 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/de6794fd-c244-4b23-af1b-4e090ac60339/jona-ft6TweD_VPU-unsplash--1-.jpg?t=1768532946",
+            "alt": "Step-By-Step Guide to Effective LLM Distillation for Scalable AI"
+          }
+        },
+        {
+          "href": "/p/llm-model-comparison",
+          "slug": "llm-model-comparison",
+          "aria_label": "Top LLM Model Comparison & Selection Guide for Smarter AI Solutions",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Top LLM Model Comparison & Selection Guide for Smarter AI Solutions",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Nov 16, 2024",
+          "read_time_text": "26 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/47c2d6e9-96f3-4641-8bfb-148a7518a045/crew-4Hg8LH9Hoxc-unsplash.jpg?t=1768532955",
+            "alt": "Top LLM Model Comparison & Selection Guide for Smarter AI Solutions"
+          }
+        }
+      ],
+      "slugs": [
+        "autogpt-vs-autogen",
+        "llm-distillation",
+        "llm-model-comparison"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=02d7cd52-227a-460e-903b-42bd6205a037",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

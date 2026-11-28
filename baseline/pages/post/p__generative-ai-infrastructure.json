@@ -1,0 +1,1175 @@
+{
+  "path": "/p/generative-ai-infrastructure",
+  "url": "https://labs.lamatic.ai/p/generative-ai-infrastructure",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/generative-ai-infrastructure",
+  "twin": {
+    "path": "/p/generative-ai-infrastructure/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/generative-ai-infrastructure/",
+    "error": null
+  },
+  "raw_html_sha256": "b6c9b9c5e7d9b40a8c4c5169b6ce12a0ef702e56875f8aba0820573f04ae1b80",
+  "head": {
+    "title": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+    "meta_description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+    "canonical": "https://labs.lamatic.ai/p/generative-ai-infrastructure",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/generative-ai-infrastructure",
+      "og:title": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "og:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+      "og:image:alt": "How To Build a Reliable and Scalable Generative AI Infrastructure"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/generative-ai-infrastructure",
+      "twitter:title": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "twitter:description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-05-04T10:39:00.000Z",
+      "article:modified_time": "2026-01-16T03:09:26Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+        "dhash": "67780d9d1dc39a18",
+        "natural_width": 1200,
+        "natural_height": 801
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960",
+        "dhash": "67780d9d1dc39a18",
+        "natural_width": 1200,
+        "natural_height": 801
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "generative-ai-infrastructure",
+      "url": "https://labs.lamatic.ai/p/generative-ai-infrastructure",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/generative-ai-infrastructure"
+      },
+      "headline": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "description": "🧪 Distilling the best tips, tricks & techniques for GenAI application development",
+      "datePublished": "2025-05-04T10:39:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f9913955-0b58-478c-97d1-bb7679a868bb/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532960"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-16T03:09:26Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/generative-ai-infrastructure",
+            "name": "How To Build a Reliable and Scalable Generative AI Infrastructure"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Imagine this. You’re finally ready to deploy your generative AI model. But the moment you do, it suddenly crashes and burns, leaving you to pick up the pieces. This is the last thing you want to happen after months of research and development. What went wrong? More often than not, it’s not the model itself at fault but the infrastructure it was built on. This is why creating a reliable and scalable generative AI infrastructure is crucial to ensure your AI models' efficient deployment and performance in production environments. In this article, we’ll unpack the significance of generative AI infrastructure, common challenges that arise from inadequate infrastructure, and how you can build a robust solution to ensure smooth sailing for your project. Lamatic’s generative AI tech stack is a valuable tool for achieving objectives such as building a reliable and scalable generative AI infrastructure that can seamlessly handle high computational demands, scale effortlessly with growing data and user needs, and ensure efficient deployment and performance of AI models in production environments. What is Generative AI Infrastructure and Its Importance Generative AI infrastructure is the hardware, software, and networking resources required to: Develop Deploy Manage generative AI models Key components of this infrastructure include: GPUs Cloud services Specialized frameworks For example, popular frameworks for generative AI include: TensorFlow PyTorch Due to their high computational demands, generative AI models would only be practical with this infrastructure. This infrastructure ensures efficient: Training Scalability Real-time performance This is critical for AI applications across industries. Generative AI infrastructure providers focus on researching and developing the foundational AI techniques, while application developers build products using those foundational technologies. AI Infrastructure vs IT Infrastructure: What’s the Difference? Generative AI infrastructure is a subset of AI infrastructure distinct from IT infrastructure. AI infrastructure, an AI stack, refers to the hardware and software needed to create and deploy AI-powered applications and solutions. Robust AI infrastructure enables developers to effectively create and deploy AI and machine learning (ML) applications like chatbots such as: OpenAI’s Chat GPT Facial and speech recognition Computer vision Enterprises of all sizes and across various industries depend on AI infrastructure to help them realize their AI ambitions. As enterprises discover more ways to use AI, creating the infrastructure required to support its development has become paramount. Infrastructure Demands for AI Projects Whether deploying ML to spur innovation in the supply chain or preparing to release a generative AI chatbot, having the proper infrastructure is crucial. AI projects require bespoke infrastructure primarily because of the power needed to run AI workloads. AI infrastructure depends on cloud environments' low latency and the processing power of graphics processing units (GPUs) rather than the more traditional central processing units (CPUs) typical of conventional IT infrastructure environments to achieve this kind of power. AI infrastructure concentrates on hardware and software optimized for cloud-based AI and ML tasks, rather than traditional IT infrastructure, which typically emphasizes: PCs Software On-premise data centers In an AI ecosystem, software stacks typically include: ML Libraries and Frameworks: TensorFlow, PyTorch Programming Languages: Python, Java Distributed Computing Platforms: Apache Spark, Hadoop Generative AI Infrastructure Providers: The New AI Ecosystem Generative AI (GenAI) infrastructure providers are vendors, including cloud platforms and hardware manufacturers, that offer: Underlying technology Tools Hardware These resources enable companies and developers to build and deploy generative AI applications in production environments. Generative AI refers to technologies capable of creating: New, derived versions of content Strategies Designs Methods These providers offer scalable, reliable, and cost-effective solutions for generative AI projects, which can be complex and expensive to train and deploy. Related Reading How to Build AI Gen AI vs AI GenAI Applications Generative AI Customer Experience Generative AI Automation Generative AI Risks How to Create an AI App AI Product Development GenAI Tools Enterprise Generative AI Tools Generative AI Development Services How To Build a Reliable and Scalable Generative AI Infrastructure Deciding on the Right Foundation Model for Your Generative AI Infrastructure With countless generative AI models available, picking one that aligns with your organization’s goals is critical. As organizations explore the world of foundation models, they’ll find options from several sources, including: Proprietary Open-source models Leading providers offer next-generation models as a service, developed through fundamental research and trained on a large corpus of publicly available data. Cloud hyperscalers are also getting into the game by: Partnering with the pure-plays Adopting open-source models Pre-training their models Providing full-stack services It’s worth noting that smaller, lower-cost foundation models (such as Databricks’ Dolly) are making building or customizing generative AI increasingly accessible. All options must be carefully considered to fit your organization’s needs and requests. Making Generative AI Infrastructure Accessible for Your Organization Businesses can take two principal approaches to accessing generative AI models: Full control Managed cloud service On-Premise Deployment: Pros and Cons The first option lets organizations deploy models on their public cloud (e.g., cloud hyperscalers) or private infrastructure (e.g., private cloud, data centers). This approach requires identifying and managing the proper infrastructure for these models and developing associated talent and skills. It also entails controlling the models and developing full-stack services for easier adoption. Alternatively, organizations can opt for speed and simplicity by accessing generative AI as a managed cloud service from an external vendor. Both options have their merits, but if you choose complete control, you must know several additional factors. Adapting Foundation Models to Your Own Data Getting maximum business value from generative AI often depends on leveraging your proprietary data to boost: Accuracy Performance Usefulness within the enterprise Several ways exist to adapt pre-trained models to your data for use within the organization. You can buy an utterly pre-trained model “off the shelf” and use in-context learning techniques to get responses with your data. Data Foundation for Accelerated AI Value You can also boost a mainly pre-trained model by adding your data on top through fine-tuning. Of course, you can build your model ground-up (or pre-train further from open-sourced ones) on your infrastructure using your data. To do this at speed and scale, you first need a modern data foundation that makes consuming data through the foundation models easier. This is a prerequisite for extracting accelerated and exponential value with generative AI. Assessing Your Organization’s Overall Readiness for Generative AI It’s critical to ensure that foundation models meet the following enterprise requirements: Overall security Reliability Responsibility Integration and interoperability frameworks are also crucial for enabling full-stack solutions with foundation models in the enterprise. Nevertheless, for AI to be enterprise-ready, organizations must trust it, which raises all sorts of considerations. Mitigating AI Risks for Sensitive Business Functions Companies must consider the AI implications of adopting this technology for sensitive business functions. Built-in capabilities from generative AI vendors are maturing, but you must develop your controls and mitigation techniques as appropriate. Proactive AI Governance for Enterprise Security Companies can take several practical actions to ensure generative AI doesn’t threaten enterprise security. Adopting generative AI is an ideal time to review your overall AI governance standards and operating models. Considering the Environmental Impact of Generative AI Although they come pre-trained, foundation models can still require significant energy during adaptation and fine-tuning. This becomes very significant if you consider pre-training your model or building it from the ground up. Environmental Impact of Foundation Model Adoption Different implications depend on the approach to: Buying Boosting Creating the foundation models Left unchecked, scaling up applications based on generative AI across the enterprise will significantly impact the organization’s carbon footprint. So, the potential environmental impact needs to be considered upfront in making the right choices about the available options. Industrializing Generative AI App Development After choosing and deploying a foundation model, companies must consider what new frameworks may be required to industrialize and accelerate application development. Vector databases or domain knowledge graphs that capture business data and broader knowledge (such as how business concepts are structured) also become essential for developing valuable applications with generative AI. Industrializing Prompt Engineering for Competitive Advantage Prompt engineering techniques are fast becoming a differentiating capability. By industrializing the process, you can build a corpus of efficient, well-designed prompts and templates aligned to specific business functions or domains. Look to incorporate enterprise frameworks to scale collaboration and management around them. An orchestration framework is key for application enablement, as stitching together a generative AI application involves coordinating multiple components, services, and steps. Understanding What It Takes to Operate Generative AI at Scale Consider their impact on operability as your generative AI applications launch and run. Some companies have already developed an MLOps framework to productize ML applications. Those standards require a thorough review to incorporate LLMOps and Gen AIOps considerations and accommodate changes in DevOps, CI/CD/CT, model management, model monitoring, prompt management, and data/knowledge management in pre-production and production environments. The MLOps approach will have to evolve for the world of foundation models, considering processes across the whole application lifecycle. As generative AI leads to AutoGPT—where AI powers much more of the end-to-end process—we’ll witness AI driving an operations architecture that automates: Productionizing Monitoring Calibrating These models and their interactions ensure the continued delivery of business SLAs. Lamatic: Your Managed GenAI Tech Stack Lamatic offers a managed Generative AI tech stack that includes: Managed GenAI Middleware Custom GenAI API (GraphQL) Low-Code Agent Builder Automated GenAI Workflow (CI/CD) GenOps (DevOps for GenAI) Edge Deployment via Cloudflare Workers Integrated Vector Database (Weaviate) Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Our platform automates workflows and ensures production-grade deployment on the edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with our managed generative AI tech stack. Related Reading Gen AI Architecture Generative AI Implementation Gen AI Platforms Generative AI Challenges Generative AI Providers How to Train a Generative AI Model AI Middleware Top AI Cloud Business Management Platform Tools Why Is a Comprehensive Tech Stack Essential in Building Effective Generative AI Systems? Machine Learning Frameworks: The Backbone of Generative AI Generative AI systems rely on complex machine learning models to create new data. Machine learning frameworks provide the functionality to build and train models, including: TensorFlow Keras PyTorch These frameworks offer APIs and tools for different tasks and support a variety of pre-built models for: Image Text Music generation This flexibility allows users to design and customize models to achieve the desired level of accuracy and quality. These frameworks should be integral to the generative AI tech stack. Programming Languages: Building the Generative AI System Programming languages are crucial in building generative AI systems that balance ease of use and the performance of generative AI models. Python is the most commonly used language in machine learning and is preferred for building generative AI systems due to its: Simplicity Readability Extensive library support Other programming languages, like R and Julia, are also sometimes used. Cloud Infrastructure: Powering Generative AI Applications Generative AI systems require large amounts of computing power and storage capacity to train and run the models. Including cloud infrastructures in a generative AI tech stack is essential, providing the scalability and flexibility needed to deploy generative AI systems. Cloud providers offer services, including virtual machines, storage, and machine learning platforms, such as: Amazon Web Services (AWS) Google Cloud Platform (GCP) Microsoft Azure Data Processing Tools: Making Data Ready for Generative AI Data is critical in building generative AI systems. The data must be preprocessed, cleaned, and transformed before it can be used to train the models. Data processing tools commonly used in a generative AI tech stack for efficiently handling large datasets include: Apache Spark Apache Hadoop These tools also provide data visualization and exploration capabilities, which can help understand the data and identify patterns. Get Started With Generative AI Today A well-designed generative AI tech stack can improve the system's: Accuracy Scalability Reliability This enables faster development and deployment of generative AI applications. How to Optimize Generative AI Infrastructure Costs Generative AI Workloads: The High Cost of Doing Business Generative AI workloads consume: Specialized hardware: GPUs TPUs AI-optimized CPUs Scalable storage Seamless networking These technologies come with a price tag that can catch organizations off guard if they do not have a cost optimization strategy. Without cost controls, organizations risk overspending or misallocating resources, eroding return on investment. The Stubborn Facts About Generative AI It has been said that facts are stubborn things. A stubborn fact for generative AI is that it consumes large quantities of: Compute cycles Data storage Network bandwidth Electrical power Air conditioning Many launch cloud-based or on-premises initiatives as CIOs respond to corporate mandates to “just do something” with generative AI. But while the payback promised by many generative AI projects is nebulous, the costs of the infrastructure to run them are finite, and too often, unacceptably high. Outsized Growth of Generative AI Infrastructure-intensive or not, generative AI is on the march. According to IDC, generative AI workloads are increasing from 7.8 percent of the overall AI server market in 2022 to 36 percent in 2027. In storage, the curve is similar, with growth from 5.7 percent of AI storage in 2022 to 30.5 percent in 2027. IDC research finds roughly half of worldwide generative AI expenditures in 2024 will go toward digital infrastructure. IDC projects the worldwide infrastructure market (server and storage) for all kinds of AI will double from $28.1 billion in 2022 to $57 billion in 2027. The Unsustainable Costs of Generative AI The infrastructure needed to process generative AI’s large language models (LLMs) and power and cooling requirements is quickly becoming unsustainable. “You will spend on clusters with high-bandwidth networks to build almost HPC [high-performance computing]-like environments,” warns Peter Rutten, research vice president for performance-intensive computing at IDC. “Every organization should think hard about investing in a large cluster of GPU nodes,” says Rutten, asking, “What is your use case? Do you have the data center and data science skill sets?” A Strategic Approach to Generative AI Infrastructure Savvy IT leaders know the risk of overspending on generative AI infrastructure, whether on-premises or in the cloud. After looking hard at their physical operations and staff capabilities and the fine print of cloud contracts, some are developing strategies that deliver a positive return on investment. A Generative AI Success Story Dr. Mozziyar Etemadi, Medical Director of Advanced Technologies at Northwestern Medicine, launched a generative AI initiative to accelerate X-ray interpretation to address the growing demands on understaffed radiology teams. Rather than relying on massive, resource-intensive large language models (LLMs), his team adopted a more efficient approach using small language models (SLMs), significantly reducing infrastructure requirements. Initial experiments with cloud-based services proved too costly and complex, prompting Etemadi to lead a dedicated in-house engineering effort. The team built a four-node cluster of Dell PowerEdge XE9680 servers equipped with Nvidia H100 GPUs and connected via Quantum-2 InfiniBand networking. Housed in a colocation facility, the system processes multimodal data, images, text, and video to train the SLM in medical image interpretation. From X-rays to MRIs: Expanding AI’s Reach The resulting application, now patented, delivers high-accuracy outputs that human clinicians review for final decisions. Despite its power, the model remains lightweight, with only 300 million parameters compared to LLMs like ChatGPT with over a trillion. Etemadi plans to expand the tool’s capabilities to cover: CT scans MRIs Colonoscopy data By running the infrastructure in-house, Northwestern Medicine has cut operating costs by roughly 50% compared to cloud-based alternatives. “Pretty much any hospital in the U.S. can buy four computers,” Etemadi notes. “It’s well within the budget.” Storage Strategies for Generative AI Regarding data storage, Northwestern Medicine uses both the cloud and on-premises infrastructure for temporary and permanent storage. “It’s about choosing the right tool for the job. With storage, there is no one-size-fits-all,” says Etemadi, adding, “As a general rule, storage is where cloud has the highest premium fee.” Northwestern Medicine uses a mix of Dell NAS, SAN, secure, and hyperconverged infrastructure equipment on premises. “We looked at how much data we needed and for how long. Most of the time, the cloud is not cheaper,” asserts Etemadi. The Cost Calculus of GPU Clusters Faced with similar challenges, Papercup Technologies, a UK company that has developed generative AI-based language translation and dubbing services, took a different approach. Papercup clients seeking to globalize the appeal of their products use the company’s service to generate convincing voice-overs in many languages for commercial videos. Before a job is complete, an HITL examines output for accuracy and cultural relevance. The LLM work started in a London office building, which was soon outgrown by the infrastructure demands of generative AI. Beyond the Price Tag: Operational Challenges of On-Prem AI “It was quite cost-effective at first to buy our hardware, which was a four-GPU cluster,” says Doniyor Ulmasov, head of engineering at Papercup. He estimates initial savings between 60 and 70 percent compared with cloud-based services. “But when we added another six machines, the power and cooling requirements were such that the building could not accommodate them. We had to pay for machines we could not use because we couldn’t cool them,” he recounts. And electricity and air conditioning weren’t the only obstacles. “Server-grade equipment requires know-how for things like networking setup and remote management. We expended a lot of human resources to maintain the systems, so the savings weren’t there,” he adds. Powering the Future of Media with Hybrid AI Infrastructure At that point, Papercup decided the cloud was needed. The company now uses Amazon Web Services, where translation and dubbing workloads for customers are handled, to be reviewed by an HITL. Simpler training workloads are still on premises on a mixture of servers powered by Nvidia A100 Tensor Core, GeForce RTX 4090, and GeForce RTX 2080Ti hardware. More resource-intensive training is handled on a cluster hosted on Google Cloud Platform. Building on its current services, Papercup is exploring language translation and dubbing for live sports events and movies, says Ulmasov. For Papercup, geography and technology requirements drive infrastructure decisions as much as. “If we had a massive warehouse outside the [London] metro area, you could make the case [for keeping work on-premises]. But we are in the city center. I would still consider on-premises if space, power, and cooling were not issues,” says Ulmasov. Beyond GPUs: The Future of Generative AI Infrastructure For now, GPU-based clusters are faster than CPU-based configurations, which matters. Etemadi and Ulmasov say using CPU-based systems would cause unacceptable delays that would keep their HITL experts waiting. The high energy demands of the current generation of GPUs will only increase, according to IDC’s Rutten. “Nvidia’s current GPU has a 700-watt power envelope, then the next one doubles that. It’s like a space heater. I don’t see how that problem gets resolved easily,” says the analyst. An emerging host of AI co-processors and, eventually, quantum computing could challenge GPUs' reign in generative AI and other forms of AI. Beyond GPUs: What’s Next for AI Infrastructure “The GPU was invented for graphics processing so it’s not AI-optimized. Increasingly, we’ll see AI-specialized hardware,” predicts Claus Torp Jensen, former CIO and CTO and currently a technology advisor. Although he does not anticipate the disappearance of GPUs, he says future AI algorithms will be handled by a mix of CPUs, GPUs, and AI co-processors, both on-premises and in the cloud. Energy-Efficient AI: From SLMs to Specialized Chips Another factor working against unmitigated power consumption is sustainability. Many organizations have adopted sustainability goals, but power-hungry AI algorithms make it difficult to achieve them. Rutten says using SLMs, ARM-based CPUs, and cloud providers that maintain zero-emission policies or run on electricity produced by renewable sources is worth exploring, where sustainability is a priority. For implementations that require large-scale workloads, using microprocessors built with field-programmable gate arrays (FPGAs) or application-specific integrated circuits (ASICs) is a choice worth considering. Making Generative AI Work Within Real-World Limits “They are much more efficient and can be more powerful. You have to hardware-code them up front, and that takes time and work, but you could save significantly compared to GPUs,” says Rutten. Until processors that run significantly faster while using less power and generating less heat emerge, the GPU is a stubborn fact of life for generative AI. Implementing cost-effective generative AI implementations will require ingenuity and perseverance. But as Etemadi and Ulmasov demonstrate, the challenge is not beyond the reach of strategies utilizing small language models and a skillful mix of on-premises and cloud-based services. Related Reading AI Application Development Best AI App Builder AI Development Platforms AI Development Cost SageMaker Alternatives Gemini Alternatives LangChain Alternatives Flowise AI Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack Lamatic offers a managed Generative AI tech stack. Their solution provides managed GenAI middleware, custom GenAI API (GraphQL), low-code agent builder, automated GenAI workflow (CI/CD), GenOps (DevOps for GenAI), edge deployment via Cloudflare workers, and integrated vector database (Weaviate). Lamatic empowers teams to rapidly implement GenAI solutions without accruing tech debt. Their platform automates workflows and ensures production-grade deployment on the edge, enabling fast, efficient GenAI integration for products needing swift AI capabilities. Start building GenAI apps for free today with Lamatic’s managed generative AI tech stack.",
+    "text_sha256": "ab5824ac4c20a3c7b7d8f1bc6c290c8e662f53bdcc91650e1a2e3e1e650936f6",
+    "word_count": 3521
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "What is Generative AI Infrastructure and Its Importance",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AI Infrastructure vs IT Infrastructure: What’s the Difference?",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Infrastructure Demands for AI Projects",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Infrastructure Providers: The New AI Ecosystem",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Deciding on the Right Foundation Model for Your Generative AI Infrastructure",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Making Generative AI Infrastructure Accessible for Your Organization",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "On-Premise Deployment: Pros and Cons",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Adapting Foundation Models to Your Own Data",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Data Foundation for Accelerated AI Value",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Assessing Your Organization’s Overall Readiness for Generative AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Mitigating AI Risks for Sensitive Business Functions",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Proactive AI Governance for Enterprise Security",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Considering the Environmental Impact of Generative AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Environmental Impact of Foundation Model Adoption",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Industrializing Generative AI App Development",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Industrializing Prompt Engineering for Competitive Advantage",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Understanding What It Takes to Operate Generative AI at Scale",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Lamatic: Your Managed GenAI Tech Stack",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Why Is a Comprehensive Tech Stack Essential in Building Effective Generative AI Systems?",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Machine Learning Frameworks: The Backbone of Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Programming Languages: Building the Generative AI System",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Cloud Infrastructure: Powering Generative AI Applications",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Data Processing Tools: Making Data Ready for Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Get Started With Generative AI Today",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "How to Optimize Generative AI Infrastructure Costs",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Generative AI Workloads: The High Cost of Doing Business",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Stubborn Facts About Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Outsized Growth of Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Unsustainable Costs of Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "A Strategic Approach to Generative AI Infrastructure",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "A Generative AI Success Story",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "From X-rays to MRIs: Expanding AI’s Reach",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Storage Strategies for Generative AI",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "The Cost Calculus of GPU Clusters",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Beyond the Price Tag: Operational Challenges of On-Prem AI",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Powering the Future of Media with Hybrid AI Infrastructure",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Beyond GPUs: The Future of Generative AI Infrastructure",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Beyond GPUs: What’s Next for AI Infrastructure",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Energy-Efficient AI: From SLMs to Specialized Chips",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Making Generative AI Work Within Real-World Limits",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Related Reading",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Start Building GenAI Apps for Free Today with Our Managed Generative AI Tech Stack",
+      "id": null
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/25cc1377-6578-48c3-9cc5-2d8fddbc220a/christina-wocintechchat-com-8S6BkMGaLyQ-unsplash.jpg?t=1768532961",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": null,
+      "link": null,
+      "dhash": "65749d9d1dc39a18",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/417753c8-3edc-4e0d-9ae0-d22dc3cbb536/google-deepmind-fBzhjDh0Kzo-unsplash--2-.jpg?t=1768532963",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "7010e3e4e4e61964",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bedc64f1-eaab-4f53-b38d-be36c4594d5f/mapbox-HC52Y3zuznE-unsplash--3-.jpg?t=1768532963",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1280,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "666d29adb72eb4b4",
+      "natural_width": 1920,
+      "natural_height": 1280
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fb33d9c1-1ec9-49db-95c9-db0aee5d03d4/christina-wocintechchat-com-6Dv3pe-JnSg-unsplash.jpg?t=1768532964",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1282,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "90d4d6d23232333b",
+      "natural_width": 1920,
+      "natural_height": 1282
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9a38c06f-4d2d-437d-bd1e-55d5bb18a21d/jakub-zerdzicki-9VJu3QUgmdA-unsplash-1.jpg?t=1768532965",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1281,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "64479b59090b0f43",
+      "natural_width": 1920,
+      "natural_height": 1281
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://shriftman.medium.com/the-building-blocks-of-generative-ai-a75350466a2f?ref=blog.lamatic.ai",
+      "text": "Generative AI infrastructure",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/topics/ai-infrastructure?ref=blog.lamatic.ai",
+      "text": "create and deploy",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.aethir.com/blog-posts/ai-applications-using-gpus-enhancing-computational-efficiency-and-performance?ref=blog.lamatic.ai#:~:text=GPUs%20accelerate%20generative%20AI%20tasks,GANs)%20and%20other%20complex%20models.",
+      "text": "graphics processing units (GPUs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-build-ai/",
+      "text": "How to Build AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gen-ai-vs-ai/",
+      "text": "Gen AI vs AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/genai-applications/",
+      "text": "GenAI Applications",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-customer-experience/",
+      "text": "Generative AI Customer Experience",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-automation/",
+      "text": "Generative AI Automation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-risks/",
+      "text": "Generative AI Risks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-create-an-ai-app/",
+      "text": "How to Create an AI App",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-product-development/",
+      "text": "AI Product Development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/genai-tools/",
+      "text": "GenAI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/enterprise-generative-ai-tools/",
+      "text": "Enterprise Generative AI Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-development-services/",
+      "text": "Generative AI Development Services",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.accenture.com/us-en/blogs/cloud-computing/7-generative-ai-architecture-considerations?ref=blog.lamatic.ai",
+      "text": "foundation models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://innotechtoday.com/how-to-succeed-with-generative-ai-in-business/?ref=blog.lamatic.ai",
+      "text": "speed and simplicity",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.xenonstack.com/blog/generative-ai-architecture?ref=blog.lamatic.ai",
+      "text": "Integration and interoperability frameworks",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gen-ai-architecture/",
+      "text": "Gen AI Architecture",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-implementation/",
+      "text": "Generative AI Implementation",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gen-ai-platforms/",
+      "text": "Gen AI Platforms",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-challenges/",
+      "text": "Generative AI Challenges",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/generative-ai-providers/",
+      "text": "Generative AI Providers",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/how-to-train-a-generative-ai-model/",
+      "text": "How to Train a Generative AI Model",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-middleware/",
+      "text": "AI Middleware",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/top-ai-cloud-business-management-platform-tools/",
+      "text": "Top AI Cloud Business Management Platform Tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.forbes.com/sites/bernardmarr/2024/06/25/the-vital-difference-between-machine-learning-and-generative-ai/?ref=blog.lamatic.ai",
+      "text": "machine learning models",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://mahaboob.medium.com/developing-generative-ai-using-python-a-step-by-step-guide-e7bd5b973d7f?ref=blog.lamatic.ai",
+      "text": "Python",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.leewayhertz.com/generative-ai-tech-stack/?ref=blog.lamatic.ai",
+      "text": "Data processing tools",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/insights/ai-economics-compute-cost?ref=blog.lamatic.ai",
+      "text": "come with a price tag",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.cio.com/article/2128440/getting-infrastructure-right-for-generative-ai.html?utm_campaign=subscribers-&utm_medium=subscribers_push_notification&utm_source=subscribers",
+      "text": "increasing from 7.8 percent",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.ibm.com/think/topics/small-language-models?ref=blog.lamatic.ai#:~:text=Small%20language%20models%20(SLMs)%20are,large%20language%20models%20(LLMs).",
+      "text": "small language models (SLMs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.linkedin.com/pulse/future-ai-infrastructure-balancing-efficiency-growth-gsibe/?ref=blog.lamatic.ai",
+      "text": "exploring language translation and dubbing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.techtarget.com/searchenterpriseai/feature/The-future-of-generative-AI-Trends-to-follow?ref=blog.lamatic.ai",
+      "text": "would cause unacceptable delays",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://venturebeat.com/data-infrastructure/going-beyond-gpus-the-evolving-landscape-of-ai-chips-and-accelerators/?ref=blog.lamatic.ai",
+      "text": "be handled by a mix of",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://biztechmagazine.com/article/2023/01/what-field-programmable-gate-array-and-how-does-it-work-perfcon?ref=blog.lamatic.ai",
+      "text": "field-programmable gate arrays (FPGAs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://www.investopedia.com/terms/a/asic.asp?ref=blog.lamatic.ai",
+      "text": "application-specific integrated circuits (ASICs)",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-application-development",
+      "text": "AI Application Development",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-app-builder/",
+      "text": "Best AI App Builder",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-platforms/",
+      "text": "AI Development Platforms",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/ai-development-cost/",
+      "text": "AI Development Cost",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/sagemaker-alternatives/",
+      "text": "SageMaker Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://blog.lamatic.ai/guides/gemini-alternatives/",
+      "text": "Gemini Alternatives",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "Lamatic",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/?ref=blog.lamatic.ai",
+      "text": "generative AI tech stack",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 5,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 112,
+    "ordered_lists": 0,
+    "unordered_lists": 30,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 45,
+    "paragraphs": 200,
+    "links": 47
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+        "href": null
+      }
+    ],
+    "title": "How To Build a Reliable and Scalable Generative AI Infrastructure",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "May 4, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/list-of-generative-ai-tools",
+          "slug": "list-of-generative-ai-tools",
+          "aria_label": "26-Item List of Generative AI Tools to Revolutionize Your Apps",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "26-Item List of Generative AI Tools to Revolutionize Your Apps",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 25, 2024",
+          "read_time_text": "33 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/aa24476c-929b-4a83-98dd-1957c94a1bcc/freestocks-40k6ZqbsXuo-unsplash.jpg?t=1768532938",
+            "alt": "26-Item List of Generative AI Tools to Revolutionize Your Apps"
+          }
+        },
+        {
+          "href": "/p/ai-product-development",
+          "slug": "ai-product-development",
+          "aria_label": "Complete Step-By-Step AI Product Development Cycle Guide",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "Complete Step-By-Step AI Product Development Cycle Guide",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Apr 19, 2025",
+          "read_time_text": "18 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c19867e7-d581-4144-acdb-3fe058a3dead/hunter-newton-fqe4hjblcpe-unsplash.jpg?t=1768532965",
+            "alt": "Complete Step-By-Step AI Product Development Cycle Guide"
+          }
+        },
+        {
+          "href": "/p/deepai-alternatives",
+          "slug": "deepai-alternatives",
+          "aria_label": "15 Best DeepAI Alternatives to Level up Your AI Projects",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "15 Best DeepAI Alternatives to Level up Your AI Projects",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 9, 2025",
+          "read_time_text": "21 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/23865335-4447-4df8-af3b-2c7537eca613/annie-spratt-AkftcHujUmk-unsplash--5-.jpg?t=1768532928",
+            "alt": "15 Best DeepAI Alternatives to Level up Your AI Projects"
+          }
+        }
+      ],
+      "slugs": [
+        "list-of-generative-ai-tools",
+        "ai-product-development",
+        "deepai-alternatives"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=373e65fd-e612-453f-86f5-704d94eb20fe",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

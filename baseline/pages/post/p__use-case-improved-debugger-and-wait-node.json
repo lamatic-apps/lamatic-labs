@@ -1,0 +1,730 @@
+{
+  "path": "/p/use-case-improved-debugger-and-wait-node",
+  "url": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node",
+  "twin": {
+    "path": "/p/use-case-improved-debugger-and-wait-node/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node/",
+    "error": null
+  },
+  "raw_html_sha256": "b9a1233d76e0bd0ab93ecaab534df3ecd69a47d3f2f4d30397e34dd11dabd000",
+  "head": {
+    "title": "Introducing Use Case, Improved Debugger and wait node",
+    "meta_description": "Build your use case faster with one-click deployable projects, Build with improved debugger and wait node for flow control",
+    "canonical": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Aman Sharma",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node",
+      "og:title": "Lamatic Launch Week: Use Cases, Debugger & Flow Control 🚀",
+      "og:description": "Build your use case faster with one-click deployable projects, Build with improved debugger and wait node for flow control",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785",
+      "og:image:alt": "Introducing Use Case, Improved Debugger and wait node"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node",
+      "twitter:title": "Lamatic Launch Week: Use Cases, Debugger & Flow Control 🚀",
+      "twitter:description": "Build your use case faster with one-click deployable projects, Build with improved debugger and wait node for flow control",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": "@amanintech"
+    },
+    "article": {
+      "article:author": "Aman Sharma",
+      "article:published_time": "2025-07-04T08:00:00.000Z",
+      "article:modified_time": "2025-07-04T12:05:03Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785",
+        "dhash": "30a2d1a9c1992060",
+        "natural_width": 1200,
+        "natural_height": 691
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785",
+        "dhash": "30a2d1a9c1992060",
+        "natural_width": 1200,
+        "natural_height": 691
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "use-case-improved-debugger-and-wait-node",
+      "url": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node"
+      },
+      "headline": "Introducing Use Case, Improved Debugger and wait node",
+      "description": "Build your use case faster with one-click deployable projects, Build with improved debugger and wait node for flow control",
+      "datePublished": "2025-07-04T08:00:00.000Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/117be8d1-0d33-4709-be85-af77b96d48de/Changelog_July_30.png?t=1751291785"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aman Sharma",
+        "url": "https://labs.lamatic.ai/authors/aman-sharma",
+        "description": "CoFounder & CTO at Lamatic.ai \nMiami lead @GenAI Collective 🧠 \nBringing you the best GenAI Techniques, Insights & Research🧬",
+        "image": {
+          "@type": "ImageObject",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/thumb_2.png"
+        },
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://www.linkedin.com/in/amanintech/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-07-04T12:05:03Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/use-case-improved-debugger-and-wait-node",
+            "name": "Introducing Use Case, Improved Debugger and wait node"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Introducing Lamatic Use Cases — Build Smarter, Faster Now building with Lamatics is easier then ever with prebuilt use cases. These are based on common use cases we have seen people building using Lamatic. With only a few clicks you can deploy a fully functioning AI Feature into production. Explore them now at Lamatic Studio More use cases will be added regularly based on user feedback and industry trends. Improved Developer Experience with new Debugger We’ve completely reimagined the debugging experience based on community feedback and continuous iteration. Now you can: Enhance UI with minimalism and more details to build better. Save test cases to reuse and iterate faster. Inspect input, output, logs, and token usage for each node in your flow. See estimated token cost per test run for better cost management. Identify and fix issues with precision, without needing to guess what's going wrong. Learn how to use the debugger: Check out the docs Testing and Debugging - Lamatic.ai Docs Lamatic.ai provides a comprehensive suite of tools to test and debug your flow effectively lamatic.ai/docs/tests/flow-tests Wait Node Introducing Wait Node, designed to add a customizable delay (1–90 seconds) in your flow execution. This is ideal for managing rate limits, sequencing dependent actions, or introducing strategic pauses between steps. Perfect for handling rate limits, sequencing steps, or pausing between dependent actions. Key Benefits: Improved Flow Stability: Prevents errors from premature executions. Controlled Execution: Coordinates better across systems and APIs. Reduced Failure Rates: Helps avoid overloading external systems. Flexible Timing: Set custom wait durations based on your use case. No Extra Scripting: Add timing logic visually—no code needed. Check out the docs Wait Node - Lamatic.ai Docs The Lamatic.ai Wait Node allows you to wait for a specified duration (1–90 seconds) during flow execution. lamatic.ai/docs/nodes/wait-node Others Improvement Better Error Messaging: When model credential tests fail, you'll now see detailed error messages alongside existing guidance, making it easier to troubleshoot. Secrets UI Enhancements: Improved UX for the “Add Secrets” dialog—form fields now reset consistently to avoid confusion. Performance Boost: Removed unnecessary dynamic loading for vector database options in input fields, making configuration faster and more reliable. Ship your first AI feature within Minutes studio.lamatic.ai",
+    "text_sha256": "387aa5d7578b16b0de64492e5c63a37da47992b0ce36782471f5d9249f4fe300",
+    "word_count": 363
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Introducing Lamatic Use Cases — Build Smarter, Faster",
+      "id": "introducing-lamatic-use-cases-build"
+    },
+    {
+      "level": 2,
+      "text": "Improved Developer Experience with new Debugger",
+      "id": "improved-developer-experience-with-"
+    },
+    {
+      "level": 2,
+      "text": "Wait Node",
+      "id": "wait-node"
+    },
+    {
+      "level": 2,
+      "text": "Others Improvement",
+      "id": "others-improvement"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png",
+      "alt": "Aman Sharma",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "b270b4e0cccce4f0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e686f4e9-07d6-47e7-b135-8a8a9a616421/la-usecase-final.gif?t=1751479051",
+      "alt": "",
+      "caption": null,
+      "width": 800,
+      "height": 512,
+      "loading": null,
+      "link": null,
+      "dhash": "3387614b01150171",
+      "natural_width": 800,
+      "natural_height": 512
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/aa258f97-a38f-4511-a80f-23a959e376ea/DEBUGGER-FINAL.gif?t=1751479852",
+      "alt": "",
+      "caption": null,
+      "width": 800,
+      "height": 519,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "3b137151535913b3",
+      "natural_width": 800,
+      "natural_height": 519
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Testing%20and%20Debugging&description=Flow%20builder%20in%20Lamatic.ai%20Studio&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/tests/flow-tests",
+      "dhash": "564688d4664e5c00",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/eb218a92-4d8e-48aa-bb18-6d2ff6650ee4/Wait_Node.png?t=1751478209",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 456,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "7063a393b303cd90",
+      "natural_width": 1292,
+      "natural_height": 456
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Wait%20Node&description=The%20Lamatic.ai%20Wait%20Node%20allows%20you%20to%20wait%20for%20a%20specified%20duration%20(1%E2%80%9390%20seconds)%20during%20flow%20execution.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/docs/nodes/wait-node",
+      "dhash": "5606c0303b4b6200",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/41bc3641-3362-457d-8916-071aec149763/Screenshot_2025-07-02_at_12.39.53_PM.png?t=1751474436",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://studio.lamatic.ai/_/project/_/use-cases",
+      "dhash": "94a494d484a4d4d2",
+      "natural_width": 1292,
+      "natural_height": 819
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/aman-sharma",
+      "text": "Aman Sharma",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/announcements",
+      "text": "Announcements",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/_/project/_/use-cases",
+      "text": "Lamatic Studio",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/tests/flow-tests",
+      "text": "docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/tests/flow-tests",
+      "text": "Testing and Debugging - Lamatic.ai DocsLamatic.ai provides a comprehensive suite of tools to test and debug your flow effectivelylamatic.ai/docs/tests/flow-tests",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/wait-node",
+      "text": "docs",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/nodes/wait-node",
+      "text": "Wait Node - Lamatic.ai DocsThe Lamatic.ai Wait Node allows you to wait for a specified duration (1–90 seconds) during flow execution.lamatic.ai/docs/nodes/wait-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://studio.lamatic.ai/_/project/_/use-cases",
+      "text": "Ship your first AI feature within Minutesstudio.lamatic.ai",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 6,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 13,
+    "ordered_lists": 2,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 4,
+    "paragraphs": 32,
+    "links": 6
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Introducing Use Case, Improved Debugger and wait node",
+        "href": null
+      }
+    ],
+    "title": "Introducing Use Case, Improved Debugger and wait node",
+    "subtitle": "Build your use case faster with one-click deployable projects, Build with improved debugger and wait node for flow control",
+    "authors": [
+      {
+        "name": "Aman Sharma",
+        "href": "https://labs.lamatic.ai/authors/aman-sharma",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+      }
+    ],
+    "date_text": "Jul 4, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Announcements",
+        "href": "/t/announcements"
+      },
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/unlock-ai-mastery-learning-building-with-lamatic",
+          "slug": "unlock-ai-mastery-learning-building-with-lamatic",
+          "aria_label": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+          "tag": "Launch Week",
+          "tag_more": null,
+          "title": "🚀 Unlock AI Mastery, Learning & Building with Lamatic",
+          "subtitle": "Day 4 of Launch Week is all about AI learning, and building! Explore in-depth guides, real-world use cases, and join our Product Hunt launch to shape the future of AI. 🚀🔗",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Mar 27, 2025",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9fa5b0fa-fbeb-4374-a8c0-cc25bd72ab28/Day_4.png?t=1742990774",
+            "alt": "🚀 Unlock AI Mastery, Learning & Building with Lamatic"
+          }
+        },
+        {
+          "href": "/p/flow-control-crawler-modes-usability-boosts",
+          "slug": "flow-control-crawler-modes-usability-boosts",
+          "aria_label": "Flow Control, Crawler Modes & Usability Boosts",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "Flow Control, Crawler Modes & Usability Boosts",
+          "subtitle": "Introducing the new Wait Node for customizable delays and enhanced Crawler Node with both sync and async modes—making your flows more flexible and reliable. Plus, enjoy smoother design with sticky note improvements and a smarter search widget.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "May 20, 2025",
+          "read_time_text": "2 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4340b9dd-2040-4b8b-8e6c-2274e7f3adf2/changelog_may_19.png?t=1747677033",
+            "alt": "Flow Control, Crawler Modes & Usability Boosts"
+          }
+        },
+        {
+          "href": "/p/lamatic-agentsnexus-india-2025",
+          "slug": "lamatic-agentsnexus-india-2025",
+          "aria_label": "Lamatic @ AgentsNexus India 2025",
+          "tag": "Announcements",
+          "tag_more": null,
+          "title": "Lamatic @ AgentsNexus India 2025",
+          "subtitle": "This September, join a vibrant gathering of developers, researchers, and technology leaders for an immersive experience dedicated to the next wave of AI-powered, autonomous systems.",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Sep 12, 2025",
+          "read_time_text": "3 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5a38f5d9-ff06-4493-9976-6e3a5674f5c4/Screenshot_2025-09-12_at_12.57.04_PM.png?t=1757696236",
+            "alt": "Lamatic @ AgentsNexus India 2025"
+          }
+        }
+      ],
+      "slugs": [
+        "unlock-ai-mastery-learning-building-with-lamatic",
+        "flow-control-crawler-modes-usability-boosts",
+        "lamatic-agentsnexus-india-2025"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=c296f753-9c16-4602-a823-662eb93db351",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

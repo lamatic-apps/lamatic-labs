@@ -1,0 +1,733 @@
+{
+  "path": "/p/classifier-node-and-agent-mod-in-firecrawl",
+  "url": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl",
+  "twin": {
+    "path": "/p/classifier-node-and-agent-mod-in-firecrawl/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl/",
+    "error": null
+  },
+  "raw_html_sha256": "2abad818f6de0a6aafbb79e9d015b4e97a4cb37922f100726498da079fcd73ed",
+  "head": {
+    "title": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration",
+    "meta_description": "Enhanced flow clarity through Classifier node improvements, and powerful autonomous capabilities with Agent Mode support in the Firecrawl integration",
+    "canonical": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl",
+      "og:title": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration",
+      "og:description": "Enhanced flow clarity through Classifier node improvements, and powerful autonomous capabilities with Agent Mode support in the Firecrawl integration",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13be60bf-dce7-475d-a26d-8d74cb441f46/Classifier_Node_Upgrade.png?t=1769194742",
+      "og:image:alt": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl",
+      "twitter:title": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration",
+      "twitter:description": "Introduces scheduled automation with the new Cron Node, enhanced flow clarity through Classifier node improvements, and powerful autonomous capabilities with Agent Mode support in the Firecrawl integration",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13be60bf-dce7-475d-a26d-8d74cb441f46/Classifier_Node_Upgrade.png?t=1769194742",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:author": "Lamatic Labs",
+      "article:published_time": "2026-01-23T20:00:26.973Z",
+      "article:modified_time": "2026-01-23T20:00:39Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13be60bf-dce7-475d-a26d-8d74cb441f46/Classifier_Node_Upgrade.png?t=1769194742",
+        "dhash": "e5e7c94565457830",
+        "natural_width": 1200,
+        "natural_height": 834
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13be60bf-dce7-475d-a26d-8d74cb441f46/Classifier_Node_Upgrade.png?t=1769194742",
+        "dhash": "e5e7c94565457830",
+        "natural_width": 1200,
+        "natural_height": 834
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "classifier-node-and-agent-mod-in-firecrawl",
+      "url": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl"
+      },
+      "headline": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration",
+      "description": "Enhanced flow clarity through Classifier node improvements, and powerful autonomous capabilities with Agent Mode support in the Firecrawl integration",
+      "datePublished": "2026-01-23T20:00:26.973Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/13be60bf-dce7-475d-a26d-8d74cb441f46/Classifier_Node_Upgrade.png?t=1769194742"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lamatic Labs",
+          "url": "https://labs.lamatic.ai/authors/lamatic-labs",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/thumb_Logo_design__6_.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Naitik Kapadia",
+          "url": "https://labs.lamatic.ai/authors/naitik-kapadia",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+            "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/thumb_Screenshot_2026-01-13_at_3.42.19_PM.png"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Lamatic Labs",
+            "url": "https://labs.lamatic.ai/"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2026-01-23T20:00:39Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/classifier-node-and-agent-mod-in-firecrawl",
+            "name": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Classifier Node - Better Context, Better Maintainability Classifier node now supports optional descriptions in addition to names, making workflows easier to understand and maintain as they scale. A new two-field editor allows you to define both the classifier name and its description, with inline editing available for quick updates. This enhancement solves a common problem in complex and collaborative flows where classifier names alone were not enough to convey intent. Check the docs: https://lamatic.ai/docs/nodes/ai/classifier-node Classifier Node - Lamatic.ai Docs The Classifier Node allows users to categorize and classify data based on predefined criteria or machine learning models. lamatic.ai/docs/nodes/ai/classifier-node Firecrawl Integration - Now with Full Agent Mode Firecrawl integration has been significantly upgraded with full Agent Mode support, transforming it from a simple scraping tool into a powerful autonomous workflow component. Lamatic now supports three agent execution modes, Async Agent for long-running tasks, Sync Agent for real-time execution, and Check Agent for monitoring agent status. Prompt definition to precisely control agent tasks Agent URLs to define allowed crawl or execution targets Schema enforcement for structured and predictable outputs Credit limits to control usage and costs Strict URL constraints to restrict agent scope This update solves the challenge of managing complex web research and crawling workflows by making them observable, cost-controlled, and production-ready. Check the doc: https://lamatic.ai/integrations/apps-data-sources/firecrawl Firecrawl - Lamatic.ai Integrations Firecrawl is a robust tool designed to transform websites into LLM-ready data by leveraging its Crawler and Scraper functionalities. Whether you need to map website structures or extract specific data, Firecrawl provides a seamless and customizable solution. lamatic.ai/integrations/apps-data-sources/firecrawl Other Improvements Improved code node output fallback behavior for more consistent execution. Relaxed variable path validation to support simplified formats. Improved GitHub integration status detection to ensure only active credentials are marked as connected.",
+    "text_sha256": "c8f183d942404e72c768bbee6c53b334d1b6d03ae888d09a2c55694ccf911e44",
+    "word_count": 291
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Classifier Node - Better Context, Better Maintainability",
+      "id": "classifier-node-better-context-bett"
+    },
+    {
+      "level": 2,
+      "text": "Firecrawl Integration - Now with Full Agent Mode",
+      "id": "firecrawl-integration-now-with-full"
+    },
+    {
+      "level": 2,
+      "text": "Other Improvements",
+      "id": "other-improvements"
+    }
+  ],
+  "images": [
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png",
+      "alt": "Lamatic Labs",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "8269dc9696c469b0",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png",
+      "alt": "Naitik Kapadia",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": null,
+      "dhash": "e1eb8dc8d8a1ab9b",
+      "natural_width": 128,
+      "natural_height": 128
+    },
+    {
+      "region": "post_header",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/13be60bf-dce7-475d-a26d-8d74cb441f46/Classifier_Node_Upgrade.png?t=1769194742",
+      "alt": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": "eager",
+      "link": null,
+      "dhash": "e5e7494565417830",
+      "natural_width": 1228,
+      "natural_height": 854
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3de2b071-5e41-4ece-bee3-e93a8a4a68d5/classifier.png?t=1769148759",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": null,
+      "link": null,
+      "dhash": "191f376d25058708",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Classifier%20Node&description=The%20Classifier%20Node%20allows%20users%20to%20categorize%20and%20classify%20data%20based%20on%20predefined%20criteria%20or%20machine%20learning%20models.&section=Docs",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "http://lamatic.ai/docs/nodes/ai/classifier-node",
+      "dhash": "5616c0585b636500",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b44b46c1-fd27-43ba-9dfa-3edb30cf4c11/firecrawl.png?t=1769174939",
+      "alt": "",
+      "caption": null,
+      "width": 1920,
+      "height": 1080,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "090d846667856707",
+      "natural_width": 1920,
+      "natural_height": 1080
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Firecrawl&description=Firecrawl%20is%20a%20robust%20tool%20designed%20to%20transform%20websites%20into%20LLM-ready%20data%20by%20leveraging%20its%20**Crawler**%20and%20**Scraper**%20functionalities.%20Whether%20you%20need%20to%20map%20website%20structures%20or%20extract%20specific%20data%2C%20Firecrawl%20provides%20a%20seamless%20and%20customizable%20solution.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "dhash": "560670734b534100",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+      "text": "Lamatic Labs",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai/authors/naitik-kapadia",
+      "text": "Naitik Kapadia",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "/t/product-updates",
+      "text": "Product Updates",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "http://lamatic.ai/docs/nodes/ai/classifier-node",
+      "text": "https://lamatic.ai/docs/nodes/ai/classifier-node",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "http://lamatic.ai/docs/nodes/ai/classifier-node",
+      "text": "Classifier Node - Lamatic.ai DocsThe Classifier Node allows users to categorize and classify data based on predefined criteria or machine learning models.lamatic.ai/docs/nodes/ai/classifier-node",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "text": "https://lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "text": "Firecrawl - Lamatic.ai IntegrationsFirecrawl is a robust tool designed to transform websites into LLM-ready data by leveraging its Crawler and Scraper functionalities. Whether you need to map website structures or extract specific data, Firecrawl provides a seamless and customizable solution.lamatic.ai/integrations/apps-data-sources/firecrawl",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 4,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 8,
+    "ordered_lists": 0,
+    "unordered_lists": 2,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 3,
+    "paragraphs": 20,
+    "links": 4
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration",
+        "href": null
+      }
+    ],
+    "title": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration",
+    "subtitle": "Enhanced flow clarity through Classifier node improvements, and powerful autonomous capabilities with Agent Mode support in the Firecrawl integration",
+    "authors": [
+      {
+        "name": "Lamatic Labs",
+        "href": "https://labs.lamatic.ai/authors/lamatic-labs",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+      },
+      {
+        "name": "Naitik Kapadia",
+        "href": "https://labs.lamatic.ai/authors/naitik-kapadia",
+        "avatar": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=128,height=128,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/5a6e8bc0-5b28-439c-a3c6-c84cf3567f86/Screenshot_2026-01-13_at_3.42.19_PM.png"
+      }
+    ],
+    "date_text": "Jan 23, 2026",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Product Updates",
+        "href": "/t/product-updates"
+      }
+    ],
+    "hero_image": {
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/13be60bf-dce7-475d-a26d-8d74cb441f46/Classifier_Node_Upgrade.png?t=1769194742",
+      "alt": "Classifier Node gets upgrade and Agent Mode Support in Firecrawl Integration"
+    },
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/agentic-security",
+          "slug": "agentic-security",
+          "aria_label": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "tag": "Engineering",
+          "tag_more": null,
+          "title": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents",
+          "subtitle": "Discover how Lamatic.ai approaches agentic security through continuous AI-powered defense, zero-trust data controls, tenant isolation, secure development, and resilient cloud infrastructure.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Aug 24, 2026",
+          "read_time_text": "14 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/de0bb8ca-50cc-4825-b4ab-513a9061e02d/blog_cover1.png?t=1787592381",
+            "alt": "The Future of Security is Agentic: Building Infrastructure Secure From and For AI Agents"
+          }
+        },
+        {
+          "href": "/p/ai-decision-is-here",
+          "slug": "ai-decision-is-here",
+          "aria_label": "AI Decision is here, plus confidence scores in the Classifier",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "AI Decision is here, plus confidence scores in the Classifier",
+          "subtitle": "Decision models return a typed answer and a probability, so your flow acts on confident answers and sends the rest to a person.",
+          "authors_text": "Lamatic Labs, +1",
+          "author_avatars": [
+            {
+              "name": "Lamatic Labs",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/ffdeaef2-00fc-4e7e-baf9-be3763d69677/Logo_design__6_.png"
+            },
+            {
+              "name": "Achal Bajpai",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/guest_author/profile_picture/eecf7b50-45e8-4b97-90c2-7bf2297c6bb5/image.png"
+            }
+          ],
+          "date_text": "Nov 12, 2026",
+          "read_time_text": "1 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c0dd87b1-f16c-4336-b02e-f5c05ae6c617/changelog-cover-2026-11-12-ai-decision-dark.png?t=1795610497",
+            "alt": "AI Decision is here, plus confidence scores in the Classifier"
+          }
+        },
+        {
+          "href": "/p/code-and-prompt-ide-sheets-integration-condition-node-more",
+          "slug": "code-and-prompt-ide-sheets-integration-condition-node-more",
+          "aria_label": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+          "tag": "Product Updates",
+          "tag_more": null,
+          "title": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More",
+          "subtitle": "Enhanced Interface, Workflow Executions, Deployments & Collaboration",
+          "authors_text": "Aman Sharma",
+          "author_avatars": [
+            {
+              "name": "Aman Sharma",
+              "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,width=96,height=96,fit=crop,onerror=redirect/uploads/user/profile_picture/5ca9d39b-4fdb-48e8-9d57-a983bc857916/2.png"
+            }
+          ],
+          "date_text": "Sep 21, 2024",
+          "read_time_text": "5 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/33323332-c1e4-4769-92c9-c492320d9f1c/Screenshot_2024-09-21_at_11.07.25_AM.png?t=1726931260",
+            "alt": "👨🏻‍💻 Code and Prompt IDE, Sheets Integration, Condition Node & More"
+          }
+        }
+      ],
+      "slugs": [
+        "agentic-security",
+        "ai-decision-is-here",
+        "code-and-prompt-ide-sheets-integration-condition-node-more"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=a431fb0c-363a-4376-8125-4abe01780906",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

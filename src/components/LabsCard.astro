@@ -1,0 +1,328 @@
+---
+// Post card in the four layouts labs.lamatic.ai uses, restyled after lamatic.ai:
+//   hero     large Featured card, image with the title over it
+//   compact  Featured side cards, image left, text right
+//   tile     Product Updates / Research cards, image on top with a tag chip
+//   row      Latest Posts, small image left with tag chip, text right
+import { Image } from "emdash/ui";
+import { authorLine, type CardData } from "../lib/cards";
+
+interface Props {
+	card: CardData;
+	variant?: "hero" | "compact" | "tile" | "row";
+	headingLevel?: 2 | 3;
+	priority?: boolean;
+}
+const { card, variant = "tile", headingLevel = 3, priority = false } = Astro.props;
+const Heading = `h${headingLevel}` as const;
+const image = card.post.data.featured_image;
+const extraTags = card.tags.length - 1;
+const sizes = {
+	hero: "(min-width: 1100px) 620px, 100vw",
+	compact: "(min-width: 1100px) 220px, 40vw",
+	tile: "(min-width: 1100px) 380px, (min-width: 700px) 45vw, 100vw",
+	row: "(min-width: 1100px) 160px, 35vw",
+}[variant];
+const avatars = card.authors.slice(0, 2);
+---
+
+<article class:list={["lc", `lc--${variant}`]}>
+	<a href={card.href} class="lc__link" aria-label={card.title}></a>
+	<div class="lc__media">
+		{image ? <Image image={image} sizes={sizes} priority={priority} alt="" /> : <div class="lc__placeholder" />}
+		{
+			(variant === "tile" || variant === "row") && card.tag && (
+				<span class="lc__chips">
+					<a class="lc__chip" href={`/t/${card.tag.slug}`}>{card.tag.label}</a>
+					{variant === "row" && extraTags > 0 && <span class="lc__chip">+{extraTags}</span>}
+				</span>
+			)
+		}
+	</div>
+	<div class="lc__body">
+		{
+			(variant === "compact" || variant === "hero") && card.date && (
+				<p class="lc__meta">
+					<time datetime={card.isoDate}>{card.date}</time>
+					{variant === "compact" && <><span aria-hidden="true"> • </span>{card.readTime}</>}
+				</p>
+			)
+		}
+		<Heading class="lc__title">{card.title}</Heading>
+		{card.subtitle && <p class="lc__subtitle">{card.subtitle}</p>}
+		<div class="lc__foot">
+			{
+				card.authors.length > 0 && (
+					<span class="lc__authors">
+						<span class="lc__avatars" aria-hidden="true">
+							{avatars.map((a) => (a.avatar ? <img src={a.avatar} alt="" width="20" height="20" loading="lazy" /> : <span class="lc__avatar-fallback">{a.name[0]}</span>))}
+						</span>
+						<span>{authorLine(card.authors)}</span>
+					</span>
+				)
+			}
+			{
+				(variant === "tile" || variant === "row") && card.date && (
+					<span class="lc__meta">
+						<time datetime={card.isoDate}>{card.date}</time>
+						<span aria-hidden="true"> • </span>
+						{card.readTime}
+					</span>
+				)
+			}
+		</div>
+	</div>
+</article>
+
+<style>
+	.lc {
+		position: relative;
+		display: flex;
+		background: var(--labs-surface);
+		border: 1px solid var(--labs-border);
+		border-radius: var(--labs-radius-lg);
+		transition: border-color 0.15s, box-shadow 0.15s;
+		min-width: 0;
+	}
+	.lc:hover {
+		border-color: var(--labs-border-strong);
+		box-shadow: var(--labs-shadow);
+	}
+	.lc__link {
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		border-radius: inherit;
+	}
+	.lc__link:focus-visible {
+		outline: 2px solid var(--labs-red);
+		outline-offset: 2px;
+	}
+	.lc__chips {
+		position: absolute;
+		top: 8px;
+		left: 8px;
+		display: flex;
+		gap: 4px;
+		z-index: 2;
+	}
+	.lc__chip {
+		font-size: 11px;
+		font-weight: 500;
+		line-height: 1;
+		padding: 5px 8px;
+		border-radius: 999px;
+		background: #fff;
+		color: #000;
+		border: 1px solid var(--labs-border);
+		text-decoration: none;
+	}
+	a.lc__chip:hover {
+		border-color: var(--labs-red);
+		color: var(--labs-red);
+	}
+	.lc__media {
+		position: relative;
+		overflow: hidden;
+		border-radius: var(--labs-radius);
+		background: var(--labs-fill);
+	}
+	.lc__media :global(img) {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+	.lc__placeholder {
+		width: 100%;
+		height: 100%;
+		min-height: 120px;
+		background:
+			linear-gradient(var(--labs-border) 1px, transparent 1px) 0 0 / 24px 24px,
+			linear-gradient(90deg, var(--labs-border) 1px, transparent 1px) 0 0 / 24px 24px,
+			var(--labs-fill);
+	}
+	.lc__body {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+		min-width: 0;
+	}
+	.lc__meta {
+		margin: 0;
+		font-size: 12px;
+		color: var(--labs-muted);
+	}
+	.lc__title {
+		margin: 0;
+		font-size: 15px;
+		font-weight: 500;
+		line-height: 1.35;
+		letter-spacing: -0.01em;
+		color: #000;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+	.lc:hover .lc__title {
+		color: var(--labs-red);
+	}
+	.lc__subtitle {
+		margin: 0;
+		font-size: 13px;
+		line-height: 1.5;
+		color: var(--labs-text-2);
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+	.lc__foot {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 4px 12px;
+		margin-top: auto;
+		padding-top: 6px;
+	}
+	.lc__authors {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		font-size: 12px;
+		font-weight: 500;
+		color: #000;
+	}
+	.lc__avatars {
+		display: inline-flex;
+	}
+	.lc__avatars > * {
+		width: 20px;
+		height: 20px;
+		border-radius: 999px;
+		border: 1.5px solid #fff;
+		object-fit: cover;
+		background: var(--labs-fill);
+	}
+	.lc__avatars > * + * {
+		margin-left: -6px;
+	}
+	.lc__avatar-fallback {
+		display: inline-grid;
+		place-items: center;
+		font-size: 10px;
+	}
+
+	/* tile: image on top */
+	.lc--tile {
+		flex-direction: column;
+		padding: 12px;
+		gap: 14px;
+	}
+	.lc--tile .lc__media {
+		aspect-ratio: 16 / 10;
+	}
+	.lc--tile .lc__body {
+		padding: 0 4px 4px;
+		flex: 1;
+	}
+
+	/* compact: Featured side cards */
+	.lc--compact {
+		padding: 4px;
+		gap: 4px 16px;
+		align-items: stretch;
+	}
+	.lc--compact .lc__media {
+		flex: 0 0 47%;
+		aspect-ratio: 16 / 10;
+	}
+	.lc--compact .lc__body {
+		padding: 10px 12px 10px 0;
+	}
+	.lc--compact .lc__subtitle {
+		-webkit-line-clamp: 3;
+	}
+
+	/* row: Latest Posts */
+	.lc--row {
+		padding: 6px;
+		gap: 14px;
+	}
+	.lc--row .lc__media {
+		flex: 0 0 38%;
+		aspect-ratio: 4 / 3;
+	}
+	.lc--row .lc__body {
+		padding: 4px 8px 4px 0;
+		flex: 1;
+	}
+
+	/* hero: big Featured card, title over the image */
+	.lc--hero {
+		padding: 0;
+		overflow: hidden;
+		min-height: 100%;
+		background: #000;
+		border-color: #000;
+	}
+	.lc--hero .lc__media {
+		position: absolute;
+		inset: 0;
+		border-radius: 0;
+	}
+	.lc--hero .lc__media::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 20%, rgba(0, 0, 0, 0.92) 85%);
+	}
+	.lc--hero .lc__body {
+		position: relative;
+		margin-top: auto;
+		padding: 28px;
+		gap: 10px;
+	}
+	.lc--hero .lc__meta,
+	.lc--hero .lc__authors {
+		color: rgba(255, 255, 255, 0.85);
+	}
+	.lc--hero .lc__title {
+		color: #fff;
+		font-size: clamp(28px, 3.2vw, 40px);
+		line-height: 1.08;
+		letter-spacing: -0.03em;
+		-webkit-line-clamp: 3;
+	}
+	.lc--hero:hover .lc__title {
+		color: #fff;
+	}
+	.lc--hero .lc__subtitle {
+		color: rgba(255, 255, 255, 0.8);
+		font-size: 15px;
+		-webkit-line-clamp: 3;
+	}
+	.lc--hero .lc__avatars > * {
+		border-color: #000;
+	}
+
+	@media (max-width: 640px) {
+		.lc--compact,
+		.lc--row {
+			flex-direction: column;
+			padding: 8px;
+		}
+		.lc--compact .lc__media,
+		.lc--row .lc__media {
+			flex-basis: auto;
+		}
+		.lc--compact .lc__body,
+		.lc--row .lc__body {
+			padding: 4px;
+		}
+		.lc--hero {
+			min-height: 420px;
+		}
+	}
+</style>

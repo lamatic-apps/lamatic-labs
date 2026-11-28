@@ -1,0 +1,754 @@
+{
+  "path": "/p/best-practices-for-implementing-rag-with-lamatic-c106",
+  "url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106",
+  "kind": "post",
+  "status": 200,
+  "redirects": [],
+  "final_url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106",
+  "twin": {
+    "path": "/p/best-practices-for-implementing-rag-with-lamatic-c106/",
+    "status": 200,
+    "redirects": [],
+    "final_url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106/",
+    "error": null
+  },
+  "raw_html_sha256": "682963b73075373e6d9d29651b767c5f0f63dbd410954cb115f05f641d4fb415",
+  "head": {
+    "title": "Best Practices for Implementing RAG with Lamatic",
+    "meta_description": "Discover best practices for implementing Retrieval-Augmented Generation (RAG) with Lamatic, enhancing AI model accuracy and control through efficient external data integration.",
+    "canonical": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106",
+    "robots": "max-image-preview:large",
+    "keywords": "software engineering, artificial intelligence, technology",
+    "author": "Lamatic Labs 🧪",
+    "fb_app_id": "1932054120322754",
+    "theme_color": "#FAFAFAFF",
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "referrer": "strict-origin-when-cross-origin",
+    "og": {
+      "og:type": "article",
+      "og:url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106",
+      "og:title": "RAG Essentials: Boost AI Accuracy with Lamatic's Smart Integration",
+      "og:description": "Discover best practices for implementing Retrieval-Augmented Generation (RAG) with Lamatic, enhancing AI model accuracy and control through efficient external data integration.",
+      "og:site_name": "Lamatic Labs",
+      "og:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0fea4930-e6b7-472c-b032-14df255cac38/changelog_may_23.png?t=1748240257",
+      "og:image:alt": "Best Practices for Implementing RAG with Lamatic"
+    },
+    "twitter": {
+      "twitter:url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106",
+      "twitter:title": "RAG Essentials: Boost AI Accuracy with Lamatic's Smart Integration",
+      "twitter:description": "Discover best practices for implementing Retrieval-Augmented Generation (RAG) with Lamatic, enhancing AI model accuracy and control through efficient external data integration.",
+      "twitter:image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0fea4930-e6b7-472c-b032-14df255cac38/changelog_may_23.png?t=1748240257",
+      "twitter:card": "summary_large_image",
+      "twitter:creator": ""
+    },
+    "article": {
+      "article:published_time": "2025-12-30T19:18:16.701Z",
+      "article:modified_time": "2025-12-30T19:18:16.701Z"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png",
+        "sizes": null,
+        "type": null
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/thumbnail/a608ed1c-e8e1-47c2-88dc-ef35842b333e/landscape_Newsletter_1200x630__1_.png",
+        "sizes": null,
+        "type": null
+      }
+    ],
+    "rss": [
+      {
+        "title": "Lamatic Labs RSS Feed",
+        "href": "https://rss.hiivinternal.com/feeds/u9pkqHlNpb.xml",
+        "type": "application/rss+xml"
+      }
+    ],
+    "hreflang": [],
+    "image_hashes": {
+      "og:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0fea4930-e6b7-472c-b032-14df255cac38/changelog_may_23.png?t=1748240257",
+        "dhash": "6870f09898986808",
+        "natural_width": 1200,
+        "natural_height": 691
+      },
+      "twitter:image": {
+        "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0fea4930-e6b7-472c-b032-14df255cac38/changelog_may_23.png?t=1748240257",
+        "dhash": "6870f09898986808",
+        "natural_width": 1200,
+        "natural_height": 691
+      }
+    }
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "identifier": "best-practices-for-implementing-rag-with-lamatic-c106",
+      "url": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106"
+      },
+      "headline": "Best Practices for Implementing RAG with Lamatic",
+      "description": "Discover best practices for implementing Retrieval-Augmented Generation (RAG) with Lamatic, enhancing AI model accuracy and control through efficient external data integration.",
+      "datePublished": "2025-12-30T19:18:16.701Z",
+      "isAccessibleForFree": true,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0fea4930-e6b7-472c-b032-14df255cac38/changelog_may_23.png?t=1748240257"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Lamatic Labs",
+        "url": "https://labs.lamatic.ai/",
+        "identifier": "a608ed1c-e8e1-47c2-88dc-ef35842b333e",
+        "sameAs": [
+          "https://x.com/amanintech",
+          "https://linkedin.com/company/lamatic"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "contentUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/Branding_Frame.png",
+          "thumbnailUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/publication/logo/a608ed1c-e8e1-47c2-88dc-ef35842b333e/thumb_Branding_Frame.png"
+        }
+      },
+      "dateModified": "2025-12-30T19:18:16.701Z"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://labs.lamatic.ai/",
+            "name": "Lamatic Labs"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://labs.lamatic.ai/p/best-practices-for-implementing-rag-with-lamatic-c106",
+            "name": "Best Practices for Implementing RAG with Lamatic"
+          }
+        }
+      ]
+    }
+  ],
+  "main": {
+    "scope": "#content-blocks (article body only)",
+    "text": "Retrieval-Augmented Generation (RAG) is a powerful technique that enhances the performance and reliability of AI models by allowing them to fetch and ground their responses in external data sources. At Lamatic, we’ve built native support to make implementing RAG simple and efficient—whether your data lives on the web, in cloud storage, or in productivity tools. Why Use RAG? By combining the reasoning capabilities of LLMs with real-time, contextual information from your own data, RAG helps: Improve the accuracy and relevance of AI-generated answers Maintain control over the knowledge base used for responses Adapt quickly to updates in source data without retraining models Lamatic includes an inbuilt vector database to store and manage your embeddings without any extra setup. Supported Use Cases with Lamatic Nodes You can easily connect your own data to Lamatic using our built-in Nodes—no heavy setup or coding needed. 1. External URLs with Crawler Node This Node lets you pull in content from public websites or documentation hosted online via Firecrawl. It’s perfect for keeping your AI responses fresh with the latest web-based information, such as FAQs, knowledge bases, or product manuals. Best use case: Build a chatbot that answers customer questions using up-to-date web content. See the guide Chatbot with Firecrawl and RAG Powerful Knowledge Chatbot with Firecrawl and RAG lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl 2. Google Drive Files with Google Drive Node Connect your Google Drive to access files like PDFs, Google Docs, or Slides. This Node helps you create AI apps that leverage your existing documents and internal resources for richer, contextual answers. Best use case: Create an internal knowledge assistant that helps your team find information in company docs with Google Drive. RAG with Google Drive Learn how to build an intelligent chatbot that can understand and respond to questions based on your Google Drive documents lamatic.ai/guides/tutorials/rag-with-google-drive 3. AWS S3 with S3 Node Use this Node to integrate files stored in your AWS S3 buckets. It’s ideal for handling large volumes of structured or unstructured data, making it suitable for enterprise-grade document search or compliance monitoring. Best use case: Build tools for large-scale document retrieval and review workflows. RAG with AWS S3 Build a Chatbot with Retrieval-Augmented Generation (RAG) Using AWS S3 lamatic.ai/guides/tutorials/rag-with-aws-s3 4. Google Sheets with Google Sheet Node This Node connects to live Google Sheets, allowing your AI to access structured data like sales numbers, inventory lists, or any tabular information. It’s great for combining data-driven insights with text-based answers. Best use case: Enable AI to answer questions based on live spreadsheet data like product availability or performance metrics. Google Sheets with RAG Build a powerful knowledge chatbot using a Google Sheet node and an LLM. This system fetches data from a Google Sheet, processes it, and enables AI-powered responses to user queries. lamatic.ai/guides/tutorials/google-sheet-rag 5. Traditional File Share with File Extract Node If you prefer to upload files directly, this Node lets you extract and index content from PDFs, Word documents, text files, and more—without linking external systems. Best use case: Quickly add documents on the fly to your AI assistant for instant retrieval and response. RAG Implementation with Lamatic - Lamatic.ai Docs This guide will help you build an AI-powered retrieval-augmented generation (RAG) system using Lamatic. lamatic.ai/guides/tutorials/rag-101 Whether you're building an internal knowledge assistant, a document chatbot, or a data-aware support bot—Lamatic helps you integrate your data seamlessly into your AI apps. Need help getting started? Hop into our Slack for hands-on support.",
+    "text_sha256": "8f40bb1e8715b8dc1b819ddee11495b1939fa2e2a28d999ca6ba891bcf2c359c",
+    "word_count": 569
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Why Use RAG?",
+      "id": "why-use-rag"
+    },
+    {
+      "level": 2,
+      "text": "Supported Use Cases with Lamatic Nodes",
+      "id": "supported-use-cases-with-lamatic-no"
+    },
+    {
+      "level": 3,
+      "text": "1. External URLs with Crawler Node",
+      "id": "1-external-ur-ls-with-crawler-node"
+    },
+    {
+      "level": 4,
+      "text": "2. Google Drive Files with Google Drive Node",
+      "id": "2-google-drive-files-with-google-dr"
+    },
+    {
+      "level": 4,
+      "text": "3. AWS S3 with S3 Node",
+      "id": "3-aws-s-3-with-s-3-node"
+    },
+    {
+      "level": 4,
+      "text": "4. Google Sheets with Google Sheet Node",
+      "id": "4-google-sheets-with-google-sheet-n"
+    }
+  ],
+  "images": [
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a6993068-215f-4269-9db0-eed8bdd2cc3e/RAG_Overview.png?t=1748238566",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 711,
+      "loading": null,
+      "link": null,
+      "dhash": "c24c1cd8d83c3c43",
+      "natural_width": 1292,
+      "natural_height": 711
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c3a60e85-5468-41de-afe0-6017a4ad2e9e/image.png?t=1748014538",
+      "alt": "",
+      "caption": null,
+      "width": 1000,
+      "height": 563,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03061f858d193f1f",
+      "natural_width": 1000,
+      "natural_height": 563
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Powerful%20Knowledge%20Chatbot%20with%20Firecrawl%20and%20RAG&description=Powerful%20Knowledge%20Chatbot%20with%20Firecrawl%20and%20RAG&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl",
+      "dhash": "5646904b57151100",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b3c131e5-10fb-4da3-a071-f3feb308c541/gd.jpg?t=1748015021",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03061f8d8d191f3f",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=RAG%20with%20Google%20Drive&description=Learn%20how%20to%20build%20an%20intelligent%20chatbot%20that%20can%20understand%20and%20respond%20to%20questions%20based%20on%20your%20Google%20Drive%20documents%20using%20Lamatic.ai%20and%20RAG%20technology.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/rag-with-google-drive",
+      "dhash": "560656564b574100",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6d461cd6-c95c-406c-a354-4cbca78bd261/image.png?t=1748015097",
+      "alt": "",
+      "caption": null,
+      "width": 1000,
+      "height": 563,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03070fd5cd1f3f1f",
+      "natural_width": 1000,
+      "natural_height": 563
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=RAG%20with%20AWS%20S3&description=Build%20a%20Chatbot%20with%20Retrieval-Augmented%20Generation%20(RAG)%20Using%20AWS%20S3&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/rag-with-aws-s3",
+      "dhash": "5616805859352000",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e0fd54d3-9ef3-4e77-9fe0-ca628931933b/GSHEET.jpg?t=1748015245",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "0b1e1e979f1d1f3f",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=Getting%20started%20with%20google%20sheets&description=Build%20a%20powerful%20knowledge%20chatbot%20using%20a%20Google%20Sheet%20node%20and%20an%20LLM.%20This%20system%20fetches%20data%20from%20a%20Google%20Sheet%2C%20processes%20it%2C%20and%20enables%20AI-powered%20responses%20to%20user%20queries.%20Perfect%20for%20structured%20knowledge%20retrieval%20and%20automated%20insights.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/google-sheet-rag",
+      "dhash": "564645696b597500",
+      "natural_width": 1200,
+      "natural_height": 630
+    },
+    {
+      "region": "main",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/924c6c6a-e598-43ff-b15f-45171cb45f56/ef.jpg?t=1748015425",
+      "alt": "",
+      "caption": null,
+      "width": 1292,
+      "height": 727,
+      "loading": "lazy",
+      "link": null,
+      "dhash": "03061f858d191f3f",
+      "natural_width": 1292,
+      "natural_height": 727
+    },
+    {
+      "region": "main",
+      "src": "https://lamatic.ai/api/og?title=RAG%20Implementation%20with%20Lamatic&description=This%20guide%20will%20help%20you%20build%20an%20AI-powered%20retrieval-augmented%20generation%20(RAG)%20system%20using%20Lamatic.%20The%20workflow%20retrieves%20relevant%20information%20from%20a%20text%2C%20enhances%20the%20input%20with%20contextual%20data%2C%20and%20processes%20it%20through%20an%20RAG%20node%20to%20generate%20accurate%20and%20context-aware%20responses.%20By%20implementing%20RAG%2C%20you%20can%20improve%20AI-generated%20answers%20with%20real-time%2C%20up-to-date%20knowledge%20retrieval%2C%20making%20the%20system%20more%20reliable%20and%20informative.&section=",
+      "alt": "",
+      "caption": null,
+      "width": null,
+      "height": null,
+      "loading": null,
+      "link": "https://lamatic.ai/guides/tutorials/rag-101",
+      "dhash": "56465e7e694b6b00",
+      "natural_width": 1200,
+      "natural_height": 630
+    }
+  ],
+  "links": [
+    {
+      "region": "main",
+      "href": "/",
+      "text": "Home",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/archive",
+      "text": "Posts",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "/t/guides",
+      "text": "Guides",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/concepts/rag",
+      "text": "Retrieval-Augmented Generation (RAG)",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/context",
+      "text": "inbuilt vector database",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl",
+      "text": "See the guide",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl",
+      "text": "Chatbot with Firecrawl and RAGPowerful Knowledge Chatbot with Firecrawl and RAGlamatic.ai/guides/tutorials/powerful-chatbot-with-firecrawl",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-with-google-drive",
+      "text": "RAG with Google DriveLearn how to build an intelligent chatbot that can understand and respond to questions based on your Google Drive documentslamatic.ai/guides/tutorials/rag-with-google-drive",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-with-aws-s3",
+      "text": "RAG with AWS S3Build a Chatbot with Retrieval-Augmented Generation (RAG) Using AWS S3lamatic.ai/guides/tutorials/rag-with-aws-s3",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/google-sheet-rag",
+      "text": "Google Sheets with RAGBuild a powerful knowledge chatbot using a Google Sheet node and an LLM. This system fetches data from a Google Sheet, processes it, and enables AI-powered responses to user queries. lamatic.ai/guides/tutorials/google-sheet-rag",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/guides/tutorials/rag-101",
+      "text": "RAG Implementation with Lamatic - Lamatic.ai DocsThis guide will help you build an AI-powered retrieval-augmented generation (RAG) system using Lamatic.lamatic.ai/guides/tutorials/rag-101",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "Slack for hands-on support.",
+      "aria_label": null,
+      "rel": "",
+      "target": "_blank"
+    },
+    {
+      "region": "main",
+      "href": "https://labs.lamatic.ai:3002/archive",
+      "text": "View morecaret-right",
+      "aria_label": null,
+      "rel": null,
+      "target": null
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/build",
+      "text": "pathBuildBuild AI faster, easier, and cheaper.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/changelog",
+      "text": "Changelog",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/deploy",
+      "text": "rocket-launchDeployScale faster, safer,and smarter",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://product.lamatic.ai/roadmap",
+      "text": "Roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/product/optimize",
+      "text": "chart-lineOptimizeDeliver high performance AI",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/integrations",
+      "text": "Integrations",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/startup",
+      "text": "cubeStartupsBuild, validate with confidence.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/enterprise",
+      "text": "buildingsEnterpriseScale securely, and maximize ROI.",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/non-profit",
+      "text": "heart-straightNon-ProfitsEmpower your mission",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/solutions/agency",
+      "text": "globeAgencyReduce development overhead",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs",
+      "text": "Docs",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/case-studies",
+      "text": "smiley-winkCase StudiesLearn about Lamatic’s impact",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/docs/slack",
+      "text": "slack-logoLamatic ConnectEngage in discussion and contribute",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/community",
+      "text": "usersCommunityGet the lates updates and roadmap",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://labs.lamatic.ai/",
+      "text": "test-tubeLamatic LabsAI Tips, tricks and Techniques",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/pricing",
+      "text": "Pricing",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://studio.lamatic.ai/signup?UTM_SRC=labs",
+      "text": "Login",
+      "aria_label": null,
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai/request-demo",
+      "text": "Get a Demo",
+      "aria_label": null,
+      "rel": null,
+      "target": "_blank"
+    },
+    {
+      "region": "header",
+      "href": "https://lamatic.ai",
+      "text": null,
+      "aria_label": "Logo",
+      "rel": null,
+      "target": "_self"
+    },
+    {
+      "region": "footer",
+      "href": "https://x.com/amanintech",
+      "text": null,
+      "aria_label": "Twitter",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://linkedin.com/company/lamatic",
+      "text": null,
+      "aria_label": "LinkedIn",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.youtube.com/@lamatic-ai",
+      "text": null,
+      "aria_label": "YouTube",
+      "rel": "noreferrer",
+      "target": "_blank"
+    },
+    {
+      "region": "footer",
+      "href": "https://www.beehiiv.com/powered-by?publication_name=Lamatic+Labs&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2Fa608ed1c-e8e1-47c2-88dc-ef35842b333e%2FBranding_Frame.png&utm_source=lamatic_labs&utm_medium=footer",
+      "text": "beehiivPowered by beehiiv",
+      "aria_label": null,
+      "rel": "noreferrer",
+      "target": "_blank"
+    }
+  ],
+  "tables": [],
+  "embeds": [],
+  "counts": {
+    "images": 11,
+    "tables": 0,
+    "table_cells": 0,
+    "list_items": 3,
+    "ordered_lists": 0,
+    "unordered_lists": 1,
+    "blockquotes": 0,
+    "pull_quotes": 0,
+    "quotes_total": 0,
+    "embeds": 0,
+    "code_blocks": 0,
+    "headings": 6,
+    "paragraphs": 31,
+    "links": 9
+  },
+  "rendered": true,
+  "post": {
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Posts",
+        "href": "/archive"
+      },
+      {
+        "text": "Best Practices for Implementing RAG with Lamatic",
+        "href": null
+      }
+    ],
+    "title": "Best Practices for Implementing RAG with Lamatic",
+    "subtitle": null,
+    "authors": [],
+    "date_text": "Dec 30, 2025",
+    "read_time_text": null,
+    "tags": [
+      {
+        "label": "Guides",
+        "href": "/t/guides"
+      }
+    ],
+    "hero_image": null,
+    "keep_reading": {
+      "heading": "Keep Reading",
+      "cards": [
+        {
+          "href": "/p/create-your-own-ai-application",
+          "slug": "create-your-own-ai-application",
+          "aria_label": "How to Create Your AI Application & Unlock Its Potential",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "How to Create Your AI Application & Unlock Its Potential",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 26, 2024",
+          "read_time_text": "17 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9cac7de6-caf8-4290-87f7-333e3170e972/mimi-thian-gicQUPeAsxA-unsplash.jpg?t=1768532937",
+            "alt": "How to Create Your AI Application & Unlock Its Potential"
+          }
+        },
+        {
+          "href": "/p/ai-integration-tools",
+          "slug": "ai-integration-tools",
+          "aria_label": "16 Best AI Integration Tools to Streamline GenAI Deployment",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "16 Best AI Integration Tools to Streamline GenAI Deployment",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Jan 1, 2025",
+          "read_time_text": "20 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5759d7c2-b33d-4aa2-87f5-68966d7b0f00/christina-wocintechchat-com-y3YyxZA7bjs-unsplash.jpg?t=1768532932",
+            "alt": "16 Best AI Integration Tools to Streamline GenAI Deployment"
+          }
+        },
+        {
+          "href": "/p/llm-vs-generative-ai",
+          "slug": "llm-vs-generative-ai",
+          "aria_label": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+          "tag": "Guides",
+          "tag_more": null,
+          "title": "LLM vs Generative AI Insights for a Robust AI Tech Stack",
+          "subtitle": "",
+          "authors_text": null,
+          "author_avatars": [],
+          "date_text": "Dec 12, 2024",
+          "read_time_text": "20 min read",
+          "cover_image": {
+            "src": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/acd63f0c-f3bf-4d6e-9e8f-e5e99d03a980/insung-yoon-wINr8sBcGbw-unsplash.jpg?t=1768532945",
+            "alt": "LLM vs Generative AI Insights for a Robust AI Tech Stack"
+          }
+        }
+      ],
+      "slugs": [
+        "create-your-own-ai-application",
+        "ai-integration-tools",
+        "llm-vs-generative-ai"
+      ],
+      "view_more": {
+        "text": "View morecaret-right",
+        "href": "https://labs.lamatic.ai:3002/archive"
+      }
+    },
+    "recommended_posts_api": {
+      "url": "/recommended_posts?post_id=03c6cc85-040b-4971-89ae-96119223daa4",
+      "status": 200
+    }
+  },
+  "popups_seen": []
+}

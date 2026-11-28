@@ -1,0 +1,59 @@
+# Allowed-diffs register. Every intended difference from the frozen baseline
+# is one entry; a check fails on any difference not listed here.
+# approved_by: "pending H2" means proposed, not yet approved.
+
+- id: AD-001
+  check: C7
+  scope: every page
+  diff: '"Powered by beehiiv" footer link removed'
+  reason: decision D4
+  approved_by: pending H2
+
+- id: AD-002
+  check: C5
+  scope: every image
+  diff: host media.beehiiv.com replaced by labs.lamatic.ai
+  reason: media re-hosted in R2
+  approved_by: this plan
+
+- id: AD-003
+  check: C7
+  scope: home page, Research section
+  diff: '"Explore All" points at the Research tag page instead of the Product Updates tag (exact slug confirmed from the baseline)'
+  reason: decision D3 (live link defect)
+  approved_by: pending H2
+
+- id: AD-004
+  check: C7
+  scope: every post, Keep Reading
+  diff: '"View more" points at /archive instead of a :3002 URL'
+  reason: decision D3 (live link defect)
+  approved_by: pending H2
+
+- id: AD-005
+  check: C3
+  scope: every page
+  diff: JSON-LD added by EmDash's SEO metadata
+  reason: pre-approved addition
+  approved_by: this plan
+
+- id: AD-006
+  check: C4
+  scope: every page
+  diff: beehiiv scripts and tracking removed
+  reason: pre-approved removal
+  approved_by: this plan
+
+- id: AD-007
+  check: C7
+  scope: /search
+  diff: template search page kept as an addition
+  reason: plan WP 1.4
+  approved_by: this plan
+
+- id: AD-008
+  check: C6
+  scope: home page, global header and footer
+  diff: labs.lamatic.ai layout restyled in the lamatic.ai landing-page design (Inter Tight, grid hero, framed sections, section eyebrows, hero subscribe box and tag chips)
+  reason: requested by the site owner on 2026-11-28 ("home page similar to the current layout plus lamatic.ai landing page design")
+  approved_by: Aman (request in session, 2026-11-28)

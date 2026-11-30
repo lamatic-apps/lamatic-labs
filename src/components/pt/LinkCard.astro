@@ -1,0 +1,16 @@
+---
+// beehiiv "generic embed" link card: title, description, domain and thumbnail.
+interface Props {
+	node: { url: string; title?: string; description?: string; domain?: string; image?: { url?: string } };
+}
+const { node } = Astro.props;
+---
+
+<a class="pt-linkcard" href={node.url} target="_blank" rel="nofollow noopener noreferrer">
+	<span class="pt-linkcard__text">
+		{node.title && <span class="pt-linkcard__title">{node.title}</span>}
+		{node.description && <span class="pt-linkcard__desc">{node.description}</span>}
+		{node.domain && <span class="pt-linkcard__domain">{node.domain}</span>}
+	</span>
+	{node.image?.url && <img class="pt-linkcard__img" src={node.image.url} alt="" loading="lazy" />}
+</a>

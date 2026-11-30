@@ -1,3 +1,5 @@
+// Loops delivery for emdash-newsletter; must load before requests and cron run.
+import "./newsletter";
 import handler, {
 	createScheduledHandler,
 	EmDashRoom,

@@ -1,0 +1,34 @@
+---
+// /authors/{slug}: an author's profile and posts, 9 per page.
+import { decodeSlug, getBylineBySlug } from "emdash";
+import Labs from "../../layouts/Labs.astro";
+import PostListing from "../../components/PostListing.astro";
+import { loadPage, pageFrom } from "../../lib/listing";
+import { HOME } from "../../config/nav";
+
+const slug = decodeSlug(Astro.params.slug);
+const page = pageFrom(Astro.url);
+const byline: any = slug ? await getBylineBySlug(slug) : null;
+if (!byline || page === null) return Astro.rewrite("/404");
+const { cards, hasMore, cacheHint } = await loadPage(Astro.locals, page, { byline: byline.translationGroup ?? byline.id });
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+const avatar = byline.avatarStorageKey ? `/_emdash/api/media/file/${byline.avatarStorageKey}` : null;
+---
+
+<Labs title={`${byline.displayName} | Lamatic Labs | ${HOME.metaDescription}`} description={byline.bio || HOME.metaDescription}>
+	<header class="band page-intro">
+		<div class="frame page-intro__inner page-intro__inner--author">
+			{avatar ? <img class="author-avatar" src={avatar} alt="" width="88" height="88" /> : <span class="author-avatar">{byline.displayName[0]}</span>}
+			<div>
+				<p class="eyebrow">Author</p>
+				<h1 class="page-intro__title">{byline.displayName}</h1>
+				{byline.bio && <p class="page-intro__lead author-bio">{byline.bio}</p>}
+			</div>
+		</div>
+	</header>
+	<section class="band section">
+		<div class="frame">
+			<PostListing cards={cards} page={page} hasMore={hasMore} basePath={`/authors/${slug}`} empty="No posts from this author yet." />
+		</div>
+	</section>
+</Labs>

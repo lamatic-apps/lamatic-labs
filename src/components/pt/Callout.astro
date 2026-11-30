@@ -1,0 +1,14 @@
+---
+// beehiiv two-part highlight box: a bold lead paragraph and a smaller note.
+import { PortableText } from "emdash/ui";
+import { ptComponents } from "./index";
+interface Props {
+	node: { body?: unknown[]; note?: unknown[] };
+}
+const { node } = Astro.props;
+---
+
+<aside class="pt-callout">
+	{node.body?.length ? <div class="pt-callout__body"><PortableText value={node.body as any} components={ptComponents} /></div> : null}
+	{node.note?.length ? <div class="pt-callout__note"><PortableText value={node.note as any} components={ptComponents} /></div> : null}
+</aside>

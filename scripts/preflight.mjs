@@ -20,7 +20,7 @@ const SECRET_KEYS = [
 	"LOOPS_WEBHOOK_SECRET",
 	"EMAIL_SMTP_USER",
 	"EMAIL_SMTP_PASS",
-	"NEWSLETTER_UNSUBSCRIBE_SECRET",
+	"NEWSLETTER_SECRET",
 	"EMDASH_TOKEN",
 ];
 const phaseArg = process.argv.indexOf("--phase");
@@ -71,28 +71,37 @@ async function checkLoopsKey() {
 	return { ok: true, detail: `key valid for team: ${r.body?.teamName ?? "(unnamed)"}` };
 }
 
-async function checkLoopsList() {
-	const m = missing("LOOPS_API_KEY", "LOOPS_LIST_ID");
+// Variables src/lib/loops-transport.ts fills. Required ones must be in the template.
+const NEWSLETTER_REQUIRED_VARS = ["subject", "preview", "body", "unsubscribeUrl", "from"];
+
+/** The Loops transactional email that carries newsletters: published, with the variables. Sends nothing. */
+async function checkLoopsTemplate() {
+	const m = missing("LOOPS_API_KEY", "LOOPS_TRANSACTIONAL_ID");
 	if (m.length) return { ok: false, detail: `missing ${m.join(", ")}` };
-	const r = await getJson("https://app.loops.so/api/v1/lists", {
-		Authorization: `Bearer ${env.LOOPS_API_KEY}`,
-	});
-	if (!r.ok) return { ok: false, detail: `HTTP ${r.status} from GET /v1/lists` };
-	const list = (Array.isArray(r.body) ? r.body : []).find((l) => l.id === env.LOOPS_LIST_ID);
-	if (!list) return { ok: false, detail: "LOOPS_LIST_ID not found among the team's lists" };
-	return {
-		ok: true,
-		detail: `list "${list.name}" (${list.isPublic ? "public" : "private"})`,
-	};
+	const auth = { Authorization: `Bearer ${env.LOOPS_API_KEY}` };
+	const id = env.LOOPS_TRANSACTIONAL_ID;
+	let vars;
+	let name;
+	const r = await getJson(`https://app.loops.so/api/v1/transactional-emails/${encodeURIComponent(id)}`, auth);
+	if (r.ok) {
+		if (!r.body?.publishedEmailMessageId) return { ok: false, detail: `"${r.body?.name}" exists but is not published` };
+		vars = r.body.dataVariables ?? [];
+		name = r.body.name;
+	} else if (r.status === 401 || r.status === 403) {
+		const list = await getJson("https://app.loops.so/api/v1/transactional?perPage=50", auth);
+		if (!list.ok) return { ok: false, detail: `HTTP ${list.status} from GET /v1/transactional` };
+		const hit = (list.body?.data ?? []).find((t) => t.id === id);
+		if (!hit) return { ok: false, detail: "LOOPS_TRANSACTIONAL_ID is not among the published transactional emails" };
+		vars = hit.dataVariables ?? [];
+		name = hit.name;
+	} else {
+		return { ok: false, detail: `HTTP ${r.status} looking up LOOPS_TRANSACTIONAL_ID` };
+	}
+	const absent = NEWSLETTER_REQUIRED_VARS.filter((v) => !vars.includes(v));
+	if (absent.length) return { ok: false, detail: `"${name}" is missing data variables: ${absent.join(", ")}` };
+	return { ok: true, detail: `"${name}" is published with ${vars.join(", ")}; nothing sent` };
 }
 
-function checkLoopsWebhookSecret() {
-	// Required: Loops posts unsubscribes, bounces and complaints back to the site's
-	// webhook so the newsletter roster never mails them again.
-	return env.LOOPS_WEBHOOK_SECRET
-		? { ok: true, detail: "present (verified when the first webhook arrives)" }
-		: { ok: false, detail: "missing LOOPS_WEBHOOK_SECRET" };
-}
 
 async function checkSmtp() {
 	const m = missing("EMAIL_SMTP_HOST", "EMAIL_SMTP_USER", "EMAIL_SMTP_PASS");
@@ -165,12 +174,10 @@ function smtpAuthProbe(host, port, user, pass) {
 	});
 }
 
-function checkNewsletterSecrets() {
-	const m = missing("NEWSLETTER_UNSUBSCRIBE_SECRET");
-	if (m.length) return { ok: false, detail: "missing NEWSLETTER_UNSUBSCRIBE_SECRET" };
-	return env.NEWSLETTER_UNSUBSCRIBE_SECRET.length >= 32
-		? { ok: true, detail: "present" }
-		: { ok: false, detail: "NEWSLETTER_UNSUBSCRIBE_SECRET is shorter than 32 characters" };
+function checkNewsletterSecret() {
+	const v = env.NEWSLETTER_SECRET;
+	if (!v) return { ok: false, detail: "missing NEWSLETTER_SECRET" };
+	return v.length >= 32 ? { ok: true, detail: "present (also set it with wrangler secret put)" } : { ok: false, detail: "NEWSLETTER_SECRET is shorter than 32 characters" };
 }
 
 async function checkWrangler() {
@@ -215,9 +222,8 @@ const ROWS = [
 	{ n: "-", name: "Cloudflare (wrangler login)", vars: "wrangler OAuth on this machine", phases: [1, 2, 3], run: checkWrangler },
 	{ n: "-", name: "EmDash admin token", vars: "EMDASH_TOKEN, EMDASH_SITE_URL", phases: [2], run: checkEmdash },
 	{ n: 12, name: "Loops API key", vars: "LOOPS_API_KEY", phases: [3], run: checkLoopsKey },
-	{ n: 13, name: "Loops mailing list ID", vars: "LOOPS_LIST_ID", phases: [3], run: checkLoopsList },
-	{ n: 14, name: "Loops webhook secret", vars: "LOOPS_WEBHOOK_SECRET", phases: [3], run: checkLoopsWebhookSecret },
-	{ n: "-", name: "Newsletter unsubscribe signing secret", vars: "NEWSLETTER_UNSUBSCRIBE_SECRET", phases: [3], run: checkNewsletterSecrets },
+	{ n: 13, name: "Loops newsletter template", vars: "LOOPS_TRANSACTIONAL_ID", phases: [3], run: checkLoopsTemplate },
+	{ n: "-", name: "Newsletter signing secret", vars: "NEWSLETTER_SECRET", phases: [3], run: checkNewsletterSecret },
 ];
 
 const results = [];

@@ -3,7 +3,15 @@ import react from "@astrojs/react";
 import { d1, r2 } from "@emdash-cms/cloudflare";
 import { defineConfig, fontProviders } from "astro/config";
 import emdash from "emdash/astro";
+import { newsletter } from "emdash-newsletter/astro";
 import { Features } from "lightningcss";
+
+// Newsletter (Phase 3): emdash-newsletter keeps subscribers, campaigns and the outbox
+// in D1; src/newsletter.ts plugs in Loops transactional email for delivery.
+const nl = newsletter({
+	secretEnv: "NEWSLETTER_SECRET",
+	config: { publicBasePath: "/newsletter" },
+});
 
 export default defineConfig({
 	output: "server",
@@ -28,7 +36,9 @@ export default defineConfig({
 		emdash({
 			database: d1({ binding: "DB", session: "auto", coalesce: true }),
 			storage: r2({ binding: "MEDIA" }),
+			plugins: [nl.plugin],
 		}),
+		nl,
 	],
 	fonts: [
 		{

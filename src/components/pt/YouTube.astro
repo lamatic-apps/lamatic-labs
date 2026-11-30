@@ -1,0 +1,22 @@
+---
+// YouTube embeds render as a thumbnail that links to the video (the beehiiv
+// pattern): no third-party iframe until the reader chooses to watch.
+interface Props {
+	node: { url: string; videoId?: string; provider?: string };
+}
+const { node } = Astro.props;
+const id = node.videoId ?? node.url.match(/[?&]v=([\w-]{11})/)?.[1] ?? node.url.match(/youtu\.be\/([\w-]{11})/)?.[1];
+---
+
+{
+	id ? (
+		<a class="pt-youtube" href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube">
+			<img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360" />
+			<span class="pt-youtube__play" aria-hidden="true">
+				<svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2 0 34 0 34 0S12.8 0 7.5 1.7a8.5 8.5 0 0 0-6 6C0 13 0 24 0 24s0 11 1.5 16.3a8.5 8.5 0 0 0 6 6C12.8 48 34 48 34 48s21.2 0 26.5-1.7a8.5 8.5 0 0 0 6-6C68 35 68 24 68 24s0-11-1.5-16.3Z" fill="#f00" /><path d="M45 24 27 14v20z" fill="#fff" /></svg>
+			</span>
+		</a>
+	) : (
+		<a href={node.url}>{node.url}</a>
+	)
+}

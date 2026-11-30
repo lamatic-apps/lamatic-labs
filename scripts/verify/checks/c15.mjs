@@ -9,7 +9,7 @@ export const id = "C15";
 export const title = "Security";
 export const meaning = "A secret or credential would be committed or published in a report.";
 
-const SECRET_KEYS = ["BEEHIIV_API_KEY", "EMAIL_SMTP_PASS", "EMDASH_TOKEN", "EMDASH_ENCRYPTION_KEY", "LOOPS_API_KEY", "LOOPS_WEBHOOK_SECRET", "NEWSLETTER_UNSUBSCRIBE_SECRET", "AUDIENCE_HASH_SALT"];
+const SECRET_KEYS = ["BEEHIIV_API_KEY", "EMAIL_SMTP_PASS", "EMDASH_TOKEN", "EMDASH_ENCRYPTION_KEY", "LOOPS_API_KEY", "LOOPS_WEBHOOK_SECRET", "NEWSLETTER_SECRET", "AUDIENCE_HASH_SALT"];
 const PATTERNS = [
 	["private key", /-----BEGIN [A-Z ]*PRIVATE KEY-----/],
 	["EmDash token", /\bec_pat_[A-Za-z0-9_-]{16,}/],

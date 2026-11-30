@@ -1,6 +1,6 @@
 ---
-// Newsletter signup. Until Phase 3 (WP 3.2) wires /api/subscribe to Loops, the
-// endpoint is a stub that validates input and stores nothing.
+// Newsletter signup, posted to emdash-newsletter's /newsletter/subscribe
+// (double opt-in, rate limit, honeypot). Delivery goes through Loops.
 interface Props {
 	id: string;
 	source: string;
@@ -9,13 +9,13 @@ interface Props {
 const { id, source, variant = "inline" } = Astro.props;
 ---
 
-<form class:list={["subscribe", `subscribe--${variant}`]} method="post" action="/api/subscribe" data-subscribe>
+<form class:list={["subscribe", `subscribe--${variant}`]} method="post" action="/newsletter/subscribe" data-subscribe>
 	<label class="sr-only" for={id}>Email address</label>
 	<input id={id} name="email" type="email" required autocomplete="email" placeholder="Enter your email" />
 	<input type="hidden" name="source" value={source} />
-	<input type="hidden" name="signupPage" value={Astro.url.pathname} />
+	<input type="hidden" name="redirect" value={Astro.url.pathname} />
 	<!-- Honeypot: people never see or fill this; bots do. -->
-	<input class="subscribe__hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+	<input class="subscribe__hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
 	<button type="submit" class="btn btn--red">
 		Subscribe
 	</button>
@@ -34,9 +34,10 @@ const { id, source, variant = "inline" } = Astro.props;
 			for (const k of ["utm_source", "utm_medium", "utm_campaign"]) if (qs.get(k)) (data as Record<string, string>)[k] = qs.get(k)!;
 			status.textContent = "Subscribing…";
 			try {
-				const res = await fetch(form.action, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
-				status.textContent = res.ok ? "Thanks! Check your inbox to confirm." : "Something went wrong. Please try again.";
-				if (res.ok) form.reset();
+				const res = await fetch(form.action, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) });
+				const json = await res.json().catch(() => null);
+				status.textContent = json?.message ?? (res.ok ? "Check your inbox to confirm." : "Something went wrong. Please try again.");
+				if (res.ok && json?.ok) form.reset();
 			} catch {
 				status.textContent = "Something went wrong. Please try again.";
 			}

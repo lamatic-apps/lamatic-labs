@@ -631,3 +631,143 @@ a {
 		padding-inline: 12px;
 	}
 }
+
+/* ---- page intros (archive, tag, author, search, 404) --------------------- */
+
+.page-intro__inner {
+	position: relative;
+	z-index: 1;
+	padding: 56px 24px 40px;
+}
+.page-intro__title {
+	margin: 0;
+	font-size: clamp(36px, 5vw, 56px);
+	font-weight: 500;
+	line-height: 1.04;
+	letter-spacing: -0.035em;
+}
+.page-intro__lead {
+	max-width: 640px;
+	margin: 14px 0 0;
+	font-size: 17px;
+	color: var(--labs-text-2);
+}
+.page-intro--center .page-intro__inner {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding-block: 120px;
+}
+.page-intro__actions {
+	display: flex;
+	gap: 8px;
+	margin-top: 28px;
+}
+.page-intro__inner--author {
+	display: flex;
+	align-items: center;
+	gap: 24px;
+}
+.author-avatar {
+	flex: none;
+	display: grid;
+	place-items: center;
+	width: 88px;
+	height: 88px;
+	font-size: 32px;
+	border-radius: 999px;
+	object-fit: cover;
+	background: var(--labs-fill);
+	border: 1px solid var(--labs-border);
+}
+.author-bio {
+	white-space: pre-line;
+}
+.chip-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 28px 0 0;
+	padding: 0;
+	list-style: none;
+}
+.chip-row a {
+	display: inline-block;
+	padding: 7px 14px;
+	font-size: 14px;
+	text-decoration: none;
+	background: var(--labs-surface);
+	border: 1px solid var(--labs-border);
+	border-radius: 999px;
+}
+.chip-row a:hover {
+	border-color: var(--labs-red);
+	color: var(--labs-red);
+}
+.search-box {
+	display: flex;
+	gap: 8px;
+	max-width: 560px;
+	margin-top: 24px;
+}
+.search-box input {
+	flex: 1;
+	min-width: 0;
+	padding: 10px 12px;
+	font: inherit;
+	font-size: 15px;
+	background: var(--labs-surface);
+	border: 1px solid var(--labs-border);
+	border-radius: var(--labs-radius-sm);
+}
+.search-box input:focus {
+	outline: none;
+	border-color: var(--labs-red);
+}
+.search-note {
+	color: var(--labs-text-2);
+}
+.search-results {
+	display: grid;
+	gap: 10px;
+	margin: 16px 0 0;
+	padding: 0;
+	list-style: none;
+}
+.search-results a {
+	display: block;
+	padding: 16px 18px;
+	text-decoration: none;
+	background: var(--labs-surface);
+	border: 1px solid var(--labs-border);
+	border-radius: var(--labs-radius-lg);
+}
+.search-results a:hover {
+	border-color: var(--labs-red);
+}
+.search-results__title {
+	display: block;
+	font-size: 17px;
+	font-weight: 500;
+}
+.search-results__snippet {
+	display: block;
+	margin-top: 6px;
+	font-size: 14px;
+	color: var(--labs-text-2);
+}
+.search-results mark {
+	background: rgba(243, 55, 54, 0.12);
+	color: inherit;
+	padding: 0 2px;
+}
+@media (max-width: 640px) {
+	.page-intro__inner {
+		padding: 40px 12px 28px;
+	}
+	.page-intro__inner--author {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}

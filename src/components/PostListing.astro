@@ -1,0 +1,58 @@
+---
+// A page of post tiles with beehiiv-style "?page=N" paging (9 per page) and a
+// "Load more" link to the next page, used by the archive, tag and author pages.
+import LabsCard from "./LabsCard.astro";
+import Icon from "./Icon.astro";
+import type { CardData } from "../lib/cards";
+interface Props {
+	cards: CardData[];
+	page: number;
+	hasMore: boolean;
+	basePath: string;
+	empty?: string;
+}
+const { cards, page, hasMore, basePath, empty = "No posts yet." } = Astro.props;
+const pageHref = (n: number) => (n <= 1 ? basePath : `${basePath}?page=${n}`);
+---
+
+{
+	cards.length ? (
+		<div class="grid-3">
+			{cards.map((c) => (
+				<LabsCard card={c} variant="tile" />
+			))}
+		</div>
+	) : (
+		<p class="listing-empty">{empty}</p>
+	)
+}
+<nav class="listing-pager" aria-label="Pagination">
+	{page > 1 && (
+		<a class="btn btn--outline" href={pageHref(page - 1)} rel="prev">
+			<Icon name="arrow-left" size={14} /> Previous
+		</a>
+	)}
+	{hasMore && (
+		<a class="btn btn--red listing-pager__more" href={pageHref(page + 1)} rel="next">
+			Load more <Icon name="arrow-right" size={14} />
+		</a>
+	)}
+</nav>
+
+<style>
+	.listing-pager {
+		display: flex;
+		justify-content: center;
+		gap: 8px;
+		margin-top: 32px;
+	}
+	.listing-pager__more {
+		min-width: 220px;
+		padding-block: 14px;
+	}
+	.listing-empty {
+		padding: 48px 0;
+		text-align: center;
+		color: var(--labs-text-2);
+	}
+</style>

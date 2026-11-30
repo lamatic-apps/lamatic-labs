@@ -1,0 +1,13 @@
+---
+// Headings keep beehiiv's anchor ids so in-article "Table of Contents" links
+// and old #fragment URLs still land on the right section.
+import { headingId } from "../../lib/toc";
+interface Props {
+	node: { style: string; anchor?: string; children?: Array<{ text?: string }> };
+}
+const { node } = Astro.props;
+const Tag = (/^h[1-6]$/.test(node.style) ? node.style : "h2") as "h2";
+const id = headingId(node);
+---
+
+<Tag id={id}><slot /></Tag>

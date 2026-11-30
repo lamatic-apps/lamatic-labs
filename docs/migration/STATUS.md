@@ -49,66 +49,43 @@ on 2026-11-27, every credential Phase 1 needs was red, so nothing past WP 1.0 ha
 
 ## Newsletters through Loops transactional emails (D8)
 
-Admin email (magic links, invites, recovery) stays on the SMTP relay. Only the Phase 3
-newsletter moves: each post goes out as a Loops **transactional** email, sent once per
-subscriber, instead of as a Loops campaign. Nothing here runs before gate H4.
+Admin email (magic links, invites) stays on the SMTP relay. Newsletters run on
+**emdash-newsletter 0.2.0** (installed 2026-11-30 at the owner's request, pinned exactly),
+which keeps the list, double opt-in, unsubscribes, suppressions, campaigns, tracking and
+the outbox in this site's D1 (`nl_` tables). It hands each rendered email to a custom
+transport, `src/lib/loops-transport.ts`, which sends it as one Loops transactional email.
 
-### Flow (replaces WP 3.3)
+- **Package review (2026-11-30):** read the tarball before installing. No install scripts, no
+  dependencies, outbound calls only to the email providers it supports and Cloudflare
+  Turnstile. It is a native plugin with full access to the site, published 2026-11-10 by one
+  maintainer, so upgrades go through a human gate.
+- **Wiring:** `astro.config.mjs` registers the plugin and its public routes under
+  `/newsletter` (subscribe, confirm, unsubscribe, preferences, tracking, web archive).
+  `src/worker.ts` imports `src/newsletter.ts`, which calls `configureNewsletter({ transport })`
+  so web requests and the per-minute cron both send through Loops. The site's subscribe
+  forms post to `/newsletter/subscribe`.
+- **Why the API, not smtp.loops.so:** Loops SMTP only relays a JSON payload naming a
+  transactional template; it can't carry the plugin's MIME email. The transport sends that
+  same payload over the API with the same Loops key.
+- **Secrets:** `LOOPS_API_KEY`, `LOOPS_TRANSACTIONAL_ID`, `NEWSLETTER_SECRET` (set on the
+  Worker). Preflight checks the template is published with its variables; it sends nothing.
 
-1. **Build.** An editor publishes a post with `distribution` set to email or both. The
-   in-process plugin (`src/plugins/loops.ts`) converts the Portable Text to LMX, uploads
-   images through the Loops Uploads API and creates one transactional email for the post:
-   `POST /v1/transactional-emails`, then sets subject, preview text, sender and body on its
-   draft message (`POST /v1/email-messages/{id}`). It stores the ID in the post's
-   `loops_transactional_id` field, which replaces `loops_campaign_id`. Editing the post
-   updates the same draft, and the plugin never touches an email that has started sending.
-2. **Review.** An editor reviews the draft in Loops, sends a preview to the seed inboxes
-   and presses Publish. Publishing sends nothing.
-3. **Send.** A person runs `pnpm newsletter:send <post-slug>`. It walks the site's own roster
-   of subscribed contacts and calls `POST /v1/transactional` once per recipient, with
-   `addToAudience: false`, data variables `unsubscribeUrl` (and `firstName` if the template
-   uses it), and `Idempotency-Key` = hash(post ID + address). It writes a ledger, so a
-   re-run resumes and never double-sends. It also backs off on HTTP 429. A send to anyone
-   outside `@example.com` and `@test.com` needs the human gate, like any send.
+The Loops template has five data variables (set 2026-11-30): `subject`, `preview`,
+`body` (the HTML issue), `unsubscribeUrl` and `from` (the sender address from Newsletter
+settings, which must be on the domain verified in Loops).
 
-### Why the site needs its own roster
+### Risks to settle before the first real send (gate H5)
 
-- The Loops API has no "list the contacts on a list" endpoint, and a transactional send
-  ignores Loops' subscribed flag. So the site keeps a `newsletter_subscribers` table in D1
-  (email, status, source, signup page, UTM, tier, timestamps). That table, not Loops,
-  decides who gets each send.
-- **Signups** (WP 3.2) write the roster row and create or update the Loops contact on the list.
-- **Subscriber import** (WP 3.4) loads the roster from the beehiiv export. Unsubscribes
-  and the 155 suppressions go in as `unsubscribed` and are never sent to.
-- **Unsubscribe:** every email links to `/unsubscribe?e=<email>&t=<HMAC>`, signed with
-  `NEWSLETTER_UNSUBSCRIBE_SECRET`. It marks the roster row unsubscribed and sets
-  `subscribed: false` on the Loops contact.
-- **Loops webhooks** go to `/api/loops/webhook`, verified with `LOOPS_WEBHOOK_SECRET`.
-  Unsubscribes, hard bounces and spam complaints mark the roster row so it is never mailed again.
-
-### Changes to checks
-
-- **C12:** compare the rendered transactional email (`POST /v1/email-messages/{id}/render`
-  with test data variables) against the baseline `free_email_content`. A re-publish keeps
-  one transactional ID.
-- **C13:** reconcile the D1 roster as well as the Loops audience. Roster `subscribed` must
-  equal beehiiv active, and every unsubscribed or suppressed address must be excluded.
-- **New C16, send safety:** a dry run of `newsletter:send` against the roster must
-  select 0 unsubscribed, suppressed, bounced or complained addresses, and its count must
-  equal roster `subscribed`.
-
-### Risks to confirm at H5, before the first real send
-
-- **Loops policy:** Loops intends transactional email for one-to-one messages, not
-  newsletters. Confirm with Loops that bulk newsletter sends through transactional are
-  allowed on this account, or the account may be restricted.
-- **Gmail and Yahoo bulk-sender rules** require a one-click `List-Unsubscribe` header.
-  Campaigns add it; a transactional email may not. Check a real test send's headers. If the
-  header is missing, expect deliverability to suffer above about 5,000 emails a day.
-- **Throughput:** one API call per recipient. Size the send time from the roster count
-  and Loops' rate limit, and run the sender from a script or queue, not the save request.
-- **Analytics:** per-post open and click stats come from the transactional email's
-  metrics endpoint, not campaign reports, so the ramp gates read from there.
+- **Does Loops render `body` as HTML?** Data variables are strings. If Loops escapes
+  them, the issue shows raw tags. Check with the render endpoint
+  (`POST /v1/email-messages/{id}/render`, sends nothing) once the template exists.
+- **Loops policy:** transactional email is meant for one-to-one mail. Confirm with Loops that
+  newsletter volume through transactional is allowed on this account.
+- **One-click unsubscribe header:** the plugin sets `List-Unsubscribe`, but the Loops
+  transactional API has no custom headers, so it is dropped. Gmail and Yahoo require it for
+  bulk senders; the unsubscribe link in the body still works.
+- **Bounces and complaints:** Loops webhooks don't match the plugin's webhook formats yet,
+  so hard bounces must be synced from Loops before each send until a bridge exists.
 
 ## Scaffolding already in place
 

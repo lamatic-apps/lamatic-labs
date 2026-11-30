@@ -16,6 +16,12 @@
 			"bucket_name": "lamatic-labs-media", "preview_bucket_name": "lamatic-labs-media",
 		},
 	],
+	// Astro session store (the adapter's SESSION binding). Pinned to the namespace
+	// production auto-provisioned: preview uploads on branch builds reject an id-less binding.
+	"kv_namespaces": [{ "binding": "SESSION", "id": "d49afdc99f0d4374889b306c4695d77d" }],
+	"previews": {
+		"kv_namespaces": [{ "binding": "SESSION", "id": "d49afdc99f0d4374889b306c4695d77d" }],
+	},
 	// Public origin for links in emails, sitemaps and canonicals (labs.lamatic.ai at cutover)
 	"vars": { "EMDASH_SITE_URL": "https://lamatic-labs.lamatic.workers.dev" },
 	// Co-editing rooms, one Durable Object per entry being edited

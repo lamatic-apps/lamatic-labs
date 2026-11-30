@@ -6,32 +6,6 @@
 	padding: 40px 24px 32px;
 	max-width: 880px;
 }
-.crumbs {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: 6px;
-	margin-bottom: 28px;
-	font-size: 13px;
-	color: var(--labs-muted);
-}
-.crumbs a {
-	text-decoration: none;
-}
-.crumbs a:hover {
-	color: var(--labs-red);
-}
-.crumbs__sep {
-	transform: rotate(-90deg);
-	opacity: 0.6;
-}
-.crumbs [aria-current] {
-	max-width: 40ch;
-	overflow: hidden;
-	white-space: nowrap;
-	text-overflow: ellipsis;
-	color: #000;
-}
 .post-head__tags {
 	display: flex;
 	flex-wrap: wrap;

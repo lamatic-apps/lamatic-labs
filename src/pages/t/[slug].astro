@@ -2,6 +2,7 @@
 // /t/{slug}: posts with a tag, 9 per page.
 import { decodeSlug, getTerm } from "emdash";
 import Labs from "../../layouts/Labs.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import PostListing from "../../components/PostListing.astro";
 import { loadPage, pageFrom } from "../../lib/listing";
 import { HOME } from "../../config/nav";
@@ -18,6 +19,7 @@ if (page > 1 && !cards.length) return Astro.rewrite("/404");
 <Labs title={`${term.label} | Lamatic Labs | ${HOME.metaDescription}`} description={(term as any).description || HOME.metaDescription}>
 	<header class="band page-intro">
 		<div class="frame page-intro__inner">
+			<Breadcrumbs items={[{ label: "Posts", href: "/archive" }, { label: term.label }]} />
 			<p class="eyebrow">Tag</p>
 			<h1 class="page-intro__title">{term.label}</h1>
 			{(term as any).description && <p class="page-intro__lead">{(term as any).description}</p>}

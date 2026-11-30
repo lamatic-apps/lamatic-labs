@@ -2,6 +2,7 @@
 // /authors/{slug}: an author's profile and posts, 9 per page.
 import { decodeSlug, getBylineBySlug } from "emdash";
 import Labs from "../../layouts/Labs.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import PostListing from "../../components/PostListing.astro";
 import { loadPage, pageFrom } from "../../lib/listing";
 import { HOME } from "../../config/nav";
@@ -17,12 +18,15 @@ const avatar = byline.avatarStorageKey ? `/_emdash/api/media/file/${byline.avata
 
 <Labs title={`${byline.displayName} | Lamatic Labs | ${HOME.metaDescription}`} description={byline.bio || HOME.metaDescription}>
 	<header class="band page-intro">
-		<div class="frame page-intro__inner page-intro__inner--author">
-			{avatar ? <img class="author-avatar" src={avatar} alt="" width="88" height="88" /> : <span class="author-avatar">{byline.displayName[0]}</span>}
-			<div>
-				<p class="eyebrow">Author</p>
-				<h1 class="page-intro__title">{byline.displayName}</h1>
-				{byline.bio && <p class="page-intro__lead author-bio">{byline.bio}</p>}
+		<div class="frame page-intro__inner">
+			<Breadcrumbs items={[{ label: "Posts", href: "/archive" }, { label: byline.displayName }]} />
+			<div class="page-intro__author">
+				{avatar ? <img class="author-avatar" src={avatar} alt="" width="88" height="88" /> : <span class="author-avatar">{byline.displayName[0]}</span>}
+				<div>
+					<p class="eyebrow">Author</p>
+					<h1 class="page-intro__title">{byline.displayName}</h1>
+					{byline.bio && <p class="page-intro__lead author-bio">{byline.bio}</p>}
+				</div>
 			</div>
 		</div>
 	</header>

@@ -5,6 +5,7 @@
 import { decodeSlug, getEmDashCollection, getEmDashEntry, getSeoMeta } from "emdash";
 import { Image, PortableText } from "emdash/ui";
 import Labs from "../../layouts/Labs.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import LabsCard from "../../components/LabsCard.astro";
 import Icon from "../../components/Icon.astro";
 import { ptComponents } from "../../components/pt";
@@ -59,13 +60,7 @@ const keep = await toCards(related.filter((p) => p.id !== post.id && !(p.data as
 	<article class="post">
 		<header class="band post-head">
 			<div class="frame post-head__inner">
-				<nav class="crumbs" aria-label="Breadcrumb">
-					<a href="/">Home</a>
-					<Icon name="caret-down" size={10} class="crumbs__sep" />
-					<a href="/archive">Posts</a>
-					<Icon name="caret-down" size={10} class="crumbs__sep" />
-					<span aria-current="page">{card.title}</span>
-				</nav>
+				<Breadcrumbs items={[{ label: "Posts", href: "/archive" }, { label: card.title }]} />
 				{
 					card.tags.length > 0 && (
 						<ul class="post-head__tags">

@@ -663,6 +663,33 @@ a {
 	z-index: 1;
 	padding: 56px 24px 40px;
 }
+/* Breadcrumbs (components/Breadcrumbs.astro), shared by every inner page. */
+.crumbs {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin-bottom: 28px;
+	font-size: 13px;
+	color: var(--labs-muted);
+}
+.crumbs a {
+	text-decoration: none;
+}
+.crumbs a:hover {
+	color: var(--labs-red);
+}
+.crumbs__sep {
+	transform: rotate(-90deg);
+	opacity: 0.6;
+}
+.crumbs [aria-current] {
+	max-width: 40ch;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	color: #000;
+}
 .page-intro__title {
 	margin: 0;
 	font-size: clamp(36px, 5vw, 56px);
@@ -688,7 +715,7 @@ a {
 	gap: 8px;
 	margin-top: 28px;
 }
-.page-intro__inner--author {
+.page-intro__author {
 	display: flex;
 	align-items: center;
 	gap: 24px;
@@ -790,7 +817,7 @@ a {
 	.page-intro__inner {
 		padding: 40px 12px 28px;
 	}
-	.page-intro__inner--author {
+	.page-intro__author {
 		flex-direction: column;
 		align-items: flex-start;
 	}

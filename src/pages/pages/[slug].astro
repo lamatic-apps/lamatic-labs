@@ -7,6 +7,7 @@ import {
 } from "emdash";
 import { PortableText } from "emdash/ui";
 import Labs from "../../layouts/Labs.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { resolveBlogSiteIdentity } from "../../utils/site-identity";
 import "../../styles/post.css";
 
@@ -34,6 +35,7 @@ const seo = getSeoMeta(page, {
 <Labs title={seo.title} description={seo.description} image={seo.ogImage} canonical={seo.canonical} content={{ collection: "pages", id: page.data.id, slug: page.id }}>
 	<header class="band page-intro">
 		<div class="frame page-intro__inner">
+			<Breadcrumbs items={[{ label: page.data.title }]} />
 			<h1 class="page-intro__title">{page.data.title}</h1>
 		</div>
 	</header>

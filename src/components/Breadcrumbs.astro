@@ -1,0 +1,40 @@
+---
+// Breadcrumb trail shown at the top of every page below Home, plus the matching
+// schema.org BreadcrumbList. "Home" is always first; the last item is the current page.
+import Icon from "./Icon.astro";
+
+interface Crumb {
+	label: string;
+	href?: string;
+}
+interface Props {
+	items: Crumb[];
+}
+const { items } = Astro.props;
+const trail: Crumb[] = [{ label: "Home", href: "/" }, ...items];
+const jsonLd = {
+	"@context": "https://schema.org",
+	"@type": "BreadcrumbList",
+	itemListElement: trail.map((c, i) => ({
+		"@type": "ListItem",
+		position: i + 1,
+		name: c.label,
+		...(c.href && i < trail.length - 1 ? { item: new URL(c.href, Astro.url).href } : {}),
+	})),
+};
+---
+
+<nav class="crumbs" aria-label="Breadcrumb">
+	{
+		trail.map((c, i) => {
+			const last = i === trail.length - 1;
+			return (
+				<>
+					{i > 0 && <Icon name="caret-down" size={10} class="crumbs__sep" />}
+					{last || !c.href ? <span aria-current={last ? "page" : undefined}>{c.label}</span> : <a href={c.href}>{c.label}</a>}
+				</>
+			);
+		})
+	}
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />

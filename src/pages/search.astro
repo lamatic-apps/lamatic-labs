@@ -3,6 +3,7 @@ export const prerender = false;
 
 import { search, SearchUnavailableError, type SearchResponse } from "emdash";
 import Labs from "../layouts/Labs.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import Icon from "../components/Icon.astro";
 
 const query = Astro.url.searchParams.get("q")?.trim() || "";
@@ -56,6 +57,7 @@ const countLabel = nextCursor
 <Labs title={query ? `Search: ${query} | Lamatic Labs` : "Search | Lamatic Labs"} description="Search every Lamatic Labs post." robots="noindex">
 	<header class="band page-intro">
 		<div class="frame page-intro__inner">
+			<Breadcrumbs items={[{ label: "Search" }]} />
 			<p class="eyebrow">Search</p>
 			<h1 class="page-intro__title">Search the lab</h1>
 			<form class="search-box" action="/search" method="get" role="search">

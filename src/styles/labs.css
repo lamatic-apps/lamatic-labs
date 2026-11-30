@@ -220,9 +220,17 @@ a {
 	position: sticky;
 	top: 0;
 	z-index: 50;
+	border-bottom: 1px solid var(--labs-border);
+}
+/* Blur lives on a pseudo-element: backdrop-filter on the header itself would make it
+   the containing block for the fixed .mobile-nav__panel and clip the menu to 64px. */
+.site-header::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
 	background: rgba(250, 250, 250, 0.92);
 	backdrop-filter: saturate(1.4) blur(10px);
-	border-bottom: 1px solid var(--labs-border);
 }
 .site-header__inner {
 	display: flex;
@@ -383,7 +391,23 @@ a {
 	width: 40px;
 	height: 40px;
 	border-radius: var(--labs-radius-sm);
+	border: 1px solid var(--labs-border-strong);
+	background: var(--labs-surface);
+	color: #000;
 	cursor: pointer;
+}
+.mobile-nav > summary:hover,
+.mobile-nav[open] > summary {
+	border-color: #000;
+}
+.mobile-nav > summary:focus-visible {
+	outline: 2px solid #000;
+	outline-offset: 2px;
+}
+/* Phosphor's regular "list" is ~1.4px at this size; thicken it to read as a menu. */
+.mobile-nav > summary .icon {
+	stroke: currentColor;
+	stroke-width: 10;
 }
 .mobile-nav > summary::-webkit-details-marker {
 	display: none;
